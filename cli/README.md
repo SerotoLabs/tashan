@@ -1,27 +1,27 @@
 # tashan CLI
 
-The trusted directory for your agent's toolbox, in your terminal. Checks what you run against
-[tashan.sh](https://tashan.sh), which measures every MCP server, plugin and skill it can find on public
-evidence: npm, GitHub, OSV and the MCP registry. Nobody can pay for a position in it.
+Local steward for Claude Code, Cursor, VS Code and Codex. Zero account, zero config uploads.
+
+- **Audit static context tax & MCP security (`doctor`):** Measures exact `o200k_base` startup tokens in `CLAUDE.md`, `AGENTS.md`, `.cursor/rules/*`, `.github/copilot-instructions.md` and `SKILL.md`, and checks installed MCP servers against OSV advisories, `postinstall` commands, CI build provenance and deprecation notices.
+- **Scrub leaked secrets free & compact MCP JSON (`guard`):** Wraps local stdio MCP servers with automatic `*.tashan.bak` backups (`--restore --apply` undoes cleanly). Local `--redact` secret scrubbing is always free; lossless JSON compaction (`--prune`, `--table`, `--spill`) cuts repetitive tool payloads without lossy summarization.
 
 ```bash
-npx tashan-cli                 # check the toolbox you already have (the default)
-npx tashan-cli info context7   # should I install this? The verdict first, then the evidence
-npx tashan-cli search database # find capabilities, ranked on public evidence
+npx tashan-cli doctor           # audit context tax (CLAUDE.md/AGENTS.md/skills) + MCP risks
+npm i -g tashan-cli             # recommended for ~100ms proxy startup (vs npx overhead)
+tashan guard --apply            # wrap stdio MCP servers with --prune --redact
+tashan daily                    # view o200k_base tokens removed & secrets redacted
 ```
 
-Use `GET https://tashan.sh/v0.1/lookup?name=tavily-mcp` for a single remote check. The HTTP API needs no installation. The npm package adds local config inventory and a stdio MCP server.
+Single remote lookup (no install): `curl 'https://tashan.sh/v0.1/lookup?name=tavily-mcp'`.
+Stdio MCP server: `npx -y tashan-cli mcp` (call `find_capability` with `quote_kit: true` for current x402 terms).
 
-In MCP, call `find_capability` with a task, a client and `quote_kit: true` for the HTTP request and current x402 terms. Your authorized wallet can use that request to buy the kit.
+## What `tashan doctor` checks
 
-## What `tashan` (doctor) tells you
-
+- **Static context tax (`o200k_base`).** Counts startup tokens and lines across `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, `.cursor/rules/*`, `.github/copilot-instructions.md` and `SKILL.md`, flagging always-loaded files over 200 lines or 4,000 tokens.
 - **What needs attention.** Anything deprecated, archived, abandoned, removed from the registry,
-  malicious, or carrying a known advisory. It gives the advisory id, the version that fixes it, and the
-  exact command a package runs at install time.
-- **Your stack, scored.** Each server, plugin and skill we measure gets its tashan score, where it
-  stands in its category ("above 98% of browser"), and the evidence behind the score: publisher,
-  downloads, stars, provenance, documentation grade.
+  malicious, or carrying a known advisory. Shows the advisory id, fixed version, and the exact
+  command a package runs at install time.
+- **Your stack, scored.** Each server, plugin and skill measured on [tashan.sh](https://tashan.sh) gets its tashan score, category standing, and public evidence (publisher, downloads, stars, provenance, documentation grade). Nobody can pay to change a score or rank.
 - **What you use.** From your local Claude Code history: which servers were called in the last 30 days,
   which were never called, and how many skills you use. Only tool names and dates are read, and nothing
   leaves the machine. Cursor and Claude Desktop keep no such record, so they get no usage figure. That

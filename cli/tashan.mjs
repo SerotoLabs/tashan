@@ -22,6 +22,7 @@ import { join, dirname, basename, resolve as absolutePath } from "node:path";
 import { configLocations, skillLocations, collect, match, resolve, assess, summarize, trend, withTrend,
          suggest, tokenFrequency, isDying, identify } from "./doctor.mjs";
 import { scan, loadLedger, saveLedger, reconcile, usage, usageOf } from "./inventory.mjs";
+import { measureContext, renderContextSummary } from "./context.mjs";
 
 // Resolved against this module's own URL, not cwd and not argv[1] — npm installs the bin as a
 // SYMLINK, so a path derived from how the process was invoked points somewhere else entirely.
@@ -737,10 +738,14 @@ function renderInventory(inv) {
 }
 
 export function renderDoctor(results, problems, sum, pro = false, verbose = false, keyState = null, inv = null,
-                      index = null, use = null) {
-  if (!results.length) {
+                      index = null, use = null, ctx = null) {
+  const ctxBlock = renderContextSummary(ctx, { dim, amber: C("33"), jade });
+  if (!results.length && !ctxBlock) {
     return "\n  " + bold("No agent config found.") + "\n" +
-      dim("  Looked in ~/.claude.json, ~/.cursor/mcp.json, Claude Desktop, .mcp.json, ~/.claude/skills/ …") + "\n";
+      dim("  Looked in ~/.claude.json, ~/.cursor/mcp.json, Claude Desktop, .mcp.json, CLAUDE.md, AGENTS.md, ~/.claude/skills/ …") + "\n";
+  }
+  if (!results.length && ctxBlock) {
+    return "\n  " + bold("tashan doctor") + dim(" · static agent context audit (no MCP servers found in this repo)") + "\n\n" + ctxBlock;
   }
   const order = { alert: 0, warn: 1, ok: 2, unrated: 3, unknown: 4 };
   const flaggedRow = (r) => r.assessment.level === "alert" || r.assessment.level === "warn";
@@ -770,6 +775,7 @@ export function renderDoctor(results, problems, sum, pro = false, verbose = fals
     ? red(`${flagged} need${flagged === 1 ? "s" : ""} attention`)
     : jade("Nothing you run is deprecated, archived or abandoned.")) + "\n\n";
   out += renderInventory(inv);
+  out += ctxBlock;
   const nMeasured = new Set(results.filter(measured).map((r) => r.row.id)).size;
   if (rows.length) {
     out += "  " + bold("your stack") + dim(`  ${nMeasured} scored · score, standing in its category, the evidence behind it`) + "\n";
@@ -1269,7 +1275,7 @@ export async function main(argv) {
     try { s = scan(); } catch { /* the inventory is an addition; doctor's findings must never depend on it */ }
     if (s) {
       for (const sv of s.servers) {
-        if (sv.scope !== "project") continue;               // the top-level block is already in `found`
+        if (sv.scope !== "project" || sv.fromProjectFile) continue; // top-level and cwd project files are already in `found`
         found.push({ type: "server", client: "Claude Code", scope: basename(sv.project || "") || "project",
                      name: sv.name, path: join(homedir(), ".claude.json"), ...(identify(sv.entry) || {}) });
       }
@@ -1288,6 +1294,8 @@ export async function main(argv) {
     // WHAT YOU USE, from Claude Code's own records on this machine — see inventory.usage().
     let use = null;
     try { use = usage(); } catch { /* usage is an addition, never a reason doctor fails */ }
+    let ctx = null;
+    try { ctx = await measureContext(); } catch { /* static context audit must never break doctor */ }
     let results = found.map((item) => {
       const row = look(item);
       return { item, row, assessment: assess(item, row), use: usageOf(item, use) };
@@ -1343,13 +1351,13 @@ export async function main(argv) {
       : null;
     if (a.json) {
       process.stdout.write(JSON.stringify({
-        summary: sum, inventory: inv, problems, results, index,
+        summary: sum, inventory: inv, context: ctx, problems, results, index,
         reach: reachOf(results), changes: recentOf(results, 100),
         usage: use && { since: use.since, days: use.days, available: use.available, servers: use.servers },
       }, null, 2) + "\n");
       return 0;
     }
-    process.stdout.write(renderDoctor(results, problems, sum, keyState === "active", a.all, keyState, inv, index, use) + "\n");
+    process.stdout.write(renderDoctor(results, problems, sum, keyState === "active", a.all, keyState, inv, index, use, ctx) + "\n");
     return sum.alert > 0 ? 2 : 0;      // nonzero exit when something needs attention, so it can gate CI
   }
   process.stderr.write(red(`  unknown command: ${cmd}`) + "\n" + USAGE + "\n");

@@ -244,7 +244,13 @@ export function assess(item, row) {
   if (item && item.version && row.npm_latest_version && item.version !== row.npm_latest_version) {
     notes.push({ level: "note", text: `pinned at ${item.version}; ${row.npm_latest_version} is published` });
   }
-  if (row.rated === false) notes.push({ level: "note", text: "catalogued but not rated — no per-item evidence yet" });
+  const explainedUnrated = Boolean(
+    row.npm_deprecated || row.archived || row.npm_gone ||
+    String(row.sec_max_severity || "").toUpperCase() === "MALICIOUS"
+  );
+  if (row.rated === false && !explainedUnrated) {
+    notes.push({ level: "note", text: "catalogued but not rated — no per-item evidence yet" });
+  }
   // "rated:false" must not render as a green tick. We know the item exists and know nothing about its
   // quality — that is its own state, distinct from both "fine" and "never heard of it".
   const level = notes.some((n) => n.level === "alert") ? "alert"
