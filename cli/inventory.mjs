@@ -205,6 +205,21 @@ export function scan(home = homedir(), cwd = process.cwd(), deps = {}) {
 
   const claude = readJson(join(home, ".claude.json")) || {};
   const servers = serversFromClaudeJson(claude);
+  const seenServers = new Set(servers.map((s) => `${s.scope}:${s.project || ""}:${s.name}`));
+  let hasCwdProject = false;
+  for (const [rel, key] of [[".mcp.json", "mcpServers"], [join(".cursor", "mcp.json"), "mcpServers"], [join(".vscode", "mcp.json"), "servers"]]) {
+    const p = join(cwd, rel);
+    const data = readJson(p);
+    const block = data && typeof data[key] === "object" ? data[key] : null;
+    if (!block) continue;
+    for (const [name, entry] of Object.entries(block)) {
+      const k = `project:${cwd}:${name}`;
+      if (seenServers.has(k)) continue;
+      seenServers.add(k);
+      hasCwdProject = true;
+      servers.push({ kind: "server", name, scope: "project", project: cwd, entry, fromProjectFile: true });
+    }
+  }
   const installed = readJson(join(home, ".claude", "plugins", "installed_plugins.json"));
   const plugins = pluginsFrom(installed);
   const known = readJson(join(home, ".claude", "plugins", "known_marketplaces.json")) || {};
@@ -231,7 +246,9 @@ export function scan(home = homedir(), cwd = process.cwd(), deps = {}) {
     plugins.map((p) => p.path),
     deps,
   );
-  return { servers, plugins, skills, marketplaces, problems, projects: Object.keys(claude.projects || {}).length };
+  const projectSet = new Set(Object.keys(claude.projects || {}));
+  if (hasCwdProject) projectSet.add(cwd);
+  return { servers, plugins, skills, marketplaces, problems, projects: projectSet.size };
 }
 
 export function loadLedger(home = homedir(), deps = {}) {

@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "sh.tashan/tashan",
   "title": "tashan",
-  "description": "Check any MCP server or agent skill before installing: upkeep, real adoption, and OSV advisories.",
-  "version": "0.4.0",
+  "description": "Local steward for MCP servers & agent skills: audit context tax and OSV/install-script risks, scrub secrets free, and cut MCP JSON token overhead.",
+  "version": "0.4.1",
   "websiteUrl": "https://tashan.sh",
   "repository": {
     "url": "https://github.com/SerotoLabs/tashan",
@@ -14,7 +14,7 @@
     {
       "registryType": "npm",
       "identifier": "tashan-cli",
-      "version": "0.4.0",
+      "version": "0.4.1",
       "transport": {
         "type": "stdio"
       },

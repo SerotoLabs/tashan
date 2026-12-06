@@ -192,7 +192,7 @@ export function planGuard(locations, opts = {}, deps = {}) {
       });
     }
   }
-  return { mode, flags, files, problems };
+  return { mode, flags, runner, files, problems };
 }
 
 /** Apply a guard/restore plan to disk, preserving the original `.tashan.bak` backup. */
@@ -242,14 +242,20 @@ export function formatGuardPlan(plan, applied = false) {
     for (const p of plan.problems) lines.push(`  ! ${p.path}: ${p.error}`);
   }
 
+  const isNpx = typeof plan.runner === "object" && plan.runner && plan.runner.command === "npx";
+  const cliCmd = isNpx ? "npx tashan-cli" : "tashan";
+
   if (plan.mode === "restore") {
     lines.push(applied
       ? `\nRestored ${totalReady} server(s). Reconnect your client to apply.`
-      : `\nDry run · ${totalReady} wrapped server(s) can be restored. Run \`tashan guard --restore --apply\` to write changes.`);
+      : `\nDry run · ${totalReady} wrapped server(s) can be restored. Run \`${cliCmd} guard --restore --apply\` to write changes.`);
   } else {
     lines.push(applied
-      ? `\nGuarded ${totalReady} server(s) (${totalAlready} already guarded) with flags: ${plan.flags.join(" ")}.\nBackups saved as *.tashan.bak. Reconnect your client, then run \`tashan daily\`.`
-      : `\nDry run · ${totalReady} server(s) ready to guard, ${totalAlready} already guarded (flags: ${plan.flags.join(" ")}).\nRun \`tashan guard --apply\` to write changes (saves *.tashan.bak backups).`);
+      ? `\nGuarded ${totalReady} server(s) (${totalAlready} already guarded) with flags: ${plan.flags.join(" ")}.\nBackups saved as *.tashan.bak. Reconnect your client, then run \`${cliCmd} daily\`.`
+      : `\nDry run · ${totalReady} server(s) ready to guard, ${totalAlready} already guarded (flags: ${plan.flags.join(" ")}).\nRun \`${cliCmd} guard --apply\` to write changes (saves *.tashan.bak backups).`);
+    if (isNpx) {
+      lines.push("Tip: `npm i -g tashan-cli` gives ~100ms proxy startup instead of npx overhead.");
+    }
   }
   return lines.join("\n") + "\n";
 }

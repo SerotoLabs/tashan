@@ -1,36 +1,67 @@
-# Tashan
+# tashan
 
-Tashan publishes evidence about MCP servers and agent skills. Search the index, check a package before installing, or compare observed x402 payments on Base. The measurements carry their dates and sources.
+Local steward for Claude Code, Cursor, VS Code and Codex. Zero account, zero config uploads.
+
+1. **Audit static context tax & MCP supply-chain risk (`doctor`):** Measures exact `o200k_base` startup tokens in `CLAUDE.md`, `AGENTS.md`, `.cursor/rules/*`, `.github/copilot-instructions.md` and `SKILL.md`, and checks installed MCP servers against OSV advisories, `postinstall` commands, CI build provenance and deprecation notices.
+2. **Scrub leaked secrets free & cut MCP JSON token overhead (`guard`):** Wraps local stdio MCP servers with automatic `*.tashan.bak` backups (reversible via `--restore --apply`). Local secret redaction (`--redact`) is always free; deterministic JSON compaction (`--prune`, `--table`, `--spill`) trims repetitive JSON responses without lossy summarization.
+3. **Gate pull requests in CI:** Drop a 5-line GitHub Action into any repo to audit `.mcp.json`, `.cursor/mcp.json` and `.claude/skills` on every PR.
 
 ```sh
-curl 'https://tashan.sh/v0.1/lookup?name=tavily-mcp'
-curl 'https://tashan.sh/v0.1/search?q=database&limit=3'
+# 1. Audit your repo's context tax (CLAUDE.md/AGENTS.md/skills) + MCP servers locally
+npx tashan-cli doctor
+
+# 2. Install globally for ~100ms proxy startup, preview & guard local stdio MCP servers
+npm i -g tashan-cli
+tashan guard            # dry-run preview
+tashan guard --apply    # wraps with --prune --redact (saves *.tashan.bak)
+tashan daily            # inspect o200k_base tokens measured/removed & secrets redacted
 ```
 
-The [OpenAPI contract](https://tashan.sh/openapi.json) describes free queries and paid operations. Request the current HTTP 402 quote before authorizing payment. HTTP clients need no npm package. `npx tashan-cli` inspects a local stack, and `npx -y tashan-cli mcp` connects it to a stdio MCP host. The CLI, stdio MCP server and Claude plugin ship under MIT. Published measurements carry CC BY 4.0. See the [license scopes](LICENSE).
+## Measured token results (reproducible)
 
-## Agent access
+Lossless JSON compaction helps on multi-row and indented/nullable payloads, and saves **0%** on single-record objects or dense non-tabular JSON. Measure your own payloads free before subscribing (`tashan tokens response.json --prune --table`), or compare paired runs with `tashan costs`.
 
-| Job | Entry point |
+| Benchmark | Original | Compacted | Delta | Raw data |
+|---|---:|---:|---:|---|
+| 60-row Git JSON lookup (`gpt-4.1-mini`) | 3,958 tok | 2,894 tok | **-26.9%** | [`mcp-cost-study.json`](web/assets/mcp-cost-study.json) |
+| 3-turn agent Git task (`gpt-4.1-mini`) | `$0.00231` | `$0.00177` | **-23.6%** (identical answer) | [`mcp-agent-cost-study.json`](web/assets/mcp-agent-cost-study.json) |
+| 20 search results, indented (`o200k_base`) | 676 tok | 270 tok | **-60.1%** | [`mcp-prune-study.json`](web/assets/mcp-prune-study.json) |
+| 20 search results, minified (`o200k_base`) | 431 tok | 270 tok | **-37.4%** | [`mcp-prune-study.json`](web/assets/mcp-prune-study.json) |
+
+## Audit pull requests in GitHub Actions
+
+```yaml
+- uses: SerotoLabs/tashan@main
+  with:
+    fail-on: alert   # none | alert | warn
+    comment: true
+```
+
+Checks `.mcp.json`, `.cursor/mcp.json`, `.vscode/mcp.json` and `.claude/skills` locally on the runner. Only package identifiers are queried against the public index; env vars and secrets never leave the runner.
+
+## Free vs Pro
+
+- **Always free (no account):** `tashan doctor`, static context-tax audit, OSV advisories & fixed versions, literal `postinstall` script inspection, CI provenance & permission surfaces, local secret redaction (`--redact`), `tashan tokens` preview, GitHub Action PR auditor, and the public index & HTTP API.
+- **tashan Pro (`$6/mo` or `$50/yr`, 7-day trial):** Live JSON payload compaction (`--prune`, `--table`, `--spill`), daily score history, and ranked replacements for deprecated/dying servers. Nobody can pay to change a score, rank, or listing.
+
+## Agent API, MCP & x402
+
+| Surface | Entry point |
 |---|---|
-| Look up a package or search by name | `GET /v0.1/lookup`, `GET /v0.1/search` |
-| Audit a stack or request a task shortlist | `POST /v0.1/audit`, `POST /v0.1/kit` |
-| Discover the API and payment terms | `/llms.txt`, `/openapi.json`, `/.well-known/x402` |
-| Inspect a local setup | `npx -y tashan-cli doctor` |
-| Connect an MCP client | `npx -y tashan-cli mcp` |
+| Single package lookup (free, keyless) | `GET https://tashan.sh/v0.1/lookup?name=tavily-mcp` |
+| Search ranked capabilities (free) | `GET https://tashan.sh/v0.1/search?q=database&limit=5` |
+| Audit a config or request a task shortlist | `POST /v0.1/audit`, `POST /v0.1/kit` |
+| Local stdio MCP server | `npx -y tashan-cli mcp` |
+| Machine discovery & plain-markdown twins | [`/llms.txt`](https://tashan.sh/llms.txt), [`/openapi.json`](https://tashan.sh/openapi.json), [`/.well-known/x402`](https://tashan.sh/.well-known/x402), `/capability/<slug>.md`, `/learn/<slug>.md` |
 
-Risk findings and shortlists are free. An assembled kit includes exact npm pins with current advisory scans. If the requested selection has no qualifying executable, the service explains why before requesting payment. Each capability links to its source. Compare adoption, maintenance and advisory evidence in the [methodology](https://tashan.sh/methodology).
+The CLI, stdio MCP server and Claude plugin ship under MIT. Published measurements carry CC BY 4.0. See [LICENSE](LICENSE).
 
 ## Run and maintain
 
 ```sh
 python3 pipeline/serve.py 4173     # preview the committed site
-bash tests/run.sh                 # verify the site, API, client and data contracts
+bash tests/run.sh                 # verify the site, API, CLI and claim contracts
 python3 pipeline/run.py --list     # inspect the nightly stages
 ```
 
-The [daily workflow](.github/workflows/daily.yml) restores SQLite and document caches from Cloudflare R2, ingests sources, exports web data and persists daily measurements in `data/history/`. The website reads static exports. Pages Functions serve HTTP queries and use Cloudflare KV for licensed detail.
-
-GitHub Actions runs verification before deployment and checks the public lookup against the exact snapshot. An open publication incident links to the affected runs. Each run also records payment checks and a seven-day conversion funnel. The `/paid` page separately reports transfers to tracked service addresses on Base.
-
-The [service audit](docs/SERVICE-AUDIT.md) records page coverage, operating dependencies and release checks. The [ETHOnline entry](docs/HACKATHON.md) preserves the September submission and measurements.
+The [daily workflow](.github/workflows/daily.yml) ingests npm, GitHub, OSV and the MCP registry nightly, exports static data, verifies publication and submits changed URLs via IndexNow. Methodology and known scope limits live at [tashan.sh/methodology](https://tashan.sh/methodology).
