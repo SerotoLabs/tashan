@@ -1,5 +1,5 @@
 name: "tashan — MCP & Agent Skill Auditor"
-description: "Audit .mcp.json, .cursor/mcp.json, .vscode/mcp.json and .claude/skills against public OSV, install-script, provenance and upkeep evidence."
+description: "Audit .mcp.json, Cursor configs, Claude skills and CLAUDE.md context tax against OSV, install scripts and provenance."
 branding:
   icon: "shield"
   color: "green"
