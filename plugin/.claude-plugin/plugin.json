@@ -1,7 +1,7 @@
 {
   "name": "tashan",
-  "version": "0.1.0",
-  "description": "Ask before you install. Measured evidence on MCP servers and agent skills, and an audit of the config you already have.",
+  "version": "0.4.1",
+  "description": "Local MCP & skill steward: audit CLAUDE.md/AGENTS.md context tax and MCP security risks, scrub secrets free (--redact), and cut MCP JSON token overhead.",
   "author": {
     "name": "SeroLabs, Inc.",
     "url": "https://tashan.sh"

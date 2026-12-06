@@ -1,0 +1,38 @@
+# Weekly hands-free canonical syndication to Dev.to and Bluesky.
+# Runs every Tuesday 14:00 UTC. Gracefully no-ops if DEVTO_API_KEY / BSKY_* secrets are not set.
+name: weekly syndicate
+
+on:
+  schedule:
+    - cron: "0 14 * * 2"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: Print payloads without posting
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  syndicate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Selftest syndicator
+        run: python3 pipeline/syndicate.py --selftest
+      - name: Publish weekly canonical digest
+        env:
+          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then
+            python3 pipeline/syndicate.py --dry-run
+          else
+            python3 pipeline/syndicate.py --devto --bluesky
+          fi

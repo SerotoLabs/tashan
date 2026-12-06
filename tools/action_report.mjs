@@ -129,8 +129,24 @@ export function formatReport(data) {
     lines.push("");
   }
 
+  const ctx = data?.context;
+  if (ctx && Array.isArray(ctx.startup_files) && ctx.startup_files.length) {
+    const top = ctx.startup_files
+      .slice(0, 3)
+      .map(f => `\`${escCell(f.label)}\` (${Number(f.tokens || 0).toLocaleString("en-US")} tok, ${f.lines || 0} lines)`)
+      .join(", ");
+    const warnSuffix = Array.isArray(ctx.warnings) && ctx.warnings.length
+      ? ` — ${ctx.warnings.length} budget warning${ctx.warnings.length === 1 ? "" : "s"}`
+      : "";
+    lines.push(
+      `**Static context tax (${escCell(ctx.encoding || "o200k_base")}):** ` +
+      `${Number(ctx.startup_tokens || 0).toLocaleString("en-US")} startup tokens across ${ctx.startup_files.length} file${ctx.startup_files.length === 1 ? "" : "s"}${warnSuffix} (${top})`,
+      ""
+    );
+  }
+
   lines.push(
-    `_Checked locally against public npm, GitHub, OSV and MCP registry evidence · nothing uploaded · [tashan.sh](${SITE}/) · [Supply-Chain Watch](${SITE}/learn/mcp-supply-chain-watch)_`,
+    `_Checked locally against public npm, GitHub, OSV and MCP registry evidence · nothing uploaded · [Add to your repo](${SITE}/start#ci) · [Supply-Chain Watch](${SITE}/learn/mcp-supply-chain-watch)_`,
     ""
   );
   return lines.join("\n");

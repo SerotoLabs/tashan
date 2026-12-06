@@ -769,15 +769,184 @@ def article_md(a):
     return "\n".join(lines).rstrip() + "\n"
 
 
+def claude_context_budget_article():
+    """High-intent static context-tax guide (CLAUDE.md, AGENTS.md, .cursor/rules, SKILL.md)."""
+    return {
+        "slug": "claude-md-agents-md-context-budget",
+        "lang": "en",
+        "title": "Audit CLAUDE.md and AGENTS.md token bloat",
+        "desc": ("Measure exact o200k_base startup tokens in CLAUDE.md, AGENTS.md, .cursor/rules and "
+                 "SKILL.md with tashan doctor, and move enforceable rules into tests and lints."),
+        "quick": ("Every line in <code>CLAUDE.md</code>, <code>AGENTS.md</code>, <code>.cursorrules</code> and "
+                  "<code>alwaysApply</code> Cursor rules is paid on every coding turn before you type a prompt. "
+                  "Run <code>npx tashan-cli doctor</code> in any repo to measure exact <code>o200k_base</code> startup "
+                  "tokens and flag always-loaded files over 200 lines or 4,000 tokens."),
+        "sections": [
+            {"q": "Why does bloated agent prose hurt both cost and accuracy?",
+             "body": "<p>Unstructured instruction files grow every time a bug happens, until thousands of tokens of "
+                     "stale prose sit in every session&rsquo;s system prompt.</p>"
+                     "<p>Rules that restate types, formatting or CI invariants burn input tokens on every turn and compete "
+                     "with actual task context. Moving enforceable rules into linters and unit tests cuts token tax to zero.</p>"},
+            {"q": "How do I measure my repo&rsquo;s static prompt tax in one command?",
+             "body": "<p>Run <code>tashan doctor</code> at the root of any repository (works even with zero MCP servers):</p>"
+                     '<pre class="snip"><code>npx tashan-cli@latest doctor\n'
+                     'npx tashan-cli@latest doctor --json</code></pre>'
+                     "<p>tashan scans <code>CLAUDE.md</code>, <code>CLAUDE.local.md</code>, <code>~/.claude/CLAUDE.md</code>, "
+                     "<code>AGENTS.md</code>, <code>.cursorrules</code>, <code>.cursor/rules/*.mdc</code> (separating "
+                     "<code>alwaysApply</code> from glob-scoped rules), <code>.github/copilot-instructions.md</code> and "
+                     "local <code>SKILL.md</code> files locally in <code>o200k_base</code>.</p>"},
+            {"q": "What should stay in CLAUDE.md vs move into code or skills?",
+             "body": "<p>Classify every paragraph into three buckets: (1) restates code or types &rarr; delete it; "
+                     "(2) mechanically checkable &rarr; turn it into a test, schema or lint; (3) irreducible judgment call "
+                     "&rarr; keep concise or move into an on-demand <code>SKILL.md</code>.</p>"
+                     "<p>Pair static pruning with runtime MCP compaction (<code>npm i -g tashan-cli &amp;&amp; tashan guard --apply</code>) "
+                     'and <a class="link" href="/learn/reduce-claude-code-mcp-token-usage.html">measure both halves</a>.</p>'},
+        ],
+        "howto": [
+            "Run npx tashan-cli@latest doctor at your repo root to measure o200k_base startup tokens.",
+            "Flag any always-loaded CLAUDE.md or AGENTS.md file over 200 lines or 4,000 tokens.",
+            "Convert mechanically enforceable rules into unit tests, type checks or CI lints and delete the prose.",
+            "Move rare workflow instructions into on-demand .claude/skills/<name>/SKILL.md folders.",
+        ],
+        "faq": [
+            ("Does tashan upload my CLAUDE.md or AGENTS.md?",
+             "No. Static context measurement runs 100% locally in Node using o200k_base; nothing is uploaded."),
+            ("Does tashan distinguish glob-scoped Cursor rules from always-loaded ones?",
+             "Yes. .cursor/rules/*.mdc files with alwaysApply: false or scoped globs are counted as on-demand, not startup tax."),
+            ("Is the static context audit free?",
+             "Yes. Context-tax auditing, security checks and local --redact secret scrubbing are always free."),
+        ],
+    }
+
+
+def deprecated_replacements_article(caps):
+    """Dynamic high-intent guide pairing deprecated @modelcontextprotocol/server-* with live maintained servers."""
+    dead, live = official_deprecated(caps)
+    if len(dead) < 2:
+        return None
+
+    def _top_active(pred, limit=3):
+        picks = [
+            c for c in caps
+            if c.get("tashan_score") is not None
+            and not c.get("npm_deprecated")
+            and not c.get("archived")
+            and c.get("kind") in ("npm", "pkg")
+            and pred(c)
+        ]
+        picks.sort(key=lambda c: (-(c.get("tashan_score") or 0), -(c.get("npm_downloads") or 0)))
+        return picks[:limit]
+
+    db_picks = _top_active(lambda c: c.get("category") == "database")
+    dev_picks = _top_active(lambda c: c.get("category") == "devtools")
+    search_picks = _top_active(lambda c: c.get("category") == "search")
+
+    def _fmt_picks(picks):
+        return ", ".join(
+            f'<a class="link" href="/capability/{esc(c["slug"])}.html">{esc(pretty(c["name"]))}</a> ({int(round(c["tashan_score"]))})'
+            for c in picks
+        ) or "&mdash;"
+
+    rows = "".join([
+        f'<tr><td>Database (replaces <code>server-postgres</code> / <code>server-sqlite</code>)</td><td>{_fmt_picks(db_picks)}</td></tr>',
+        f'<tr><td>Dev Tools &amp; CI (replaces <code>server-github</code> / <code>server-gitlab</code>)</td><td>{_fmt_picks(dev_picks)}</td></tr>',
+        f'<tr><td>Web Search (replaces <code>server-brave-search</code>)</td><td>{_fmt_picks(search_picks)}</td></tr>',
+    ])
+    dead_list = ", ".join(f"<code>{esc(c['npm_pkg'])}</code>" for c in dead[:6])
+    return {
+        "slug": "deprecated-official-mcp-server-alternatives",
+        "lang": "en",
+        "title": "Alternatives to deprecated official MCP servers",
+        "desc": (f"npm marks {len(dead)} @modelcontextprotocol reference servers unsupported. See live, "
+                 "actively maintained replacements ranked by adoption and upkeep."),
+        "quick": (f"npm currently marks <b>{len(dead)}</b> official reference packages ({dead_list}) as unsupported. "
+                  "Below are actively maintained replacements from tashan&rsquo;s nightly index, ranked by public "
+                  "adoption, upkeep and clean advisory scans &mdash; never sponsorships."),
+        "sections": [
+            {"q": "Which actively maintained servers replace the deprecated reference packages?",
+             "body": '<div class="board"><div class="board__scroll"><table class="board__t"><thead><tr>'
+                     '<th scope="col">Workload</th><th scope="col">Top active servers (tashan score)</th>'
+                     '</tr></thead><tbody>' + rows + '</tbody></table></div></div>'
+                     '<p>Every row above excludes deprecated, archived and OSV-malicious packages and updates nightly. '
+                     'See the full <a class="link" href="/learn/official-mcp-servers-deprecated.html">deprecated list</a>.</p>'},
+            {"q": "How do I catch deprecated MCP servers already in my configs?",
+             "body": "<p>Audit Claude Code, Cursor, VS Code and Windsurf configs locally in one command:</p>"
+                     '<pre class="snip"><code>npx tashan-cli@latest doctor</code></pre>'
+                     "<p><code>doctor</code> flags deprecated packages with exit code 2 so you can catch them in CI too "
+                     'via <a class="link" href="/start.html#ci">SerotoLabs/tashan@v0.4.1</a>.</p>'},
+        ],
+        "howto": [
+            "Run npx tashan-cli@latest doctor to detect deprecated @modelcontextprotocol/server-* entries in your configs.",
+            "Open the candidate replacement dossier to verify CI provenance, permissions and OSV scan status.",
+            "Pin the exact verified version in your mcp.json and remove the deprecated entry.",
+        ],
+        "faq": [
+            ("Are any replacements paid placements?",
+             "No. Nobody can pay to change a score, rank or listing on tashan.sh."),
+            ("How often are these alternatives refreshed?",
+             "Every night from live npm, GitHub, OSV and MCP Registry signals."),
+        ],
+    }
+
+
+def github_actions_ci_article(caps):
+    """High-intent DevSecOps / CI PR auditing guide."""
+    m = supply_chain_watch(caps)
+    n_scan = len(m["scanned"])
+    n_install = len(m["install"])
+    return {
+        "slug": "audit-mcp-servers-in-github-actions-ci",
+        "lang": "en",
+        "title": "Audit mcp.json and skills in GitHub Actions",
+        "desc": ("Add a 5-line GitHub Action to audit .mcp.json, Cursor configs, Claude skills and "
+                 "CLAUDE.md context tax on every pull request with zero secret uploads."),
+        "quick": ("Add <code>uses: SerotoLabs/tashan@v0.4.1</code> to any GitHub Actions workflow to audit "
+                  "<code>.mcp.json</code>, <code>.cursor/mcp.json</code>, <code>.vscode/mcp.json</code>, "
+                  "<code>.claude/skills</code> and <code>CLAUDE.md</code> context tax on every PR."),
+        "sections": [
+            {"q": "What is the minimal 5-line workflow?",
+             "body": "<p>Drop this step into <code>.github/workflows/mcp-audit.yml</code> (with "
+                     "<code>pull-requests: write</code> if you want a sticky PR comment):</p>"
+                     '<pre class="snip"><code>- uses: SerotoLabs/tashan@v0.4.1\n'
+                     '  with:\n'
+                     '    fail-on: alert   # none | alert | warn\n'
+                     '    comment: true</code></pre>'
+                     "<p>Every PR gets one updated summary table listing OSV advisories, literal "
+                     "<code>postinstall</code> commands, deprecation notices and startup context tokens.</p>"},
+            {"q": "Why gate MCP config edits in pull requests?",
+             "body": f"<p>Across {n_scan:,} scanned npm MCP packages in tashan&rsquo;s index, {n_install:,} run "
+                     "install-time lifecycle hooks on <code>npx -y</code>. One unreviewed edit to "
+                     "<code>.mcp.json</code> runs automatically on every teammate&rsquo;s laptop.</p>"
+                     '<p>Read the <a class="link" href="/learn/mcp-supply-chain-watch.html">nightly supply-chain watch</a> '
+                     'or <a class="link" href="/start.html#ci">see all Action inputs and outputs</a>.</p>'},
+        ],
+        "howto": [
+            "Add a pull_request workflow calling uses: SerotoLabs/tashan@v0.4.1.",
+            "Set comment: true to post one sticky audit summary per pull request.",
+            "Set fail-on: alert to block merges introducing OSV-flagged, malicious or deprecated packages.",
+        ],
+        "faq": [
+            ("Does the GitHub Action upload repository secrets or env vars?",
+             "No. It parses configs locally on the GitHub runner and queries only public package identifiers."),
+            ("Is the GitHub Action free for private repositories?",
+             "Yes. Security checks, static context-tax measurement and PR gating are free with no account required."),
+        ],
+    }
+
+
 def build_articles(caps):
-    A = [tool_cost_article(), claude_token_article()]
+    A = [tool_cost_article(), claude_token_article(), claude_context_budget_article()]
     scw = supply_chain_article(caps)
     if scw:
         A.append(scw)
     A.append(secret_redaction_ci_article(caps))
+    A.append(github_actions_ci_article(caps))
     dep = deprecated_article(caps)
     if dep:
         A.append(dep)
+    dep_rep = deprecated_replacements_article(caps)
+    if dep_rep:
+        A.append(dep_rep)
     x4 = x402_article(caps)
     if x4:
         A.append(x4)
