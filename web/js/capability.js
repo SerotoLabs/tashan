@@ -642,7 +642,7 @@ function repoHealth(c) {
   function slug(id) { return String(id).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, ""); }
   function embedBlock(c) {
     var url = "https://tashan.sh/badge/" + slug(c.id) + ".svg";
-    var page = "https://tashan.sh/capability/" + (c.slug || slug(c.id)) + ".html";
+    var page = "https://tashan.sh/capability/" + (c.slug || slug(c.id));
     var md = "[![tashan](" + url + ")](" + page + ")";
     return '<div class="embed">' +
       '<h2 class="embed__h">Show your score</h2>' +

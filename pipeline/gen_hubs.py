@@ -689,18 +689,21 @@ def llms_txt(caps, cats, by_cat, gen, roles=()):
          "install-time scripts and CI provenance, and scores MCP servers and agent skills on public "
          "evidence. Nobody can pay to change a score, rank, or listing; payment buys compression, "
          "history, and assembly only.", "",
-         "Measurement date: " + (gen or "unknown")[:10] + ". Published dossiers: " + str(len(caps)) + ". Published CLI: `tashan-cli@0.4.0`.", "",
+         "Measurement date: " + (gen or "unknown")[:10] + ". Published dossiers: " + str(len(caps)) + ". Published CLI: `tashan-cli@0.4.1`.", "",
          "## Connect", "",
+         "- [Complete single-fetch guide](https://tashan.sh/llms-full.txt): this index plus full markdown text of the core empirical studies.",
          "- [API contract](https://tashan.sh/openapi.json): request schemas, free routes and paid operations.",
          "- [x402 discovery](https://tashan.sh/.well-known/x402): live pay-per-call Base USDC resources.",
          "- [Lookup example](https://tashan.sh/v0.1/lookup?name=tavily-mcp): a dated result for one package.",
-         "- [Local steward, MCP server & GitHub Action](https://tashan.sh/start): run `npx tashan-cli doctor`, `npx tashan-cli guard --apply` (reversible via `--restore --apply`), `npx -y tashan-cli mcp`, or `- uses: SerotoLabs/tashan@main`.", "",
+         "- [Local steward, MCP server & GitHub Action](https://tashan.sh/start): run `npx tashan-cli doctor` (context tax + MCP risks), `npm i -g tashan-cli && tashan guard --apply` (`--restore --apply` undoes), `npx -y tashan-cli mcp`, or `- uses: SerotoLabs/tashan@v0.4.1`.", "",
          "## Empirical studies & guides (reproducible, dated, `.md` twins available)", "",
          "- [MCP tool output cost study](https://tashan.sh/learn/reduce-mcp-tool-output-cost) ([.md](https://tashan.sh/learn/reduce-mcp-tool-output-cost.md)): metered GPT-4.1 mini benchmark (`-26.9%` tokens on 60-row JSON, `-23.6%` end-to-end spend; raw JSON at `/assets/mcp-agent-cost-study.json`, `/assets/mcp-cost-study.json`, and `/assets/mcp-prune-study.json`).",
          "- [Cut MCP token usage in Claude Code and Cursor](https://tashan.sh/learn/reduce-claude-code-mcp-token-usage) ([.md](https://tashan.sh/learn/reduce-claude-code-mcp-token-usage.md)): schema vs response bloat, measured `o200k_base` pruning/table savings, and one-command `guard --apply` setup.",
+         "- [Audit CLAUDE.md and AGENTS.md token bloat](https://tashan.sh/learn/claude-md-agents-md-context-budget) ([.md](https://tashan.sh/learn/claude-md-agents-md-context-budget.md)): measure exact `o200k_base` startup tokens across instruction files and move enforceable rules into tests/lints.",
          "- [MCP supply-chain watch](https://tashan.sh/learn/mcp-supply-chain-watch) ([.md](https://tashan.sh/learn/mcp-supply-chain-watch.md)): nightly census of CI provenance gaps, install-time lifecycle scripts, remote content, and declared permission surfaces.",
          "- [Stop MCP secret leaks and audit mcp.json in CI](https://tashan.sh/learn/stop-mcp-secret-leaks-and-audit-ci) ([.md](https://tashan.sh/learn/stop-mcp-secret-leaks-and-audit-ci.md)): always-free local `--redact` scrubbing and 5-line GitHub Actions PR auditing.",
-         "- [Deprecated official MCP servers](https://tashan.sh/learn/official-mcp-servers-deprecated) ([.md](https://tashan.sh/learn/official-mcp-servers-deprecated.md)): live list of `@modelcontextprotocol/server-*` packages npm marks unsupported.",
+         "- [Audit mcp.json and skills in GitHub Actions](https://tashan.sh/learn/audit-mcp-servers-in-github-actions-ci) ([.md](https://tashan.sh/learn/audit-mcp-servers-in-github-actions-ci.md)): 5-line `SerotoLabs/tashan@v0.4.1` PR summary and optional alert gate.",
+         "- [Deprecated official MCP servers](https://tashan.sh/learn/official-mcp-servers-deprecated) ([.md](https://tashan.sh/learn/official-mcp-servers-deprecated.md)) & [measured replacements](https://tashan.sh/learn/deprecated-official-mcp-server-alternatives) ([.md](https://tashan.sh/learn/deprecated-official-mcp-server-alternatives.md)): live list of unsupported `@modelcontextprotocol/server-*` packages and active alternatives.",
          "- [Agent payment activity](https://tashan.sh/paid): Coinbase Bazaar, PayAI, MPP coverage and indexed Base USDC receipts (`/data/demand.json`).", "",
          # THE MARKDOWN CONVENTION, ANNOUNCED. Every capability has a plain-markdown twin at
          # <page>.md — no JS, no chrome, the same facts. They were generated and then mentioned
@@ -1283,9 +1286,30 @@ def main():
     print("browse.html: %d categories + %d tasks indexed (%d hub pages adopted)"
           % (len(by_cat), len(tasks), len(by_cat) + len(pub)))
 
-    open(os.path.join(ROOT, "web", "llms.txt"), "w").write(
-        llms_txt(caps, cats, by_cat, gen, [(r, by_role.get(r["id"], [])) for r in pub_roles]))
+    llms_body = llms_txt(caps, cats, by_cat, gen, [(r, by_role.get(r["id"], [])) for r in pub_roles])
+    open(os.path.join(ROOT, "web", "llms.txt"), "w").write(llms_body)
     print("llms.txt: %d capabilities + %d categories indexed" % (min(40, len(caps)), len(by_cat)))
+
+    # Single-fetch complete context for AI IDEs (Cursor @Docs, Windsurf, Claude, Perplexity)
+    study_slugs = [
+        "reduce-mcp-tool-output-cost",
+        "reduce-claude-code-mcp-token-usage",
+        "claude-md-agents-md-context-budget",
+        "mcp-supply-chain-watch",
+        "stop-mcp-secret-leaks-and-audit-ci",
+        "audit-mcp-servers-in-github-actions-ci",
+        "deprecated-official-mcp-server-alternatives",
+    ]
+    full_parts = [llms_body.rstrip()]
+    included = 0
+    for slug in study_slugs:
+        p = os.path.join(ROOT, "web", "learn", slug + ".md")
+        if os.path.exists(p):
+            full_parts.append("\n\n---\n\n" + open(p, encoding="utf-8").read().strip())
+            included += 1
+    full_body = "".join(full_parts) + "\n"
+    open(os.path.join(ROOT, "web", "llms-full.txt"), "w").write(full_body)
+    print("llms-full.txt: %d bytes (%d studies appended)" % (len(full_body.encode("utf-8")), included))
 
 
 if __name__ == "__main__":

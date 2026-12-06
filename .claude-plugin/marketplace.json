@@ -1,6 +1,6 @@
 {
   "name": "tashan",
-  "description": "The measured layer for AI capabilities. Before your agent recommends or installs an MCP server or skill, it asks tashan whether the thing is actually used, maintained, and not shadowing an official package name.",
+  "description": "Local steward for Claude Code, Cursor & Codex: audit CLAUDE.md/AGENTS.md context tax and MCP supply-chain risks, scrub leaked secrets free (--redact), and cut MCP JSON token overhead.",
   "owner": {
     "name": "SeroLabs, Inc.",
     "url": "https://tashan.sh"
@@ -9,16 +9,19 @@
     {
       "name": "tashan",
       "source": "./plugin",
-      "description": "Ask before you install. Finds an MCP server or agent skill for a task ranked on public evidence, checks one you already named for deprecation, archival and name-confusion, and audits the config already on this machine. Safety findings are never paywalled. A tashan score measures adoption and maintenance \u2014 it is not a security audit.",
-      "version": "0.1.0",
+      "description": "Local MCP & skill steward. Audits static context tax, OSV advisories, postinstall scripts and deprecation, scrubs leaked API keys locally for free (--redact), and compacts MCP JSON responses. Safety findings are never paywalled.",
+      "version": "0.4.1",
       "category": "devtools",
       "tags": [
         "mcp",
+        "claude-code",
+        "token-optimization",
+        "context-budget",
+        "secret-redaction",
+        "mcp-security",
         "agent-skills",
-        "discovery",
         "supply-chain",
-        "audit",
-        "measurement"
+        "audit"
       ],
       "homepage": "https://tashan.sh",
       "author": {

@@ -59,7 +59,8 @@ def changed_urls(con, days=1):
         BASE + "/", BASE + "/browse", BASE + "/stats", BASE + "/changes",
         BASE + "/learn/mcp-supply-chain-watch",
         BASE + "/learn/official-mcp-servers-deprecated",
-        BASE + "/llms.txt",
+        BASE + "/learn/deprecated-official-mcp-server-alternatives",
+        BASE + "/llms.txt", BASE + "/llms-full.txt",
     ]
     return urls[:MAX_URLS]
 
@@ -71,7 +72,7 @@ def core_urls():
         BASE + "/", BASE + "/pricing", BASE + "/start", BASE + "/audit",
         BASE + "/about", BASE + "/methodology", BASE + "/stats",
         BASE + "/changes", BASE + "/paid", BASE + "/for-hosts",
-        BASE + "/browse", BASE + "/learn/", BASE + "/llms.txt",
+        BASE + "/browse", BASE + "/learn/", BASE + "/llms.txt", BASE + "/llms-full.txt",
     ]
     for f in sorted(glob.glob(os.path.join(ROOT, "web", "learn", "*.html"))):
         name = os.path.basename(f)

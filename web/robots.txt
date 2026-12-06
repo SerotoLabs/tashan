@@ -29,6 +29,8 @@ Allow: /
 
 # The structured map for language models (site summary, scoring method, top capabilities, categories):
 #   https://tashan.sh/llms.txt
+# Complete single-fetch context (llms.txt + key empirical studies & guides in plain markdown):
+#   https://tashan.sh/llms-full.txt
 # Full machine-readable export:
 #   https://tashan.sh/data/capabilities.json
 
