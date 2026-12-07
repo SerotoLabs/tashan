@@ -12,14 +12,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Bengo Toolkit](https://tashan.sh/capability/plugin-llamadrive-bengo-toolkit-bengo-toolkit.html) | 40 | 4 ★ | active |
-| 2 | [Legalrabbit Docx](https://tashan.sh/capability/plugin-legalrabbit-ai-legalrabbit-docx-claude-plugin-legalrabbit-docx.html) | 39 | 46 ★ | active |
+| 2 | [Legalrabbit Docx](https://tashan.sh/capability/plugin-legalrabbit-ai-legalrabbit-docx-claude-plugin-legalrabbit-docx.html) | 38 | 46 ★ | active |
 | 3 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 45 | 37 ★ | active |
 | 4 | [Bettercallclaude](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-bettercallclaude.html) | 48 | 33 ★ | active |
 | 5 | [Bettercallclaude Italia](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-italia-bettercallclaude-italia.html) | 40 | 41 ★ | active |
 | 6 | [Luaward](https://tashan.sh/capability/pkg-luaward-mcp.html) | 64 | 742/wk | active |
 | 7 | [Contracko](https://tashan.sh/capability/pkg-contracko-mcp.html) | 59 | 327/wk | active |
-| 8 | [Legal Doc Analyzer](https://tashan.sh/capability/pkg-legal-doc-analyzer.html) | 38 | 139/wk | active |
-| 9 | [Contract Diff](https://tashan.sh/capability/pkg-contract-diff-mcp.html) | 45 | 278/wk | active |
+| 8 | [Licers: software license keys](https://tashan.sh/capability/pkg-licers-mcp.html) | 52 | 106/wk | active |
+| 9 | [Legal Doc Analyzer](https://tashan.sh/capability/pkg-legal-doc-analyzer.html) | 37 | 139/wk | active |
+| 10 | [Contract Diff](https://tashan.sh/capability/pkg-contract-diff-mcp.html) | 45 | 278/wk | active |
 
 ## What these numbers are not
 

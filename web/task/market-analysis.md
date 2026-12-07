@@ -19,21 +19,23 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 69 | 1k/wk | active |
 | 7 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 62 | 868/wk | active |
 | 8 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 49 | 18 ★ | active |
-| 9 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 47 | 256/wk | active |
-| 10 | [Eurostat · cyanheads](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 44 | 214/wk | active |
+| 9 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 46 | 256/wk | active |
+| 10 | [Eurostat](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 44 | 214/wk | active |
 | 11 | [Sui Analytics](https://tashan.sh/capability/pkg-sui-analytics-mcp.html) | 43 | 220/wk | active |
 | 12 | [Llamaventures](https://tashan.sh/capability/pkg-llamaventures-cli.html) | 43 | 125/wk | active |
-| 13 | [Alphacouncil Agent](https://tashan.sh/capability/pkg-alphacouncil-agent.html) | 41 | 94/wk | active |
+| 13 | [Alphacouncil Agent](https://tashan.sh/capability/pkg-alphacouncil-agent.html) | 40 | 94/wk | active |
 | 14 | [Parallax](https://tashan.sh/capability/plugin-bencharoenwong-parallax-workflows-parallax.html) | 38 | 3 ★ | active |
 | 15 | [Deepmiro](https://tashan.sh/capability/plugin-kakarot-dev-deepmiro-deepmiro.html) | 35 | 7 ★ | abandoned |
 | 16 | [Product Org OS](https://tashan.sh/capability/plugin-yohayetsion-product-org-os-product-org-os.html) | 32 | 4 ★ | active |
 | 17 | [Aventure](https://tashan.sh/capability/pkg-aventurevc-mcp-server.html) | 73 | 11k/wk | active |
-| 18 | [Xrpl Utilities](https://tashan.sh/capability/pkg-xrpl-utilities-mcp.html) | 45 | 73/wk | active |
+| 18 | [Xrpl Utilities](https://tashan.sh/capability/pkg-xrpl-utilities-mcp.html) | 44 | 73/wk | active |
 | 19 | [Bigdata Com](https://tashan.sh/capability/plugin-bigdata-com-bigdata-plugins-marketplace-bigdata-com.html) | 38 | 2 ★ | active |
 | 20 | [Barker Stablecoin Skills](https://tashan.sh/capability/plugin-ybsbarker-barker-stablecoin-skills-barker-stablecoin-skills.html) | 38 | 3 ★ | active |
-| 21 | [Crypto Price](https://tashan.sh/capability/pkg-mcp-crypto-price.html) | 41 | 205/wk | active |
-| 22 | [Research](https://tashan.sh/capability/pkg-userintuition-ai-mcp.html) | 62 | 328/wk | active |
-| 23 | [Sandbase Skills](https://tashan.sh/capability/plugin-sandbaseai-sandbase-skills-sandbase-skills.html) | 48 | 29 ★ | active |
+| 21 | [Competitive Ads Extractor](https://tashan.sh/capability/skill-composiohq-competitive-ads-extractor.html) | not scored | 3 repos | active |
+| 22 | [Crypto Price](https://tashan.sh/capability/pkg-mcp-crypto-price.html) | 41 | 205/wk | active |
+| 23 | [Research](https://tashan.sh/capability/pkg-userintuition-ai-mcp.html) | 61 | 328/wk | active |
+| 24 | [Sandbase Skills](https://tashan.sh/capability/plugin-sandbaseai-sandbase-skills-sandbase-skills.html) | 47 | 29 ★ | active |
+| 25 | [Cryptocapi](https://tashan.sh/capability/pkg-cryptocapi-mcp.html) | 45 | 278/wk | active |
 
 ## What these numbers are not
 

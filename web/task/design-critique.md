@@ -14,7 +14,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) | 71 | 51k ★ | active |
 | 2 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 45 | 28 ★ | active |
 | 3 | [Naksha Studio](https://tashan.sh/capability/plugin-adityaraj0421-naksha-studio-naksha-studio.html) | 44 | 302 ★ | active |
-| 4 | [Debate](https://tashan.sh/capability/plugin-agent-sh-debate-debate.html) | 38 | 3 ★ | active |
+| 4 | [Debate](https://tashan.sh/capability/plugin-agent-sh-debate-debate.html) | 37 | 3 ★ | active |
 | 5 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 39 | 9 ★ | active |
 | 6 | [Frank Grimes](https://tashan.sh/capability/plugin-misfitdev-claude-plugins-frank-grimes.html) | 38 | 2 ★ | active |
 | 7 | [TheDesignAgent](https://tashan.sh/capability/pkg-thedesignagent-mcp.html) | 47 | 86/wk | active |

@@ -1,20 +1,20 @@
 # MCP supply-chain watch: provenance & scripts
 
 Canonical: https://tashan.sh/learn/mcp-supply-chain-watch
-Measured: 2026-12-05
+Measured: 2026-12-07
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** Across **6,572** security-scanned MCP packages in tashan’s nightly index, **4,104 (62.4%)** publish without npm CI build provenance, **321 (4.9%)** execute a lifecycle script during `npm install`, and **598** reach remote content. Every count below is derived nightly from public npm and OSV metadata.
+> **Quick answer.** Across **6,753** security-scanned MCP packages in tashan’s nightly index, **4,215 (62.4%)** publish without npm CI build provenance, **317 (4.7%)** execute a lifecycle script during `npm install`, and **606** reach remote content. Every count below is derived nightly from public npm and OSV metadata.
 
 ## What does the latest nightly scan show?
 
 | Signal | Packages | Share |
 | --- | --- | --- |
-| Security-scanned npm packages | 6,572 | of 12,993 |
-| No CI build provenance (dist.attestations) | 4,104 | 62.4% |
-| Published with CI build provenance | 2,468 | 37.6% |
-| Run an install-time script (postinstall / preinstall) | 321 | 4.9% |
-| Fetch or serve remote content | 598 | 9.1% |
+| Security-scanned npm packages | 6,753 | of 13,024 |
+| No CI build provenance (dist.attestations) | 4,215 | 62.4% |
+| Published with CI build provenance | 2,538 | 37.6% |
+| Run an install-time script (postinstall / preinstall) | 317 | 4.7% |
+| Fetch or serve remote content | 606 | 9.0% |
 | Known OSV advisories at latest release | 0 | latest |
 
 An install script or missing attestation is not proof of malice. It marks where code runs automatically or lacks a verifiable link to source.
@@ -34,8 +34,8 @@ Running `npx -y
 | @claude-flow/cli | 116,688 | node ./scripts/postinstall.cjs | dossier |
 | agentic-flow | 97,309 | node scripts/postinstall.js \|\| true | dossier |
 | agentdb | 96,928 | node scripts/postinstall.cjs \|\| true | dossier |
-| @tacticlaunch/mcp-linear | 92,487 | node -e "try { require('fs').chmodSync('./dist/index.... | dossier |
 | cline | 83,918 | node ./postinstall.mjs \|\| true | dossier |
+| @tacticlaunch/mcp-linear | 75,011 | node -e "try { require('fs').chmodSync('./dist/index.... | dossier |
 | @hasna/todos | 57,200 | node postinstall.js | dossier |
 | instar | 56,238 | node scripts/fix-better-sqlite3.cjs | dossier |
 | agnix | 47,209 | node install.js | dossier |
@@ -51,13 +51,13 @@ tashan extracts declared capability reach from package metadata and tool schemas
 
 | Surface | Packages | Share |
 | --- | --- | --- |
-| credentials | 505 | 7.7% |
-| network | 444 | 6.8% |
-| database | 262 | 4.0% |
-| browser | 182 | 2.8% |
-| filesystem | 181 | 2.8% |
-| shell | 66 | 1.0% |
-| cloud | 47 | 0.7% |
+| credentials | 502 | 7.4% |
+| network | 450 | 6.7% |
+| database | 264 | 3.9% |
+| browser | 185 | 2.7% |
+| filesystem | 178 | 2.6% |
+| shell | 67 | 1.0% |
+| cloud | 43 | 0.6% |
 
 ## How can I audit my config locally or in pull requests?
 

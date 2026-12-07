@@ -1,7 +1,7 @@
 # Audit mcp.json and skills in GitHub Actions
 
 Canonical: https://tashan.sh/learn/audit-mcp-servers-in-github-actions-ci
-Measured: 2026-12-05
+Measured: 2026-12-07
 Source: tashan (https://tashan.sh)
 
 > **Quick answer.** Add `uses: SerotoLabs/tashan@v0.4.1` to any GitHub Actions workflow to audit `.mcp.json`, `.cursor/mcp.json`, `.vscode/mcp.json`, `.claude/skills` and `CLAUDE.md` context tax on every PR.
@@ -21,7 +21,7 @@ Every PR gets one updated summary table listing OSV advisories, literal `postins
 
 ## Why gate MCP config edits in pull requests?
 
-Across 6,572 scanned npm MCP packages in tashan’s index, 321 run install-time lifecycle hooks on `npx -y`. One unreviewed edit to `.mcp.json` runs automatically on every teammate’s laptop.
+Across 6,753 scanned npm MCP packages in tashan’s index, 317 run install-time lifecycle hooks on `npx -y`. One unreviewed edit to `.mcp.json` runs automatically on every teammate’s laptop.
 
 Read the [nightly supply-chain watch](https://tashan.sh/learn/mcp-supply-chain-watch) or [see all Action inputs and outputs](https://tashan.sh/start.html#ci).
 

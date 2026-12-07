@@ -17,9 +17,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Sonarqube](https://tashan.sh/capability/plugin-sonarsource-sonarqube-agent-plugins-sonarqube.html) | 53 | 98 ★ | active |
 | 5 | [Js Reverse](https://tashan.sh/capability/pkg-js-reverse-mcp.html) | 53 | 722/wk | active |
 | 6 | [Qodo](https://tashan.sh/capability/plugin-qodo-ai-qodo-skills-qodo.html) | 52 | 44 ★ | active |
-| 7 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 52 | 326 ★ | active |
-| 8 | [AI Agent Firewall](https://tashan.sh/capability/pkg-fidacy-mcp.html) | 51 | 304/wk | active |
-| 9 | [NPM Sentinel](https://tashan.sh/capability/pkg-nekzus-mcp-server.html) | 50 | 541/wk | active |
+| 7 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 51 | 326 ★ | active |
+| 8 | [NPM Sentinel](https://tashan.sh/capability/pkg-nekzus-mcp-server.html) | 50 | 541/wk | active |
+| 9 | [AI Agent Firewall](https://tashan.sh/capability/pkg-fidacy-mcp.html) | 50 | 304/wk | active |
 | 10 | [Shieldcortex](https://tashan.sh/capability/pkg-shieldcortex.html) | 50 | 281/wk | active |
 | 11 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 49 | 22 ★ | active |
 | 12 | [Armorclaude](https://tashan.sh/capability/plugin-armoriq-armorclaude-armorclaude.html) | 49 | 44 ★ | active |
@@ -29,30 +29,30 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Nist Nvd](https://tashan.sh/capability/pkg-cyanheads-nist-nvd-mcp-server.html) | 44 | 139/wk | active |
 | 17 | [Descope Skills](https://tashan.sh/capability/plugin-descope-skills-descope-skills.html) | 40 | 12 ★ | active |
 | 18 | [Onepassword Agent](https://tashan.sh/capability/pkg-onepassword-agent-mcp.html) | 38 | 90/wk | active |
-| 19 | [Nightvision](https://tashan.sh/capability/plugin-nvsecurity-nightvision-skills-nightvision.html) | 36 | 2 ★ | active |
-| 20 | [Usap Skills](https://tashan.sh/capability/plugin-jaskaranhundal-usap-skills-usap-skills.html) | 36 | 3 ★ | active |
-| 21 | [Fort](https://tashan.sh/capability/plugin-djadmin-fort-fort.html) | 35 | 73 ★ | active |
-| 22 | [Kernel Vuln Analyzer](https://tashan.sh/capability/plugin-winmin-kernel-vuln-analyzer-kernel-vuln-analyzer.html) | 34 | 39 ★ | active |
-| 23 | [Dreamforge Audit](https://tashan.sh/capability/plugin-brainit-consulting-dreamforgesoftwareagentskills-dreamforge-audit.html) | 34 | 6 ★ | active |
-| 24 | [Dotsecenv](https://tashan.sh/capability/plugin-dotsecenv-dotsecenv-dotsecenv.html) | 34 | 5 ★ | active |
-| 25 | [Secure Sdlc Agents](https://tashan.sh/capability/plugin-kaademos-secure-sdlc-agents-secure-sdlc-agents.html) | 31 | 12 ★ | active |
-| 26 | [Rugproof](https://tashan.sh/capability/plugin-omermaksutii-rugproof-rugproof.html) | 30 | 9 ★ | active |
-| 27 | [Vanta MCP Plugin](https://tashan.sh/capability/plugin-vantainc-vanta-mcp-plugin-vanta-mcp-plugin.html) | 50 | 4 marketplaces | — |
-| 28 | [Claude Security](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-claude-security.html) | 46 | 2 marketplaces | — |
-| 29 | [Jfrog](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-jfrog.html) | 46 | 2 marketplaces | — |
-| 30 | [Security Guidance](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-security-guidance.html) | 46 | 2 marketplaces | — |
-| 31 | [Prodsec Skills Ge Core](https://tashan.sh/capability/plugin-redhatproductsecurity-prodsec-skills-prodsec-skills-ge-core.html) | 45 | 43 ★ | active |
-| 32 | [Fresh Eyes Review](https://tashan.sh/capability/plugin-2389-research-claude-plugins-fresh-eyes-review.html) | 42 | 1 marketplaces | — |
-| 33 | [Clawvet Guard](https://tashan.sh/capability/plugin-mohibshaikh-clawvet-clawvet-guard.html) | 42 | 11 ★ | active |
-| 34 | [Stackhawk Skills For Claude](https://tashan.sh/capability/plugin-stackhawk-claude-skills-stackhawk-skills-for-claude.html) | 41 | 12 ★ | active |
-| 35 | [42crunch API Security Testing](https://tashan.sh/capability/plugin-42crunch-ai-claude-plugins-42crunch-api-security-testing.html) | 38 | 1 ★ | active |
-| 36 | [Stackhawk Hawkscan](https://tashan.sh/capability/plugin-stackhawk-agent-skills-stackhawk-hawkscan.html) | 37 | 3 marketplaces | active |
-| 37 | [Stackhawk API](https://tashan.sh/capability/plugin-stackhawk-agent-skills-stackhawk-api.html) | 37 | 3 marketplaces | active |
-| 38 | [Gomboc AI Community](https://tashan.sh/capability/plugin-gomboc-ai-gomboc-community-skills-gomboc-ai-community.html) | 35 | 6 ★ | active |
-| 39 | [Codeguard Security](https://tashan.sh/capability/plugin-cosai-oasis-project-codeguard-codeguard-security.html) | 53 | 276 ★ | active |
-| 40 | [Aikido](https://tashan.sh/capability/plugin-aikidosec-aikido-claude-plugin-aikido.html) | 46 | 11 ★ | active |
+| 19 | [Usap Skills](https://tashan.sh/capability/plugin-jaskaranhundal-usap-skills-usap-skills.html) | 36 | 3 ★ | active |
+| 20 | [Fort](https://tashan.sh/capability/plugin-djadmin-fort-fort.html) | 35 | 73 ★ | active |
+| 21 | [Kernel Vuln Analyzer](https://tashan.sh/capability/plugin-winmin-kernel-vuln-analyzer-kernel-vuln-analyzer.html) | 34 | 39 ★ | active |
+| 22 | [Dreamforge Audit](https://tashan.sh/capability/plugin-brainit-consulting-dreamforgesoftwareagentskills-dreamforge-audit.html) | 34 | 6 ★ | active |
+| 23 | [Dotsecenv](https://tashan.sh/capability/plugin-dotsecenv-dotsecenv-dotsecenv.html) | 34 | 5 ★ | active |
+| 24 | [Secure Sdlc Agents](https://tashan.sh/capability/plugin-kaademos-secure-sdlc-agents-secure-sdlc-agents.html) | 31 | 12 ★ | active |
+| 25 | [Rugproof](https://tashan.sh/capability/plugin-omermaksutii-rugproof-rugproof.html) | 29 | 9 ★ | active |
+| 26 | [Vanta MCP Plugin](https://tashan.sh/capability/plugin-vantainc-vanta-mcp-plugin-vanta-mcp-plugin.html) | 50 | 4 marketplaces | — |
+| 27 | [Claude Security](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-claude-security.html) | 46 | 2 marketplaces | — |
+| 28 | [Jfrog](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-jfrog.html) | 46 | 2 marketplaces | — |
+| 29 | [Security Guidance](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-security-guidance.html) | 46 | 2 marketplaces | — |
+| 30 | [Prodsec Skills Ge Core](https://tashan.sh/capability/plugin-redhatproductsecurity-prodsec-skills-prodsec-skills-ge-core.html) | 45 | 43 ★ | active |
+| 31 | [Fresh Eyes Review](https://tashan.sh/capability/plugin-2389-research-claude-plugins-fresh-eyes-review.html) | 42 | 1 marketplaces | — |
+| 32 | [Clawvet Guard](https://tashan.sh/capability/plugin-mohibshaikh-clawvet-clawvet-guard.html) | 42 | 11 ★ | active |
+| 33 | [Stackhawk Skills For Claude](https://tashan.sh/capability/plugin-stackhawk-claude-skills-stackhawk-skills-for-claude.html) | 41 | 12 ★ | active |
+| 34 | [42crunch API Security Testing](https://tashan.sh/capability/plugin-42crunch-ai-claude-plugins-42crunch-api-security-testing.html) | 38 | 1 ★ | active |
+| 35 | [Stackhawk Hawkscan](https://tashan.sh/capability/plugin-stackhawk-agent-skills-stackhawk-hawkscan.html) | 37 | 3 marketplaces | active |
+| 36 | [Stackhawk API](https://tashan.sh/capability/plugin-stackhawk-agent-skills-stackhawk-api.html) | 37 | 3 marketplaces | active |
+| 37 | [Gomboc AI Community](https://tashan.sh/capability/plugin-gomboc-ai-gomboc-community-skills-gomboc-ai-community.html) | 34 | 6 ★ | active |
+| 38 | [Codeguard Security](https://tashan.sh/capability/plugin-cosai-oasis-project-codeguard-codeguard-security.html) | 53 | 276 ★ | active |
+| 39 | [Aikido](https://tashan.sh/capability/plugin-aikidosec-aikido-claude-plugin-aikido.html) | 46 | 11 ★ | active |
+| 40 | [Semgrep](https://tashan.sh/capability/plugin-semgrep-mcp-marketplace-semgrep.html) | 45 | 10 ★ | active |
 
-Showing the top 40 of 121. The full ranked shelf is at https://tashan.sh/task/security-review.html.
+Showing the top 40 of 117. The full ranked shelf is at https://tashan.sh/task/security-review.html.
 
 ## What these numbers are not
 

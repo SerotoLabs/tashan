@@ -1,12 +1,12 @@
 {
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
-  "full": 1126,
-  "grade": 3816,
-  "n": 136969,
-  "scan": 10558,
-  "score": 86052,
-  "task": 5725
+  "full": 1125,
+  "grade": 3817,
+  "n": 141619,
+  "scan": 10853,
+  "score": 87753,
+  "task": 5851
  },
  "axes": [
   {
@@ -34,7 +34,7 @@
   "graded_pct": 22,
   "scanned_pct": 100,
   "scored_pct": 97,
-  "tasked_pct": 50,
+  "tasked_pct": 51,
   "tier": "top1000"
  },
  "queue": [
@@ -85,7 +85,7 @@
    "name": "@modelcontextprotocol/server-filesystem"
   },
   {
-   "downloads": 664714,
+   "downloads": 855564,
    "id": "pkg:@lovable.dev/mcp-js",
    "kind": "npm",
    "missing": [
@@ -93,6 +93,16 @@
     "task"
    ],
    "name": "@lovable.dev/mcp-js"
+  },
+  {
+   "downloads": 778428,
+   "id": "pkg:@processon/mcp-server-processon-node",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@processon/mcp-server-processon-node"
   },
   {
    "downloads": 645806,
@@ -121,6 +131,15 @@
     "grade"
    ],
    "name": "mcporter"
+  },
+  {
+   "downloads": 381059,
+   "id": "pkg:@oh-my-pi/pi-mnemopi",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "@oh-my-pi/pi-mnemopi"
   },
   {
    "downloads": 328553,
@@ -160,16 +179,6 @@
    "name": "@modelcontextprotocol/server-sequential-thinking"
   },
   {
-   "downloads": 265500,
-   "id": "pkg:@pandacss/mcp",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@pandacss/mcp"
-  },
-  {
    "downloads": 264285,
    "id": "pkg:@swmansion/argent",
    "kind": "npm",
@@ -187,6 +196,16 @@
     "grade"
    ],
    "name": "@tanstack/ai-mcp"
+  },
+  {
+   "downloads": 236485,
+   "id": "pkg:@pandacss/mcp",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@pandacss/mcp"
   },
   {
    "downloads": 208965,
@@ -209,16 +228,6 @@
    "name": "@modelcontextprotocol/server-slack"
   },
   {
-   "downloads": 173977,
-   "id": "pkg:@processon/mcp-server-processon-node",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@processon/mcp-server-processon-node"
-  },
-  {
    "downloads": 173562,
    "id": "pkg:@raishin/vanguard-frontier-agentic",
    "kind": "npm",
@@ -226,6 +235,16 @@
     "grade"
    ],
    "name": "@raishin/vanguard-frontier-agentic"
+  },
+  {
+   "downloads": 173273,
+   "id": "pkg:agentation-mcp",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "agentation-mcp"
   },
   {
    "downloads": 166604,
@@ -256,15 +275,6 @@
    "name": "@kubb/mcp"
   },
   {
-   "downloads": 143783,
-   "id": "pkg:@oh-my-pi/pi-mnemopi",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@oh-my-pi/pi-mnemopi"
-  },
-  {
    "downloads": 139846,
    "id": "pkg:@modelcontextprotocol/server-postgres",
    "kind": "npm",
@@ -273,6 +283,15 @@
     "grade"
    ],
    "name": "@modelcontextprotocol/server-postgres"
+  },
+  {
+   "downloads": 139414,
+   "id": "pkg:@cargo-ai/cli",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "cargo"
   },
   {
    "downloads": 137431,
@@ -293,14 +312,13 @@
    "name": "@modelcontextprotocol/conformance"
   },
   {
-   "downloads": 123680,
-   "id": "pkg:agentation-mcp",
+   "downloads": 124337,
+   "id": "pkg:@shopify/dev-mcp",
    "kind": "npm",
    "missing": [
-    "grade",
-    "task"
+    "grade"
    ],
-   "name": "agentation-mcp"
+   "name": "@shopify/dev-mcp"
   },
   {
    "downloads": 120167,
@@ -319,15 +337,6 @@
     "grade"
    ],
    "name": "@claude-flow/cli"
-  },
-  {
-   "downloads": 105236,
-   "id": "pkg:@ui5/mcp-server",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@ui5/mcp-server"
   },
   {
    "downloads": 103438,
@@ -388,13 +397,14 @@
    "name": "@launchdarkly/mcp-server"
   },
   {
-   "downloads": 92487,
-   "id": "pkg:@tacticlaunch/mcp-linear",
+   "downloads": 90469,
+   "id": "pkg:@eslint/mcp",
    "kind": "npm",
    "missing": [
-    "grade"
+    "grade",
+    "task"
    ],
-   "name": "@tacticlaunch/mcp-linear"
+   "name": "@eslint/mcp"
   },
   {
    "downloads": 88194,
@@ -405,15 +415,6 @@
     "task"
    ],
    "name": "@currents/mcp"
-  },
-  {
-   "downloads": 87383,
-   "id": "pkg:@tobilu/qmd",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@tobilu/qmd"
   }
  ],
  "tiers": {
@@ -423,15 +424,15 @@
    "n": 100,
    "scan": 100,
    "score": 96,
-   "task": 72
+   "task": 71
   },
   "top1000": {
    "full": 185,
-   "grade": 225,
+   "grade": 223,
    "n": 1000,
    "scan": 1000,
-   "score": 968,
-   "task": 499
+   "score": 974,
+   "task": 509
   }
  }
 }

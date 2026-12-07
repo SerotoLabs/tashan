@@ -18,8 +18,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Easyeda MCP Pro](https://tashan.sh/capability/pkg-easyeda-mcp-pro.html) | 46 | 466/wk | active |
 | 6 | [Copperflow](https://tashan.sh/capability/pkg-copperflow.html) | 68 | 2k/wk | active |
 | 7 | [Bringup](https://tashan.sh/capability/pkg-bringup-mcp.html) | 65 | 964/wk | active |
-| 8 | [Embedcalc](https://tashan.sh/capability/pkg-embedcalc-mcp.html) | 41 | 208/wk | active |
-| 9 | [Rftools](https://tashan.sh/capability/pkg-rftools-mcp.html) | 38 | 151/wk | active |
+| 8 | [pcb review audit Audit](https://tashan.sh/capability/pkg-mrfentmen-pcb-review-audit-mcp.html) | 51 | 98/wk | active |
+| 9 | [Embedcalc](https://tashan.sh/capability/pkg-embedcalc-mcp.html) | 41 | 208/wk | active |
+| 10 | [Rftools](https://tashan.sh/capability/pkg-rftools-mcp.html) | 37 | 151/wk | active |
 
 ## What these numbers are not
 

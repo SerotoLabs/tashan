@@ -1,7 +1,7 @@
 # How to compare MCP server upkeep and adoption
 
 Canonical: https://tashan.sh/learn/mcp-fuwuqi-tuijian
-Measured: 2026-12-05
+Measured: 2026-12-07
 Source: tashan (https://tashan.sh)
 
 > **Quick answer.** Start with the work you need to do. Compare the candidate servers’ recent releases, measured use and known advisories, then inspect the installation instructions for your host.
@@ -10,10 +10,10 @@ Source: tashan (https://tashan.sh)
 
 | # | Capability | tashan score | Verdict | Adoption |
 | --- | --- | --- | --- | --- |
-| 1 | memory | 98.0 | — | 212k/wk |
+| 1 | @supabase/mcp-server-supabase | 98.0 | solid | 139k/wk |
 | 2 | filesystem | 97.0 | thin | 1.3M/wk |
-| 3 | @supabase/mcp-server-supabase | 97.0 | solid | 239k/wk |
-| 4 | @upstash/context7 | 97.0 | deep | 895k/wk |
+| 3 | memory | 97.0 | — | 212k/wk |
+| 4 | @upstash/context7 | 96.0 | deep | 895k/wk |
 | 5 | sequential-thinking | 93.0 | — | 273k/wk |
 | 6 | everything | 93.0 | — | 329k/wk |
 | 7 | firecrawl | 92.0 | solid | 112k/wk |
@@ -21,7 +21,7 @@ Source: tashan (https://tashan.sh)
 | 9 | figma-console | 89.0 | deep | 77k/wk |
 | 10 | @notionhq/notion-mcp-server | 87.0 | deep | 279k/wk |
 | 11 | kubernetes | 87.0 | solid | 36k/wk |
-| 12 | kubernetes-mcp-server | 86.0 | solid | 52k/wk |
+| 12 | kubernetes-mcp-server | 86.0 | solid | 56k/wk |
 
 ## What should I verify before installation?
 

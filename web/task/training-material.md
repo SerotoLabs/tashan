@@ -20,12 +20,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Learning Output Style](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-learning-output-style.html) | 46 | 2 marketplaces | — |
 | 8 | [Anton](https://tashan.sh/capability/pkg-udondan-anton.html) | 64 | 649/wk | active |
 | 9 | [Hluaguo Learn Faster Kit](https://tashan.sh/capability/plugin-hluaguo-learn-faster-kit-hluaguo-learn-faster-kit.html) | 56 | 411 ★ | active |
-| 10 | [Coding Cs Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-coding-cs-bundle.html) | 44 | 1 marketplaces | active |
-| 11 | [Language Learning Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-language-learning-bundle.html) | 44 | 1 marketplaces | active |
-| 12 | [Smarter Weather Developer Onboarding](https://tashan.sh/capability/pkg-smarterweather-mcp-onboarding.html) | 44 | 212/wk | active |
-| 13 | [StudioMeyer Academy](https://tashan.sh/capability/pkg-mcp-academy.html) | 43 | 330/wk | active |
-| 14 | [Merekit](https://tashan.sh/capability/pkg-merekit-cli.html) | 43 | 81/wk | active |
-| 15 | [UNESCO UIS Education Statistics](https://tashan.sh/capability/pkg-uis-mcp-server.html) | 38 | 46/wk | active |
+| 10 | [onboarding plan guide Guide](https://tashan.sh/capability/pkg-mrfentmen-onboarding-plan-guide-mcp.html) | 51 | 97/wk | active |
+| 11 | [Sage](https://tashan.sh/capability/plugin-0-bscode-sage-sage.html) | 45 | 3 ★ | active |
+| 12 | [Coding Cs Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-coding-cs-bundle.html) | 44 | 1 marketplaces | active |
+| 13 | [Language Learning Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-language-learning-bundle.html) | 44 | 1 marketplaces | active |
+| 14 | [StudioMeyer Academy](https://tashan.sh/capability/pkg-mcp-academy.html) | 43 | 330/wk | active |
+| 15 | [Smarter Weather Developer Onboarding](https://tashan.sh/capability/pkg-smarterweather-mcp-onboarding.html) | 43 | 212/wk | active |
+| 16 | [Merekit](https://tashan.sh/capability/pkg-merekit-cli.html) | 43 | 81/wk | active |
+| 17 | [UNESCO UIS Education Statistics](https://tashan.sh/capability/pkg-uis-mcp-server.html) | 37 | 46/wk | active |
 
 ## What these numbers are not
 

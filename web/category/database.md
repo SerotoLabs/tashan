@@ -11,48 +11,48 @@ Ranked by the tashan score
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Supabase](https://tashan.sh/capability/pkg-supabase-mcp-server-supabase.html) | 97 | 239k/wk | active |
+| 1 | [Supabase](https://tashan.sh/capability/pkg-supabase-mcp-server-supabase.html) | 98 | 139k/wk | active |
 | 2 | [Dbhub](https://tashan.sh/capability/pkg-bytebase-dbhub.html) | 85 | 343k/wk | active |
 | 3 | [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server.html) | 85 | 168k/wk | active |
-| 4 | [Runpod](https://tashan.sh/capability/pkg-runpod-mcp-server.html) | 79 | 10k/wk | active |
-| 5 | [Add](https://tashan.sh/capability/pkg-add-mcp.html) | 76 | 488k/wk | active |
-| 6 | [Dynoxide](https://tashan.sh/capability/pkg-dynoxide.html) | 76 | 28k/wk | active |
-| 7 | [Cloud Run](https://tashan.sh/capability/pkg-google-cloud-cloud-run-mcp.html) | 76 | 18k/wk | active |
-| 8 | [Mbcli](https://tashan.sh/capability/pkg-mightybot-mbcli.html) | 75 | 6k/wk | active |
-| 9 | [Agent Swarm](https://tashan.sh/capability/pkg-desplega-ai-agent-swarm.html) | 75 | 5k/wk | active |
-| 10 | [Pi Mnemopi](https://tashan.sh/capability/pkg-oh-my-pi-pi-mnemopi.html) | 73 | 144k/wk | active |
-| 11 | [Dbx App](https://tashan.sh/capability/pkg-dbx-app-mcp-server.html) | 73 | 8k/wk | active |
-| 12 | [Connect](https://tashan.sh/capability/pkg-quidli-connect-mcp.html) | 72 | 2k/wk | active |
-| 13 | [PostgreSQL](https://tashan.sh/capability/pkg-yawlabs-postgres-mcp.html) | 71 | 3k/wk | active |
-| 14 | [Firebase](https://tashan.sh/capability/plugin-firebase-firebase-tools-firebase.html) | 70 | 4k ★ | active |
-| 15 | [Pinecone Database](https://tashan.sh/capability/pkg-pinecone-database-mcp.html) | 69 | 7k/wk | active |
-| 16 | [Bytebase](https://tashan.sh/capability/pkg-bytebase-bytebase-mcp.html) | 69 | 351/wk | active |
-| 17 | [Firenook](https://tashan.sh/capability/pkg-firenook.html) | 68 | 2k/wk | active |
-| 18 | [Querydig](https://tashan.sh/capability/pkg-querydig.html) | 68 | 1k/wk | active |
-| 19 | [Redis](https://tashan.sh/capability/pkg-upstash-redis-mcp.html) | 68 | 413/wk | active |
-| 20 | [Nuthatch](https://tashan.sh/capability/pkg-nuthatch-indexer.html) | 67 | 1k/wk | active |
-| 21 | [Homebutler](https://tashan.sh/capability/pkg-homebutler.html) | 67 | 845/wk | active |
-| 22 | [Lightroom Agent](https://tashan.sh/capability/pkg-lightroom-agent.html) | 66 | 2k/wk | active |
-| 23 | [Renovate](https://tashan.sh/capability/pkg-renovate-mcp.html) | 66 | 762/wk | active |
-| 24 | [Cloud ALM by Didro](https://tashan.sh/capability/pkg-cloud-alm-mcp-server.html) | 66 | 702/wk | active |
-| 25 | [IBM Db2 for i](https://tashan.sh/capability/pkg-mcp-server-db2i.html) | 65 | 741/wk | active |
-| 26 | [Neosql](https://tashan.sh/capability/pkg-neosql-mcp.html) | 65 | 679/wk | active |
-| 27 | [Atrium](https://tashan.sh/capability/pkg-lacneu-atrium-mcp.html) | 65 | 585/wk | active |
-| 28 | [Whodb](https://tashan.sh/capability/plugin-clidey-whodb-whodb.html) | 64 | 5k ★ | active |
-| 29 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 63 | 501/wk | active |
-| 30 | [Google Sheets Import Export](https://tashan.sh/capability/pkg-mambalabsdev-mcp-google-sheets-import-export.html) | 62 | 667/wk | active |
-| 31 | [b1-mcp-server for SAP B1](https://tashan.sh/capability/pkg-b1-mcp-server.html) | 62 | 529/wk | active |
-| 32 | [Shippable](https://tashan.sh/capability/pkg-shippable-dev.html) | 62 | 352/wk | active |
-| 33 | [Qdrant Skills](https://tashan.sh/capability/plugin-qdrant-skills-qdrant-skills.html) | 61 | 221 ★ | active |
-| 34 | [Aura MCP Connect](https://tashan.sh/capability/pkg-aura-mcp-connect.html) | 61 | 328/wk | active |
-| 35 | [ClickHouse Best Practices](https://tashan.sh/capability/plugin-clickhouse-agent-skills-clickhouse-best-practices.html) | 60 | 498 ★ | active |
-| 36 | [Shopify AI Toolkit](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-ai-toolkit.html) | 60 | 476 ★ | active |
-| 37 | [Postgres](https://tashan.sh/capability/pkg-henkey-postgres-mcp-server.html) | 60 | 2k/wk | active |
-| 38 | [Dataverse](https://tashan.sh/capability/pkg-microsoft-dataverse.html) | 60 | 939/wk | active |
-| 39 | [Dbmcp](https://tashan.sh/capability/pkg-haymon-ai-dbmcp.html) | 60 | 377/wk | active |
-| 40 | [Zapier](https://tashan.sh/capability/plugin-zapier-zapier-mcp-zapier.html) | 59 | 363 ★ | active |
+| 4 | [Pi Mnemopi](https://tashan.sh/capability/pkg-oh-my-pi-pi-mnemopi.html) | 80 | 381k/wk | active |
+| 5 | [Runpod](https://tashan.sh/capability/pkg-runpod-mcp-server.html) | 77 | 5k/wk | active |
+| 6 | [Add](https://tashan.sh/capability/pkg-add-mcp.html) | 76 | 488k/wk | active |
+| 7 | [Dynoxide](https://tashan.sh/capability/pkg-dynoxide.html) | 76 | 28k/wk | active |
+| 8 | [Cloud Run](https://tashan.sh/capability/pkg-google-cloud-cloud-run-mcp.html) | 76 | 18k/wk | active |
+| 9 | [Mbcli](https://tashan.sh/capability/pkg-mightybot-mbcli.html) | 75 | 6k/wk | active |
+| 10 | [Agent Swarm](https://tashan.sh/capability/pkg-desplega-ai-agent-swarm.html) | 75 | 5k/wk | active |
+| 11 | [Roblox](https://tashan.sh/capability/pkg-weppy-roblox-mcp.html) | 73 | 6k/wk | active |
+| 12 | [TinyPivot — Data Analysis Studio for AI Agents](https://tashan.sh/capability/pkg-smallwebco-tinypivot-mcp.html) | 73 | 6k/wk | active |
+| 13 | [Dbx App](https://tashan.sh/capability/pkg-dbx-app-mcp-server.html) | 72 | 8k/wk | active |
+| 14 | [Connect](https://tashan.sh/capability/pkg-quidli-connect-mcp.html) | 72 | 2k/wk | active |
+| 15 | [PostgreSQL](https://tashan.sh/capability/pkg-yawlabs-postgres-mcp.html) | 70 | 3k/wk | active |
+| 16 | [Synabun](https://tashan.sh/capability/pkg-synabun.html) | 70 | 2k/wk | active |
+| 17 | [Firebase](https://tashan.sh/capability/plugin-firebase-firebase-tools-firebase.html) | 69 | 4k ★ | active |
+| 18 | [Pinecone Database](https://tashan.sh/capability/pkg-pinecone-database-mcp.html) | 69 | 7k/wk | active |
+| 19 | [Cubibasehq](https://tashan.sh/capability/pkg-cubibasehq-mcp.html) | 69 | 1k/wk | active |
+| 20 | [Pgboxdb](https://tashan.sh/capability/plugin-pgrundev-pgboxdb-pgboxdb.html) | 68 | 755 ★ | active |
+| 21 | [Firenook](https://tashan.sh/capability/pkg-firenook.html) | 68 | 2k/wk | active |
+| 22 | [Querydig](https://tashan.sh/capability/pkg-querydig.html) | 68 | 1k/wk | active |
+| 23 | [Redis](https://tashan.sh/capability/pkg-upstash-redis-mcp.html) | 68 | 413/wk | active |
+| 24 | [Bytebase](https://tashan.sh/capability/pkg-bytebase-bytebase-mcp.html) | 68 | 351/wk | active |
+| 25 | [SqlWard SQL Lineage & Security Guardrail](https://tashan.sh/capability/pkg-szdatatalk-sqlward-mcp.html) | 67 | 1k/wk | active |
+| 26 | [Nuthatch](https://tashan.sh/capability/pkg-nuthatch-indexer.html) | 67 | 1k/wk | active |
+| 27 | [Homebutler](https://tashan.sh/capability/pkg-homebutler.html) | 67 | 845/wk | active |
+| 28 | [Mr Studio](https://tashan.sh/capability/pkg-mrstudio-mcp.html) | 66 | 1k/wk | active |
+| 29 | [Renovate](https://tashan.sh/capability/pkg-renovate-mcp.html) | 66 | 762/wk | active |
+| 30 | [IBM Db2 for i](https://tashan.sh/capability/pkg-mcp-server-db2i.html) | 65 | 741/wk | active |
+| 31 | [Neosql](https://tashan.sh/capability/pkg-neosql-mcp.html) | 65 | 679/wk | active |
+| 32 | [Atrium](https://tashan.sh/capability/pkg-lacneu-atrium-mcp.html) | 65 | 585/wk | active |
+| 33 | [Whodb](https://tashan.sh/capability/plugin-clidey-whodb-whodb.html) | 64 | 5k ★ | active |
+| 34 | [Sessions](https://tashan.sh/capability/pkg-hasna-sessions.html) | 64 | 17k/wk | active |
+| 35 | [Querith](https://tashan.sh/capability/pkg-querith.html) | 64 | 790/wk | active |
+| 36 | [Firebird](https://tashan.sh/capability/pkg-mcp-firebird.html) | 63 | 1k/wk | active |
+| 37 | [CLI Microsoft365](https://tashan.sh/capability/pkg-pnp-cli-microsoft365-mcp-server.html) | 63 | 932/wk | active |
+| 38 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 63 | 501/wk | active |
+| 39 | [Lightroom Agent](https://tashan.sh/capability/pkg-lightroom-agent.html) | 63 | 436/wk | active |
+| 40 | [Zektor](https://tashan.sh/capability/pkg-zektor.html) | 63 | 356/wk | active |
 
-Showing the top 40 of 338. The full ranked shelf is at https://tashan.sh/category/database.html.
+Showing the top 40 of 379. The full ranked shelf is at https://tashan.sh/category/database.html.
 
 ## What these numbers are not
 
