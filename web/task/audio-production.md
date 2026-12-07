@@ -20,26 +20,26 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Chutes Media](https://tashan.sh/capability/pkg-chutes-media-mcp.html) | 40 | 98/wk | active |
 | 8 | [Uploadcheck](https://tashan.sh/capability/pkg-drantoniou-uploadcheck-mcp.html) | 39 | 92/wk | active |
 | 9 | [Cursor Chat Bridge](https://tashan.sh/capability/pkg-cursor-telegram-chat.html) | 39 | 44/wk | active |
-| 10 | [Gemini TTS](https://tashan.sh/capability/pkg-runapi-ai-gemini-tts-mcp.html) | 37 | 198/wk | active |
-| 11 | [Agentphone](https://tashan.sh/capability/pkg-agentphone-mcp.html) | 37 | 144/wk | active |
-| 12 | [Distribea](https://tashan.sh/capability/pkg-distribea-mcp.html) | 37 | 98/wk | active |
-| 13 | [Corent](https://tashan.sh/capability/pkg-corent-mcp.html) | 37 | 57/wk | active |
-| 14 | [Neurolink](https://tashan.sh/capability/pkg-juspay-neurolink.html) | 79 | 13k/wk | active |
-| 15 | [Ffmpeg Skill](https://tashan.sh/capability/pkg-ffmpeg-skill.html) | 76 | 21k/wk | active |
-| 16 | [Transloadit Media Processing](https://tashan.sh/capability/pkg-transloadit-mcp-server.html) | 76 | 3k/wk | active |
-| 17 | [Kolbo](https://tashan.sh/capability/pkg-kolbo-mcp.html) | 72 | 5k/wk | active |
-| 18 | [Audio](https://tashan.sh/capability/pkg-audio.html) | 71 | 458/wk | active |
-| 19 | [Free API](https://tashan.sh/capability/pkg-free-api-mcp-server.html) | 69 | 2k/wk | active |
-| 20 | [Meloduo](https://tashan.sh/capability/pkg-meloduo-mcp.html) | 67 | 844/wk | active |
-| 21 | [Musictomidi](https://tashan.sh/capability/pkg-rhiea-musictomidi-mcp.html) | 65 | 964/wk | active |
-| 22 | [Ffmpeg](https://tashan.sh/capability/pkg-ash-j1997-ffmpeg-mcp-server.html) | 64 | 698/wk | active |
-| 23 | [Moses Voice](https://tashan.sh/capability/pkg-mosesai-mcp.html) | 62 | 669/wk | active |
-| 24 | [Tourwright](https://tashan.sh/capability/pkg-tourwright.html) | 62 | 541/wk | active |
-| 25 | [Makersmcp](https://tashan.sh/capability/pkg-makersmcp.html) | 61 | 374/wk | active |
-| 26 | [Apimodels](https://tashan.sh/capability/pkg-apimodels-mcp.html) | 61 | 248/wk | active |
-| 27 | [Amberflip](https://tashan.sh/capability/pkg-amberflip-cli.html) | 60 | 459/wk | active |
+| 10 | [Neurolink](https://tashan.sh/capability/pkg-juspay-neurolink.html) | 81 | 14k/wk | active |
+| 11 | [Ffmpeg Skill](https://tashan.sh/capability/pkg-ffmpeg-skill.html) | 76 | 21k/wk | active |
+| 12 | [Transloadit Media Processing](https://tashan.sh/capability/pkg-transloadit-mcp-server.html) | 76 | 3k/wk | active |
+| 13 | [Kolbo](https://tashan.sh/capability/pkg-kolbo-mcp.html) | 72 | 5k/wk | active |
+| 14 | [Audio](https://tashan.sh/capability/pkg-audio.html) | 71 | 458/wk | active |
+| 15 | [Free API](https://tashan.sh/capability/pkg-free-api-mcp-server.html) | 69 | 2k/wk | active |
+| 16 | [Meloduo](https://tashan.sh/capability/pkg-meloduo-mcp.html) | 67 | 844/wk | active |
+| 17 | [Vocalstack](https://tashan.sh/capability/pkg-vocalstack-mcp.html) | 67 | 809/wk | active |
+| 18 | [Musictomidi](https://tashan.sh/capability/pkg-rhiea-musictomidi-mcp.html) | 65 | 999/wk | active |
+| 19 | [Ffmpeg](https://tashan.sh/capability/pkg-ash-j1997-ffmpeg-mcp-server.html) | 64 | 698/wk | active |
+| 20 | [Reelfinery](https://tashan.sh/capability/pkg-reelfinery-mcp.html) | 63 | 857/wk | active |
+| 21 | [Moses Voice](https://tashan.sh/capability/pkg-mosesai-mcp.html) | 62 | 683/wk | active |
+| 22 | [Tourwright](https://tashan.sh/capability/pkg-tourwright.html) | 62 | 541/wk | active |
+| 23 | [Tatoeba Sentences](https://tashan.sh/capability/pkg-mambalabsdev-mcp-tatoeba-sentences.html) | 61 | 711/wk | active |
+| 24 | [Makersmcp](https://tashan.sh/capability/pkg-makersmcp.html) | 61 | 374/wk | active |
+| 25 | [Apimodels](https://tashan.sh/capability/pkg-apimodels-mcp.html) | 61 | 248/wk | active |
+| 26 | [Amberflip](https://tashan.sh/capability/pkg-amberflip-cli.html) | 60 | 459/wk | active |
+| 27 | [Tag Per Track](https://tashan.sh/capability/pkg-tag-per-track-mcp.html) | 59 | 205/wk | active |
 | 28 | [voice over guide Guide](https://tashan.sh/capability/pkg-mrfentmen-voice-over-guide-mcp.html) | 57 | 443/wk | active |
-| 29 | [Tag Per Track](https://tashan.sh/capability/pkg-tag-per-track-mcp.html) | 56 | 880/wk | active |
+| 29 | [Podcast Ratings Chart Ranks](https://tashan.sh/capability/pkg-mambalabsdev-mcp-podcast-ratings-chart-ranks.html) | 57 | 231/wk | active |
 | 30 | [Speak When Done](https://tashan.sh/capability/pkg-speak-when-done.html) | 56 | 342/wk | active |
 | 31 | [Klakix](https://tashan.sh/capability/pkg-klakix-mcp.html) | 51 | 137/wk | active |
 | 32 | [Faktry](https://tashan.sh/capability/pkg-faktry-mcp.html) | 51 | 88/wk | active |
@@ -47,10 +47,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 34 | [Showtime](https://tashan.sh/capability/pkg-faviovazquez-showtime-mcp.html) | 49 | 425/wk | active |
 | 35 | [Party Voice Setup Planner](https://tashan.sh/capability/pkg-mrfentmen-party-voice-setup-mcp.html) | 49 | 69/wk | active |
 | 36 | [voice over audit Audit](https://tashan.sh/capability/pkg-mrfentmen-voice-over-audit-mcp.html) | 49 | 64/wk | active |
-| 37 | [Podcast Guest CRM](https://tashan.sh/capability/pkg-podcast-guest-crm-cli.html) | 48 | 315/wk | active |
-| 38 | [Jovie](https://tashan.sh/capability/pkg-jovie-cli.html) | 47 | 298/wk | active |
-| 39 | [Vidofy](https://tashan.sh/capability/pkg-vidofy-mcp.html) | 46 | 337/wk | active |
-| 40 | [Mac Voice](https://tashan.sh/capability/pkg-mac-voice-mcp.html) | 46 | 317/wk | active |
+| 37 | [music studio audit Audit](https://tashan.sh/capability/pkg-mrfentmen-music-studio-audit-mcp.html) | 49 | 63/wk | active |
+| 38 | [Podcast Guest CRM](https://tashan.sh/capability/pkg-podcast-guest-crm-cli.html) | 48 | 315/wk | active |
+| 39 | [Jovie](https://tashan.sh/capability/pkg-jovie-cli.html) | 47 | 298/wk | active |
+| 40 | [Vidofy](https://tashan.sh/capability/pkg-vidofy-mcp.html) | 46 | 337/wk | active |
 
 Showing the top 40 of 77. The full ranked shelf is at https://tashan.sh/task/audio-production.html.
 

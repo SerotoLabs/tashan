@@ -19,8 +19,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Luaward](https://tashan.sh/capability/pkg-luaward-mcp.html) | 64 | 742/wk | active |
 | 7 | [Contracko](https://tashan.sh/capability/pkg-contracko-mcp.html) | 59 | 327/wk | active |
 | 8 | [Licers: software license keys](https://tashan.sh/capability/pkg-licers-mcp.html) | 52 | 106/wk | active |
-| 9 | [Legal Doc Analyzer](https://tashan.sh/capability/pkg-legal-doc-analyzer.html) | 37 | 139/wk | active |
-| 10 | [Contract Diff](https://tashan.sh/capability/pkg-contract-diff-mcp.html) | 45 | 278/wk | active |
+| 9 | [Contract Diff](https://tashan.sh/capability/pkg-contract-diff-mcp.html) | 45 | 278/wk | active |
 
 ## What these numbers are not
 

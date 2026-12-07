@@ -19,8 +19,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Courtlistener · cyanheads](https://tashan.sh/capability/pkg-cyanheads-courtlistener-mcp-server.html) | 43 | 157/wk | active |
 | 7 | [Agentic Security](https://tashan.sh/capability/plugin-clear-capabilities-agentic-security-agentic-security.html) | 39 | 73 ★ | active |
 | 8 | [Scf](https://tashan.sh/capability/pkg-mcp-server-scf.html) | 60 | 283/wk | active |
-| 9 | [Sonarqube](https://tashan.sh/capability/plugin-sonarsource-sonarqube-agent-plugins-sonarqube.html) | 53 | 98 ★ | active |
-| 10 | [Js Reverse](https://tashan.sh/capability/pkg-js-reverse-mcp.html) | 53 | 722/wk | active |
+| 9 | [Js Reverse](https://tashan.sh/capability/pkg-js-reverse-mcp.html) | 55 | 1k/wk | active |
+| 10 | [Sonarqube](https://tashan.sh/capability/plugin-sonarsource-sonarqube-agent-plugins-sonarqube.html) | 53 | 98 ★ | active |
 | 11 | [Qodo](https://tashan.sh/capability/plugin-qodo-ai-qodo-skills-qodo.html) | 52 | 44 ★ | active |
 | 12 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 51 | 326 ★ | active |
 | 13 | [NPM Sentinel](https://tashan.sh/capability/pkg-nekzus-mcp-server.html) | 50 | 541/wk | active |
@@ -28,7 +28,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Shieldcortex](https://tashan.sh/capability/pkg-shieldcortex.html) | 50 | 281/wk | active |
 | 16 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 49 | 22 ★ | active |
 | 17 | [Armorclaude](https://tashan.sh/capability/plugin-armoriq-armorclaude-armorclaude.html) | 49 | 44 ★ | active |
-| 18 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 47 | 284 ★ | active |
+| 18 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 46 | 284 ★ | active |
 | 19 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 45 | 21 ★ | active |
 | 20 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 45 | 27 ★ | active |
 | 21 | [Malchela](https://tashan.sh/capability/plugin-dwmetz-malchela-malchela.html) | 44 | 114 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 45 | 37 ★ | active |
 | 40 | [Fresh Eyes Review](https://tashan.sh/capability/plugin-2389-research-claude-plugins-fresh-eyes-review.html) | 42 | 1 marketplaces | — |
 
-Showing the top 40 of 164. The full ranked shelf is at https://tashan.sh/role/security.html.
+Showing the top 40 of 160. The full ranked shelf is at https://tashan.sh/role/security.html.
 
 ## What these numbers are not
 

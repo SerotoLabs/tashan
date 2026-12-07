@@ -27,12 +27,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 14 | [Agented](https://tashan.sh/capability/plugin-frane-agented-agented.html) | 36 | 5 ★ | active |
 | 15 | [Mr Meeseeks](https://tashan.sh/capability/plugin-thephw-claude-meseeks-mr-meeseeks.html) | 35 | 79 ★ | active |
 | 16 | [Cc Suite](https://tashan.sh/capability/plugin-xiaolai-cc-suite-cc-suite.html) | 33 | 29 ★ | active |
-| 17 | [Proxy](https://tashan.sh/capability/pkg-mcp-proxy.html) | 79 | 898k/wk | active |
-| 18 | [Supergateway](https://tashan.sh/capability/pkg-supergateway.html) | 78 | 138k/wk | active |
-| 19 | [Add](https://tashan.sh/capability/pkg-add-mcp.html) | 76 | 488k/wk | active |
-| 20 | [Pi MCP Adapter](https://tashan.sh/capability/pkg-pi-mcp-adapter.html) | 76 | 390k/wk | active |
-| 21 | [Node9 AI](https://tashan.sh/capability/pkg-node9-ai.html) | 72 | 5k/wk | active |
-| 22 | [Remote](https://tashan.sh/capability/pkg-mcp-remote.html) | 71 | 720k/wk | active |
+| 17 | [Remote](https://tashan.sh/capability/pkg-mcp-remote.html) | 80 | 2.2m/wk | active |
+| 18 | [Proxy](https://tashan.sh/capability/pkg-mcp-proxy.html) | 79 | 898k/wk | active |
+| 19 | [Supergateway](https://tashan.sh/capability/pkg-supergateway.html) | 78 | 138k/wk | active |
+| 20 | [Add](https://tashan.sh/capability/pkg-add-mcp.html) | 76 | 488k/wk | active |
+| 21 | [Pi MCP Adapter](https://tashan.sh/capability/pkg-pi-mcp-adapter.html) | 76 | 390k/wk | active |
+| 22 | [Node9 AI](https://tashan.sh/capability/pkg-node9-ai.html) | 72 | 5k/wk | active |
 | 23 | [Codeam CLI](https://tashan.sh/capability/pkg-codeam-cli.html) | 71 | 5k/wk | active |
 | 24 | [Agentsmesh](https://tashan.sh/capability/pkg-agentsmesh.html) | 69 | 2k/wk | active |
 | 25 | [Privateer Agent](https://tashan.sh/capability/pkg-privateer-agent.html) | 62 | 325/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Guide · OriNachum](https://tashan.sh/capability/plugin-orinachum-onboarding-claude-code-guide.html) | 46 | 117 ★ | active |
 | 40 | [Imprint](https://tashan.sh/capability/plugin-ilang-ai-imprint-imprint.html) | 46 | 98 ★ | active |
 
-Showing the top 40 of 125. The full ranked shelf is at https://tashan.sh/role/agent-operator.html.
+Showing the top 40 of 123. The full ranked shelf is at https://tashan.sh/role/agent-operator.html.
 
 ## What these numbers are not
 

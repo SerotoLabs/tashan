@@ -10,7 +10,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 ## The short answer
 
 - **Animation and generated imagery** — [Comfyui](https://tashan.sh/capability/pkg-comfyui-mcp.html) · tashan score 70
-- **Video editing** — [Davinci Resolve](https://tashan.sh/capability/pkg-davinci-resolve-mcp.html) · tashan score 73
+- **Video editing** — [Davinci Resolve](https://tashan.sh/capability/pkg-davinci-resolve-mcp.html) · tashan score 75
 
 ## Ranked
 
@@ -30,7 +30,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Letmewatch](https://tashan.sh/capability/plugin-binyamineden-letmewatch-letmewatch.html) | 37 | 9 ★ | active |
 | 13 | [Twelvelabs](https://tashan.sh/capability/plugin-twelvelabs-io-twelve-labs-claude-code-plugin-twelvelabs.html) | 37 | 20 ★ | abandoned |
 | 14 | [Gpt Image 2 Prompts](https://tashan.sh/capability/plugin-youmind-openlab-gpt-image-2-prompts-search-gpt-image-2-prompts.html) | 35 | 6 ★ | active |
-| 15 | [Davinci Resolve](https://tashan.sh/capability/pkg-davinci-resolve-mcp.html) | 73 | 7k/wk | active |
+| 15 | [Davinci Resolve](https://tashan.sh/capability/pkg-davinci-resolve-mcp.html) | 75 | 15k/wk | active |
 | 16 | [Next AI Drawio · DayuanJiang](https://tashan.sh/capability/plugin-dayuanjiang-next-ai-draw-io-next-ai-drawio.html) | 68 | 34k ★ | active |
 | 17 | [Adobe For Creativity](https://tashan.sh/capability/plugin-adobe-skills-adobe-for-creativity.html) | 57 | 150 ★ | active |
 | 18 | [Quickdesign](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-quickdesign.html) | 42 | 1 marketplaces | — |
@@ -43,21 +43,21 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 25 | [Chamade](https://tashan.sh/capability/pkg-chamade-mcp-server.html) | 41 | 116/wk | active |
 | 26 | [Apple Podcasts](https://tashan.sh/capability/pkg-conorbronsdon-apple-podcasts-mcp.html) | 39 | 248/wk | active |
 | 27 | [Notation](https://tashan.sh/capability/pkg-gradusmusic-notation-mcp.html) | 39 | 165/wk | active |
-| 28 | [Furlen](https://tashan.sh/capability/pkg-furlen-mcp.html) | 37 | 97/wk | active |
-| 29 | [Image](https://tashan.sh/capability/pkg-mcp-image.html) | 65 | 1k/wk | active |
-| 30 | [Runware](https://tashan.sh/capability/pkg-runware-mcp.html) | 54 | 305/wk | active |
-| 31 | [Oh My Cassette](https://tashan.sh/capability/plugin-cassette-editor-oh-my-cassette-oh-my-cassette.html) | 54 | 138 ★ | active |
-| 32 | [Vaaya](https://tashan.sh/capability/pkg-vaaya-mcp.html) | 53 | 197/wk | active |
-| 33 | [Runapi](https://tashan.sh/capability/pkg-runapi-ai-mcp.html) | 52 | 468/wk | active |
-| 34 | [Rivemcp](https://tashan.sh/capability/pkg-rivemcp.html) | 52 | 362/wk | active |
-| 35 | [Video Analyzer](https://tashan.sh/capability/pkg-mcp-video-analyzer.html) | 50 | 555/wk | active |
-| 36 | [Paxalabs](https://tashan.sh/capability/pkg-paxalabs-mcp.html) | 49 | 253/wk | active |
-| 37 | [Kodelyth Ecc](https://tashan.sh/capability/pkg-kodelyth-ecc.html) | 44 | 307/wk | active |
-| 38 | [GlianaAI](https://tashan.sh/capability/pkg-gliana-ai-mcp.html) | 43 | 239/wk | active |
-| 39 | [Vaaya CLI](https://tashan.sh/capability/pkg-vaaya-cli.html) | 43 | 164/wk | active |
-| 40 | [Media Gen](https://tashan.sh/capability/pkg-media-gen-mcp-server.html) | 42 | 141/wk | active |
+| 28 | [Image](https://tashan.sh/capability/pkg-mcp-image.html) | 65 | 1k/wk | active |
+| 29 | [Runware](https://tashan.sh/capability/pkg-runware-mcp.html) | 54 | 305/wk | active |
+| 30 | [Oh My Cassette](https://tashan.sh/capability/plugin-cassette-editor-oh-my-cassette-oh-my-cassette.html) | 54 | 138 ★ | active |
+| 31 | [Vaaya](https://tashan.sh/capability/pkg-vaaya-mcp.html) | 53 | 197/wk | active |
+| 32 | [Runapi](https://tashan.sh/capability/pkg-runapi-ai-mcp.html) | 52 | 468/wk | active |
+| 33 | [Rivemcp](https://tashan.sh/capability/pkg-rivemcp.html) | 52 | 362/wk | active |
+| 34 | [Video Analyzer](https://tashan.sh/capability/pkg-mcp-video-analyzer.html) | 50 | 555/wk | active |
+| 35 | [Paxalabs](https://tashan.sh/capability/pkg-paxalabs-mcp.html) | 49 | 253/wk | active |
+| 36 | [Kodelyth Ecc](https://tashan.sh/capability/pkg-kodelyth-ecc.html) | 44 | 307/wk | active |
+| 37 | [GlianaAI](https://tashan.sh/capability/pkg-gliana-ai-mcp.html) | 43 | 239/wk | active |
+| 38 | [Vaaya CLI](https://tashan.sh/capability/pkg-vaaya-cli.html) | 43 | 164/wk | active |
+| 39 | [Media Gen](https://tashan.sh/capability/pkg-media-gen-mcp-server.html) | 42 | 141/wk | active |
+| 40 | [Gpt Image](https://tashan.sh/capability/pkg-runapi-ai-gpt-image-mcp.html) | 41 | 221/wk | active |
 
-Showing the top 40 of 195. The full ranked shelf is at https://tashan.sh/role/creator.html.
+Showing the top 40 of 193. The full ranked shelf is at https://tashan.sh/role/creator.html.
 
 ## What these numbers are not
 

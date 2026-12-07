@@ -41,18 +41,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 28 | [Gpt 4o Image](https://tashan.sh/capability/pkg-runapi-ai-gpt-4o-image-mcp.html) | 41 | 213/wk | active |
 | 29 | [Gpt Image 2](https://tashan.sh/capability/pkg-runapi-ai-gpt-image-2-mcp.html) | 41 | 210/wk | active |
 | 30 | [Chutes Media](https://tashan.sh/capability/pkg-chutes-media-mcp.html) | 40 | 98/wk | active |
-| 31 | [Qwen Image](https://tashan.sh/capability/pkg-runapi-ai-qwen-image-mcp.html) | 37 | 181/wk | active |
-| 32 | [Distribea](https://tashan.sh/capability/pkg-distribea-mcp.html) | 37 | 98/wk | active |
-| 33 | [Corent](https://tashan.sh/capability/pkg-corent-mcp.html) | 37 | 57/wk | active |
-| 34 | [Pixel Plugin](https://tashan.sh/capability/plugin-willibrandon-pixel-plugin-pixel-plugin.html) | 36 | 291 ★ | stable |
-| 35 | [Codesign](https://tashan.sh/capability/pkg-imgly-codesign-mcp.html) | 83 | 64k/wk | active |
-| 36 | [Diffusers](https://tashan.sh/capability/plugin-huggingface-diffusers-diffusers.html) | 73 | 35k ★ | active |
-| 37 | [Kolbo](https://tashan.sh/capability/pkg-kolbo-mcp.html) | 72 | 5k/wk | active |
-| 38 | [Cc0 Library](https://tashan.sh/capability/pkg-cc0-library-mcp.html) | 69 | 2k/wk | active |
-| 39 | [Svg To Video](https://tashan.sh/capability/pkg-gehdoc-svg-to-video.html) | 69 | 1k/wk | active |
-| 40 | [Pixeldojo](https://tashan.sh/capability/pkg-pixeldojo-mcp.html) | 68 | 1k/wk | active |
+| 31 | [Pixel Plugin](https://tashan.sh/capability/plugin-willibrandon-pixel-plugin-pixel-plugin.html) | 36 | 291 ★ | stable |
+| 32 | [Codesign](https://tashan.sh/capability/pkg-imgly-codesign-mcp.html) | 83 | 64k/wk | active |
+| 33 | [Diffusers](https://tashan.sh/capability/plugin-huggingface-diffusers-diffusers.html) | 73 | 35k ★ | active |
+| 34 | [Kolbo](https://tashan.sh/capability/pkg-kolbo-mcp.html) | 72 | 5k/wk | active |
+| 35 | [Cc0 Library](https://tashan.sh/capability/pkg-cc0-library-mcp.html) | 69 | 2k/wk | active |
+| 36 | [Svg To Video](https://tashan.sh/capability/pkg-gehdoc-svg-to-video.html) | 69 | 1k/wk | active |
+| 37 | [Pixeldojo](https://tashan.sh/capability/pkg-pixeldojo-mcp.html) | 68 | 1k/wk | active |
+| 38 | [Wiro](https://tashan.sh/capability/pkg-wiro-ai-wiro-mcp.html) | 68 | 820/wk | active |
+| 39 | [Nudg](https://tashan.sh/capability/pkg-nudg-core.html) | 67 | 899/wk | active |
+| 40 | [Modelpick](https://tashan.sh/capability/pkg-modelpick.html) | 66 | 1k/wk | active |
 
-Showing the top 40 of 92. The full ranked shelf is at https://tashan.sh/task/animation.html.
+Showing the top 40 of 88. The full ranked shelf is at https://tashan.sh/task/animation.html.
 
 ## What these numbers are not
 

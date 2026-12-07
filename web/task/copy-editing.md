@@ -22,17 +22,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [Deepl](https://tashan.sh/capability/pkg-deepl-mcp-server.html) | 49 | 338/wk | active |
 | 10 | [Paxalabs](https://tashan.sh/capability/pkg-paxalabs-mcp.html) | 49 | 253/wk | active |
 | 11 | [Goldbean](https://tashan.sh/capability/pkg-goldbean-mcp.html) | 41 | 130/wk | active |
-| 12 | [The I18n](https://tashan.sh/capability/pkg-the-i18n-mcp.html) | 49 | 263/wk | active |
-| 13 | [Safe Docx](https://tashan.sh/capability/pkg-usejunior-safe-docx.html) | 45 | 348/wk | active |
-| 14 | [Translation](https://tashan.sh/capability/pkg-translation-mcp.html) | 42 | 140/wk | active |
-| 15 | [Equalang](https://tashan.sh/capability/pkg-equalang-mcp.html) | 42 | 61/wk | active |
-| 16 | [Xcomet](https://tashan.sh/capability/pkg-xcomet-mcp-server.html) | 41 | 148/wk | active |
-| 17 | [Getlinnk](https://tashan.sh/capability/pkg-getlinnk-mcp-server.html) | 40 | 30/wk | active |
-| 18 | [Langapi](https://tashan.sh/capability/pkg-langapi-mcp-server.html) | 39 | 39/wk | active |
-| 19 | [L10n.dev - AI Localization Agent](https://tashan.sh/capability/pkg-ai-l10n-mcp.html) | 37 | 70/wk | active |
-| 20 | [Claude Translate](https://tashan.sh/capability/pkg-claude-translate.html) | 37 | 45/wk | active |
-| 21 | [I18n Codelens](https://tashan.sh/capability/pkg-i18n-codelens-mcp.html) | 37 | 43/wk | active |
-| 22 | [I18n Le](https://tashan.sh/capability/pkg-i18n-le-mcp.html) | 46 | 190/wk | active |
+| 12 | [Vocalstack](https://tashan.sh/capability/pkg-vocalstack-mcp.html) | 67 | 809/wk | active |
+| 13 | [The I18n](https://tashan.sh/capability/pkg-the-i18n-mcp.html) | 49 | 263/wk | active |
+| 14 | [Safe Docx](https://tashan.sh/capability/pkg-usejunior-safe-docx.html) | 45 | 348/wk | active |
+| 15 | [Translation](https://tashan.sh/capability/pkg-translation-mcp.html) | 42 | 140/wk | active |
+| 16 | [Equalang](https://tashan.sh/capability/pkg-equalang-mcp.html) | 42 | 61/wk | active |
+| 17 | [Xcomet](https://tashan.sh/capability/pkg-xcomet-mcp-server.html) | 41 | 148/wk | active |
+| 18 | [Getlinnk](https://tashan.sh/capability/pkg-getlinnk-mcp-server.html) | 40 | 30/wk | active |
+| 19 | [Langapi](https://tashan.sh/capability/pkg-langapi-mcp-server.html) | 39 | 39/wk | active |
+| 20 | [I18n Le](https://tashan.sh/capability/pkg-i18n-le-mcp.html) | 46 | 190/wk | active |
 
 ## What these numbers are not
 

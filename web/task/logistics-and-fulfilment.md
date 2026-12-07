@@ -13,7 +13,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Freightutils](https://tashan.sh/capability/pkg-freightutils-mcp.html) | 48 | 311/wk | active |
 | 2 | [Fluf](https://tashan.sh/capability/pkg-fluf-mcp.html) | 40 | 154/wk | active |
-| 3 | [Npx Vibe](https://tashan.sh/capability/pkg-npx-vibe.html) | 37 | 100/wk | active |
+| 3 | [AI Rulez](https://tashan.sh/capability/pkg-ai-rulez.html) | 75 | 14k/wk | active |
 | 4 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 43 | 302/wk | active |
 | 5 | [Daiso](https://tashan.sh/capability/pkg-daiso.html) | 41 | 281/wk | active |
 | 6 | [Trustcard](https://tashan.sh/capability/pkg-mcp-trustcard.html) | 41 | 177/wk | active |
@@ -40,19 +40,19 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 27 | [Cloud Devops](https://tashan.sh/capability/pkg-cloud-devops-mcp-server.html) | 48 | 120/wk | active |
 | 28 | [Shopscout](https://tashan.sh/capability/pkg-forgemeshlabs-shopscout-mcp.html) | 45 | 225/wk | active |
 | 29 | [Arcnautical](https://tashan.sh/capability/pkg-arcnautical-mcp.html) | 44 | 124/wk | active |
-| 30 | [Claude Jev](https://tashan.sh/capability/plugin-0x7067-claude-jev-claude-jev.html) | 43 | 18 ★ | active |
-| 31 | [Smallprint](https://tashan.sh/capability/pkg-smallprint-mcp.html) | 43 | 170/wk | active |
-| 32 | [Hvtracker](https://tashan.sh/capability/pkg-hvtracker-mcp.html) | 43 | 49/wk | active |
-| 33 | [Ship Issue](https://tashan.sh/capability/plugin-smykla-skalski-sai-ship-issue.html) | 42 | 1 marketplaces | — |
-| 34 | [OpenStreetMap](https://tashan.sh/capability/pkg-osm-mcp.html) | 42 | 336/wk | active |
-| 35 | [Husk](https://tashan.sh/capability/pkg-husk-sec.html) | 42 | 318/wk | active |
-| 36 | [Osrm](https://tashan.sh/capability/pkg-osrm-mcp.html) | 42 | 136/wk | active |
-| 37 | [Pqc Scan](https://tashan.sh/capability/pkg-microtoll-pqc-scan.html) | 42 | 49/wk | active |
-| 38 | [Calllint](https://tashan.sh/capability/pkg-calllint.html) | 41 | 65/wk | active |
-| 39 | [Vpn Bypass](https://tashan.sh/capability/pkg-vpn-bypass-mcp.html) | 41 | 62/wk | active |
-| 40 | [Pkgtruth](https://tashan.sh/capability/pkg-pkgtruth.html) | 41 | 60/wk | active |
+| 30 | [Smallprint](https://tashan.sh/capability/pkg-smallprint-mcp.html) | 43 | 170/wk | active |
+| 31 | [Hvtracker](https://tashan.sh/capability/pkg-hvtracker-mcp.html) | 43 | 49/wk | active |
+| 32 | [Ship Issue](https://tashan.sh/capability/plugin-smykla-skalski-sai-ship-issue.html) | 42 | 1 marketplaces | — |
+| 33 | [OpenStreetMap](https://tashan.sh/capability/pkg-osm-mcp.html) | 42 | 336/wk | active |
+| 34 | [Husk](https://tashan.sh/capability/pkg-husk-sec.html) | 42 | 318/wk | active |
+| 35 | [Osrm](https://tashan.sh/capability/pkg-osrm-mcp.html) | 42 | 136/wk | active |
+| 36 | [Pqc Scan](https://tashan.sh/capability/pkg-microtoll-pqc-scan.html) | 42 | 49/wk | active |
+| 37 | [Calllint](https://tashan.sh/capability/pkg-calllint.html) | 41 | 65/wk | active |
+| 38 | [Vpn Bypass](https://tashan.sh/capability/pkg-vpn-bypass-mcp.html) | 41 | 62/wk | active |
+| 39 | [Pkgtruth](https://tashan.sh/capability/pkg-pkgtruth.html) | 41 | 60/wk | active |
+| 40 | [Searoute](https://tashan.sh/capability/pkg-searoute-ts-mcp.html) | 40 | 175/wk | active |
 
-Showing the top 40 of 44. The full ranked shelf is at https://tashan.sh/task/logistics-and-fulfilment.html.
+Showing the top 40 of 42. The full ranked shelf is at https://tashan.sh/task/logistics-and-fulfilment.html.
 
 ## What these numbers are not
 

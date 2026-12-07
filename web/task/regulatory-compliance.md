@@ -16,7 +16,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Openstates](https://tashan.sh/capability/pkg-cyanheads-openstates-mcp-server.html) | 47 | 317/wk | active |
 | 4 | [Courtlistener · cyanheads](https://tashan.sh/capability/pkg-cyanheads-courtlistener-mcp-server.html) | 43 | 157/wk | active |
 | 5 | [Scf](https://tashan.sh/capability/pkg-mcp-server-scf.html) | 60 | 283/wk | active |
-| 6 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 47 | 284 ★ | active |
+| 6 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 46 | 284 ★ | active |
 | 7 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 45 | 27 ★ | active |
 | 8 | [Akf](https://tashan.sh/capability/plugin-hmakt99-akf-akf.html) | 41 | 13 ★ | active |
 | 9 | [Ris Austria](https://tashan.sh/capability/pkg-cyanheads-ris-austria-mcp-server.html) | 39 | 82/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Epa](https://tashan.sh/capability/pkg-cyanheads-epa-mcp-server.html) | 43 | 172/wk | active |
 | 40 | [Moodle Dev](https://tashan.sh/capability/plugin-saadrahman01-claude-moodle-dev-moodle-dev.html) | 42 | 31 ★ | active |
 
-Showing the top 40 of 45. The full ranked shelf is at https://tashan.sh/task/regulatory-compliance.html.
+Showing the top 40 of 44. The full ranked shelf is at https://tashan.sh/task/regulatory-compliance.html.
 
 ## What these numbers are not
 

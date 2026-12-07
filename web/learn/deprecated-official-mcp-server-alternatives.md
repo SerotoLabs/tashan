@@ -11,7 +11,7 @@ Source: tashan (https://tashan.sh)
 | Workload | Top active servers (tashan score) |
 | --- | --- |
 | Database (replaces server-postgres / server-sqlite) | @supabase/mcp-server-supabase (98), @bytebase/dbhub (85), mongodb-mcp-server (85) |
-| Dev Tools & CI (replaces server-github / server-gitlab) | everything (93), @swmansion/argent (86), @shopify/dev (86) |
+| Dev Tools & CI (replaces server-github / server-gitlab) | everything (93), @modelcontextprotocol/inspector (86), @swmansion/argent (86) |
 | Web Search (replaces server-brave-search) | exa-mcp-server (86), @perplexity-ai/mcp-server (85), @brave/brave-search-mcp-server (82) |
 
 Every row above excludes deprecated, archived and OSV-malicious packages and updates nightly. See the full [deprecated list](https://tashan.sh/learn/official-mcp-servers-deprecated).

@@ -30,13 +30,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Get Design Done](https://tashan.sh/capability/plugin-hegemonart-get-design-done-get-design-done.html) | 33 | 4 ★ | active |
 | 18 | [Buildable](https://tashan.sh/capability/plugin-suntay44-buildable-plugin-skills-buildable.html) | 32 | 52 ★ | active |
 | 19 | [The Design Library](https://tashan.sh/capability/plugin-zeta92-design-library-plugin-the-design-library.html) | 32 | 10 ★ | active |
-| 20 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 72 | 6k/wk | active |
+| 20 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 75 | 11k/wk | active |
 | 21 | [Frontend Design](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-frontend-design.html) | 46 | 2 marketplaces | — |
 | 22 | [Css Development](https://tashan.sh/capability/plugin-2389-research-claude-plugins-css-development.html) | 42 | 1 marketplaces | — |
 | 23 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 39 | 9 ★ | active |
 | 24 | [UI Theme Designer](https://tashan.sh/capability/plugin-sap-ui-theme-designer-plugins-for-coding-agents-ui-theme-designer.html) | 38 | 1 ★ | active |
 | 25 | [Mzizi](https://tashan.sh/capability/pkg-nyuchi-mzizi-mcp.html) | 38 | 43/wk | active |
-| 26 | [Brand Guidelines](https://tashan.sh/capability/skill-anthropics-brand-guidelines.html) | not scored | 4 repos | active |
+| 26 | [Frontend Design · anthropics](https://tashan.sh/capability/skill-anthropics-frontend-design.html) | not scored | 8 repos | active |
 | 27 | [Magicpath](https://tashan.sh/capability/plugin-magicpathai-agent-skills-magicpath.html) | 48 | 84 ★ | active |
 | 28 | [Figma Console](https://tashan.sh/capability/pkg-figma-console-mcp.html) | 89 | 77k/wk | active |
 | 29 | [Accessibility Scanner](https://tashan.sh/capability/pkg-mcp-accessibility-scanner.html) | 70 | 4k/wk | active |

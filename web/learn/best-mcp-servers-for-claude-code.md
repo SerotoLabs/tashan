@@ -18,12 +18,12 @@ Ranked by tashan's tashan score — computed from npm downloads, release cadence
 | 4 | @upstash/context7 | 96.0 | deep | 895k/wk |
 | 5 | sequential-thinking | 93.0 | — | 273k/wk |
 | 6 | everything | 93.0 | — | 329k/wk |
-| 7 | firecrawl | 92.0 | solid | 112k/wk |
-| 8 | hostinger-api | 90.0 | deep | 214k/wk |
-| 9 | figma-console | 89.0 | deep | 77k/wk |
-| 10 | @notionhq/notion-mcp-server | 87.0 | deep | 279k/wk |
-| 11 | kubernetes | 87.0 | solid | 36k/wk |
-| 12 | kubernetes-mcp-server | 86.0 | solid | 56k/wk |
+| 7 | firecrawl | 92.0 | solid | 73k/wk |
+| 8 | chrome-devtools | 90.0 | deep | 3.3M/wk |
+| 9 | hostinger-api | 90.0 | deep | 214k/wk |
+| 10 | figma-console | 89.0 | deep | 77k/wk |
+| 11 | @notionhq/notion-mcp-server | 87.0 | deep | 279k/wk |
+| 12 | kubernetes | 87.0 | solid | 36k/wk |
 
 ## Why rank by tashan score instead of GitHub stars?
 

@@ -14,7 +14,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 47 | 14 ★ | active |
 | 2 | [Everyday Causal Skills](https://tashan.sh/capability/plugin-robsontigre-everyday-causal-skills-everyday-causal-skills.html) | 35 | 59 ★ | active |
 | 3 | [Adspirer Ads Agent](https://tashan.sh/capability/plugin-amekala-adspirer-mcp-plugin-adspirer-ads-agent.html) | 34 | 3 ★ | active |
-| 4 | [Noibu](https://tashan.sh/capability/plugin-noibu-ai-plugin-noibu.html) | 41 | 5 ★ | active |
+| 4 | [Noibu](https://tashan.sh/capability/plugin-noibu-ai-plugin-noibu.html) | 40 | 5 ★ | active |
 | 5 | [Humansurvey](https://tashan.sh/capability/pkg-humansurvey-mcp.html) | 38 | 60/wk | active |
 
 ## What these numbers are not

@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Cad](https://tashan.sh/capability/plugin-earthtojake-text-to-cad-cad.html) | 67 | 11k ★ | active |
-| 2 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 47 | 284 ★ | active |
+| 2 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 46 | 284 ★ | active |
 | 3 | [Rocketsmith](https://tashan.sh/capability/plugin-ppak10-rocketsmith-rocketsmith.html) | 35 | 18 ★ | abandoned |
 | 4 | [Classcad](https://tashan.sh/capability/pkg-classcad-mcp.html) | 69 | 299/wk | active |
 | 5 | [Turnery](https://tashan.sh/capability/pkg-turnery-mcp.html) | 59 | 425/wk | active |

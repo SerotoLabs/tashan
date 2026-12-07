@@ -29,13 +29,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Carta Investors](https://tashan.sh/capability/plugin-carta-plugins-carta-investors.html) | 38 | 4 marketplaces | active |
 | 17 | [Barker Stablecoin Skills](https://tashan.sh/capability/plugin-ybsbarker-barker-stablecoin-skills-barker-stablecoin-skills.html) | 38 | 3 ★ | active |
 | 18 | [Savvly](https://tashan.sh/capability/pkg-savvly-mcp-server.html) | 60 | 339/wk | active |
-| 19 | [Lunchmoney](https://tashan.sh/capability/pkg-akutishevsky-lunchmoney-mcp.html) | 59 | 378/wk | active |
-| 20 | [Actual](https://tashan.sh/capability/pkg-actual-mcp-server.html) | 57 | 688/wk | active |
+| 19 | [Actual](https://tashan.sh/capability/pkg-actual-mcp-server.html) | 71 | 2k/wk | active |
+| 20 | [Lunchmoney](https://tashan.sh/capability/pkg-akutishevsky-lunchmoney-mcp.html) | 59 | 378/wk | active |
 | 21 | [Yahoo Finance](https://tashan.sh/capability/pkg-yahoo-finance-mcp-server.html) | 42 | 262/wk | active |
 | 22 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 43 | 302/wk | active |
 | 23 | [Zola](https://tashan.sh/capability/pkg-zola-mcp.html) | 43 | 142/wk | active |
 | 24 | [Crypto Price](https://tashan.sh/capability/pkg-mcp-crypto-price.html) | 41 | 205/wk | active |
-| 25 | [Actual Budget](https://tashan.sh/capability/pkg-ellamaxine-actual-budget-mcp.html) | 63 | 778/wk | active |
+| 25 | [Actual Budget](https://tashan.sh/capability/pkg-ellamaxine-actual-budget-mcp.html) | 63 | 793/wk | active |
 | 26 | [Travel Ball Budget Planner](https://tashan.sh/capability/pkg-mrfentmen-travel-ball-budget-mcp.html) | 56 | 309/wk | active |
 | 27 | [Next Finance](https://tashan.sh/capability/pkg-next-finance-mcp.html) | 55 | 663/wk | active |
 | 28 | [Wedding Budget Split Planner](https://tashan.sh/capability/pkg-mrfentmen-wedding-budget-split-mcp.html) | 51 | 96/wk | active |

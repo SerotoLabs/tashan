@@ -28,7 +28,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 34 | 45 ★ | active |
 | 16 | [Qmt Skills](https://tashan.sh/capability/plugin-dfkai-xtquantai-qmt-skills.html) | 33 | 151 ★ | active |
 | 17 | [Daloopa](https://tashan.sh/capability/plugin-daloopa-plugin-daloopa.html) | 32 | 7 ★ | active |
-| 18 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 63 | 132k/wk | abandoned |
+| 18 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 63 | 257k/wk | abandoned |
 | 19 | [Tres Finance Plugin](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-tres-finance-plugin.html) | 42 | 1 marketplaces | — |
 | 20 | [Sap Sac Planning](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-sac-planning.html) | 42 | 1 marketplaces | — |
 | 21 | [Bigdata Com](https://tashan.sh/capability/plugin-bigdata-com-bigdata-plugins-marketplace-bigdata-com.html) | 38 | 2 ★ | active |
@@ -36,9 +36,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [Carta Investors](https://tashan.sh/capability/plugin-carta-plugins-carta-investors.html) | 38 | 4 marketplaces | active |
 | 24 | [Barker Stablecoin Skills](https://tashan.sh/capability/plugin-ybsbarker-barker-stablecoin-skills-barker-stablecoin-skills.html) | 38 | 3 ★ | active |
 | 25 | [Savvly](https://tashan.sh/capability/pkg-savvly-mcp-server.html) | 60 | 339/wk | active |
-| 26 | [Q402](https://tashan.sh/capability/pkg-quackai-q402-mcp.html) | 61 | 826/wk | active |
-| 27 | [Lunchmoney](https://tashan.sh/capability/pkg-akutishevsky-lunchmoney-mcp.html) | 59 | 378/wk | active |
-| 28 | [Actual](https://tashan.sh/capability/pkg-actual-mcp-server.html) | 57 | 688/wk | active |
+| 26 | [Actual](https://tashan.sh/capability/pkg-actual-mcp-server.html) | 71 | 2k/wk | active |
+| 27 | [Q402](https://tashan.sh/capability/pkg-quackai-q402-mcp.html) | 67 | 719/wk | active |
+| 28 | [Lunchmoney](https://tashan.sh/capability/pkg-akutishevsky-lunchmoney-mcp.html) | 59 | 378/wk | active |
 | 29 | [Nsauditor AI](https://tashan.sh/capability/pkg-nsauditor-ai.html) | 52 | 536/wk | active |
 | 30 | [Yahoo Finance](https://tashan.sh/capability/pkg-yahoo-finance-mcp-server.html) | 42 | 262/wk | active |
 | 31 | [GIA — Governed Intelligence Architecture](https://tashan.sh/capability/pkg-gia-mcp-server.html) | 40 | 95/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Trustcard](https://tashan.sh/capability/pkg-mcp-trustcard.html) | 41 | 177/wk | active |
 | 40 | [Audit · charlacsina](https://tashan.sh/capability/pkg-openaeo-audit.html) | 41 | 125/wk | active |
 
-Showing the top 40 of 208. The full ranked shelf is at https://tashan.sh/role/finance.html.
+Showing the top 40 of 212. The full ranked shelf is at https://tashan.sh/role/finance.html.
 
 ## What these numbers are not
 

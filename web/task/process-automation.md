@@ -31,8 +31,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 18 | [Conductor](https://tashan.sh/capability/plugin-conductor-oss-conductor-skills-conductor.html) | 39 | 14 ★ | active |
 | 19 | [Itential Builder](https://tashan.sh/capability/plugin-itential-builder-skills-itential-builder.html) | 39 | 12 ★ | active |
 | 20 | [Outlook · anasahmed07](https://tashan.sh/capability/plugin-anasahmed07-outlook-classic-mcp-outlook.html) | 38 | 10 ★ | active |
-| 21 | [Jobpilot](https://tashan.sh/capability/plugin-suxrobgm-jobpilot-jobpilot.html) | 35 | 38 ★ | active |
-| 22 | [Nyann](https://tashan.sh/capability/plugin-thettwe-nyann-nyann.html) | 35 | 6 ★ | active |
+| 21 | [Nyann](https://tashan.sh/capability/plugin-thettwe-nyann-nyann.html) | 35 | 6 ★ | active |
+| 22 | [Jobpilot](https://tashan.sh/capability/plugin-suxrobgm-jobpilot-jobpilot.html) | 34 | 38 ★ | active |
 | 23 | [Conversiontools](https://tashan.sh/capability/plugin-conversiontools-agent-skills-conversiontools.html) | 34 | 5 ★ | active |
 | 24 | [Flow Studio Power Automate](https://tashan.sh/capability/plugin-ninihen1-power-automate-mcp-skills-flow-studio-power-automate.html) | 32 | 26 ★ | abandoned |
 | 25 | [AI](https://tashan.sh/capability/pkg-tanstack-ai-mcp.html) | 85 | 249k/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Rk Skills](https://tashan.sh/capability/plugin-richkuo-rk-skills-rk-skills.html) | 46 | 43 ★ | active |
 | 40 | [Temporal](https://tashan.sh/capability/plugin-temporalio-claude-temporal-plugin-temporal.html) | 44 | 23 ★ | active |
 
-Showing the top 40 of 47. The full ranked shelf is at https://tashan.sh/task/process-automation.html.
+Showing the top 40 of 45. The full ranked shelf is at https://tashan.sh/task/process-automation.html.
 
 ## What these numbers are not
 

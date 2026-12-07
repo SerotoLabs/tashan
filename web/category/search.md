@@ -14,11 +14,11 @@ Ranked by the tashan score
 | 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 86 | 46k/wk | active |
 | 2 | [Perplexity API Platform](https://tashan.sh/capability/pkg-perplexity-ai-mcp-server.html) | 85 | 263k/wk | active |
 | 3 | [Brave Search](https://tashan.sh/capability/pkg-brave-brave-search-mcp-server.html) | 82 | 35k/wk | active |
-| 4 | [Fetch](https://tashan.sh/capability/pkg-mcp-fetch-server.html) | 76 | 22k/wk | active |
-| 5 | [Tavily](https://tashan.sh/capability/pkg-tavily-mcp.html) | 74 | 23k/wk | active |
-| 6 | [SearXNG Search](https://tashan.sh/capability/pkg-mcp-searxng.html) | 73 | 15k/wk | active |
-| 7 | [Open Computer Use](https://tashan.sh/capability/pkg-open-computer-use.html) | 73 | 8k/wk | active |
-| 8 | [WireCat Zoom](https://tashan.sh/capability/pkg-wirecat-zoom-cli.html) | 73 | 6k/wk | active |
+| 4 | [Tavily](https://tashan.sh/capability/pkg-tavily-mcp.html) | 74 | 23k/wk | active |
+| 5 | [SearXNG Search](https://tashan.sh/capability/pkg-mcp-searxng.html) | 73 | 15k/wk | active |
+| 6 | [Open Computer Use](https://tashan.sh/capability/pkg-open-computer-use.html) | 73 | 8k/wk | active |
+| 7 | [WireCat Zoom](https://tashan.sh/capability/pkg-wirecat-zoom-cli.html) | 73 | 6k/wk | active |
+| 8 | [Reticle](https://tashan.sh/capability/pkg-reticlehq-server.html) | 73 | 6k/wk | active |
 | 9 | [K Dense AI Scientific Agent Skills](https://tashan.sh/capability/plugin-k-dense-ai-scientific-agent-skills-k-dense-ai-scientific-agent-skills.html) | 72 | 45k ★ | active |
 | 10 | [Screenpipe](https://tashan.sh/capability/pkg-screenpipe-mcp.html) | 71 | 4k/wk | active |
 | 11 | [FeedKeeper Core – News, Podcasts & YouTube](https://tashan.sh/capability/pkg-feedkeeper.html) | 71 | 2k/wk | active |
@@ -41,16 +41,16 @@ Ranked by the tashan score
 | 28 | [Nullpk](https://tashan.sh/capability/pkg-nullpk-mcp-server.html) | 62 | 606/wk | active |
 | 29 | [ruyuejian-jobs-mcp](https://tashan.sh/capability/pkg-ruyuejian-jobs-mcp.html) | 61 | 874/wk | active |
 | 30 | [Pico Casper](https://tashan.sh/capability/pkg-pico-casper-mcp.html) | 61 | 595/wk | active |
-| 31 | [Med Research](https://tashan.sh/capability/pkg-med-research-mcp.html) | 61 | 470/wk | active |
-| 32 | [Crawlbrulee](https://tashan.sh/capability/pkg-crawlbrulee-mcp.html) | 61 | 258/wk | active |
-| 33 | [Google Patents Search](https://tashan.sh/capability/pkg-mambalabsdev-mcp-google-patents-search.html) | 60 | 597/wk | active |
-| 34 | [Blockrun](https://tashan.sh/capability/pkg-blockrun-mcp.html) | 60 | 582/wk | active |
-| 35 | [Secondhand Search](https://tashan.sh/capability/pkg-secondhand-search.html) | 60 | 560/wk | active |
-| 36 | [Pico Bay](https://tashan.sh/capability/pkg-pico-bay.html) | 60 | 554/wk | active |
-| 37 | [Meshdraft](https://tashan.sh/capability/pkg-meshdraft.html) | 60 | 469/wk | active |
-| 38 | [Claim Check](https://tashan.sh/capability/pkg-skryvo-claim-check.html) | 59 | 583/wk | active |
-| 39 | [Perplexity Answer Reader](https://tashan.sh/capability/pkg-mambalabsdev-mcp-perplexity-answer-reader.html) | 59 | 498/wk | active |
-| 40 | [Generect](https://tashan.sh/capability/pkg-generect-ultimate-mcp.html) | 59 | 325/wk | active |
+| 31 | [Storylink](https://tashan.sh/capability/pkg-storylink-mcp.html) | 61 | 509/wk | active |
+| 32 | [Med Research](https://tashan.sh/capability/pkg-med-research-mcp.html) | 61 | 470/wk | active |
+| 33 | [Crawlbrulee](https://tashan.sh/capability/pkg-crawlbrulee-mcp.html) | 61 | 258/wk | active |
+| 34 | [Google Patents Search](https://tashan.sh/capability/pkg-mambalabsdev-mcp-google-patents-search.html) | 60 | 597/wk | active |
+| 35 | [Blockrun](https://tashan.sh/capability/pkg-blockrun-mcp.html) | 60 | 582/wk | active |
+| 36 | [Secondhand Search](https://tashan.sh/capability/pkg-secondhand-search.html) | 60 | 560/wk | active |
+| 37 | [Pico Bay](https://tashan.sh/capability/pkg-pico-bay.html) | 60 | 554/wk | active |
+| 38 | [Parsefloe](https://tashan.sh/capability/pkg-parsefloe-mcp.html) | 60 | 510/wk | active |
+| 39 | [Meshdraft](https://tashan.sh/capability/pkg-meshdraft.html) | 60 | 469/wk | active |
+| 40 | [Claim Check](https://tashan.sh/capability/pkg-skryvo-claim-check.html) | 59 | 583/wk | active |
 
 Showing the top 40 of 353. The full ranked shelf is at https://tashan.sh/category/search.html.
 

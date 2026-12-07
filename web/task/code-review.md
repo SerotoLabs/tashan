@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Code Review · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-code-review.html) | 46 | 2 marketplaces | — |
 | 40 | [Code Simplifier](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-code-simplifier.html) | 46 | 2 marketplaces | — |
 
-Showing the top 40 of 146. The full ranked shelf is at https://tashan.sh/task/code-review.html.
+Showing the top 40 of 147. The full ranked shelf is at https://tashan.sh/task/code-review.html.
 
 ## What these numbers are not
 

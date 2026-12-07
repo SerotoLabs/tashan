@@ -13,8 +13,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 72 | 6k/wk | active |
 | 2 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 70 | 2k/wk | active |
-| 3 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 68 | 5k/wk | active |
-| 4 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 67 | 1k/wk | active |
+| 3 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 70 | 2k/wk | active |
+| 4 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 68 | 5k/wk | active |
 | 5 | [Minutes](https://tashan.sh/capability/plugin-silverstein-minutes-minutes.html) | 59 | 1k ★ | active |
 | 6 | [Remember · Digital-Process-Tools](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 55 | 143 ★ | active |
 | 7 | [NotebookLM](https://tashan.sh/capability/pkg-roomi-fields-notebooklm-mcp.html) | 48 | 367/wk | active |
@@ -46,13 +46,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 33 | [LLM Wiki Compiler](https://tashan.sh/capability/plugin-ussumant-llm-wiki-compiler-llm-wiki-compiler.html) | 45 | 303 ★ | active |
 | 34 | [Box · box](https://tashan.sh/capability/plugin-box-box-for-ai-box.html) | 44 | 5 ★ | active |
 | 35 | [Mycelium](https://tashan.sh/capability/plugin-arjunrajlaboratory-mycelium-mycelium.html) | 44 | 54 ★ | active |
-| 36 | [Private Journal](https://tashan.sh/capability/plugin-obra-private-journal-mcp-private-journal-mcp.html) | 44 | 416 ★ | active |
+| 36 | [Private Journal](https://tashan.sh/capability/plugin-obra-private-journal-mcp-private-journal-mcp.html) | 43 | 416 ★ | active |
 | 37 | [Dark Memory](https://tashan.sh/capability/pkg-opitacode-dark-memory-mcp.html) | 43 | 119/wk | active |
 | 38 | [Oh My Obsidian](https://tashan.sh/capability/plugin-hongdangmoo49-oh-my-obsidian-oh-my-obsidian.html) | 42 | 27 ★ | stable |
 | 39 | [Loreconvo](https://tashan.sh/capability/plugin-labyrinth-analytics-loreconvo-loreconvo.html) | 41 | 10 ★ | active |
 | 40 | [Origin](https://tashan.sh/capability/plugin-7xuanlu-origin-origin.html) | 41 | 47 ★ | active |
 
-Showing the top 40 of 305. The full ranked shelf is at https://tashan.sh/task/knowledge-management.html.
+Showing the top 40 of 302. The full ranked shelf is at https://tashan.sh/task/knowledge-management.html.
 
 ## What these numbers are not
 

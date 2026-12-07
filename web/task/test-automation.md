@@ -49,10 +49,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 36 | [Localstack · localstack](https://tashan.sh/capability/plugin-localstack-skills-localstack.html) | 35 | 12 ★ | active |
 | 37 | [Ironflow](https://tashan.sh/capability/plugin-zhijiang-li1111-ironflow-ironflow.html) | 33 | 10 ★ | abandoned |
 | 38 | [Quick Question](https://tashan.sh/capability/plugin-tykisgod-quick-question-quick-question.html) | 29 | 10 ★ | active |
-| 39 | [Auto Mobile](https://tashan.sh/capability/pkg-kaeawc-auto-mobile.html) | 69 | 1k/wk | active |
-| 40 | [Tdd Guard](https://tashan.sh/capability/plugin-nizos-tdd-guard-tdd-guard.html) | 58 | 2k ★ | active |
+| 39 | [Test Driven Development](https://tashan.sh/capability/skill-obra-test-driven-development.html) | not scored | 5 repos | active |
+| 40 | [Auto Mobile](https://tashan.sh/capability/pkg-kaeawc-auto-mobile.html) | 69 | 1k/wk | active |
 
-Showing the top 40 of 128. The full ranked shelf is at https://tashan.sh/task/test-automation.html.
+Showing the top 40 of 132. The full ranked shelf is at https://tashan.sh/task/test-automation.html.
 
 ## What these numbers are not
 

@@ -13,7 +13,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Langfuse Observability](https://tashan.sh/capability/plugin-langfuse-claude-observability-plugin-langfuse-observability.html) | 47 | 15 ★ | active |
 | 2 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 80 | 19k/wk | active |
-| 3 | [Dynatrace Managed](https://tashan.sh/capability/pkg-dynatrace-oss-dynatrace-managed-mcp-server.html) | 61 | 681/wk | active |
+| 3 | [Dynatrace Managed](https://tashan.sh/capability/pkg-dynatrace-oss-dynatrace-managed-mcp-server.html) | 69 | 876/wk | active |
 | 4 | [Sentry CLI](https://tashan.sh/capability/plugin-getsentry-cli-sentry-cli.html) | 54 | 101 ★ | active |
 | 5 | [Posthog](https://tashan.sh/capability/plugin-posthog-ai-plugin-posthog.html) | 52 | 64 ★ | active |
 | 6 | [Mlflow](https://tashan.sh/capability/plugin-mlflow-skills-mlflow.html) | 50 | 61 ★ | active |
@@ -35,8 +35,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 22 | [Claude Code Wakatime](https://tashan.sh/capability/plugin-wakatime-claude-code-wakatime-claude-code-wakatime.html) | 47 | 88 ★ | active |
 | 23 | [Lightrun](https://tashan.sh/capability/plugin-lightrun-platform-lightrun-ai-lightrun.html) | 45 | 27 ★ | active |
 | 24 | [Dash0](https://tashan.sh/capability/plugin-dash0hq-dash0-agent-plugin-dash0.html) | 43 | 4 ★ | active |
-| 25 | [Noibu](https://tashan.sh/capability/plugin-noibu-ai-plugin-noibu.html) | 41 | 5 ★ | active |
-| 26 | [Datadog · TANTIOPE](https://tashan.sh/capability/pkg-datadog-mcp.html) | 45 | 688/wk | active |
+| 25 | [Noibu](https://tashan.sh/capability/plugin-noibu-ai-plugin-noibu.html) | 40 | 5 ★ | active |
+| 26 | [Datadog · TANTIOPE](https://tashan.sh/capability/pkg-datadog-mcp.html) | 48 | 2k/wk | active |
 | 27 | [Newrelic](https://tashan.sh/capability/pkg-newrelic-mcp.html) | 41 | 809/wk | active |
 | 28 | [Observability](https://tashan.sh/capability/pkg-thotischner-observability-mcp.html) | 51 | 324/wk | active |
 | 29 | [Docs Skills](https://tashan.sh/capability/pkg-docs-skills.html) | 48 | 371/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Statuser](https://tashan.sh/capability/pkg-statuser-mcp.html) | 49 | 168/wk | active |
 | 40 | [Coinmetrics](https://tashan.sh/capability/pkg-coinmetrics-mcp.html) | 48 | 302/wk | active |
 
-Showing the top 40 of 54. The full ranked shelf is at https://tashan.sh/task/observability.html.
+Showing the top 40 of 52. The full ranked shelf is at https://tashan.sh/task/observability.html.
 
 ## What these numbers are not
 

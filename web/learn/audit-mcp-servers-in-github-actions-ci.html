@@ -38,7 +38,7 @@
     fail-on: alert   # none | alert | warn
     comment: true</code></pre><p>Every PR gets one updated summary table listing OSV advisories, literal <code>postinstall</code> commands, deprecation notices and startup context tokens.</p>
 <h2>Why gate MCP config edits in pull requests?</h2>
-<p>Across 6,753 scanned npm MCP packages in tashan&rsquo;s index, 317 run install-time lifecycle hooks on <code>npx -y</code>. One unreviewed edit to <code>.mcp.json</code> runs automatically on every teammate&rsquo;s laptop.</p><p>Read the <a class="link" href="/learn/mcp-supply-chain-watch.html">nightly supply-chain watch</a> or <a class="link" href="/start.html#ci">see all Action inputs and outputs</a>.</p>
+<p>Across 6,650 scanned npm MCP packages in tashan&rsquo;s index, 304 run install-time lifecycle hooks on <code>npx -y</code>. One unreviewed edit to <code>.mcp.json</code> runs automatically on every teammate&rsquo;s laptop.</p><p>Read the <a class="link" href="/learn/mcp-supply-chain-watch.html">nightly supply-chain watch</a> or <a class="link" href="/start.html#ci">see all Action inputs and outputs</a>.</p>
 <h2>FAQ</h2>
 <h3>Does the GitHub Action upload repository secrets or env vars?</h3><p>No. It parses configs locally on the GitHub runner and queries only public package identifiers.</p>
 <h3>Is the GitHub Action free for private repositories?</h3><p>Yes. Security checks, static context-tax measurement and PR gating are free with no account required.</p>

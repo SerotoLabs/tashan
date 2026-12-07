@@ -32,12 +32,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Nevent](https://tashan.sh/capability/pkg-mcp-nevent.html) | 41 | 210/wk | active |
 | 20 | [Ainative Gtm](https://tashan.sh/capability/pkg-ainative-gtm-mcp.html) | 40 | 124/wk | active |
 | 21 | [Rolli](https://tashan.sh/capability/pkg-rolli-mcp.html) | 38 | 148/wk | abandoned |
-| 22 | [Yandex Metrica · BoxLab-Ltd](https://tashan.sh/capability/pkg-yandex-metrica-mcp.html) | 37 | 146/wk | active |
-| 23 | [Clarity](https://tashan.sh/capability/pkg-microsoft-clarity-mcp-server.html) | 75 | 33k/wk | active |
-| 24 | [Memlab](https://tashan.sh/capability/pkg-memlab-mcp-server.html) | 75 | 4k/wk | active |
-| 25 | [Analytics](https://tashan.sh/capability/pkg-armature-tech-mcp-analytics.html) | 75 | 3k/wk | active |
-| 26 | [Metabase · ai-1luvc0d3](https://tashan.sh/capability/pkg-ai-1luvc0d3-metabase-mcp.html) | 64 | 564/wk | active |
-| 27 | [Tokentrace](https://tashan.sh/capability/pkg-tokentrace.html) | 63 | 365/wk | active |
+| 22 | [Clarity](https://tashan.sh/capability/pkg-microsoft-clarity-mcp-server.html) | 75 | 33k/wk | active |
+| 23 | [Memlab](https://tashan.sh/capability/pkg-memlab-mcp-server.html) | 75 | 4k/wk | active |
+| 24 | [Analytics](https://tashan.sh/capability/pkg-armature-tech-mcp-analytics.html) | 72 | 582/wk | active |
+| 25 | [Metabase · ai-1luvc0d3](https://tashan.sh/capability/pkg-ai-1luvc0d3-metabase-mcp.html) | 64 | 564/wk | active |
+| 26 | [Tokentrace](https://tashan.sh/capability/pkg-tokentrace.html) | 63 | 365/wk | active |
+| 27 | [Nextanalytica](https://tashan.sh/capability/pkg-nextanalytica-mcp.html) | 60 | 625/wk | active |
 | 28 | [IRIS Data & Analytics](https://tashan.sh/capability/pkg-iris-mcp-data.html) | 60 | 623/wk | active |
 | 29 | [Umami Compass](https://tashan.sh/capability/pkg-umami-compass.html) | 60 | 291/wk | active |
 | 30 | [GA4 + Google Search Console + Bing](https://tashan.sh/capability/pkg-ga4-gsc-mcp.html) | 59 | 510/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Rybbit](https://tashan.sh/capability/pkg-rybbit-mcp.html) | 45 | 273/wk | active |
 | 40 | [College Scorecard](https://tashan.sh/capability/pkg-college-scorecard-mcp.html) | 45 | 262/wk | active |
 
-Showing the top 40 of 59. The full ranked shelf is at https://tashan.sh/task/exploratory-data-analysis.html.
+Showing the top 40 of 56. The full ranked shelf is at https://tashan.sh/task/exploratory-data-analysis.html.
 
 ## What these numbers are not
 

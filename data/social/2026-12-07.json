@@ -1,9 +1,9 @@
 {
- "subject": "pkg:@runpod/mcp-server",
+ "subject": "pkg:@brightdata/mcp",
  "kind": "ownership_changed",
- "x": "Runpod changed.\n\nMeasured 2026-12-07. https://tashan.sh/capability/pkg-runpod-mcp-server",
- "threads": "Runpod changed.\n\nPin the version you have audited and read the next release's diff before taking it.\n\nMeasured 2026-12-07 from public evidence, free to check: https://tashan.sh/capability/pkg-runpod-mcp-server",
- "farcaster": "Runpod changed.\n\nPin the version you have audited and read the next release's diff before taking it.\n\nMeasured 2026-12-07 from public evidence, free to check: https://tashan.sh/capability/pkg-runpod-mcp-server",
+ "x": "Brightdata changed.\n\nMeasured 2026-12-07. https://tashan.sh/capability/pkg-brightdata-mcp",
+ "threads": "Brightdata changed.\n\nPin the version you have audited and read the next release's diff before taking it.\n\nMeasured 2026-12-07 from public evidence, free to check: https://tashan.sh/capability/pkg-brightdata-mcp",
+ "farcaster": "Brightdata changed.\n\nPin the version you have audited and read the next release's diff before taking it.\n\nMeasured 2026-12-07 from public evidence, free to check: https://tashan.sh/capability/pkg-brightdata-mcp",
  "day": "2026-12-07",
  "status": "draft"
 }

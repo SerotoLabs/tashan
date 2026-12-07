@@ -23,11 +23,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Bettercallclaude](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-bettercallclaude.html) | 48 | 33 ★ | active |
 | 11 | [Bettercallclaude Italia](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-italia-bettercallclaude-italia.html) | 40 | 41 ★ | active |
 | 12 | [Pubcrawl](https://tashan.sh/capability/pkg-pharmatools-pubcrawl.html) | 42 | 334/wk | active |
-| 13 | [Openalex Research](https://tashan.sh/capability/pkg-openalex-research-mcp.html) | 37 | 224/wk | active |
-| 14 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 63 | 501/wk | active |
-| 15 | [Europepmc](https://tashan.sh/capability/pkg-europepmc-mcp.html) | 45 | 251/wk | active |
-| 16 | [Imbad0202 Academic Research Skills](https://tashan.sh/capability/plugin-imbad0202-academic-research-skills-imbad0202-academic-research-skills.html) | 44 | 1 marketplaces | active |
-| 17 | [Pubmed · mrfentmen](https://tashan.sh/capability/pkg-mrfentmen-pubmed-mcp.html) | 43 | 146/wk | active |
+| 13 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 63 | 501/wk | active |
+| 14 | [Europepmc](https://tashan.sh/capability/pkg-europepmc-mcp.html) | 45 | 251/wk | active |
+| 15 | [Imbad0202 Academic Research Skills](https://tashan.sh/capability/plugin-imbad0202-academic-research-skills-imbad0202-academic-research-skills.html) | 44 | 1 marketplaces | active |
+| 16 | [Pubmed · mrfentmen](https://tashan.sh/capability/pkg-mrfentmen-pubmed-mcp.html) | 43 | 146/wk | active |
 
 ## What these numbers are not
 

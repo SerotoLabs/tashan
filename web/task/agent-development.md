@@ -11,8 +11,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Loki Mode](https://tashan.sh/capability/pkg-loki-mode.html) | 74 | 17k/wk | active |
-| 2 | [Agent Afk](https://tashan.sh/capability/pkg-agent-afk.html) | 73 | 9k/wk | active |
+| 1 | [Agent Afk](https://tashan.sh/capability/pkg-agent-afk.html) | 75 | 12k/wk | active |
+| 2 | [Loki Mode](https://tashan.sh/capability/pkg-loki-mode.html) | 74 | 17k/wk | active |
 | 3 | [Adcp Client](https://tashan.sh/capability/plugin-adcontextprotocol-adcp-client-adcp-client.html) | 46 | 18 ★ | active |
 | 4 | [Inkbox](https://tashan.sh/capability/plugin-inkbox-ai-inkbox-inkbox.html) | 46 | 33 ★ | active |
 | 5 | [Statsclaw](https://tashan.sh/capability/plugin-statsclaw-statsclaw-statsclaw.html) | 42 | 87 ★ | active |
@@ -21,7 +21,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 8 | [Mistral](https://tashan.sh/capability/plugin-swih-mistral-mcp-mistral-mcp.html) | 37 | 14 ★ | active |
 | 9 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 35 | 7 ★ | active |
 | 10 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 34 | 27 ★ | active |
-| 11 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 85 | 2m/wk | active |
+| 11 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 86 | 2.1m/wk | active |
 | 12 | [Handler](https://tashan.sh/capability/pkg-mcp-handler.html) | 83 | 2.1m/wk | active |
 | 13 | [Use · mcp-use](https://tashan.sh/capability/pkg-mcp-use.html) | 82 | 46k/wk | active |
 | 14 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 75 | 20k/wk | active |
@@ -32,7 +32,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 59 | 426 ★ | active |
 | 20 | [Prjct CLI](https://tashan.sh/capability/pkg-prjct-cli.html) | 57 | 2k/wk | active |
 | 21 | [Create MCP Use App](https://tashan.sh/capability/pkg-create-mcp-use-app.html) | 56 | 132/wk | active |
-| 22 | [Keryx](https://tashan.sh/capability/pkg-keryx.html) | 55 | 648/wk | active |
+| 22 | [Keryx · actionhero](https://tashan.sh/capability/pkg-keryx.html) | 55 | 648/wk | active |
 | 23 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 54 | 93 ★ | active |
 | 24 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 54 | 482 ★ | active |
 | 25 | [Claude Code Hermit](https://tashan.sh/capability/plugin-gtapps-claude-code-hermit-claude-code-hermit.html) | 51 | 68 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Mnemopay](https://tashan.sh/capability/plugin-mnemopay-mnemopay-sdk-mnemopay.html) | 37 | 6 ★ | active |
 | 40 | [Sema](https://tashan.sh/capability/plugin-emergent-wisdom-sema-sema.html) | 36 | 9 ★ | active |
 
-Showing the top 40 of 558. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
+Showing the top 40 of 555. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
 
 ## What these numbers are not
 

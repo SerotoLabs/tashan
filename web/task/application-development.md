@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 48 | 167 ★ | active |
 | 40 | [Salesforce Metadata](https://tashan.sh/capability/pkg-salesforce-metadata-mcp.html) | 48 | 274/wk | active |
 
-Showing the top 40 of 266. The full ranked shelf is at https://tashan.sh/task/application-development.html.
+Showing the top 40 of 261. The full ranked shelf is at https://tashan.sh/task/application-development.html.
 
 ## What these numbers are not
 

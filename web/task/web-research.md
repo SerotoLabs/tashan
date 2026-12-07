@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 86 | 46k/wk | active |
-| 2 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 67 | 2k/wk | active |
+| 2 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 72 | 4k/wk | active |
 | 3 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-cli-firecrawl.html) | 56 | 542 ★ | active |
 | 4 | [Redditapis](https://tashan.sh/capability/pkg-redditapis-mcp.html) | 45 | 228/wk | active |
 | 5 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 43 | 32 ★ | active |
@@ -44,7 +44,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 31 | [Agent Search](https://tashan.sh/capability/pkg-agent-search-mcp.html) | 42 | 225/wk | active |
 | 32 | [One Search](https://tashan.sh/capability/pkg-one-search-mcp.html) | 42 | 189/wk | active |
 | 33 | [SERPdive Web Search](https://tashan.sh/capability/pkg-serpdive-mcp.html) | 38 | 124/wk | active |
-| 34 | [Firecrawl](https://tashan.sh/capability/pkg-firecrawl-mcp.html) | 92 | 112k/wk | active |
+| 34 | [Firecrawl](https://tashan.sh/capability/pkg-firecrawl-mcp.html) | 92 | 73k/wk | active |
 | 35 | [Tavily](https://tashan.sh/capability/pkg-tavily-mcp.html) | 74 | 23k/wk | active |
 | 36 | [SearXNG Search](https://tashan.sh/capability/pkg-mcp-searxng.html) | 73 | 15k/wk | active |
 | 37 | [Google Surf](https://tashan.sh/capability/pkg-google-surf-mcp.html) | 50 | 326/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Webhound](https://tashan.sh/capability/pkg-webhound-mcp.html) | 43 | 267/wk | active |
 | 40 | [Vaaya CLI](https://tashan.sh/capability/pkg-vaaya-cli.html) | 43 | 164/wk | active |
 
-Showing the top 40 of 65. The full ranked shelf is at https://tashan.sh/task/web-research.html.
+Showing the top 40 of 63. The full ranked shelf is at https://tashan.sh/task/web-research.html.
 
 ## What these numbers are not
 

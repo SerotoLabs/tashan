@@ -47,12 +47,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 34 | [Odin · OutlineDriven](https://tashan.sh/capability/plugin-outlinedriven-odin-claude-plugin-odin.html) | 41 | 34 ★ | active |
 | 35 | [Daybrain](https://tashan.sh/capability/pkg-daybrain.html) | 41 | 274/wk | active |
 | 36 | [Stackguide](https://tashan.sh/capability/pkg-stackguide-mcp-server.html) | 41 | 104/wk | active |
-| 37 | [Aistoragedepot](https://tashan.sh/capability/pkg-aistoragedepot-mcp.html) | 37 | 78/wk | active |
-| 38 | [Freshcontext](https://tashan.sh/capability/pkg-freshcontext-mcp.html) | 37 | 76/wk | active |
-| 39 | [Nx](https://tashan.sh/capability/pkg-nx-mcp.html) | 84 | 120k/wk | active |
-| 40 | [Tokensafe](https://tashan.sh/capability/pkg-tokensafe.html) | 73 | 8k/wk | active |
+| 37 | [Nx](https://tashan.sh/capability/pkg-nx-mcp.html) | 84 | 120k/wk | active |
+| 38 | [Tokensafe](https://tashan.sh/capability/pkg-tokensafe.html) | 73 | 8k/wk | active |
+| 39 | [Prompts Chat](https://tashan.sh/capability/plugin-f-prompts-chat-prompts-chat.html) | 72 | 171k ★ | active |
+| 40 | [Gpt Image 2 Style Library](https://tashan.sh/capability/plugin-freestylefly-awesome-gpt-image-2-gpt-image-2-style-library.html) | 72 | 32k ★ | active |
 
-Showing the top 40 of 94. The full ranked shelf is at https://tashan.sh/task/prompt-engineering.html.
+Showing the top 40 of 90. The full ranked shelf is at https://tashan.sh/task/prompt-engineering.html.
 
 ## What these numbers are not
 

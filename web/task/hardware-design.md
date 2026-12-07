@@ -20,7 +20,6 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Bringup](https://tashan.sh/capability/pkg-bringup-mcp.html) | 65 | 964/wk | active |
 | 8 | [pcb review audit Audit](https://tashan.sh/capability/pkg-mrfentmen-pcb-review-audit-mcp.html) | 51 | 98/wk | active |
 | 9 | [Embedcalc](https://tashan.sh/capability/pkg-embedcalc-mcp.html) | 41 | 208/wk | active |
-| 10 | [Rftools](https://tashan.sh/capability/pkg-rftools-mcp.html) | 37 | 151/wk | active |
 
 ## What these numbers are not
 

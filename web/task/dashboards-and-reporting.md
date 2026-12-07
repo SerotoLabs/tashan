@@ -40,19 +40,19 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 27 | [Task Eta](https://tashan.sh/capability/pkg-task-eta-mcp.html) | 69 | 1k/wk | active |
 | 28 | [Thingd](https://tashan.sh/capability/pkg-thingd-cli.html) | 68 | 850/wk | active |
 | 29 | [Garphield](https://tashan.sh/capability/pkg-garphield-mcp.html) | 64 | 1k/wk | active |
-| 30 | [Klar charts](https://tashan.sh/capability/pkg-klar-mcp.html) | 62 | 631/wk | active |
-| 31 | [Lopebase](https://tashan.sh/capability/pkg-lopebase.html) | 58 | 385/wk | active |
-| 32 | [Repomap](https://tashan.sh/capability/pkg-sylphx-repomap.html) | 58 | 183/wk | active |
-| 33 | [Xenon Widgets](https://tashan.sh/capability/pkg-xenon-mcp.html) | 56 | 252/wk | active |
-| 34 | [PIO Agent](https://tashan.sh/capability/pkg-platformio-mcp.html) | 52 | 724/wk | active |
-| 35 | [Grafana](https://tashan.sh/capability/pkg-dockndevai-mcp-grafana.html) | 50 | 670/wk | active |
-| 36 | [Graph It Live](https://tashan.sh/capability/pkg-magic5644-graph-it-live.html) | 50 | 238/wk | active |
-| 37 | [Claude Memory Layer](https://tashan.sh/capability/pkg-claude-memory-layer.html) | 47 | 289/wk | active |
-| 38 | [Tableaugen](https://tashan.sh/capability/pkg-tableaugen-mcp.html) | 45 | 286/wk | active |
-| 39 | [Agentic Kdd](https://tashan.sh/capability/pkg-agentic-kdd.html) | 45 | 243/wk | active |
-| 40 | [Cloudarch](https://tashan.sh/capability/pkg-cloud-arch-mcp-server.html) | 44 | 344/wk | active |
+| 30 | [Bid Manager](https://tashan.sh/capability/pkg-cesteral-dbm-mcp.html) | 64 | 641/wk | active |
+| 31 | [Klar charts](https://tashan.sh/capability/pkg-klar-mcp.html) | 62 | 631/wk | active |
+| 32 | [Lopebase](https://tashan.sh/capability/pkg-lopebase.html) | 58 | 385/wk | active |
+| 33 | [Repomap](https://tashan.sh/capability/pkg-sylphx-repomap.html) | 58 | 183/wk | active |
+| 34 | [Xenon Widgets](https://tashan.sh/capability/pkg-xenon-mcp.html) | 56 | 252/wk | active |
+| 35 | [PIO Agent](https://tashan.sh/capability/pkg-platformio-mcp.html) | 52 | 724/wk | active |
+| 36 | [Grafana](https://tashan.sh/capability/pkg-dockndevai-mcp-grafana.html) | 50 | 670/wk | active |
+| 37 | [Graph It Live](https://tashan.sh/capability/pkg-magic5644-graph-it-live.html) | 50 | 238/wk | active |
+| 38 | [Claude Memory Layer](https://tashan.sh/capability/pkg-claude-memory-layer.html) | 47 | 289/wk | active |
+| 39 | [Tableaugen](https://tashan.sh/capability/pkg-tableaugen-mcp.html) | 45 | 286/wk | active |
+| 40 | [Agentic Kdd](https://tashan.sh/capability/pkg-agentic-kdd.html) | 45 | 243/wk | active |
 
-Showing the top 40 of 44. The full ranked shelf is at https://tashan.sh/task/dashboards-and-reporting.html.
+Showing the top 40 of 45. The full ranked shelf is at https://tashan.sh/task/dashboards-and-reporting.html.
 
 ## What these numbers are not
 

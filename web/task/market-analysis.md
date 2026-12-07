@@ -31,11 +31,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 18 | [Xrpl Utilities](https://tashan.sh/capability/pkg-xrpl-utilities-mcp.html) | 44 | 73/wk | active |
 | 19 | [Bigdata Com](https://tashan.sh/capability/plugin-bigdata-com-bigdata-plugins-marketplace-bigdata-com.html) | 38 | 2 ★ | active |
 | 20 | [Barker Stablecoin Skills](https://tashan.sh/capability/plugin-ybsbarker-barker-stablecoin-skills-barker-stablecoin-skills.html) | 38 | 3 ★ | active |
-| 21 | [Competitive Ads Extractor](https://tashan.sh/capability/skill-composiohq-competitive-ads-extractor.html) | not scored | 3 repos | active |
-| 22 | [Crypto Price](https://tashan.sh/capability/pkg-mcp-crypto-price.html) | 41 | 205/wk | active |
-| 23 | [Research](https://tashan.sh/capability/pkg-userintuition-ai-mcp.html) | 61 | 328/wk | active |
-| 24 | [Sandbase Skills](https://tashan.sh/capability/plugin-sandbaseai-sandbase-skills-sandbase-skills.html) | 47 | 29 ★ | active |
-| 25 | [Cryptocapi](https://tashan.sh/capability/pkg-cryptocapi-mcp.html) | 45 | 278/wk | active |
+| 21 | [Crypto Price](https://tashan.sh/capability/pkg-mcp-crypto-price.html) | 41 | 205/wk | active |
+| 22 | [Research](https://tashan.sh/capability/pkg-userintuition-ai-mcp.html) | 61 | 328/wk | active |
+| 23 | [Sandbase Skills](https://tashan.sh/capability/plugin-sandbaseai-sandbase-skills-sandbase-skills.html) | 47 | 29 ★ | active |
+| 24 | [Cryptocapi](https://tashan.sh/capability/pkg-cryptocapi-mcp.html) | 45 | 278/wk | active |
 
 ## What these numbers are not
 

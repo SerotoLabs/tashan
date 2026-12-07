@@ -1,12 +1,12 @@
 {
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
-  "full": 1125,
+  "full": 1124,
   "grade": 3817,
-  "n": 141619,
-  "scan": 10853,
-  "score": 87753,
-  "task": 5851
+  "n": 145328,
+  "scan": 11014,
+  "score": 88497,
+  "task": 5902
  },
  "axes": [
   {
@@ -34,7 +34,7 @@
   "graded_pct": 22,
   "scanned_pct": 100,
   "scored_pct": 97,
-  "tasked_pct": 51,
+  "tasked_pct": 50,
   "tier": "top1000"
  },
  "queue": [
@@ -85,6 +85,16 @@
    "name": "@modelcontextprotocol/server-filesystem"
   },
   {
+   "downloads": 888179,
+   "id": "pkg:@processon/mcp-server-processon-node",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@processon/mcp-server-processon-node"
+  },
+  {
    "downloads": 855564,
    "id": "pkg:@lovable.dev/mcp-js",
    "kind": "npm",
@@ -95,14 +105,14 @@
    "name": "@lovable.dev/mcp-js"
   },
   {
-   "downloads": 778428,
-   "id": "pkg:@processon/mcp-server-processon-node",
+   "downloads": 790167,
+   "id": "pkg:@modelcontextprotocol/inspector",
    "kind": "npm",
    "missing": [
     "grade",
     "task"
    ],
-   "name": "@processon/mcp-server-processon-node"
+   "name": "@modelcontextprotocol/inspector"
   },
   {
    "downloads": 645806,
@@ -112,16 +122,6 @@
     "grade"
    ],
    "name": "@copilotkit/aimock"
-  },
-  {
-   "downloads": 496486,
-   "id": "pkg:@modelcontextprotocol/inspector",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@modelcontextprotocol/inspector"
   },
   {
    "downloads": 416905,
@@ -189,6 +189,15 @@
    "name": "@swmansion/argent"
   },
   {
+   "downloads": 257301,
+   "id": "pkg:@modelcontextprotocol/conformance",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "@modelcontextprotocol/conformance"
+  },
+  {
    "downloads": 249284,
    "id": "pkg:@tanstack/ai-mcp",
    "kind": "npm",
@@ -198,7 +207,7 @@
    "name": "@tanstack/ai-mcp"
   },
   {
-   "downloads": 236485,
+   "downloads": 230845,
    "id": "pkg:@pandacss/mcp",
    "kind": "npm",
    "missing": [
@@ -216,6 +225,15 @@
     "task"
    ],
    "name": "@sentry/mcp-server"
+  },
+  {
+   "downloads": 194155,
+   "id": "pkg:repomix",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "repomix"
   },
   {
    "downloads": 182844,
@@ -256,15 +274,6 @@
    "name": "azure"
   },
   {
-   "downloads": 163830,
-   "id": "pkg:repomix",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "repomix"
-  },
-  {
    "downloads": 155078,
    "id": "pkg:@kubb/mcp",
    "kind": "npm",
@@ -303,15 +312,6 @@
    "name": "figma-developer-mcp"
   },
   {
-   "downloads": 132252,
-   "id": "pkg:@modelcontextprotocol/conformance",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@modelcontextprotocol/conformance"
-  },
-  {
    "downloads": 124337,
    "id": "pkg:@shopify/dev-mcp",
    "kind": "npm",
@@ -339,27 +339,7 @@
    "name": "@claude-flow/cli"
   },
   {
-   "downloads": 103438,
-   "id": "pkg:@softeria/ms-365-mcp-server",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@softeria/ms-365-mcp-server"
-  },
-  {
-   "downloads": 102854,
-   "id": "pkg:@aikidosec/mcp",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@aikidosec/mcp"
-  },
-  {
-   "downloads": 101228,
+   "downloads": 113002,
    "id": "pkg:@modelcontextprotocol/server-github",
    "kind": "npm",
    "missing": [
@@ -367,6 +347,16 @@
     "grade"
    ],
    "name": "@modelcontextprotocol/server-github"
+  },
+  {
+   "downloads": 98829,
+   "id": "pkg:@aikidosec/mcp",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@aikidosec/mcp"
   },
   {
    "downloads": 97309,
@@ -397,6 +387,16 @@
    "name": "@launchdarkly/mcp-server"
   },
   {
+   "downloads": 91648,
+   "id": "pkg:@softeria/ms-365-mcp-server",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@softeria/ms-365-mcp-server"
+  },
+  {
    "downloads": 90469,
    "id": "pkg:@eslint/mcp",
    "kind": "npm",
@@ -423,16 +423,16 @@
    "grade": 46,
    "n": 100,
    "scan": 100,
-   "score": 96,
+   "score": 97,
    "task": 71
   },
   "top1000": {
    "full": 185,
-   "grade": 223,
+   "grade": 222,
    "n": 1000,
    "scan": 1000,
-   "score": 974,
-   "task": 509
+   "score": 973,
+   "task": 500
   }
  }
 }

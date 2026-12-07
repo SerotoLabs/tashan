@@ -9,7 +9,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 ## The short answer
 
-- **Agent development** — [Loki Mode](https://tashan.sh/capability/pkg-loki-mode.html) · tashan score 74
+- **Agent development** — [Agent Afk](https://tashan.sh/capability/pkg-agent-afk.html) · tashan score 75
 - **Retrieval systems** — [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) · tashan score 96
 - **Prompt engineering** — [Caveman](https://tashan.sh/capability/plugin-juliusbrussee-caveman-caveman.html) · tashan score 70
 - **Model evaluation** — [Deepeval](https://tashan.sh/capability/plugin-confident-ai-deepeval-deepeval.html) · tashan score 69
@@ -19,8 +19,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 96 | 895k/wk | active |
-| 2 | [Loki Mode](https://tashan.sh/capability/pkg-loki-mode.html) | 74 | 17k/wk | active |
-| 3 | [Agent Afk](https://tashan.sh/capability/pkg-agent-afk.html) | 73 | 9k/wk | active |
+| 2 | [Agent Afk](https://tashan.sh/capability/pkg-agent-afk.html) | 75 | 12k/wk | active |
+| 3 | [Loki Mode](https://tashan.sh/capability/pkg-loki-mode.html) | 74 | 17k/wk | active |
 | 4 | [Genshijin](https://tashan.sh/capability/plugin-interfacex-co-jp-genshijin-genshijin.html) | 53 | 287 ★ | active |
 | 5 | [Reprompter](https://tashan.sh/capability/plugin-aytuncyildizli-reprompter-reprompter.html) | 50 | 111 ★ | active |
 | 6 | [Adcp Client](https://tashan.sh/capability/plugin-adcontextprotocol-adcp-client-adcp-client.html) | 46 | 18 ★ | active |
@@ -37,7 +37,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 35 | 7 ★ | active |
 | 18 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 34 | 27 ★ | active |
 | 19 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 33 | 28 ★ | active |
-| 20 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 85 | 2m/wk | active |
+| 20 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 86 | 2.1m/wk | active |
 | 21 | [Handler](https://tashan.sh/capability/pkg-mcp-handler.html) | 83 | 2.1m/wk | active |
 | 22 | [Use · mcp-use](https://tashan.sh/capability/pkg-mcp-use.html) | 82 | 46k/wk | active |
 | 23 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 75 | 20k/wk | active |
@@ -50,7 +50,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 30 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 59 | 426 ★ | active |
 | 31 | [Prjct CLI](https://tashan.sh/capability/pkg-prjct-cli.html) | 57 | 2k/wk | active |
 | 32 | [Create MCP Use App](https://tashan.sh/capability/pkg-create-mcp-use-app.html) | 56 | 132/wk | active |
-| 33 | [Keryx](https://tashan.sh/capability/pkg-keryx.html) | 55 | 648/wk | active |
+| 33 | [Keryx · actionhero](https://tashan.sh/capability/pkg-keryx.html) | 55 | 648/wk | active |
 | 34 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 54 | 93 ★ | active |
 | 35 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 54 | 482 ★ | active |
 | 36 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
@@ -59,7 +59,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 50 | 23 ★ | active |
 | 40 | [Mlflow](https://tashan.sh/capability/plugin-mlflow-skills-mlflow.html) | 50 | 61 ★ | active |
 
-Showing the top 40 of 776. The full ranked shelf is at https://tashan.sh/role/ai-engineer.html.
+Showing the top 40 of 771. The full ranked shelf is at https://tashan.sh/role/ai-engineer.html.
 
 ## What these numbers are not
 

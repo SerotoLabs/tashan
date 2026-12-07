@@ -10,7 +10,7 @@ Source: tashan (https://tashan.sh)
 
 Local MCP servers read files, environment dumps, logs and shell output, then return raw text straight into your LLM context window — where API tokens and private keys become part of provider logs.
 
-On the install side, across 6,753 scanned npm MCP packages in tashan’s nightly index, 62.4% publish without CI provenance and 317 execute install-time scripts. See the [nightly census](https://tashan.sh/learn/mcp-supply-chain-watch).
+On the install side, across 6,650 scanned npm MCP packages in tashan’s nightly index, 61.8% publish without CI provenance and 304 execute install-time scripts. See the [nightly census](https://tashan.sh/learn/mcp-supply-chain-watch).
 
 ## How do I scrub secrets from MCP tool output locally?
 

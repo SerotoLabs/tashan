@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 63 | 132k/wk | abandoned |
+| 1 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 63 | 257k/wk | abandoned |
 | 2 | [Nsauditor AI](https://tashan.sh/capability/pkg-nsauditor-ai.html) | 52 | 536/wk | active |
 | 3 | [GIA — Governed Intelligence Architecture](https://tashan.sh/capability/pkg-gia-mcp-server.html) | 40 | 95/wk | active |
 | 4 | [Chron](https://tashan.sh/capability/pkg-chron-mcp.html) | 49 | 242/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [time off audit Audit](https://tashan.sh/capability/pkg-mrfentmen-time-off-audit-mcp.html) | 51 | 103/wk | active |
 | 40 | [invoicing audit Audit](https://tashan.sh/capability/pkg-mrfentmen-invoicing-audit-mcp.html) | 51 | 101/wk | active |
 
-Showing the top 40 of 92. The full ranked shelf is at https://tashan.sh/task/audit.html.
+Showing the top 40 of 98. The full ranked shelf is at https://tashan.sh/task/audit.html.
 
 ## What these numbers are not
 

@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [AI Slop](https://tashan.sh/capability/plugin-se-uhd-ai-slop-skill-ai-slop.html) | 30 | 8 ★ | active |
 | 40 | [Kroki Diagrams](https://tashan.sh/capability/plugin-smoldrago-kroki-diagrams-kroki-diagrams.html) | 27 | 5 ★ | active |
 
-Showing the top 40 of 213. The full ranked shelf is at https://tashan.sh/role/writer.html.
+Showing the top 40 of 205. The full ranked shelf is at https://tashan.sh/role/writer.html.
 
 ## What these numbers are not
 

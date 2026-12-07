@@ -13,7 +13,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Help Scout](https://tashan.sh/capability/pkg-help-scout-mcp-server.html) | 42 | 188/wk | active |
 | 2 | [Freescout](https://tashan.sh/capability/pkg-verygoodplugins-mcp-freescout.html) | 38 | 239/wk | abandoned |
-| 3 | [Zendesk](https://tashan.sh/capability/pkg-fruggr-zendesk-mcp-server.html) | 71 | 2k/wk | active |
+| 3 | [Zendesk](https://tashan.sh/capability/pkg-fruggr-zendesk-mcp-server.html) | 72 | 988/wk | active |
 | 4 | [Connectwise Psa](https://tashan.sh/capability/pkg-mcp-connectwise-psa.html) | 42 | 368/wk | active |
 | 5 | [Eventbrite](https://tashan.sh/capability/pkg-chrischall-eventbrite-mcp.html) | 40 | 273/wk | active |
 | 6 | [Ha Tang](https://tashan.sh/capability/pkg-hatang-mcp.html) | 63 | 709/wk | active |

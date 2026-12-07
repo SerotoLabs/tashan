@@ -58,7 +58,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Claude SEO](https://tashan.sh/capability/plugin-agricidaniel-claude-seo-claude-seo.html) | 70 | 12k ★ | active |
 | 40 | [WordPress](https://tashan.sh/capability/pkg-mcp-wordpress.html) | 51 | 396/wk | active |
 
-Showing the top 40 of 166. The full ranked shelf is at https://tashan.sh/role/marketer.html.
+Showing the top 40 of 157. The full ranked shelf is at https://tashan.sh/role/marketer.html.
 
 ## What these numbers are not
 

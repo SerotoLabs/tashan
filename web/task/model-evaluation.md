@@ -24,7 +24,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Promptfoo Evals](https://tashan.sh/capability/plugin-promptfoo-promptfoo-promptfoo-evals.html) | 69 | 24k ★ | active |
 | 12 | [Agent Eval Harness · redhat-global-engineering](https://tashan.sh/capability/plugin-redhat-global-engineering-ge-public-skills-agent-eval-harness.html) | 39 | 5 ★ | active |
 | 13 | [Setup · alirezarezvani](https://tashan.sh/capability/skill-alirezarezvani-setup.html) | not scored | 15 repos | active |
-| 14 | [Skill Creator · anthropics](https://tashan.sh/capability/skill-anthropics-skill-creator.html) | not scored | 8 repos | active |
+| 14 | [Skill Creator · anthropics](https://tashan.sh/capability/skill-anthropics-skill-creator.html) | not scored | 5 repos | active |
 | 15 | [Langfuse](https://tashan.sh/capability/plugin-langfuse-skills-langfuse.html) | 59 | 218 ★ | active |
 | 16 | [Nexus Agents](https://tashan.sh/capability/plugin-williamzujkowski-nexus-agents-nexus-agents.html) | 43 | 16 ★ | active |
 | 17 | [Auxiliar](https://tashan.sh/capability/pkg-auxiliar-mcp.html) | 45 | 158/wk | active |

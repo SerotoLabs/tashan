@@ -36,23 +36,23 @@ Ranked by the tashan score
 | 23 | [Claude Bughunter](https://tashan.sh/capability/plugin-elementalsouls-claude-bughunter-claude-bughunter.html) | 70 | 5k ★ | active |
 | 24 | [Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 70 | 12k/wk | active |
 | 25 | [Accessibility Scanner](https://tashan.sh/capability/pkg-mcp-accessibility-scanner.html) | 70 | 4k/wk | active |
-| 26 | [Open Edge Network by Caelara Labs](https://tashan.sh/capability/pkg-caelaralabs-mcp.html) | 69 | 2k/wk | active |
-| 27 | [Blazar Polygon plugin](https://tashan.sh/capability/pkg-blazar-polygon-plugin.html) | 69 | 2k/wk | active |
-| 28 | [Machine Utility Foundry (Safe x402 Wallet & Trust Oracles)](https://tashan.sh/capability/pkg-foundry-x402.html) | 69 | 2k/wk | active |
-| 29 | [Aigentrica](https://tashan.sh/capability/pkg-aigentrica-mcp.html) | 69 | 2k/wk | active |
-| 30 | [Exceptd Skills](https://tashan.sh/capability/pkg-blamejs-exceptd-skills.html) | 69 | 2k/wk | active |
-| 31 | [Verify402](https://tashan.sh/capability/pkg-verify402-mcp.html) | 69 | 2k/wk | active |
-| 32 | [Behave](https://tashan.sh/capability/pkg-mcp-behave.html) | 69 | 1k/wk | active |
-| 33 | [Coreguard Agent Commerce](https://tashan.sh/capability/pkg-coreguard-agent-commerce.html) | 68 | 2k/wk | active |
-| 34 | [Agent Custody](https://tashan.sh/capability/pkg-agent-custody-receipts.html) | 68 | 1k/wk | active |
-| 35 | [EchelonGraph CVE & Exposure](https://tashan.sh/capability/pkg-echelongraph-mcp.html) | 68 | 1k/wk | active |
-| 36 | [Filelayer](https://tashan.sh/capability/pkg-filelayer-core.html) | 68 | 1k/wk | active |
-| 37 | [Jazz AI](https://tashan.sh/capability/pkg-jazz-ai.html) | 68 | 1k/wk | active |
-| 38 | [Shield Kya](https://tashan.sh/capability/pkg-shield-agent-kya.html) | 68 | 1k/wk | active |
-| 39 | [Zn Gate](https://tashan.sh/capability/pkg-zn-gate.html) | 68 | 1k/wk | active |
-| 40 | [Fetchsandbox](https://tashan.sh/capability/pkg-fetchsandbox-mcp.html) | 68 | 397/wk | active |
+| 26 | [Hestiacp](https://tashan.sh/capability/pkg-webxtekstudio-hestiacp-mcp.html) | 70 | 2k/wk | active |
+| 27 | [EchelonGraph CVE & Exposure](https://tashan.sh/capability/pkg-echelongraph-mcp.html) | 70 | 2k/wk | active |
+| 28 | [Open Edge Network by Caelara Labs](https://tashan.sh/capability/pkg-caelaralabs-mcp.html) | 69 | 2k/wk | active |
+| 29 | [Blazar Polygon plugin](https://tashan.sh/capability/pkg-blazar-polygon-plugin.html) | 69 | 2k/wk | active |
+| 30 | [Machine Utility Foundry (Safe x402 Wallet & Trust Oracles)](https://tashan.sh/capability/pkg-foundry-x402.html) | 69 | 2k/wk | active |
+| 31 | [Aigentrica](https://tashan.sh/capability/pkg-aigentrica-mcp.html) | 69 | 2k/wk | active |
+| 32 | [Exceptd Skills](https://tashan.sh/capability/pkg-blamejs-exceptd-skills.html) | 69 | 2k/wk | active |
+| 33 | [Verify402](https://tashan.sh/capability/pkg-verify402-mcp.html) | 69 | 2k/wk | active |
+| 34 | [Behave](https://tashan.sh/capability/pkg-mcp-behave.html) | 69 | 1k/wk | active |
+| 35 | [Coreguard Agent Commerce](https://tashan.sh/capability/pkg-coreguard-agent-commerce.html) | 68 | 2k/wk | active |
+| 36 | [Agent Custody](https://tashan.sh/capability/pkg-agent-custody-receipts.html) | 68 | 1k/wk | active |
+| 37 | [Filelayer](https://tashan.sh/capability/pkg-filelayer-core.html) | 68 | 1k/wk | active |
+| 38 | [Jazz AI](https://tashan.sh/capability/pkg-jazz-ai.html) | 68 | 1k/wk | active |
+| 39 | [Shield Kya](https://tashan.sh/capability/pkg-shield-agent-kya.html) | 68 | 1k/wk | active |
+| 40 | [Zn Gate](https://tashan.sh/capability/pkg-zn-gate.html) | 68 | 1k/wk | active |
 
-Showing the top 40 of 984. The full ranked shelf is at https://tashan.sh/category/security.html.
+Showing the top 40 of 993. The full ranked shelf is at https://tashan.sh/category/security.html.
 
 ## What these numbers are not
 

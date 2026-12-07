@@ -14,7 +14,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [GitLab](https://tashan.sh/capability/pkg-zereight-mcp-gitlab.html) | 79 | 175k/wk | active |
 | 2 | [Gk CLI](https://tashan.sh/capability/pkg-gitkraken-gk.html) | 73 | 130k/wk | active |
 | 3 | [Git](https://tashan.sh/capability/pkg-cyanheads-git-mcp-server.html) | 71 | 6k/wk | active |
-| 4 | [GitHub · modelcontextprotocol](https://tashan.sh/capability/pkg-modelcontextprotocol-server-github.html) | not scored | 101k/wk | abandoned |
+| 4 | [GitHub · modelcontextprotocol](https://tashan.sh/capability/pkg-modelcontextprotocol-server-github.html) | not scored | 113k/wk | abandoned |
 | 5 | [Project Knowledge](https://tashan.sh/capability/pkg-project-knowledge.html) | 45 | 182/wk | active |
 | 6 | [Gitpin](https://tashan.sh/capability/pkg-gitpin.html) | 41 | 208/wk | active |
 | 7 | [Perforce](https://tashan.sh/capability/plugin-tjboudreaux-cc-plugin-perforce-perforce.html) | 19 | 8 ★ | abandoned |
@@ -22,8 +22,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [AI Code Review & Git Diff · ClaimDiff](https://tashan.sh/capability/pkg-claimdiff-mcp.html) | 69 | 2k/wk | active |
 | 10 | [Kobo](https://tashan.sh/capability/pkg-loicngr-kobo.html) | 69 | 1k/wk | active |
 | 11 | [Agent Supervisor](https://tashan.sh/capability/pkg-agent-supervisor-mcp.html) | 63 | 1k/wk | active |
-| 12 | [Bkt](https://tashan.sh/capability/plugin-avivsinai-bitbucket-cli-bkt.html) | 59 | 211 ★ | active |
-| 13 | [Guardgit](https://tashan.sh/capability/pkg-guardgit-mcp.html) | 59 | 437/wk | active |
+| 12 | [Guardgit](https://tashan.sh/capability/pkg-guardgit-mcp.html) | 59 | 437/wk | active |
+| 13 | [Bkt](https://tashan.sh/capability/plugin-avivsinai-bitbucket-cli-bkt.html) | 58 | 211 ★ | active |
 | 14 | [Rebase](https://tashan.sh/capability/pkg-rebasepro-mcp.html) | 53 | 426/wk | active |
 | 15 | [Git Why](https://tashan.sh/capability/pkg-alliecatowo-git-why.html) | 52 | 751/wk | active |
 | 16 | [Avcs](https://tashan.sh/capability/pkg-izagood-avcs.html) | 51 | 389/wk | active |
