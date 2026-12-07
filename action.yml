@@ -17,6 +17,10 @@ inputs:
     description: "Post or update a single sticky PR comment (requires pull-requests: write permission)"
     required: false
     default: "false"
+  max-startup-tokens:
+    description: "Optional fail gate on CLAUDE.md/AGENTS.md startup context tokens (e.g. 5000)"
+    required: false
+    default: ""
   cli-version:
     description: "tashan-cli version or npm dist-tag to execute"
     required: false
@@ -36,6 +40,9 @@ outputs:
   warnings:
     description: "Number of items with warn-level findings"
     value: ${{ steps.report.outputs.warnings }}
+  startup-tokens:
+    description: "Measured o200k_base startup context tokens across always-loaded instruction files"
+    value: ${{ steps.report.outputs.startup_tokens }}
   markdown-path:
     description: "Path to the generated Markdown report"
     value: ${{ steps.report.outputs.markdown_path }}
@@ -60,6 +67,7 @@ runs:
       shell: bash
       env:
         FAIL_ON: ${{ inputs.fail-on }}
+        MAX_STARTUP_TOKENS: ${{ inputs.max-startup-tokens }}
         JSON_PATH: ${{ steps.doctor.outputs.json_path }}
       run: |
         OUT_MD="${RUNNER_TEMP}/tashan-report.md"
@@ -67,6 +75,7 @@ runs:
         node "${GITHUB_ACTION_PATH}/tools/action_report.mjs" \
           "${JSON_PATH}" \
           --fail-on "${FAIL_ON}" \
+          --max-startup-tokens "${MAX_STARTUP_TOKENS}" \
           --out "${OUT_MD}" \
           --summary "${GITHUB_STEP_SUMMARY}" \
           --github-output "${GITHUB_OUTPUT}"

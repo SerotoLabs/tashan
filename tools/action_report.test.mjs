@@ -110,9 +110,27 @@ try {
   assert.ok(kv.includes("total=3"));
   assert.ok(kv.includes("alerts=1"));
   assert.ok(kv.includes("warnings=1"));
+  assert.ok(kv.includes("startup_tokens=0"));
   assert.ok(kv.includes(`markdown_path=${out}`));
 } finally {
   rmSync(dir, { recursive: true, force: true });
 }
+
+// 6. Static context tax summary + max-startup-tokens gate
+const withCtx = {
+  ...sample,
+  summary: { total: 1, alert: 0, warn: 0, ok: 1 },
+  results: [sample.results[0]],
+  context: {
+    encoding: "o200k_base",
+    startup_tokens: 6200,
+    startup_files: [{ label: "CLAUDE.md", tokens: 6200, lines: 260 }],
+    warnings: [{ file: "CLAUDE.md", message: ">200 lines" }],
+  },
+};
+assert.equal(shouldFail(withCtx, "none", 5000), true);
+assert.equal(shouldFail(withCtx, "none", 8000), false);
+assert.ok(formatReport(withCtx).includes("Static context tax (o200k_base)"));
+assert.ok(formatReport(withCtx).includes("6,200 startup tokens"));
 
 console.log("action_report.test.mjs: ALL PASS");

@@ -71,9 +71,16 @@ export function countsOf(data) {
   };
 }
 
-export function shouldFail(data, failOn = "none") {
+export function shouldFail(data, failOn = "none", maxStartupTokens = null) {
   const policy = String(failOn || "none").toLowerCase();
   const c = countsOf(data);
+  if (maxStartupTokens != null && maxStartupTokens !== "") {
+    const cap = Number(maxStartupTokens);
+    if (!Number.isFinite(cap) || cap <= 0) {
+      throw new Error(`Invalid max-startup-tokens value "${maxStartupTokens}" (expected positive integer)`);
+    }
+    if (Number(data?.context?.startup_tokens || 0) > cap) return true;
+  }
   if (policy === "none") return false;
   if (policy === "alert") return c.alerts > 0 || c.problems > 0;
   if (policy === "warn") return c.alerts > 0 || c.warnings > 0 || c.problems > 0;
@@ -153,10 +160,11 @@ export function formatReport(data) {
 }
 
 function parseCli(argv) {
-  const opts = { file: null, failOn: "none", out: null, summary: null, githubOutput: null };
+  const opts = { file: null, failOn: "none", maxStartupTokens: "", out: null, summary: null, githubOutput: null };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--fail-on") opts.failOn = argv[++i] || "none";
+    else if (a === "--max-startup-tokens") opts.maxStartupTokens = argv[++i] || "";
     else if (a === "--out") opts.out = argv[++i] || null;
     else if (a === "--summary") opts.summary = argv[++i] || null;
     else if (a === "--github-output") opts.githubOutput = argv[++i] || null;
@@ -168,12 +176,13 @@ function parseCli(argv) {
 export function runCli(argv) {
   const opts = parseCli(argv);
   if (!opts.file) {
-    process.stderr.write("Usage: node tools/action_report.mjs <doctor.json> [--fail-on none|alert|warn] [--out file.md] [--summary file] [--github-output file]\n");
+    process.stderr.write("Usage: node tools/action_report.mjs <doctor.json> [--fail-on none|alert|warn] [--max-startup-tokens N] [--out file.md] [--summary file] [--github-output file]\n");
     return 1;
   }
   const data = JSON.parse(readFileSync(opts.file, "utf8"));
   const md = formatReport(data);
   const c = countsOf(data);
+  const startupTokens = Number(data?.context?.startup_tokens || 0);
   if (opts.out) writeFileSync(opts.out, md, "utf8");
   else process.stdout.write(md);
   if (opts.summary) appendFileSync(opts.summary, md + "\n", "utf8");
@@ -182,11 +191,12 @@ export function runCli(argv) {
       `total=${c.total}`,
       `alerts=${c.alerts}`,
       `warnings=${c.warnings}`,
+      `startup_tokens=${startupTokens}`,
       ...(opts.out ? [`markdown_path=${opts.out}`] : []),
     ];
     appendFileSync(opts.githubOutput, outLines.join("\n") + "\n", "utf8");
   }
-  return shouldFail(data, opts.failOn) ? 2 : 0;
+  return shouldFail(data, opts.failOn, opts.maxStartupTokens) ? 2 : 0;
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
