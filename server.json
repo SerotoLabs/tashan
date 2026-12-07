@@ -3,7 +3,7 @@
   "name": "sh.tashan/tashan",
   "title": "tashan",
   "description": "Audit MCP security & CLAUDE.md context tax, scrub secrets free (--redact), and cut MCP JSON tokens.",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "websiteUrl": "https://tashan.sh",
   "repository": {
     "url": "https://github.com/SerotoLabs/tashan",
@@ -14,7 +14,7 @@
     {
       "registryType": "npm",
       "identifier": "tashan-cli",
-      "version": "0.4.1",
+      "version": "0.4.2",
       "transport": {
         "type": "stdio"
       },

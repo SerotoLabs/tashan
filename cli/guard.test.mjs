@@ -177,6 +177,9 @@ import { identify } from "./doctor.mjs";
   assert(txt.includes("Secrets") && txt.includes("35,000") && txt.includes("$3/M") && txt.includes("$15/M"));
   const small = dailyText([{ date: "2026-12-02", calls: 1, original: 867, returned: 867, removed: 0, available: 626, secrets: 1 }]);
   assert(small.includes("<$0.01"), "small positive savings should format as <$0.01 instead of ~$0.00");
+  assert(small.includes("stay on free"), "low volume should honestly tell user to stay on free");
+  const heavy = dailyText([{ date: "2026-12-02", calls: 80, original: 400000, returned: 400000, removed: 0, available: 120000, secrets: 0 }]);
+  assert(heavy.includes("pays for itself") && heavy.includes("tashan.sh/pricing"), "high volume should show break-even upgrade cue");
 }
 
 console.log("ok — guard (secret redaction, --prune, --spill, one-command wrap/restore, doctor unwrap)");

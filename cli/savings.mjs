@@ -59,8 +59,19 @@ export function dailyText(days) {
   const usdLine = refTok > 0
     ? `\nList-rate reference (${totalRemoved ? "removed" : "available"} ${refTok.toLocaleString()} tok): ${fmtUsd(3)} at $3/M · ${fmtUsd(15)} at $15/M.`
     : "";
+  let verdictLine = "";
+  if (!totalRemoved && totalAvail > 0) {
+    const monthlyTok = Math.round((totalAvail / days.length) * 30);
+    const m3 = monthlyTok * 3 / 1e6;
+    const m15 = monthlyTok * 15 / 1e6;
+    if (m3 >= 6 || m15 >= 6) {
+      verdictLine = `\n30-day pace (~${monthlyTok.toLocaleString()} removable tok): Pro ($6/mo) pays for itself (~$${m3.toFixed(2)}/mo at $3/M · ~$${m15.toFixed(2)}/mo at $15/M) — https://tashan.sh/pricing`;
+    } else {
+      verdictLine = `\n30-day pace (~${monthlyTok.toLocaleString()} removable tok): Pro ($6/mo) does not pay for itself yet at this volume — stay on free.`;
+    }
+  }
   return [columns, ...rows].map(row => row.map((value, i) => value.padStart(widths[i])).join("  ")).join("\n")
-    + "\nTool text · o200k_base · Available = additional tokens removable in preview mode." + usdLine + "\n";
+    + "\nTool text · o200k_base · Available = additional tokens removable in preview mode." + usdLine + verdictLine + "\n";
 }
 
 const parse = line => { try { return JSON.parse(line); } catch { return null; } };

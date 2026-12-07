@@ -10,7 +10,7 @@
       "name": "tashan",
       "source": "./plugin",
       "description": "Local MCP & skill steward. Audits static context tax, OSV advisories, postinstall scripts and deprecation, scrubs leaked API keys locally for free (--redact), and compacts MCP JSON responses. Safety findings are never paywalled.",
-      "version": "0.4.1",
+      "version": "0.4.2",
       "category": "devtools",
       "tags": [
         "mcp",

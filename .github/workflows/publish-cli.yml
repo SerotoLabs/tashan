@@ -203,6 +203,23 @@ jobs:
             process.exit(1);
           "
 
+      # OPTIONAL AUTOMATIC MCP REGISTRY SYNC: when MCP_REGISTRY_PRIVATE_KEY (the ed25519 key for
+      # sh.tashan DNS TXT verification) is set in repo secrets, every npm release also updates the
+      # Official MCP Registry so Smithery, L'Atlas, OpenAI Suite and ClaudeRules auto-sync to the
+      # new version. Safely skipped when the secret is absent.
+      - name: sync Official MCP Registry (optional)
+        if: ${{ !inputs.dry_run && !inputs.verify_only && steps.verify.outcome == 'success' }}
+        env:
+          MCP_REGISTRY_PRIVATE_KEY: ${{ secrets.MCP_REGISTRY_PRIVATE_KEY }}
+        run: |
+          if [ -z "$MCP_REGISTRY_PRIVATE_KEY" ]; then
+            echo "MCP_REGISTRY_PRIVATE_KEY not set — skipping Official MCP Registry sync"
+            exit 0
+          fi
+          curl -fsSL "https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz" | tar -xz -C /tmp mcp-publisher
+          /tmp/mcp-publisher login dns --domain tashan.sh --private-key "$MCP_REGISTRY_PRIVATE_KEY"
+          /tmp/mcp-publisher publish
+
       # SAY WHICH OF THE TWO THINGS HAPPENED, at the top of the run page. A skipped publish and a
       # completed publish both leave a green tick, and the difference is the entire point of the
       # workflow.

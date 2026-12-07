@@ -1,6 +1,6 @@
 {
   "name": "tashan",
-  "version": "0.4.1",
+  "version": "0.4.2",
   "description": "Local MCP & skill steward: audit CLAUDE.md/AGENTS.md context tax and MCP security risks, scrub secrets free (--redact), and cut MCP JSON token overhead.",
   "author": {
     "name": "SeroLabs, Inc.",
