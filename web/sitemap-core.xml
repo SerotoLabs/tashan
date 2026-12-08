@@ -1,241 +1,242 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tashan.sh/</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://tashan.sh/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://tashan.sh/start</loc></url>
   <url><loc>https://tashan.sh/pricing</loc></url>
   <url><loc>https://tashan.sh/audit</loc></url>
   <url><loc>https://tashan.sh/methodology</loc></url>
   <url><loc>https://tashan.sh/about</loc></url>
-  <url><loc>https://tashan.sh/changes</loc><lastmod>2026-12-07</lastmod><changefreq>daily</changefreq></url>
-  <url><loc>https://tashan.sh/stats</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/paid</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://tashan.sh/changes</loc><lastmod>2026-12-08</lastmod><changefreq>daily</changefreq></url>
+  <url><loc>https://tashan.sh/stats</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/paid</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://tashan.sh/for-hosts</loc></url>
-  <url><loc>https://tashan.sh/browse</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://tashan.sh/browse</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://tashan.sh/compare</loc></url>
   <url><loc>https://tashan.sh/requests</loc></url>
   <url><loc>https://tashan.sh/terms</loc></url>
   <url><loc>https://tashan.sh/privacy</loc></url>
   <url><loc>https://tashan.sh/refunds</loc></url>
   <url><loc>https://tashan.sh/support</loc></url>
-  <url><loc>https://tashan.sh/learn/audit-mcp-servers-in-github-actions-ci</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/learn/best-mcp-servers-for-claude-code</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/learn/claude-md-agents-md-context-budget</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/learn/deprecated-official-mcp-server-alternatives</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/learn/how-to-install-mcp-server-in-cursor</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/learn/how-to-tell-if-an-mcp-server-is-safe</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/learn/</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/learn/mcp-fuwuqi-tuijian</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/learn/mcp-servers-that-charge-agents</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/learn/mcp-supply-chain-watch</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/learn/mcp-vs-agent-skills-vs-cli</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/learn/official-mcp-servers-deprecated</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/learn/reduce-claude-code-mcp-token-usage</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/learn/reduce-mcp-tool-output-cost</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/learn/stop-mcp-secret-leaks-and-audit-ci</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/learn/where-are-claude-skills-stored</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/ai-2</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/ai-3</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/ai-4</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/ai-5</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/ai-6</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/ai</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/browser</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/cloud-2</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/cloud-3</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/cloud</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/comms-2</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/comms-3</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/comms-4</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/comms</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/data-2</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/data-3</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/data-4</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/data</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/database-2</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/database-3</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/database-4</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/database</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/design-2</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/design-3</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/design-4</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/design-5</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/design-6</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/design-7</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/design-8</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/design-9</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/design</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/devtools-10</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/devtools-11</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/devtools-12</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/devtools-13</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/devtools-14</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/devtools-15</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/devtools-16</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/devtools-17</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/devtools-2</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/devtools-3</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/devtools-4</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/devtools-5</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/devtools-6</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/devtools-7</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/devtools-8</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/devtools-9</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/devtools</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/docs-2</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/docs-3</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/docs-4</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/docs</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/files</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/finance-2</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/finance-3</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/finance-4</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/finance-5</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/finance-6</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/finance</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-10</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-11</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-12</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-13</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-14</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-15</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-16</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-17</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-18</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-19</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-2</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-20</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-21</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-22</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-23</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-24</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-25</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-26</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-27</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-28</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-29</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-3</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-30</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-31</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-32</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-33</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-34</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-35</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-36</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-37</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-38</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-39</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-4</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-5</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-6</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-7</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-8</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other-9</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/other</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/productivity-2</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/productivity-3</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/productivity-4</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/productivity-5</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/productivity</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/search-2</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/search-3</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/search</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/security-2</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/security-3</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/security-4</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/security-5</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/security-6</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/security-7</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/security-8</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/security-9</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/category/security</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/agent-configuration</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/agent-development</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/animation</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/application-development</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/attribution</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/audio-production</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/audit</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/bookkeeping</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/browser-automation</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/cad-modeling</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/career-development</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/code-review</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/content-marketing</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/contract-review</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/copy-editing</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/copywriting</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/customer-support</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/dashboards-and-reporting</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/data-pipelines</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/data-quality</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/database-access</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/debugging</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/design-critique</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/document-production</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/exploratory-data-analysis</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/financial-modeling</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/hardware-design</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/incident-response</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/infrastructure-and-deployment</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/knowledge-management</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/literature-review</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/logistics-and-fulfilment</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/market-analysis</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/messaging-and-email</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/ml-engineering</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/model-evaluation</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/observability</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/org-design</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/performance-optimization</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/prd-and-specs</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/process-automation</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/product-strategy</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/project-management</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/prompt-engineering</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/query-optimization</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/recruiting-and-hiring</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/regulatory-compliance</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/retrieval-systems</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/risk-assessment</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/sales-pipeline</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/scientific-research</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/security-review</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/seo</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/software-architecture</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/statistical-modeling</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/technical-documentation</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/test-automation</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/training-material</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/user-research</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/version-control</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/video-editing</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/visual-design</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/web-development</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/web-research</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/task/web-scraping</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/agent-operator</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/ai-engineer</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/creator</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/data-analyst</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/data-engineer</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/designer</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/devops</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/educator</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/engineer</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/finance</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/hardware</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/hr</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/legal</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/marketer</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/ops</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/pm</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/researcher</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/sales</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/scientist</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/security</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/support</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/web-dev</loc><lastmod>2026-12-07</lastmod></url>
-  <url><loc>https://tashan.sh/role/writer</loc><lastmod>2026-12-07</lastmod></url>
+  <url><loc>https://tashan.sh/learn/audit-mcp-servers-in-github-actions-ci</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/learn/best-mcp-servers-for-claude-code</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/learn/claude-md-agents-md-context-budget</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/learn/deprecated-official-mcp-server-alternatives</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/learn/how-to-install-mcp-server-in-cursor</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/learn/how-to-tell-if-an-mcp-server-is-safe</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/learn/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/learn/mcp-fuwuqi-tuijian</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/learn/mcp-servers-that-charge-agents</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/learn/mcp-supply-chain-watch</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/learn/mcp-vs-agent-skills-vs-cli</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/learn/official-mcp-servers-deprecated</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/learn/reduce-claude-code-mcp-token-usage</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/learn/reduce-mcp-tool-output-cost</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/learn/stop-mcp-secret-leaks-and-audit-ci</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/learn/where-are-claude-skills-stored</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/ai-2</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/ai-3</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/ai-4</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/ai-5</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/ai-6</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/ai</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/browser</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/cloud-2</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/cloud-3</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/cloud</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/comms-2</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/comms-3</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/comms-4</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/comms</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/data-2</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/data-3</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/data-4</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/data</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/database-2</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/database-3</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/database-4</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/database</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/design-2</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/design-3</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/design-4</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/design-5</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/design-6</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/design-7</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/design-8</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/design-9</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/design</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/devtools-10</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/devtools-11</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/devtools-12</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/devtools-13</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/devtools-14</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/devtools-15</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/devtools-16</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/devtools-17</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/devtools-2</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/devtools-3</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/devtools-4</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/devtools-5</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/devtools-6</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/devtools-7</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/devtools-8</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/devtools-9</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/devtools</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/docs-2</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/docs-3</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/docs-4</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/docs</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/files</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/finance-2</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/finance-3</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/finance-4</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/finance-5</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/finance-6</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/finance</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-10</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-11</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-12</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-13</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-14</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-15</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-16</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-17</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-18</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-19</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-2</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-20</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-21</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-22</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-23</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-24</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-25</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-26</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-27</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-28</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-29</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-3</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-30</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-31</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-32</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-33</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-34</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-35</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-36</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-37</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-38</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-39</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-4</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-5</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-6</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-7</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-8</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other-9</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/other</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/productivity-2</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/productivity-3</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/productivity-4</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/productivity-5</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/productivity-6</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/productivity</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/search-2</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/search-3</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/search-4</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/search</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/security-2</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/security-3</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/security-4</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/security-5</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/security-6</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/security-7</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/security-8</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/security-9</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/category/security</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/agent-configuration</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/agent-development</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/animation</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/application-development</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/audio-production</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/audit</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/bookkeeping</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/browser-automation</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/cad-modeling</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/career-development</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/code-review</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/content-marketing</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/contract-review</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/copy-editing</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/copywriting</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/customer-support</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/dashboards-and-reporting</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/data-pipelines</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/data-quality</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/database-access</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/debugging</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/design-critique</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/document-production</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/exploratory-data-analysis</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/financial-modeling</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/hardware-design</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/incident-response</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/infrastructure-and-deployment</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/knowledge-management</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/literature-review</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/logistics-and-fulfilment</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/market-analysis</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/messaging-and-email</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/ml-engineering</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/model-evaluation</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/observability</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/org-design</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/performance-optimization</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/prd-and-specs</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/process-automation</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/product-strategy</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/project-management</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/prompt-engineering</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/query-optimization</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/recruiting-and-hiring</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/regulatory-compliance</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/retrieval-systems</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/risk-assessment</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/sales-pipeline</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/scientific-research</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/security-review</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/seo</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/software-architecture</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/statistical-modeling</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/technical-documentation</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/test-automation</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/training-material</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/user-research</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/version-control</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/video-editing</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/visual-design</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/web-development</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/web-research</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/task/web-scraping</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/agent-operator</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/ai-engineer</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/creator</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/data-analyst</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/data-engineer</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/designer</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/devops</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/educator</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/engineer</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/finance</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/hardware</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/hr</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/legal</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/marketer</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/ops</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/pm</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/researcher</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/sales</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/scientist</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/security</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/support</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/web-dev</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://tashan.sh/role/writer</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://tashan.sh/compare/pkg-add-mcp-vs-pkg-bytebase-dbhub</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-add-mcp-vs-pkg-dynoxide</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-add-mcp-vs-pkg-google-cloud-cloud-run-mcp</loc></url>
@@ -283,6 +284,13 @@
   <url><loc>https://tashan.sh/compare/pkg-apple-mail-mcp-vs-pkg-pipeshub-ai-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-apple-mail-mcp-vs-pkg-salesforce-b2c-dx-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-apple-mail-mcp-vs-pkg-seo</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-axe-mcp-server-vs-pkg-figma-console-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-axe-mcp-server-vs-pkg-imgly-codesign-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-axe-mcp-server-vs-pkg-jpisnice-shadcn-ui-mcp-server</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-axe-mcp-server-vs-pkg-mastergo-magic-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-axe-mcp-server-vs-pkg-mui-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-axe-mcp-server-vs-pkg-pandacss-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-axe-mcp-server-vs-pkg-sylphx-anymd</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-azure-devops-mcp-vs-pkg-azure-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-azure-devops-mcp-vs-pkg-cloudbase-cloudbase-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-azure-devops-mcp-vs-pkg-e2e</loc></url>
@@ -311,10 +319,10 @@
   <url><loc>https://tashan.sh/compare/pkg-brave-brave-search-mcp-server-vs-pkg-exa-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-brave-brave-search-mcp-server-vs-pkg-mcp-searxng</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-brave-brave-search-mcp-server-vs-pkg-open-computer-use</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-brave-brave-search-mcp-server-vs-pkg-openbnb-mcp-server-airbnb</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-brave-brave-search-mcp-server-vs-pkg-perplexity-ai-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-brave-brave-search-mcp-server-vs-pkg-reticlehq-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-brave-brave-search-mcp-server-vs-pkg-tavily-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-brave-brave-search-mcp-server-vs-pkg-wirecat-zoom-cli</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-browserless-io-mcp-vs-pkg-chrome-devtools-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-browserless-io-mcp-vs-pkg-firecrawl-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-browserless-io-mcp-vs-pkg-gaiventures-pilotfish-mcp-managed</loc></url>
@@ -368,13 +376,6 @@
   <url><loc>https://tashan.sh/compare/pkg-copado-agentia-cli-vs-pkg-pipeshub-ai-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-copado-agentia-cli-vs-pkg-salesforce-b2c-dx-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-copado-agentia-cli-vs-pkg-seo</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-currents-mcp-vs-pkg-mcp-use-cli</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-currents-mcp-vs-pkg-modelcontextprotocol-inspector</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-currents-mcp-vs-pkg-modelcontextprotocol-server-everything</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-currents-mcp-vs-pkg-nx-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-currents-mcp-vs-pkg-sap-ux-fiori-mcp-server</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-currents-mcp-vs-pkg-shopify-dev-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-currents-mcp-vs-pkg-swmansion-argent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-dataforseo-mcp-server-vs-pkg-hasna-todos</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-dataforseo-mcp-server-vs-pkg-hotlens-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-dataforseo-mcp-server-vs-pkg-mapbox-mcp-server</loc></url>
@@ -410,10 +411,10 @@
   <url><loc>https://tashan.sh/compare/pkg-eve-vs-pkg-ruflo</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-exa-mcp-server-vs-pkg-mcp-searxng</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-exa-mcp-server-vs-pkg-open-computer-use</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-exa-mcp-server-vs-pkg-openbnb-mcp-server-airbnb</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-exa-mcp-server-vs-pkg-perplexity-ai-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-exa-mcp-server-vs-pkg-reticlehq-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-exa-mcp-server-vs-pkg-tavily-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-exa-mcp-server-vs-pkg-wirecat-zoom-cli</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-ffmpeg-skill-vs-pkg-n8n-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-ffmpeg-skill-vs-pkg-sellable-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-ffmpeg-skill-vs-pkg-tacticlaunch-mcp-linear</loc></url>
@@ -421,7 +422,6 @@
   <url><loc>https://tashan.sh/compare/pkg-ffmpeg-skill-vs-pkg-tobilu-qmd</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-ffmpeg-skill-vs-pkg-togglhq-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-figma-console-mcp-vs-pkg-imgly-codesign-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-figma-console-mcp-vs-pkg-infineon-design-system-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-figma-console-mcp-vs-pkg-jpisnice-shadcn-ui-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-figma-console-mcp-vs-pkg-mastergo-magic-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-figma-console-mcp-vs-pkg-mui-mcp</loc></url>
@@ -470,23 +470,17 @@
   <url><loc>https://tashan.sh/compare/pkg-hotlens-mcp-vs-pkg-microsoft-powerbi-modeling-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-hotlens-mcp-vs-pkg-sentry-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-iblai-mcp-vs-pkg-kya-os-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-iblai-mcp-vs-pkg-node9-proxy</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-iblai-mcp-vs-pkg-paystage-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-iblai-mcp-vs-pkg-paystage-preflight</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-iblai-mcp-vs-pkg-pushary-agent-hooks</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-iblai-mcp-vs-pkg-transcend-io-mcp-server-assessment</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-iblai-mcp-vs-pkg-transcend-io-mcp-server-consent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-iblai-mcp-vs-pkg-withruntime</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-imgly-codesign-mcp-vs-pkg-infineon-design-system-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-imgly-codesign-mcp-vs-pkg-jpisnice-shadcn-ui-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-imgly-codesign-mcp-vs-pkg-mastergo-magic-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-imgly-codesign-mcp-vs-pkg-mui-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-imgly-codesign-mcp-vs-pkg-pandacss-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-imgly-codesign-mcp-vs-pkg-sylphx-anymd</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-infineon-design-system-mcp-vs-pkg-jpisnice-shadcn-ui-mcp-server</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-infineon-design-system-mcp-vs-pkg-mastergo-magic-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-infineon-design-system-mcp-vs-pkg-mui-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-infineon-design-system-mcp-vs-pkg-pandacss-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-infineon-design-system-mcp-vs-pkg-sylphx-anymd</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-jpisnice-shadcn-ui-mcp-server-vs-pkg-mastergo-magic-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-jpisnice-shadcn-ui-mcp-server-vs-pkg-mui-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-jpisnice-shadcn-ui-mcp-server-vs-pkg-pandacss-mcp</loc></url>
@@ -507,9 +501,9 @@
   <url><loc>https://tashan.sh/compare/pkg-kumoba-vs-pkg-respira-wordpress-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-kumoba-vs-pkg-transcend-io-mcp-server-preferences</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-kumoba-vs-pkg-wonderwhy-er-desktop-commander</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-kya-os-mcp-vs-pkg-node9-proxy</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-kya-os-mcp-vs-pkg-paystage-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-kya-os-mcp-vs-pkg-paystage-preflight</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-kya-os-mcp-vs-pkg-pushary-agent-hooks</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-kya-os-mcp-vs-pkg-transcend-io-mcp-server-assessment</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-kya-os-mcp-vs-pkg-transcend-io-mcp-server-consent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-kya-os-mcp-vs-pkg-withruntime</loc></url>
@@ -539,16 +533,17 @@
   <url><loc>https://tashan.sh/compare/pkg-mcp-abap-adt-compact-vs-pkg-microsoft-powerbi-modeling-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-abap-adt-compact-vs-pkg-sentry-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-searxng-vs-pkg-open-computer-use</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-mcp-searxng-vs-pkg-openbnb-mcp-server-airbnb</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-searxng-vs-pkg-perplexity-ai-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-searxng-vs-pkg-reticlehq-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-searxng-vs-pkg-tavily-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-mcp-searxng-vs-pkg-wirecat-zoom-cli</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-server-kubernetes-vs-pkg-netlify-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-use-cli-vs-pkg-modelcontextprotocol-inspector</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-use-cli-vs-pkg-modelcontextprotocol-server-everything</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-use-cli-vs-pkg-nx-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-use-cli-vs-pkg-sap-ux-fiori-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-use-cli-vs-pkg-shopify-dev-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-mcp-use-cli-vs-pkg-sveltejs-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-use-cli-vs-pkg-swmansion-argent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-use-inspector-vs-pkg-tanstack-ai-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-use-inspector-vs-pkg-transcend-io-mcp-server-workflows</loc></url>
@@ -560,10 +555,12 @@
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-inspector-vs-pkg-nx-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-inspector-vs-pkg-sap-ux-fiori-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-inspector-vs-pkg-shopify-dev-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-inspector-vs-pkg-sveltejs-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-inspector-vs-pkg-swmansion-argent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-everything-vs-pkg-nx-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-everything-vs-pkg-sap-ux-fiori-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-everything-vs-pkg-shopify-dev-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-everything-vs-pkg-sveltejs-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-everything-vs-pkg-swmansion-argent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-filesystem-vs-pkg-modelcontextprotocol-server-memory</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-filesystem-vs-pkg-nskylabs-protondrive-cli</loc></url>
@@ -588,11 +585,6 @@
   <url><loc>https://tashan.sh/compare/pkg-n8n-mcp-vs-pkg-taptap-maker</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-n8n-mcp-vs-pkg-tobilu-qmd</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-n8n-mcp-vs-pkg-togglhq-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-node9-proxy-vs-pkg-paystage-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-node9-proxy-vs-pkg-paystage-preflight</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-node9-proxy-vs-pkg-transcend-io-mcp-server-assessment</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-node9-proxy-vs-pkg-transcend-io-mcp-server-consent</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-node9-proxy-vs-pkg-withruntime</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-notionhq-notion-mcp-server-vs-pkg-obsidian-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-notionhq-notion-mcp-server-vs-pkg-transcend-io-mcp-server-inventory</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-notionhq-notion-mcp-server-vs-pkg-upstash-context7-mcp</loc></url>
@@ -601,6 +593,7 @@
   <url><loc>https://tashan.sh/compare/pkg-nskylabs-protondrive-cli-vs-pkg-wonderwhy-er-desktop-commander</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-nx-mcp-vs-pkg-sap-ux-fiori-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-nx-mcp-vs-pkg-shopify-dev-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-nx-mcp-vs-pkg-sveltejs-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-nx-mcp-vs-pkg-swmansion-argent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-obsidian-mcp-server-vs-pkg-transcend-io-mcp-server-inventory</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-obsidian-mcp-server-vs-pkg-upstash-context7-mcp</loc></url>
@@ -608,39 +601,48 @@
   <url><loc>https://tashan.sh/compare/pkg-oh-my-pi-pi-mnemopi-vs-pkg-supabase-mcp-server-supabase</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-okx-ai-okx-trade-mcp-vs-pkg-phantom-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-okx-ai-okx-trade-mcp-vs-pkg-stock-sdk</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-open-computer-use-vs-pkg-openbnb-mcp-server-airbnb</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-open-computer-use-vs-pkg-perplexity-ai-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-open-computer-use-vs-pkg-reticlehq-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-open-computer-use-vs-pkg-tavily-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-open-computer-use-vs-pkg-wirecat-zoom-cli</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-openbnb-mcp-server-airbnb-vs-pkg-perplexity-ai-mcp-server</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-openbnb-mcp-server-airbnb-vs-pkg-reticlehq-server</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-openbnb-mcp-server-airbnb-vs-pkg-tavily-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-pandacss-mcp-vs-pkg-sylphx-anymd</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-paystage-mcp-vs-pkg-paystage-preflight</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-paystage-mcp-vs-pkg-pushary-agent-hooks</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-paystage-mcp-vs-pkg-transcend-io-mcp-server-assessment</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-paystage-mcp-vs-pkg-transcend-io-mcp-server-consent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-paystage-mcp-vs-pkg-withruntime</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-paystage-preflight-vs-pkg-pushary-agent-hooks</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-paystage-preflight-vs-pkg-transcend-io-mcp-server-assessment</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-paystage-preflight-vs-pkg-transcend-io-mcp-server-consent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-paystage-preflight-vs-pkg-withruntime</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-perplexity-ai-mcp-server-vs-pkg-reticlehq-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-perplexity-ai-mcp-server-vs-pkg-tavily-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-perplexity-ai-mcp-server-vs-pkg-wirecat-zoom-cli</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-phantom-mcp-server-vs-pkg-stock-sdk</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-pipeshub-ai-mcp-vs-pkg-salesforce-b2c-dx-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-pipeshub-ai-mcp-vs-pkg-seo</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-playwright-mcp-vs-pkg-trusty-squire-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-pushary-agent-hooks-vs-pkg-transcend-io-mcp-server-assessment</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-pushary-agent-hooks-vs-pkg-transcend-io-mcp-server-consent</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-pushary-agent-hooks-vs-pkg-withruntime</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-raishin-vanguard-frontier-agentic-vs-pkg-ruflo</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-respira-wordpress-mcp-server-vs-pkg-transcend-io-mcp-server-preferences</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-respira-wordpress-mcp-server-vs-pkg-wonderwhy-er-desktop-commander</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-reticlehq-server-vs-pkg-tavily-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-reticlehq-server-vs-pkg-wirecat-zoom-cli</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-runpod-mcp-server-vs-pkg-supabase-mcp-server-supabase</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-salesforce-b2c-dx-mcp-vs-pkg-seo</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-sap-ux-fiori-mcp-server-vs-pkg-shopify-dev-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-sap-ux-fiori-mcp-server-vs-pkg-sveltejs-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-sap-ux-fiori-mcp-server-vs-pkg-swmansion-argent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-sellable-mcp-vs-pkg-tacticlaunch-mcp-linear</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-sellable-mcp-vs-pkg-taptap-maker</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-sellable-mcp-vs-pkg-tobilu-qmd</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-sellable-mcp-vs-pkg-togglhq-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-shopify-dev-mcp-vs-pkg-sveltejs-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-shopify-dev-mcp-vs-pkg-swmansion-argent</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-sveltejs-mcp-vs-pkg-swmansion-argent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-tacticlaunch-mcp-linear-vs-pkg-taptap-maker</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-tacticlaunch-mcp-linear-vs-pkg-tobilu-qmd</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-tacticlaunch-mcp-linear-vs-pkg-togglhq-mcp</loc></url>
@@ -648,7 +650,6 @@
   <url><loc>https://tashan.sh/compare/pkg-tanstack-ai-mcp-vs-pkg-transcend-io-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-taptap-maker-vs-pkg-tobilu-qmd</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-taptap-maker-vs-pkg-togglhq-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-tavily-mcp-vs-pkg-wirecat-zoom-cli</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-tobilu-qmd-vs-pkg-togglhq-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-transcend-io-mcp-server-assessment-vs-pkg-transcend-io-mcp-server-consent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-transcend-io-mcp-server-assessment-vs-pkg-withruntime</loc></url>

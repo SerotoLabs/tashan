@@ -10,7 +10,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 ## The short answer
 
 - **Project management** — [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) · tashan score 82
-- **PRDs and specs** — [Paqad AI](https://tashan.sh/capability/pkg-paqad-ai.html) · tashan score 71
+- **PRDs and specs** — [Paqad AI](https://tashan.sh/capability/pkg-paqad-ai.html) · tashan score 72
 - **Market analysis** — [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) · tashan score 69
 - **Design critique** — [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) · tashan score 71
 - **User research** — [Frog](https://tashan.sh/capability/pkg-frog.html) · tashan score 69
@@ -42,10 +42,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 20 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 69 | 54k ★ | active |
 | 21 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 69 | 1k/wk | active |
 | 22 | [Frog](https://tashan.sh/capability/pkg-frog.html) | 69 | 50k/wk | active |
-| 23 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 62 | 868/wk | active |
+| 23 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 61 | 868/wk | active |
 | 24 | [AI Devkit](https://tashan.sh/capability/plugin-codeaholicguy-ai-devkit-ai-devkit.html) | 60 | 2k ★ | active |
 | 25 | [Scf](https://tashan.sh/capability/pkg-mcp-server-scf.html) | 60 | 283/wk | active |
-| 26 | [Cookiy](https://tashan.sh/capability/plugin-cookiy-ai-user-research-skill-cookiy.html) | 58 | 1k ★ | active |
+| 26 | [Cookiy](https://tashan.sh/capability/plugin-cookiy-ai-user-research-skill-cookiy.html) | 57 | 1k ★ | active |
 | 27 | [Adversarial Spec](https://tashan.sh/capability/plugin-zscole-adversarial-spec-adversarial-spec.html) | 52 | 554 ★ | stable |
 | 28 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 51 | 326 ★ | active |
 | 29 | [Linear Claude Skill](https://tashan.sh/capability/plugin-wrsmith108-linear-claude-skill-linear-claude-skill.html) | 49 | 118 ★ | active |
@@ -61,7 +61,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Eurostat](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 44 | 214/wk | active |
 | 40 | [Naksha Studio](https://tashan.sh/capability/plugin-adityaraj0421-naksha-studio-naksha-studio.html) | 44 | 302 ★ | active |
 
-Showing the top 40 of 217. The full ranked shelf is at https://tashan.sh/role/pm.html.
+Showing the top 40 of 218. The full ranked shelf is at https://tashan.sh/role/pm.html.
 
 ## What these numbers are not
 

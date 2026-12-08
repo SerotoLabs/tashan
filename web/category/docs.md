@@ -25,34 +25,34 @@ Ranked by the tashan score
 | 12 | [Mantine](https://tashan.sh/capability/pkg-mantine-mcp-server.html) | 75 | 17k/wk | active |
 | 13 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 73 | 8k/wk | active |
 | 14 | [Upstash](https://tashan.sh/capability/pkg-upstash-mcp-server.html) | 73 | 2k/wk | active |
-| 15 | [Humanizer](https://tashan.sh/capability/plugin-blader-humanizer-humanizer.html) | 72 | 49k ★ | active |
-| 16 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 72 | 6k/wk | active |
-| 17 | [Pubmed](https://tashan.sh/capability/pkg-cyanheads-pubmed-mcp-server.html) | 72 | 4k/wk | active |
+| 15 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 72 | 6k/wk | active |
+| 16 | [Pubmed](https://tashan.sh/capability/pkg-cyanheads-pubmed-mcp-server.html) | 72 | 4k/wk | active |
+| 17 | [Clinicaltrialsgov](https://tashan.sh/capability/pkg-clinicaltrialsgov-mcp-server.html) | 72 | 4k/wk | active |
 | 18 | [Savvy Web](https://tashan.sh/capability/pkg-savvy-web-mcp.html) | 72 | 3k/wk | active |
 | 19 | [Obsidian · StevenStavrakis](https://tashan.sh/capability/pkg-obsidian-mcp.html) | 71 | 4k/wk | active |
-| 20 | [Spec](https://tashan.sh/capability/plugin-modelcontextprotocol-modelcontextprotocol-mcp-spec.html) | 71 | 9k ★ | active |
-| 21 | [Claude Obsidian](https://tashan.sh/capability/plugin-agricidaniel-claude-obsidian-claude-obsidian.html) | 71 | 15k ★ | active |
-| 22 | [Webnovel Writer](https://tashan.sh/capability/plugin-lingfengqaq-webnovel-writer-webnovel-writer.html) | 71 | 7k ★ | active |
-| 23 | [Humanizer Ru](https://tashan.sh/capability/plugin-ilyautov-humanizer-ru-humanizer-ru.html) | 71 | 606 ★ | active |
-| 24 | [Docusaurus Plugin](https://tashan.sh/capability/pkg-docusaurus-plugin-mcp-server.html) | 70 | 8k/wk | active |
-| 25 | [Docs · arabold](https://tashan.sh/capability/pkg-arabold-docs-mcp-server.html) | 70 | 3k/wk | active |
-| 26 | [Layermap](https://tashan.sh/capability/pkg-layermap.html) | 70 | 2k/wk | active |
+| 20 | [Humanizer](https://tashan.sh/capability/plugin-blader-humanizer-humanizer.html) | 71 | 49k ★ | active |
+| 21 | [Spec](https://tashan.sh/capability/plugin-modelcontextprotocol-modelcontextprotocol-mcp-spec.html) | 71 | 9k ★ | active |
+| 22 | [Claude Obsidian](https://tashan.sh/capability/plugin-agricidaniel-claude-obsidian-claude-obsidian.html) | 71 | 15k ★ | active |
+| 23 | [Webnovel Writer](https://tashan.sh/capability/plugin-lingfengqaq-webnovel-writer-webnovel-writer.html) | 71 | 7k ★ | active |
+| 24 | [Humanizer Ru](https://tashan.sh/capability/plugin-ilyautov-humanizer-ru-humanizer-ru.html) | 71 | 606 ★ | active |
+| 25 | [Docusaurus Plugin](https://tashan.sh/capability/pkg-docusaurus-plugin-mcp-server.html) | 70 | 8k/wk | active |
+| 26 | [Docs · arabold](https://tashan.sh/capability/pkg-arabold-docs-mcp-server.html) | 70 | 3k/wk | active |
 | 27 | [WireCat notion](https://tashan.sh/capability/pkg-wirecat-notion-cli.html) | 70 | 2k/wk | active |
 | 28 | [S1000D Writer (S1000D Stack)](https://tashan.sh/capability/pkg-shuji-bonji-s1000d-writer-mcp.html) | 70 | 2k/wk | active |
-| 29 | [Context7 · upstash](https://tashan.sh/capability/plugin-upstash-context7-context7.html) | 69 | 60k ★ | active |
-| 30 | [Simple English](https://tashan.sh/capability/plugin-aminblg-simpleenglish-simple-english.html) | 69 | 3k ★ | active |
-| 31 | [FERS Structural Analysis](https://tashan.sh/capability/pkg-ferscloud-fers-mcp.html) | 69 | 2k/wk | active |
-| 32 | [Pdfsift](https://tashan.sh/capability/pkg-vitorsilverio-pdfsift.html) | 69 | 2k/wk | active |
+| 29 | [Layermap](https://tashan.sh/capability/pkg-layermap.html) | 70 | 2k/wk | active |
+| 30 | [Context7 · upstash](https://tashan.sh/capability/plugin-upstash-context7-context7.html) | 69 | 60k ★ | active |
+| 31 | [Simple English](https://tashan.sh/capability/plugin-aminblg-simpleenglish-simple-english.html) | 69 | 3k ★ | active |
+| 32 | [FERS Structural Analysis](https://tashan.sh/capability/pkg-ferscloud-fers-mcp.html) | 69 | 2k/wk | active |
 | 33 | [Context](https://tashan.sh/capability/pkg-neuledge-context.html) | 69 | 1k/wk | active |
 | 34 | [Sceneview](https://tashan.sh/capability/pkg-sceneview-mcp.html) | 69 | 1k/wk | active |
-| 35 | [Italy Legislation](https://tashan.sh/capability/pkg-cyanheads-italy-legislation-mcp-server.html) | 68 | 2k/wk | active |
-| 36 | [Refract](https://tashan.sh/capability/pkg-refract-org-cli.html) | 68 | 1k/wk | active |
-| 37 | [Docdex](https://tashan.sh/capability/pkg-docdex.html) | 68 | 991/wk | active |
-| 38 | [Apx](https://tashan.sh/capability/pkg-agentprojectcontext-apx.html) | 67 | 3k/wk | active |
-| 39 | [Axiom](https://tashan.sh/capability/plugin-charleswiltgen-axiom-axiom.html) | 66 | 1k ★ | active |
-| 40 | [Japan Legislation](https://tashan.sh/capability/pkg-cyanheads-japan-legislation-mcp-server.html) | 66 | 1k/wk | active |
+| 35 | [Proofmarks](https://tashan.sh/capability/pkg-tortastudios-proofmarks.html) | 69 | 883/wk | active |
+| 36 | [Pdfsift](https://tashan.sh/capability/pkg-vitorsilverio-pdfsift.html) | 68 | 2k/wk | active |
+| 37 | [Italy Legislation](https://tashan.sh/capability/pkg-cyanheads-italy-legislation-mcp-server.html) | 68 | 2k/wk | active |
+| 38 | [Refract](https://tashan.sh/capability/pkg-refract-org-cli.html) | 68 | 1k/wk | active |
+| 39 | [Docdex](https://tashan.sh/capability/pkg-docdex.html) | 68 | 991/wk | active |
+| 40 | [Axiom](https://tashan.sh/capability/plugin-charleswiltgen-axiom-axiom.html) | 66 | 1k ★ | active |
 
-Showing the top 40 of 413. The full ranked shelf is at https://tashan.sh/category/docs.html.
+Showing the top 40 of 406. The full ranked shelf is at https://tashan.sh/category/docs.html.
 
 ## What these numbers are not
 

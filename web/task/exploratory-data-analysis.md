@@ -19,11 +19,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Altertable](https://tashan.sh/capability/plugin-altertable-ai-skills-altertable.html) | 40 | 7 ★ | active |
 | 7 | [Alation](https://tashan.sh/capability/plugin-alation-alation-plugins-alation.html) | 39 | 6 ★ | active |
 | 8 | [Stata](https://tashan.sh/capability/pkg-aliveranme-stata-mcp.html) | 39 | 87/wk | active |
-| 9 | [Qsv Data Wrangling](https://tashan.sh/capability/plugin-dathere-qsv-qsv-data-wrangling.html) | 63 | 4k ★ | active |
+| 9 | [Qsv Data Wrangling](https://tashan.sh/capability/plugin-dathere-qsv-qsv-data-wrangling.html) | 62 | 4k ★ | active |
 | 10 | [Fullstory](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-fullstory.html) | 46 | 2 marketplaces | — |
-| 11 | [Amplitude](https://tashan.sh/capability/plugin-amplitude-mcp-marketplace-amplitude.html) | 50 | 30 ★ | active |
+| 11 | [Amplitude](https://tashan.sh/capability/plugin-amplitude-mcp-marketplace-amplitude.html) | 49 | 30 ★ | active |
 | 12 | [ClickHouse · clickhouse](https://tashan.sh/capability/plugin-clickhouse-clickhouse-claude-code-plugin-clickhouse.html) | 44 | 5 ★ | active |
-| 13 | [Fullstory · fullstorydev](https://tashan.sh/capability/plugin-fullstorydev-fullstory-skills-fullstory.html) | 37 | 9 ★ | abandoned |
+| 13 | [Fullstory · fullstorydev](https://tashan.sh/capability/plugin-fullstorydev-fullstory-skills-fullstory.html) | 36 | 9 ★ | abandoned |
 | 14 | [Samarth Gtm](https://tashan.sh/capability/pkg-samarth-gtm-mcp.html) | 67 | 2k/wk | active |
 | 15 | [Scopewalker](https://tashan.sh/capability/pkg-scopewalker-mcp.html) | 41 | 370/wk | active |
 | 16 | [Apple Podcasts](https://tashan.sh/capability/pkg-conorbronsdon-apple-podcasts-mcp.html) | 39 | 248/wk | active |
@@ -44,15 +44,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 31 | [Census Data Guide Compare](https://tashan.sh/capability/pkg-mrfentmen-census-data-guide-mcp.html) | 56 | 376/wk | active |
 | 32 | [data label tracker Tracker](https://tashan.sh/capability/pkg-mrfentmen-data-label-tracker-mcp.html) | 49 | 75/wk | active |
 | 33 | [Oecd](https://tashan.sh/capability/pkg-mrfentmen-oecd-mcp.html) | 47 | 354/wk | active |
-| 34 | [Cryptoquant](https://tashan.sh/capability/pkg-cryptoquant-mcp.html) | 47 | 259/wk | active |
-| 35 | [Umami](https://tashan.sh/capability/pkg-asif2bd-umami-mcp.html) | 46 | 352/wk | active |
-| 36 | [CSV](https://tashan.sh/capability/pkg-mrfentmen-csv-mcp.html) | 46 | 308/wk | active |
+| 34 | [Umami](https://tashan.sh/capability/pkg-asif2bd-umami-mcp.html) | 46 | 352/wk | active |
+| 35 | [CSV](https://tashan.sh/capability/pkg-mrfentmen-csv-mcp.html) | 46 | 308/wk | active |
+| 36 | [Cryptoquant](https://tashan.sh/capability/pkg-cryptoquant-mcp.html) | 46 | 259/wk | active |
 | 37 | [X402 Ads](https://tashan.sh/capability/pkg-forgemeshlabs-x402-ads-mcp.html) | 46 | 256/wk | active |
 | 38 | [Umami · mikusnuz](https://tashan.sh/capability/pkg-mikusnuz-umami-mcp.html) | 46 | 97/wk | active |
 | 39 | [Rybbit](https://tashan.sh/capability/pkg-rybbit-mcp.html) | 45 | 273/wk | active |
 | 40 | [College Scorecard](https://tashan.sh/capability/pkg-college-scorecard-mcp.html) | 45 | 262/wk | active |
 
-Showing the top 40 of 56. The full ranked shelf is at https://tashan.sh/task/exploratory-data-analysis.html.
+Showing the top 40 of 54. The full ranked shelf is at https://tashan.sh/task/exploratory-data-analysis.html.
 
 ## What these numbers are not
 

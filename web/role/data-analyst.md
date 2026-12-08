@@ -41,7 +41,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [Adspirer Ads Agent](https://tashan.sh/capability/plugin-amekala-adspirer-mcp-plugin-adspirer-ads-agent.html) | 34 | 3 ★ | active |
 | 24 | [Qmt Skills](https://tashan.sh/capability/plugin-dfkai-xtquantai-qmt-skills.html) | 33 | 151 ★ | active |
 | 25 | [Dbx App](https://tashan.sh/capability/pkg-dbx-app-mcp-server.html) | 72 | 8k/wk | active |
-| 26 | [Qsv Data Wrangling](https://tashan.sh/capability/plugin-dathere-qsv-qsv-data-wrangling.html) | 63 | 4k ★ | active |
+| 26 | [Qsv Data Wrangling](https://tashan.sh/capability/plugin-dathere-qsv-qsv-data-wrangling.html) | 62 | 4k ★ | active |
 | 27 | [Monday CRM](https://tashan.sh/capability/plugin-mondaycom-mcp-monday-crm.html) | 59 | 417 ★ | active |
 | 28 | [Grafana Assistant](https://tashan.sh/capability/plugin-grafana-ai-marketplace-grafana-assistant.html) | 50 | 4 marketplaces | — |
 | 29 | [NexQL Postgres](https://tashan.sh/capability/pkg-nexql-mcp.html) | 48 | 367/wk | active |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [RegiaBI apps](https://tashan.sh/capability/pkg-bicharts-chart-mcp.html) | 38 | 70/wk | active |
 | 40 | [Postgres · modelcontextprotocol](https://tashan.sh/capability/pkg-modelcontextprotocol-server-postgres.html) | not scored | 140k/wk | abandoned |
 
-Showing the top 40 of 183. The full ranked shelf is at https://tashan.sh/role/data-analyst.html.
+Showing the top 40 of 180. The full ranked shelf is at https://tashan.sh/role/data-analyst.html.
 
 ## What these numbers are not
 

@@ -13,16 +13,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Help Scout](https://tashan.sh/capability/pkg-help-scout-mcp-server.html) | 42 | 188/wk | active |
 | 2 | [Freescout](https://tashan.sh/capability/pkg-verygoodplugins-mcp-freescout.html) | 38 | 239/wk | abandoned |
-| 3 | [Zendesk](https://tashan.sh/capability/pkg-fruggr-zendesk-mcp-server.html) | 72 | 988/wk | active |
+| 3 | [Zendesk](https://tashan.sh/capability/pkg-fruggr-zendesk-mcp-server.html) | 71 | 988/wk | active |
 | 4 | [Connectwise Psa](https://tashan.sh/capability/pkg-mcp-connectwise-psa.html) | 42 | 368/wk | active |
 | 5 | [Eventbrite](https://tashan.sh/capability/pkg-chrischall-eventbrite-mcp.html) | 40 | 273/wk | active |
 | 6 | [Ha Tang](https://tashan.sh/capability/pkg-hatang-mcp.html) | 63 | 709/wk | active |
-| 7 | [NexTool MCP for GLPI](https://tashan.sh/capability/pkg-nextoolsolutions-mcp-glpi.html) | 62 | 534/wk | active |
-| 8 | [Grief Support Guide Matcher](https://tashan.sh/capability/pkg-mrfentmen-grief-support-guide-mcp.html) | 56 | 369/wk | active |
-| 9 | [Ticket Demo](https://tashan.sh/capability/pkg-mcp-ticket-demo.html) | 55 | 962/wk | active |
-| 10 | [Bridge · mgsoftwarebv](https://tashan.sh/capability/pkg-mgsoftwarebv-mcp-server-bridge.html) | 52 | 450/wk | active |
-| 11 | [Quick Desk](https://tashan.sh/capability/pkg-quick-desk-mcp.html) | 39 | 202/wk | active |
-| 12 | [Casemargin](https://tashan.sh/capability/pkg-casemargin-mcp-server.html) | 38 | 124/wk | active |
+| 7 | [NexTool MCP for GLPI](https://tashan.sh/capability/pkg-nextoolsolutions-mcp-glpi.html) | 61 | 534/wk | active |
+| 8 | [Lupeno](https://tashan.sh/capability/pkg-lupeno-mcp.html) | 58 | 561/wk | active |
+| 9 | [Grief Support Guide Matcher](https://tashan.sh/capability/pkg-mrfentmen-grief-support-guide-mcp.html) | 56 | 369/wk | active |
+| 10 | [Ticket Demo](https://tashan.sh/capability/pkg-mcp-ticket-demo.html) | 55 | 962/wk | active |
+| 11 | [Bridge · mgsoftwarebv](https://tashan.sh/capability/pkg-mgsoftwarebv-mcp-server-bridge.html) | 52 | 450/wk | active |
+| 12 | [Quick Desk](https://tashan.sh/capability/pkg-quick-desk-mcp.html) | 39 | 202/wk | active |
 
 ## What these numbers are not
 

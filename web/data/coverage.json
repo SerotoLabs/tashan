@@ -1,12 +1,12 @@
 {
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
-  "full": 1124,
+  "full": 1123,
   "grade": 3817,
-  "n": 145328,
-  "scan": 11014,
-  "score": 88497,
-  "task": 5902
+  "n": 147309,
+  "scan": 11096,
+  "score": 89184,
+  "task": 5935
  },
  "axes": [
   {
@@ -67,6 +67,15 @@
    "name": "@modelcontextprotocol/server-pdf"
   },
   {
+   "downloads": 1726221,
+   "id": "pkg:agent-device",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "agent-device"
+  },
+  {
    "downloads": 1371688,
    "id": "pkg:e2e",
    "kind": "npm",
@@ -76,7 +85,7 @@
    "name": "e2e"
   },
   {
-   "downloads": 1264551,
+   "downloads": 1351406,
    "id": "pkg:@modelcontextprotocol/server-filesystem",
    "kind": "npm",
    "missing": [
@@ -159,15 +168,6 @@
     "task"
    ],
    "name": "@azure-devops/mcp"
-  },
-  {
-   "downloads": 277666,
-   "id": "pkg:agent-device",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "agent-device"
   },
   {
    "downloads": 273208,
@@ -321,15 +321,6 @@
    "name": "@shopify/dev-mcp"
   },
   {
-   "downloads": 120167,
-   "id": "pkg:nx-mcp",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "nx-mcp"
-  },
-  {
    "downloads": 116688,
    "id": "pkg:@claude-flow/cli",
    "kind": "npm",
@@ -347,6 +338,15 @@
     "grade"
    ],
    "name": "@modelcontextprotocol/server-github"
+  },
+  {
+   "downloads": 106351,
+   "id": "pkg:nx-mcp",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "nx-mcp"
   },
   {
    "downloads": 98829,
@@ -407,31 +407,30 @@
    "name": "@eslint/mcp"
   },
   {
-   "downloads": 88194,
-   "id": "pkg:@currents/mcp",
+   "downloads": 87383,
+   "id": "pkg:@tobilu/qmd",
    "kind": "npm",
    "missing": [
-    "grade",
-    "task"
+    "grade"
    ],
-   "name": "@currents/mcp"
+   "name": "@tobilu/qmd"
   }
  ],
  "tiers": {
   "top100": {
-   "full": 41,
+   "full": 42,
    "grade": 46,
    "n": 100,
    "scan": 100,
    "score": 97,
-   "task": 71
+   "task": 72
   },
   "top1000": {
-   "full": 185,
-   "grade": 222,
+   "full": 186,
+   "grade": 224,
    "n": 1000,
    "scan": 1000,
-   "score": 973,
+   "score": 972,
    "task": 500
   }
  }

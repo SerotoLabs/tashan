@@ -9,26 +9,26 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 ## The short answer
 
-- **Infrastructure and deployment** — [Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) · tashan score 70
-- **Observability** — [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) · tashan score 80
+- **Infrastructure and deployment** — [Argocd](https://tashan.sh/capability/pkg-argocd-mcp.html) · tashan score 69
+- **Observability** — [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) · tashan score 81
 
 ## Ranked
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 70 | 12k/wk | active |
-| 2 | [Argocd](https://tashan.sh/capability/pkg-argocd-mcp.html) | 69 | 15k/wk | active |
+| 1 | [Argocd](https://tashan.sh/capability/pkg-argocd-mcp.html) | 69 | 15k/wk | active |
+| 2 | [Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 69 | 10k/wk | active |
 | 3 | [Vercel · vercel](https://tashan.sh/capability/plugin-vercel-vercel-plugin-vercel.html) | 59 | 246 ★ | active |
 | 4 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 51 | 41 ★ | active |
 | 5 | [Langfuse Observability](https://tashan.sh/capability/plugin-langfuse-claude-observability-plugin-langfuse-observability.html) | 47 | 15 ★ | active |
 | 6 | [Cockroachdb](https://tashan.sh/capability/plugin-cockroachdb-claude-plugin-cockroachdb.html) | 43 | 3 ★ | active |
 | 7 | [Local CI](https://tashan.sh/capability/plugin-mrpuls-local-ci-local-ci.html) | 34 | 3 ★ | active |
-| 8 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 80 | 19k/wk | active |
+| 8 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 81 | 20k/wk | active |
 | 9 | [SSH — policy-gated remote access](https://tashan.sh/capability/pkg-ssh-mcp.html) | 73 | 11k/wk | active |
 | 10 | [Dynatrace Managed](https://tashan.sh/capability/pkg-dynatrace-oss-dynatrace-managed-mcp-server.html) | 69 | 876/wk | active |
 | 11 | [Expo](https://tashan.sh/capability/plugin-expo-skills-expo.html) | 67 | 2k ★ | active |
 | 12 | [Azure · microsoft](https://tashan.sh/capability/plugin-microsoft-azure-skills-azure.html) | 63 | 1k ★ | active |
-| 13 | [Dokploy](https://tashan.sh/capability/pkg-dokploy-mcp.html) | 60 | 3k/wk | active |
+| 13 | [Dokploy](https://tashan.sh/capability/pkg-dokploy-mcp.html) | 61 | 4k/wk | active |
 | 14 | [Base44](https://tashan.sh/capability/plugin-base44-skills-base44.html) | 56 | 86 ★ | active |
 | 15 | [Rustunnel](https://tashan.sh/capability/plugin-joaoh82-rustunnel-rustunnel.html) | 56 | 643 ★ | active |
 | 16 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 54 | 482 ★ | active |
@@ -44,20 +44,20 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [Autocode](https://tashan.sh/capability/plugin-ilang-ai-autocode-autocode.html) | 46 | 85 ★ | active |
 | 27 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 45 | 21 ★ | active |
 | 28 | [Mine](https://tashan.sh/capability/plugin-anipotts-claude-code-tips-mine.html) | 45 | 27 ★ | active |
-| 29 | [Launchdarkly · launchdarkly](https://tashan.sh/capability/plugin-launchdarkly-ai-tooling-launchdarkly.html) | 44 | 20 ★ | active |
-| 30 | [Mirrord Agent Skills](https://tashan.sh/capability/plugin-metalbear-co-skills-mirrord-agent-skills.html) | 44 | 21 ★ | active |
-| 31 | [Datadog · datadog-labs](https://tashan.sh/capability/plugin-datadog-labs-claude-code-plugin-datadog.html) | 44 | 8 ★ | active |
-| 32 | [Confidence](https://tashan.sh/capability/plugin-spotify-confidence-ai-plugins-confidence.html) | 43 | 7 ★ | active |
+| 29 | [Datadog · datadog-labs](https://tashan.sh/capability/plugin-datadog-labs-claude-code-plugin-datadog.html) | 44 | 8 ★ | active |
+| 30 | [Confidence](https://tashan.sh/capability/plugin-spotify-confidence-ai-plugins-confidence.html) | 43 | 7 ★ | active |
+| 31 | [Launchdarkly · launchdarkly](https://tashan.sh/capability/plugin-launchdarkly-ai-tooling-launchdarkly.html) | 43 | 20 ★ | active |
+| 32 | [Mirrord Agent Skills](https://tashan.sh/capability/plugin-metalbear-co-skills-mirrord-agent-skills.html) | 43 | 21 ★ | active |
 | 33 | [Azure Cost Calculator](https://tashan.sh/capability/plugin-ahmadabdalla-azure-cost-calculator-azure-cost-calculator.html) | 43 | 17 ★ | active |
-| 34 | [AWS Dev Toolkit](https://tashan.sh/capability/plugin-aws-samples-sample-claude-code-plugins-for-startups-aws-dev-toolkit.html) | 41 | 12 ★ | active |
+| 34 | [AWS Dev Toolkit](https://tashan.sh/capability/plugin-aws-samples-sample-claude-code-plugins-for-startups-aws-dev-toolkit.html) | 41 | 12 ★ | abandoned |
 | 35 | [Parseable](https://tashan.sh/capability/pkg-parseable-parseable-mcp-server.html) | 40 | 91/wk | active |
 | 36 | [Itential Builder](https://tashan.sh/capability/plugin-itential-builder-skills-itential-builder.html) | 39 | 12 ★ | active |
-| 37 | [Teamcity · daghis](https://tashan.sh/capability/pkg-daghis-teamcity-mcp.html) | 39 | 493/wk | abandoned |
-| 38 | [Basicdeploy](https://tashan.sh/capability/pkg-basicdeploy-mcp.html) | 39 | 97/wk | active |
-| 39 | [Dataproc](https://tashan.sh/capability/plugin-gemini-cli-extensions-dataproc-dataproc.html) | 38 | 1 ★ | active |
+| 37 | [Basicdeploy](https://tashan.sh/capability/pkg-basicdeploy-mcp.html) | 39 | 97/wk | active |
+| 38 | [Dataproc](https://tashan.sh/capability/plugin-gemini-cli-extensions-dataproc-dataproc.html) | 38 | 1 ★ | active |
+| 39 | [Teamcity · daghis](https://tashan.sh/capability/pkg-daghis-teamcity-mcp.html) | 38 | 493/wk | abandoned |
 | 40 | [Zilliz](https://tashan.sh/capability/plugin-zilliztech-zilliz-plugin-zilliz.html) | 37 | 3 ★ | abandoned |
 
-Showing the top 40 of 280. The full ranked shelf is at https://tashan.sh/role/devops.html.
+Showing the top 40 of 279. The full ranked shelf is at https://tashan.sh/role/devops.html.
 
 ## What these numbers are not
 

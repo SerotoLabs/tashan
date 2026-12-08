@@ -18,8 +18,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) | 86 | 1.2m/wk | active |
 | 6 | [N8n](https://tashan.sh/capability/pkg-n8n-mcp.html) | 77 | 54k/wk | active |
 | 7 | [Open Computer Use](https://tashan.sh/capability/pkg-open-computer-use.html) | 73 | 8k/wk | active |
-| 8 | [Bunqueue](https://tashan.sh/capability/pkg-bunqueue.html) | 71 | 5k/wk | active |
-| 9 | [Nvidia Skills](https://tashan.sh/capability/plugin-nvidia-skills-nvidia-skills.html) | 67 | 3k ★ | active |
+| 8 | [Bunqueue](https://tashan.sh/capability/pkg-bunqueue.html) | 70 | 5k/wk | active |
+| 9 | [Nvidia Skills](https://tashan.sh/capability/plugin-nvidia-skills-nvidia-skills.html) | 66 | 3k ★ | active |
 | 10 | [Claude Harness](https://tashan.sh/capability/plugin-chachamaru127-claude-code-harness-claude-harness.html) | 62 | 3k ★ | active |
 | 11 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 59 | 426 ★ | active |
 | 12 | [Revolut X](https://tashan.sh/capability/plugin-revolut-engineering-revolut-x-api-revolut-x.html) | 48 | 49 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Rk Skills](https://tashan.sh/capability/plugin-richkuo-rk-skills-rk-skills.html) | 46 | 43 ★ | active |
 | 40 | [Temporal](https://tashan.sh/capability/plugin-temporalio-claude-temporal-plugin-temporal.html) | 44 | 23 ★ | active |
 
-Showing the top 40 of 45. The full ranked shelf is at https://tashan.sh/task/process-automation.html.
+Showing the top 40 of 46. The full ranked shelf is at https://tashan.sh/task/process-automation.html.
 
 ## What these numbers are not
 

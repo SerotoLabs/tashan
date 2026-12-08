@@ -21,7 +21,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 8 | [Microcharts](https://tashan.sh/capability/pkg-microcharts-mcp.html) | 46 | 315/wk | active |
 | 9 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 45 | 28 ★ | active |
 | 10 | [Naksha Studio](https://tashan.sh/capability/plugin-adityaraj0421-naksha-studio-naksha-studio.html) | 44 | 302 ★ | active |
-| 11 | [Openhop](https://tashan.sh/capability/plugin-naorsabag-openhop-openhop.html) | 43 | 40 ★ | active |
+| 11 | [Openhop](https://tashan.sh/capability/plugin-naorsabag-openhop-openhop.html) | 42 | 40 ★ | active |
 | 12 | [Bridge Ds](https://tashan.sh/capability/plugin-noemuch-bridge-bridge-ds.html) | 41 | 155 ★ | stable |
 | 13 | [Pencil Dev Skill](https://tashan.sh/capability/plugin-nisus74-pencil-skill-pencil-dev-skill.html) | 40 | 15 ★ | active |
 | 14 | [Claude2figma](https://tashan.sh/capability/plugin-senlindesign-claude2figma-claude2figma.html) | 35 | 180 ★ | stable |
@@ -40,7 +40,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 27 | [Magicpath](https://tashan.sh/capability/plugin-magicpathai-agent-skills-magicpath.html) | 48 | 84 ★ | active |
 | 28 | [Figma Console](https://tashan.sh/capability/pkg-figma-console-mcp.html) | 89 | 77k/wk | active |
 | 29 | [Accessibility Scanner](https://tashan.sh/capability/pkg-mcp-accessibility-scanner.html) | 70 | 4k/wk | active |
-| 30 | [Raven](https://tashan.sh/capability/pkg-raven-mcp.html) | 56 | 184/wk | active |
+| 30 | [Raven](https://tashan.sh/capability/pkg-raven-mcp.html) | 55 | 184/wk | active |
 | 31 | [Figma MCP Express](https://tashan.sh/capability/pkg-figma-mcp-express.html) | 43 | 154/wk | active |
 | 32 | [Identityforge](https://tashan.sh/capability/pkg-identityforge.html) | 42 | 108/wk | active |
 | 33 | [Agentic Design System](https://tashan.sh/capability/pkg-ads-mcp.html) | 41 | 277/wk | active |

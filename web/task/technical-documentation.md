@@ -14,11 +14,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 96 | 895k/wk | active |
 | 2 | [Codedna](https://tashan.sh/capability/plugin-larens94-codedna-codedna.html) | 49 | 143 ★ | active |
 | 3 | [Docusaurus Plugin](https://tashan.sh/capability/pkg-docusaurus-plugin-mcp-server.html) | 70 | 8k/wk | active |
-| 4 | [Imqueue](https://tashan.sh/capability/pkg-imqueue-mcp.html) | 57 | 315/wk | active |
+| 4 | [Imqueue](https://tashan.sh/capability/pkg-imqueue-mcp.html) | 56 | 315/wk | active |
 | 5 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 48 | 167 ★ | active |
-| 6 | [Vibe Replay](https://tashan.sh/capability/plugin-tuo-lei-vibe-replay-vibe-replay.html) | 45 | 33 ★ | active |
-| 7 | [Officecli](https://tashan.sh/capability/plugin-officecli-officecli-skills-officecli.html) | 44 | 72 ★ | active |
-| 8 | [Openhop](https://tashan.sh/capability/plugin-naorsabag-openhop-openhop.html) | 43 | 40 ★ | active |
+| 6 | [Officecli](https://tashan.sh/capability/plugin-officecli-officecli-skills-officecli.html) | 44 | 72 ★ | active |
+| 7 | [Vibe Replay](https://tashan.sh/capability/plugin-tuo-lei-vibe-replay-vibe-replay.html) | 44 | 33 ★ | active |
+| 8 | [Openhop](https://tashan.sh/capability/plugin-naorsabag-openhop-openhop.html) | 42 | 40 ★ | active |
 | 9 | [Sdd · applica-software-guru](https://tashan.sh/capability/plugin-applica-software-guru-sdd-sdd.html) | 41 | 11 ★ | active |
 | 10 | [Drift Detect](https://tashan.sh/capability/plugin-agent-sh-drift-detect-drift-detect.html) | 38 | 4 ★ | active |
 | 11 | [Adr Kit](https://tashan.sh/capability/plugin-rvdbreemen-adr-kit-adr-kit.html) | 38 | 4 ★ | active |
@@ -33,7 +33,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 20 | [Repomix](https://tashan.sh/capability/pkg-repomix.html) | 76 | 194k/wk | active |
 | 21 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 75 | 11k/wk | active |
 | 22 | [React](https://tashan.sh/capability/pkg-heroui-react-mcp.html) | 73 | 10k/wk | active |
-| 23 | [Integration Guide](https://tashan.sh/capability/pkg-tosspayments-integration-guide-mcp.html) | 58 | 437/wk | active |
+| 23 | [Integration Guide](https://tashan.sh/capability/pkg-tosspayments-integration-guide-mcp.html) | 57 | 437/wk | active |
 | 24 | [Sap API Style](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-api-style.html) | 42 | 1 marketplaces | — |
 | 25 | [Docs Index Keeper](https://tashan.sh/capability/plugin-oleg-koval-docs-index-keeper-docs-index-keeper.html) | 37 | 3 ★ | active |
 | 26 | [Mintlify · mintlify](https://tashan.sh/capability/plugin-mintlify-mintlify-claude-plugin-mintlify.html) | 38 | 5 ★ | active |
@@ -45,7 +45,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 32 | [Mantine](https://tashan.sh/capability/pkg-mantine-mcp-server.html) | 75 | 17k/wk | active |
 | 33 | [Lockdocs](https://tashan.sh/capability/pkg-sylphx-lockdocs.html) | 64 | 234/wk | active |
 | 34 | [Casama](https://tashan.sh/capability/pkg-casama-mcp.html) | 60 | 550/wk | active |
-| 35 | [Anaydhawan Oss Launch](https://tashan.sh/capability/plugin-anaydhawan-oss-launch-anaydhawan-oss-launch.html) | 56 | 17 ★ | active |
+| 35 | [Anaydhawan Oss Launch](https://tashan.sh/capability/plugin-anaydhawan-oss-launch-anaydhawan-oss-launch.html) | 55 | 17 ★ | active |
 | 36 | [Matra](https://tashan.sh/capability/pkg-matrajs-mcp.html) | 48 | 355/wk | active |
 | 37 | [Ignis Docs](https://tashan.sh/capability/pkg-venizia-ignis-docs.html) | 45 | 140/wk | active |
 | 38 | [Google Tools](https://tashan.sh/capability/pkg-google-tools-mcp.html) | 43 | 165/wk | active |

@@ -15,19 +15,19 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Trusty Squire](https://tashan.sh/capability/pkg-trusty-squire-mcp.html) | 77 | 5k/wk | active |
 | 3 | [Superpowers Chrome](https://tashan.sh/capability/plugin-obra-superpowers-chrome-superpowers-chrome.html) | 50 | 335 ★ | stable |
 | 4 | [Playwright](https://tashan.sh/capability/pkg-playwright-mcp.html) | 84 | 9.1m/wk | active |
-| 5 | [Chrome DevTools Axi](https://tashan.sh/capability/pkg-chrome-devtools-axi.html) | 70 | 8k/wk | active |
+| 5 | [Chrome DevTools Axi](https://tashan.sh/capability/pkg-chrome-devtools-axi.html) | 69 | 8k/wk | active |
 | 6 | [Browser Harness](https://tashan.sh/capability/plugin-browser-use-browser-harness-browser-harness.html) | 68 | 16k ★ | active |
 | 7 | [Subtext](https://tashan.sh/capability/plugin-fullstorydev-subtext-subtext.html) | 48 | 64 ★ | active |
 | 8 | [Tap](https://tashan.sh/capability/pkg-taprun-cli.html) | 45 | 282/wk | active |
 | 9 | [Browser Use](https://tashan.sh/capability/plugin-browser-use-plugins-browser-use.html) | 38 | 7 ★ | active |
 | 10 | [Jobpilot](https://tashan.sh/capability/plugin-suxrobgm-jobpilot-jobpilot.html) | 34 | 38 ★ | active |
-| 11 | [Realbrowser](https://tashan.sh/capability/plugin-darkamenosa-realbrowser-realbrowser.html) | 33 | 57 ★ | active |
+| 11 | [Realbrowser](https://tashan.sh/capability/plugin-darkamenosa-realbrowser-realbrowser.html) | 32 | 57 ★ | active |
 | 12 | [Vibesurfer](https://tashan.sh/capability/plugin-frane-vibesurfer-vibesurfer.html) | 32 | 15 ★ | active |
 | 13 | [Ever Browser](https://tashan.sh/capability/plugin-namuh-eng-everbrowser-ever-browser.html) | 32 | 6 ★ | active |
 | 14 | [Socials](https://tashan.sh/capability/plugin-brainrot-creations-socials-claude-code-plugin-socials.html) | 30 | 22 ★ | active |
 | 15 | [Metaharness](https://tashan.sh/capability/pkg-metaharness.html) | 77 | 58k/wk | active |
 | 16 | [Browsermcp](https://tashan.sh/capability/pkg-browsermcp-mcp.html) | 72 | 22k/wk | active |
-| 17 | [Shiplight](https://tashan.sh/capability/pkg-shiplightai-mcp.html) | 69 | 517/wk | active |
+| 17 | [Shiplight](https://tashan.sh/capability/pkg-shiplightai-mcp.html) | 68 | 517/wk | active |
 | 18 | [Playwright Pro](https://tashan.sh/capability/plugin-alirezarezvani-claude-skills-playwright-pro.html) | 67 | 23k ★ | active |
 | 19 | [Fastpilot](https://tashan.sh/capability/pkg-fastpilot.html) | 66 | 698/wk | active |
 | 20 | [Chrome Bridge · frsorrentino](https://tashan.sh/capability/pkg-chrome-bridge-mcp.html) | 38 | 104/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Camofox Browser](https://tashan.sh/capability/pkg-camofox-browser.html) | 47 | 298/wk | active |
 | 40 | [Mcpbrowser](https://tashan.sh/capability/pkg-mcpbrowser.html) | 47 | 297/wk | active |
 
-Showing the top 40 of 155. The full ranked shelf is at https://tashan.sh/task/browser-automation.html.
+Showing the top 40 of 156. The full ranked shelf is at https://tashan.sh/task/browser-automation.html.
 
 ## What these numbers are not
 

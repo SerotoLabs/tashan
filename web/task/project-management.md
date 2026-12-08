@@ -30,7 +30,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [AI Adoption Playbook](https://tashan.sh/capability/plugin-adimango-ai-adoption-playbook-ai-adoption-playbook.html) | 43 | 20 ★ | active |
 | 18 | [Claude Ops](https://tashan.sh/capability/plugin-lifecycle-innovations-limited-claude-ops-claude-ops.html) | 43 | 20 ★ | active |
 | 19 | [Omnifocus MCP Enhanced](https://tashan.sh/capability/pkg-omnifocus-mcp-enhanced.html) | 41 | 94/wk | active |
-| 20 | [Game Of Cards](https://tashan.sh/capability/plugin-zauberzeug-game-of-cards-game-of-cards.html) | 40 | 6 ★ | active |
+| 20 | [Game Of Cards](https://tashan.sh/capability/plugin-zauberzeug-game-of-cards-game-of-cards.html) | 39 | 6 ★ | active |
 | 21 | [Agent Estimate](https://tashan.sh/capability/plugin-haoranc-agent-estimate-agent-estimate.html) | 36 | 3 ★ | active |
 | 22 | [Coordinator Claude](https://tashan.sh/capability/plugin-oduffy-delphi-coordinator-claude-coordinator-claude.html) | 33 | 5 ★ | active |
 | 23 | [Next Task](https://tashan.sh/capability/plugin-agent-sh-next-task-next-task.html) | 33 | 4 ★ | active |
@@ -39,9 +39,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [GitHub · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-github.html) | 46 | 2 marketplaces | — |
 | 27 | [GitLab · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-gitlab.html) | 46 | 2 marketplaces | — |
 | 28 | [Linear · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-linear.html) | 46 | 2 marketplaces | — |
-| 29 | [Sq](https://tashan.sh/capability/plugin-derekstride-sq-sq.html) | 42 | 13 ★ | active |
+| 29 | [Sq](https://tashan.sh/capability/plugin-derekstride-sq-sq.html) | 41 | 13 ★ | active |
 | 30 | [The H AI K U Method](https://tashan.sh/capability/plugin-gigsmart-haiku-method-the-h-ai-k-u-method.html) | 39 | 24 ★ | abandoned |
-| 31 | [Belmont](https://tashan.sh/capability/plugin-blake-simpson-belmont-belmont.html) | 35 | 4 ★ | active |
+| 31 | [Belmont](https://tashan.sh/capability/plugin-blake-simpson-belmont-belmont.html) | 34 | 4 ★ | active |
 | 32 | [Pm AI Partner Framework](https://tashan.sh/capability/plugin-ahmedkhaledmohamed-pm-ai-partner-framework-pm-ai-partner-framework.html) | 33 | 5 ★ | active |
 | 33 | [8 Habit AI Dev](https://tashan.sh/capability/plugin-pitimon-8-habit-ai-dev-8-habit-ai-dev.html) | 33 | 3 ★ | active |
 | 34 | [Atlassian · atlassian](https://tashan.sh/capability/plugin-atlassian-atlassian-mcp-server-atlassian.html) | 62 | 911 ★ | active |

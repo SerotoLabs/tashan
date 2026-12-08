@@ -18,17 +18,17 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Gate402](https://tashan.sh/capability/pkg-gate402-mcp.html) | 42 | 234/wk | active |
 | 6 | [Opennodes](https://tashan.sh/capability/pkg-opennodes-cli.html) | 68 | 1k/wk | active |
 | 7 | [AI Hub Models](https://tashan.sh/capability/plugin-qualcomm-ai-hub-models-ai-hub-models.html) | 66 | 1k ★ | active |
-| 8 | [Sparkrun](https://tashan.sh/capability/plugin-spark-arena-sparkrun-sparkrun.html) | 58 | 449 ★ | active |
+| 8 | [Sparkrun](https://tashan.sh/capability/plugin-spark-arena-sparkrun-sparkrun.html) | 57 | 449 ★ | active |
 | 9 | [Tokcalc](https://tashan.sh/capability/pkg-tokcalc-mcp-server.html) | 51 | 107/wk | active |
-| 10 | [Drifts](https://tashan.sh/capability/pkg-mcp-drifts.html) | 49 | 290/wk | active |
-| 11 | [Gemini · houtini](https://tashan.sh/capability/pkg-houtini-gemini-mcp.html) | 48 | 368/wk | active |
-| 12 | [Grim](https://tashan.sh/capability/pkg-grim-mcp.html) | 47 | 120/wk | active |
-| 13 | [Gerbil](https://tashan.sh/capability/pkg-tryhamster-gerbil.html) | 47 | 100/wk | active |
+| 10 | [Gemini · houtini](https://tashan.sh/capability/pkg-houtini-gemini-mcp.html) | 48 | 368/wk | active |
+| 11 | [Drifts](https://tashan.sh/capability/pkg-mcp-drifts.html) | 48 | 290/wk | active |
+| 12 | [Gerbil](https://tashan.sh/capability/pkg-tryhamster-gerbil.html) | 47 | 100/wk | active |
+| 13 | [Grim](https://tashan.sh/capability/pkg-grim-mcp.html) | 46 | 120/wk | active |
 | 14 | [Inference](https://tashan.sh/capability/pkg-bsvkey-inference-mcp.html) | 45 | 173/wk | active |
 | 15 | [Neurarch](https://tashan.sh/capability/pkg-neurarch-mcp.html) | 44 | 94/wk | active |
 | 16 | [Ultralytics Platform](https://tashan.sh/capability/pkg-ultralytics-mcp.html) | 43 | 37/wk | active |
-| 17 | [Overfit](https://tashan.sh/capability/plugin-devonbike-overfit-overfit.html) | 38 | 15 ★ | active |
-| 18 | [Anycloud](https://tashan.sh/capability/plugin-anycloud-sh-anycloud-skills-anycloud.html) | 38 | 1 ★ | active |
+| 17 | [Anycloud](https://tashan.sh/capability/plugin-anycloud-sh-anycloud-skills-anycloud.html) | 38 | 1 ★ | active |
+| 18 | [Overfit](https://tashan.sh/capability/plugin-devonbike-overfit-overfit.html) | 37 | 15 ★ | active |
 
 ## What these numbers are not
 

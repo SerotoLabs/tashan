@@ -25,10 +25,10 @@ Ranked by the tashan score
 | 12 | [API Anything](https://tashan.sh/capability/pkg-api-anything.html) | 72 | 9k/wk | active |
 | 13 | [Playwright · executeautomation](https://tashan.sh/capability/pkg-executeautomation-playwright-mcp-server.html) | 71 | 13k/wk | stable |
 | 14 | [Browser Dev Tools](https://tashan.sh/capability/pkg-mcp-browser-dev-tools.html) | 71 | 3k/wk | active |
-| 15 | [Chrome DevTools Axi](https://tashan.sh/capability/pkg-chrome-devtools-axi.html) | 70 | 8k/wk | active |
-| 16 | [Unbrowse](https://tashan.sh/capability/pkg-unbrowse.html) | 70 | 3k/wk | active |
-| 17 | [Scraper](https://tashan.sh/capability/pkg-mcp-scraper.html) | 70 | 2k/wk | active |
-| 18 | [Browsa](https://tashan.sh/capability/pkg-browsa-mcp.html) | 70 | 2k/wk | active |
+| 15 | [Scraper](https://tashan.sh/capability/pkg-mcp-scraper.html) | 70 | 2k/wk | active |
+| 16 | [Browsa](https://tashan.sh/capability/pkg-browsa-mcp.html) | 70 | 2k/wk | active |
+| 17 | [Unbrowse](https://tashan.sh/capability/pkg-unbrowse.html) | 70 | 2k/wk | active |
+| 18 | [Chrome DevTools Axi](https://tashan.sh/capability/pkg-chrome-devtools-axi.html) | 69 | 8k/wk | active |
 | 19 | [Cdpm](https://tashan.sh/capability/pkg-cdpm-mcp.html) | 69 | 2k/wk | active |
 | 20 | [Spicrawl](https://tashan.sh/capability/pkg-spicrawl-mcp.html) | 69 | 2k/wk | active |
 | 21 | [Fetcher](https://tashan.sh/capability/pkg-fetcher-mcp.html) | 68 | 2k/wk | active |
@@ -40,19 +40,19 @@ Ranked by the tashan score
 | 27 | [Vibium](https://tashan.sh/capability/pkg-vibium.html) | 65 | 1k/wk | active |
 | 28 | [Luma Events Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-luma-events-scraper.html) | 65 | 1k/wk | active |
 | 29 | [Take My Browser](https://tashan.sh/capability/pkg-take-my-browser.html) | 64 | 896/wk | active |
-| 30 | [Glazyr](https://tashan.sh/capability/pkg-glazyr-mcp.html) | 64 | 599/wk | active |
-| 31 | [Zenrows](https://tashan.sh/capability/pkg-zenrows-mcp.html) | 64 | 552/wk | active |
-| 32 | [Tabrunner](https://tashan.sh/capability/pkg-tabrunner-mcp.html) | 64 | 515/wk | active |
+| 30 | [Tabrunner](https://tashan.sh/capability/pkg-tabrunner-mcp.html) | 64 | 515/wk | active |
+| 31 | [Glazyr](https://tashan.sh/capability/pkg-glazyr-mcp.html) | 63 | 599/wk | active |
+| 32 | [Zenrows](https://tashan.sh/capability/pkg-zenrows-mcp.html) | 63 | 552/wk | active |
 | 33 | [Kadmo agent runtime](https://tashan.sh/capability/pkg-kadmo-cli.html) | 63 | 278/wk | active |
-| 34 | [Crawlberg](https://tashan.sh/capability/pkg-xberg-io-crawlberg-cli.html) | 62 | 465/wk | active |
+| 34 | [Crawl](https://tashan.sh/capability/pkg-crawlapi.html) | 61 | 577/wk | active |
 | 35 | [Xakto](https://tashan.sh/capability/pkg-xakto-mcp.html) | 61 | 536/wk | active |
-| 36 | [Tether](https://tashan.sh/capability/pkg-tether-browser.html) | 60 | 407/wk | active |
-| 37 | [Selenium](https://tashan.sh/capability/pkg-angiejones-mcp-selenium.html) | 59 | 629/wk | stable |
-| 38 | [Actionbook](https://tashan.sh/capability/plugin-actionbook-actionbook-actionbook.html) | 59 | 2k ★ | active |
-| 39 | [Mearl](https://tashan.sh/capability/pkg-mearl-mcp-server.html) | 58 | 373/wk | active |
-| 40 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-cli-firecrawl.html) | 56 | 542 ★ | active |
+| 36 | [Browser Bridge](https://tashan.sh/capability/pkg-browser-bridge-agent.html) | 61 | 504/wk | active |
+| 37 | [Crawlberg](https://tashan.sh/capability/pkg-xberg-io-crawlberg-cli.html) | 61 | 465/wk | active |
+| 38 | [Tether](https://tashan.sh/capability/pkg-tether-browser.html) | 60 | 407/wk | active |
+| 39 | [Selenium](https://tashan.sh/capability/pkg-angiejones-mcp-selenium.html) | 59 | 629/wk | stable |
+| 40 | [Actionbook](https://tashan.sh/capability/plugin-actionbook-actionbook-actionbook.html) | 59 | 2k ★ | active |
 
-Showing the top 40 of 116. The full ranked shelf is at https://tashan.sh/category/browser.html.
+Showing the top 40 of 117. The full ranked shelf is at https://tashan.sh/category/browser.html.
 
 ## What these numbers are not
 

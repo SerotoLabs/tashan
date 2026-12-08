@@ -15,44 +15,44 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 51 | 363/wk | active |
 | 3 | [Openstates](https://tashan.sh/capability/pkg-cyanheads-openstates-mcp-server.html) | 47 | 317/wk | active |
 | 4 | [Courtlistener · cyanheads](https://tashan.sh/capability/pkg-cyanheads-courtlistener-mcp-server.html) | 43 | 157/wk | active |
-| 5 | [Scf](https://tashan.sh/capability/pkg-mcp-server-scf.html) | 60 | 283/wk | active |
-| 6 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 46 | 284 ★ | active |
-| 7 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 45 | 27 ★ | active |
-| 8 | [Akf](https://tashan.sh/capability/plugin-hmakt99-akf-akf.html) | 41 | 13 ★ | active |
-| 9 | [Bengo Toolkit](https://tashan.sh/capability/plugin-llamadrive-bengo-toolkit-bengo-toolkit.html) | 40 | 4 ★ | active |
-| 10 | [Ris Austria](https://tashan.sh/capability/pkg-cyanheads-ris-austria-mcp-server.html) | 39 | 82/wk | active |
-| 11 | [Legalrabbit Docx](https://tashan.sh/capability/plugin-legalrabbit-ai-legalrabbit-docx-claude-plugin-legalrabbit-docx.html) | 38 | 46 ★ | active |
-| 12 | [Fort](https://tashan.sh/capability/plugin-djadmin-fort-fort.html) | 35 | 73 ★ | active |
-| 13 | [Secure Sdlc Agents](https://tashan.sh/capability/plugin-kaademos-secure-sdlc-agents-secure-sdlc-agents.html) | 31 | 12 ★ | active |
-| 14 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 63 | 257k/wk | abandoned |
-| 15 | [Vanta MCP Plugin](https://tashan.sh/capability/plugin-vantainc-vanta-mcp-plugin-vanta-mcp-plugin.html) | 50 | 4 marketplaces | — |
-| 16 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 45 | 37 ★ | active |
-| 17 | [Langguard Scope](https://tashan.sh/capability/plugin-langguard-ai-scope-mcp-langguard-scope-mcp.html) | 34 | 5 ★ | active |
-| 18 | [Bettercallclaude](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-bettercallclaude.html) | 48 | 33 ★ | active |
-| 19 | [Bettercallclaude Italia](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-italia-bettercallclaude-italia.html) | 40 | 41 ★ | active |
-| 20 | [Nsauditor AI](https://tashan.sh/capability/pkg-nsauditor-ai.html) | 52 | 536/wk | active |
-| 21 | [Governance SDK](https://tashan.sh/capability/pkg-governance-sdk.html) | 48 | 514/wk | active |
-| 22 | [GIA — Governed Intelligence Architecture](https://tashan.sh/capability/pkg-gia-mcp-server.html) | 40 | 95/wk | active |
-| 23 | [Dingdawg Compliance](https://tashan.sh/capability/pkg-dingdawg-compliance.html) | 38 | 88/wk | active |
-| 24 | [Chron](https://tashan.sh/capability/pkg-chron-mcp.html) | 49 | 242/wk | active |
-| 25 | [Agent Passport System — Cryptographic Identity for AI Agents](https://tashan.sh/capability/pkg-agent-passport-system-mcp.html) | 46 | 325/wk | active |
-| 26 | [Bastion](https://tashan.sh/capability/pkg-mcp-bastion.html) | 43 | 328/wk | active |
-| 27 | [SWT3 AI Witness](https://tashan.sh/capability/pkg-tenova-swt3-mcp.html) | 43 | 241/wk | active |
-| 28 | [Nexus Agents · nexus-substrate](https://tashan.sh/capability/pkg-nexus-agents.html) | 42 | 194/wk | active |
-| 29 | [Trustcard](https://tashan.sh/capability/pkg-mcp-trustcard.html) | 41 | 177/wk | active |
-| 30 | [Audit · charlacsina](https://tashan.sh/capability/pkg-openaeo-audit.html) | 41 | 125/wk | active |
-| 31 | [Thesmos Governance](https://tashan.sh/capability/pkg-thesmos-governance.html) | 40 | 150/wk | active |
-| 32 | [Lexvibe](https://tashan.sh/capability/pkg-lexvibe-mcp.html) | 39 | 81/wk | active |
-| 33 | [Graph Aave](https://tashan.sh/capability/pkg-graph-aave-mcp.html) | 38 | 154/wk | active |
-| 34 | [Company Gi](https://tashan.sh/capability/pkg-company-gi-mcp.html) | not scored | 55/wk | abandoned |
-| 35 | [Kya OS](https://tashan.sh/capability/pkg-kya-os-mcp.html) | 76 | 12k/wk | active |
-| 36 | [Prowler](https://tashan.sh/capability/plugin-prowler-cloud-prowler-prowler.html) | 72 | 15k ★ | active |
-| 37 | [Agt Governance](https://tashan.sh/capability/plugin-microsoft-agent-governance-toolkit-agt-governance.html) | 70 | 6k ★ | active |
-| 38 | [Kikori](https://tashan.sh/capability/pkg-kikori.html) | 66 | 1k/wk | active |
-| 39 | [Arkwarden](https://tashan.sh/capability/pkg-arkwarden-mcp.html) | 64 | 819/wk | active |
-| 40 | [Luaward](https://tashan.sh/capability/pkg-luaward-mcp.html) | 64 | 742/wk | active |
+| 5 | [Tax Law](https://tashan.sh/capability/pkg-tax-law-mcp.html) | 68 | 3k/wk | active |
+| 6 | [Scf](https://tashan.sh/capability/pkg-mcp-server-scf.html) | 60 | 283/wk | active |
+| 7 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 46 | 284 ★ | active |
+| 8 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 45 | 27 ★ | active |
+| 9 | [Akf](https://tashan.sh/capability/plugin-hmakt99-akf-akf.html) | 41 | 13 ★ | active |
+| 10 | [Bengo Toolkit](https://tashan.sh/capability/plugin-llamadrive-bengo-toolkit-bengo-toolkit.html) | 40 | 4 ★ | active |
+| 11 | [Ris Austria](https://tashan.sh/capability/pkg-cyanheads-ris-austria-mcp-server.html) | 39 | 82/wk | active |
+| 12 | [Legalrabbit Docx](https://tashan.sh/capability/plugin-legalrabbit-ai-legalrabbit-docx-claude-plugin-legalrabbit-docx.html) | 38 | 46 ★ | active |
+| 13 | [Fort](https://tashan.sh/capability/plugin-djadmin-fort-fort.html) | 34 | 73 ★ | active |
+| 14 | [Secure Sdlc Agents](https://tashan.sh/capability/plugin-kaademos-secure-sdlc-agents-secure-sdlc-agents.html) | 31 | 12 ★ | active |
+| 15 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 63 | 257k/wk | abandoned |
+| 16 | [Vanta MCP Plugin](https://tashan.sh/capability/plugin-vantainc-vanta-mcp-plugin-vanta-mcp-plugin.html) | 50 | 4 marketplaces | — |
+| 17 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 45 | 37 ★ | active |
+| 18 | [Langguard Scope](https://tashan.sh/capability/plugin-langguard-ai-scope-mcp-langguard-scope-mcp.html) | 34 | 5 ★ | active |
+| 19 | [Bettercallclaude](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-bettercallclaude.html) | 47 | 33 ★ | active |
+| 20 | [Bettercallclaude Italia](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-italia-bettercallclaude-italia.html) | 40 | 41 ★ | active |
+| 21 | [Nsauditor AI](https://tashan.sh/capability/pkg-nsauditor-ai.html) | 52 | 536/wk | active |
+| 22 | [Governance SDK](https://tashan.sh/capability/pkg-governance-sdk.html) | 48 | 514/wk | active |
+| 23 | [GIA — Governed Intelligence Architecture](https://tashan.sh/capability/pkg-gia-mcp-server.html) | 40 | 95/wk | active |
+| 24 | [Dingdawg Compliance](https://tashan.sh/capability/pkg-dingdawg-compliance.html) | 38 | 88/wk | active |
+| 25 | [Chron](https://tashan.sh/capability/pkg-chron-mcp.html) | 49 | 242/wk | active |
+| 26 | [Agent Passport System — Cryptographic Identity for AI Agents](https://tashan.sh/capability/pkg-agent-passport-system-mcp.html) | 45 | 325/wk | active |
+| 27 | [Bastion](https://tashan.sh/capability/pkg-mcp-bastion.html) | 43 | 328/wk | active |
+| 28 | [SWT3 AI Witness](https://tashan.sh/capability/pkg-tenova-swt3-mcp.html) | 43 | 241/wk | active |
+| 29 | [Nexus Agents · nexus-substrate](https://tashan.sh/capability/pkg-nexus-agents.html) | 42 | 194/wk | active |
+| 30 | [Trustcard](https://tashan.sh/capability/pkg-mcp-trustcard.html) | 41 | 177/wk | active |
+| 31 | [Audit · charlacsina](https://tashan.sh/capability/pkg-openaeo-audit.html) | 41 | 125/wk | active |
+| 32 | [Thesmos Governance](https://tashan.sh/capability/pkg-thesmos-governance.html) | 40 | 150/wk | active |
+| 33 | [Lexvibe](https://tashan.sh/capability/pkg-lexvibe-mcp.html) | 39 | 81/wk | active |
+| 34 | [Graph Aave](https://tashan.sh/capability/pkg-graph-aave-mcp.html) | 38 | 154/wk | active |
+| 35 | [Company Gi](https://tashan.sh/capability/pkg-company-gi-mcp.html) | not scored | 55/wk | abandoned |
+| 36 | [Kya OS](https://tashan.sh/capability/pkg-kya-os-mcp.html) | 76 | 12k/wk | active |
+| 37 | [Prowler](https://tashan.sh/capability/plugin-prowler-cloud-prowler-prowler.html) | 72 | 15k ★ | active |
+| 38 | [Agt Governance](https://tashan.sh/capability/plugin-microsoft-agent-governance-toolkit-agt-governance.html) | 70 | 6k ★ | active |
+| 39 | [Kikori](https://tashan.sh/capability/pkg-kikori.html) | 66 | 1k/wk | active |
+| 40 | [Arkwarden](https://tashan.sh/capability/pkg-arkwarden-mcp.html) | 64 | 819/wk | active |
 
-Showing the top 40 of 149. The full ranked shelf is at https://tashan.sh/role/legal.html.
+Showing the top 40 of 158. The full ranked shelf is at https://tashan.sh/role/legal.html.
 
 ## What these numbers are not
 

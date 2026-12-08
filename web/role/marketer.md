@@ -31,18 +31,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Growthbook](https://tashan.sh/capability/pkg-growthbook-mcp.html) | 71 | 11k/wk | active |
 | 13 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 69 | 54k ★ | active |
 | 14 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 69 | 1k/wk | active |
-| 15 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 62 | 868/wk | active |
+| 15 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 61 | 868/wk | active |
 | 16 | [Search Console](https://tashan.sh/capability/plugin-aminforou-mcp-gsc-search-console-mcp.html) | 57 | 1k ★ | active |
 | 17 | [Sanity](https://tashan.sh/capability/plugin-sanity-io-agent-toolkit-sanity.html) | 56 | 168 ★ | active |
 | 18 | [Opendirectory](https://tashan.sh/capability/plugin-varnan-tech-opendirectory-opendirectory.html) | 53 | 558 ★ | active |
-| 19 | [Claude Blog](https://tashan.sh/capability/plugin-agricidaniel-claude-blog-claude-blog.html) | 52 | 1k ★ | active |
+| 19 | [Claude Blog](https://tashan.sh/capability/plugin-agricidaniel-claude-blog-claude-blog.html) | 51 | 1k ★ | active |
 | 20 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 51 | 137 ★ | active |
 | 21 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 49 | 18 ★ | active |
 | 22 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 46 | 238 ★ | active |
 | 23 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 46 | 256/wk | active |
 | 24 | [Eurostat](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 44 | 214/wk | active |
-| 25 | [Sui Analytics](https://tashan.sh/capability/pkg-sui-analytics-mcp.html) | 43 | 220/wk | active |
-| 26 | [Llamaventures](https://tashan.sh/capability/pkg-llamaventures-cli.html) | 43 | 125/wk | active |
+| 25 | [Llamaventures](https://tashan.sh/capability/pkg-llamaventures-cli.html) | 43 | 125/wk | active |
+| 26 | [Sui Analytics](https://tashan.sh/capability/pkg-sui-analytics-mcp.html) | 42 | 220/wk | active |
 | 27 | [Alphacouncil Agent](https://tashan.sh/capability/pkg-alphacouncil-agent.html) | 40 | 94/wk | active |
 | 28 | [Akii SEO AI Search Optimizer](https://tashan.sh/capability/plugin-akii-technologies-ltd-akii-seo-ai-search-optimizer-akii-seo-ai-search-optimizer.html) | 38 | 73 ★ | active |
 | 29 | [Parallax](https://tashan.sh/capability/plugin-bencharoenwong-parallax-workflows-parallax.html) | 38 | 3 ★ | active |

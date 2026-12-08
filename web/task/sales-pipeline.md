@@ -28,17 +28,17 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Nevent](https://tashan.sh/capability/pkg-mcp-nevent.html) | 41 | 210/wk | active |
 | 16 | [Vruum](https://tashan.sh/capability/pkg-vruum-mcp.html) | 39 | 277/wk | active |
 | 17 | [Rdstation CRM](https://tashan.sh/capability/pkg-rdstation-crm-mcp.html) | 39 | 258/wk | active |
-| 18 | [Cargo](https://tashan.sh/capability/pkg-cargo-ai-cli.html) | 80 | 139k/wk | active |
+| 18 | [Cargo](https://tashan.sh/capability/pkg-cargo-ai-cli.html) | 79 | 139k/wk | active |
 | 19 | [Conduyt CRM](https://tashan.sh/capability/pkg-conduyt-mcp.html) | 71 | 3k/wk | active |
 | 20 | [Lagueco](https://tashan.sh/capability/pkg-altiusanalytics-lagueco-mcp.html) | 63 | 939/wk | active |
-| 21 | [GhostPaw Affinity](https://tashan.sh/capability/pkg-ghostpaw-affinity.html) | 60 | 228/wk | active |
-| 22 | [Generect](https://tashan.sh/capability/pkg-generect-ultimate-mcp.html) | 59 | 325/wk | active |
+| 21 | [Generect](https://tashan.sh/capability/pkg-generect-ultimate-mcp.html) | 59 | 325/wk | active |
+| 22 | [GhostPaw Affinity](https://tashan.sh/capability/pkg-ghostpaw-affinity.html) | 59 | 228/wk | active |
 | 23 | [sales tax audit Audit](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-audit-mcp.html) | 57 | 465/wk | active |
 | 24 | [Affinity](https://tashan.sh/capability/pkg-alludium-affinity-mcp-server.html) | 54 | 364/wk | active |
 | 25 | [Crmincloud](https://tashan.sh/capability/pkg-memori-ai-mcp-crmincloud.html) | 51 | 374/wk | active |
 | 26 | [Skills · vruum](https://tashan.sh/capability/pkg-vruum-skills.html) | 50 | 284/wk | active |
 | 27 | [B2bleads](https://tashan.sh/capability/pkg-b2bleads-mcp.html) | 47 | 90/wk | active |
-| 28 | [Gambot WhatsApp Business API](https://tashan.sh/capability/pkg-gambot-mcp.html) | 46 | 236/wk | active |
+| 28 | [Gambot WhatsApp Business API](https://tashan.sh/capability/pkg-gambot-mcp.html) | 45 | 236/wk | active |
 | 29 | [Luca](https://tashan.sh/capability/pkg-setluca-mcp.html) | 44 | 346/wk | active |
 | 30 | [Holded](https://tashan.sh/capability/pkg-t4dhg-mcp-holded.html) | 44 | 156/wk | active |
 | 31 | [Free AI Ops](https://tashan.sh/capability/pkg-miraigent-free-ai-ops-mcp.html) | 44 | 115/wk | active |

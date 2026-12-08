@@ -1,7 +1,7 @@
 # Alternatives to deprecated official MCP servers
 
 Canonical: https://tashan.sh/learn/deprecated-official-mcp-server-alternatives
-Measured: 2026-12-07
+Measured: 2026-12-08
 Source: tashan (https://tashan.sh)
 
 > **Quick answer.** npm currently marks **5** official reference packages (`@modelcontextprotocol/server-brave-search`, `@modelcontextprotocol/server-gdrive`, `@modelcontextprotocol/server-github`, `@modelcontextprotocol/server-postgres`, `@modelcontextprotocol/server-puppeteer`) as unsupported. Below are actively maintained replacements from tashan’s nightly index, ranked by public adoption, upkeep and clean advisory scans — never sponsorships.

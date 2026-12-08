@@ -17,7 +17,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Imessage](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-imessage.html) | 46 | 2 marketplaces | — |
 | 5 | [Lark](https://tashan.sh/capability/pkg-larksuiteoapi-lark-mcp.html) | 42 | 15k/wk | abandoned |
 | 6 | [Slack · sigmacomputing](https://tashan.sh/capability/pkg-sigmacomputing-slack-mcp-server.html) | 41 | 4k/wk | abandoned |
-| 7 | [Apple Mail](https://tashan.sh/capability/pkg-apple-mail-mcp.html) | 74 | 8k/wk | active |
+| 7 | [Apple Mail](https://tashan.sh/capability/pkg-apple-mail-mcp.html) | 73 | 8k/wk | active |
 | 8 | [Patchcord](https://tashan.sh/capability/pkg-patchcord.html) | 52 | 427/wk | active |
 | 9 | [Microsoft Teams API](https://tashan.sh/capability/pkg-teams-api.html) | 51 | 350/wk | active |
 | 10 | [Mailwarden](https://tashan.sh/capability/pkg-mailwarden.html) | 51 | 323/wk | active |
@@ -40,7 +40,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 27 | [Mailkite](https://tashan.sh/capability/pkg-mailkite-mcp.html) | 44 | 95/wk | active |
 | 28 | [Easyhook](https://tashan.sh/capability/pkg-easyhook-mcp-server.html) | 41 | 210/wk | active |
 | 29 | [Outlook · rlrghb](https://tashan.sh/capability/pkg-olkcli.html) | 40 | 200/wk | active |
-| 30 | [Mailbridge](https://tashan.sh/capability/pkg-mailbridge-mcp.html) | 38 | 205/wk | active |
+| 30 | [Mailbridge](https://tashan.sh/capability/pkg-mailbridge-mcp.html) | 37 | 205/wk | active |
 | 31 | [Agentchannels](https://tashan.sh/capability/plugin-agentchannels-agentchannels-agentchannels.html) | 30 | 13 ★ | abandoned |
 | 32 | [Mailgun](https://tashan.sh/capability/pkg-mailgun-mcp-server.html) | 73 | 3k/wk | active |
 | 33 | [Caldav](https://tashan.sh/capability/pkg-caldav-mcp.html) | 72 | 3k/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Google Workspace · taylorwilsdon](https://tashan.sh/capability/plugin-taylorwilsdon-google-workspace-mcp-google-workspace-mcp.html) | 69 | 3k ★ | active |
 | 40 | [Langmail MCP: mail, calendar and contacts](https://tashan.sh/capability/pkg-langmail-mcp.html) | 69 | 1k/wk | active |
 
-Showing the top 40 of 160. The full ranked shelf is at https://tashan.sh/task/messaging-and-email.html.
+Showing the top 40 of 162. The full ranked shelf is at https://tashan.sh/task/messaging-and-email.html.
 
 ## What these numbers are not
 
