@@ -1715,7 +1715,9 @@ def export(con):
     # with the author's own notice and no install command, is the useful answer — the same shape as
     # the catalogued tier above, which is browsable without being ranked.
     rows += take(f"(self_unmaintained IS NOT NULL OR npm_deprecated=1 OR registry_status='deprecated') "
-                 f"AND tashan_score IS NULL AND {DESC_OK}", "config_reach DESC NULLS LAST, name", 400)
+                 f"AND tashan_score IS NULL AND {DESC_OK}",
+                 "(self_unmaintained IS NOT NULL) DESC, config_reach DESC NULLS LAST, npm_downloads DESC NULLS LAST, name",
+                 1000)
     # bare single-word generic names carry no identity in a ranking (registry ingest skips the scraper's filter)
     # Descriptions come from READMEs and manifests and arrive full of markup. One row on the Database hub
     # rendered as a raw markdown image link — "[![smithery badge](https://…)](https://…)" — straight into
@@ -2531,23 +2533,35 @@ def export(con):
     # output contradicted itself and hid the number that makes the warning matter.
     malicious = [dict(zip(_sel, r)) for r in con.execute(
         f"SELECT {_cols} FROM capabilities WHERE sec_max_severity='MALICIOUS'")]
-    # NO SEPARATE discontinued FETCH HERE. There used to be one, on the same reasoning as `delisted`
-    # and `malicious` above — but those two are absent from `caps` and these are not: the export now
-    # carries discontinued rows so their dossier still gets built. Fetching them again appended a
-    # SECOND copy of all 141 to the lookup, and a name that resolves to two records resolves to
-    # whichever landed first, which is how `chrome-devtools-mcp` started answering with a downgraded
-    # row. They are already in `caps`; that is enough.
+    # Discontinued rows beyond the web export cap stay resolvable in lookup.json so `doctor` never
+    # loses packages like pkg:docfork when the deprecated pool grows past the export cap. Deduplicated
+    # against `caps`, `delisted`, and `malicious` so no id can append twice.
+    seen_lookup = {c["id"] for c in caps + delisted + malicious}
+    extra_discontinued = []
+    for r in con.execute(
+        f"SELECT {_cols} FROM capabilities "
+        f"WHERE (self_unmaintained IS NOT NULL OR npm_deprecated=1 OR registry_status='deprecated')"
+    ):
+        d = dict(zip(_sel, r))
+        if d["id"] in seen_lookup:
+            continue
+        seen_lookup.add(d["id"])
+        d["rated"] = False
+        d["tashan_score"] = None
+        d["rank_pct"] = None
+        d["rating_basis"] = ("Not rated: discontinued by its author, npm or the registry. "
+                             "Eligibility overrides score.")
+        extra_discontinued.append(d)
     # The same 30 days /changes.html covers, minus the event kinds that are the bulk of the table and
     # none of its signal. Used below to put what changed on the record `doctor` already reads.
     ROUTINE_CHANGES = {"version_published", "score_moved"}
     recent_since = (datetime.now(timezone.utc) - timedelta(days=30)).date().isoformat()
     by_key, recs = {}, []
-    # `malicious` and `delisted` are fetched fresh from SQL, AFTER caps were redacted — so they
-    # arrived carrying the raw install command and full advisory blob into a public file. Redact on
-    # the way in, where every row passes, rather than at each source.
-    for c in delisted + malicious:
+    # `malicious`, `delisted` and `extra_discontinued` are fetched fresh from SQL, AFTER caps were
+    # redacted — so redact on the way in, where every row passes, rather than at each source.
+    for c in delisted + malicious + extra_discontinued:
         public_copy(c)
-    for c in caps + delisted + malicious:
+    for c in caps + delisted + malicious + extra_discontinued:
         # A CONFIRMED-MALICIOUS ROW MUST NOT CARRY A SCORE, for the same reason a discontinued one
         # does not: eligibility overrides score. Four of the six did — claude-cup led with
         # "tashan score 77/100 · 4,837,320 downloads/wk · active" and only then said the package IS

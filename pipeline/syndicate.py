@@ -12,12 +12,116 @@ DESIGN RULES:
 - Strictly factual numbers derived from web/data/capabilities.json — zero hype, zero unverified claims.
 Stdlib only.
 """
-import json, os, sys, urllib.error, urllib.request
+import html, json, os, re, sys, urllib.error, urllib.request
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "web", "data", "capabilities.json")
+LEARN_DIR = os.path.join(ROOT, "web", "learn")
 BASE = "https://tashan.sh"
+
+# Prioritized high-intent /learn/*.md guides rotated 1 per weekly run on Dev.to.
+# All tags strictly lowercase alphanumeric [a-z0-9]+ (max 4) per Dev.to API validation.
+GUIDE_QUEUE = [
+    ("reduce-claude-code-mcp-token-usage", ["claudecode", "mcp", "ai", "devtools"]),
+    ("claude-md-agents-md-context-budget", ["claudecode", "ai", "productivity", "devtools"]),
+    ("stop-mcp-secret-leaks-and-audit-ci", ["security", "mcp", "githubactions", "devtools"]),
+    ("audit-mcp-servers-in-github-actions-ci", ["githubactions", "mcp", "security", "ci"]),
+    ("deprecated-official-mcp-server-alternatives", ["mcp", "ai", "javascript", "devtools"]),
+    ("reduce-mcp-tool-output-cost", ["mcp", "ai", "performance", "devtools"]),
+    ("best-mcp-servers-for-claude-code", ["claudecode", "mcp", "ai", "devtools"]),
+    ("how-to-tell-if-an-mcp-server-is-safe", ["security", "mcp", "ai", "devtools"]),
+    ("official-mcp-servers-deprecated", ["mcp", "ai", "security", "devtools"]),
+    ("mcp-vs-agent-skills-vs-cli", ["mcp", "ai", "cli", "devtools"]),
+    ("how-to-install-mcp-server-in-cursor", ["cursor", "mcp", "ai", "devtools"]),
+    ("where-are-claude-skills-stored", ["claudecode", "ai", "devtools", "productivity"]),
+    ("mcp-servers-that-charge-agents", ["mcp", "ai", "webdev", "devtools"]),
+    ("mcp-fuwuqi-tuijian", ["mcp", "ai", "devtools", "security"]),
+]
+
+
+def load_learn_guide(slug, tags):
+    path = os.path.join(LEARN_DIR, f"{slug}.md")
+    if not os.path.exists(path):
+        return None
+    raw = open(path, encoding="utf-8").read()
+    lines = raw.splitlines()
+    title = ""
+    body_lines = []
+    in_header = True
+    in_code = False
+    for line in lines:
+        stripped = line.strip()
+        if stripped.startswith("```"):
+            in_code = not in_code
+        if not title and not in_code and stripped.startswith("# "):
+            title = html.unescape(stripped[2:].strip())
+            continue
+        if in_header and (not stripped or stripped.startswith(("Canonical:", "Measured:", "Source:"))):
+            continue
+        in_header = False
+        body_lines.append(line if in_code else html.unescape(line))
+    if not title:
+        return None
+    canonical = f"{BASE}/learn/{slug}"
+    footer = (
+        f"\n\n---\n\n*Originally published at [tashan.sh]({canonical}). "
+        f"Verify locally with `npx tashan-cli@latest doctor` (zero uploads).*"
+    )
+    body_md = "\n".join(body_lines).strip() + footer
+    return {
+        "slug": slug,
+        "title": title,
+        "canonical_url": canonical,
+        "tags": tags,
+        "body_markdown": body_md,
+    }
+
+
+def fetch_devto_mine(key):
+    req = urllib.request.Request(
+        "https://dev.to/api/articles/me/all?per_page=100",
+        method="GET",
+        headers={"api-key": key, "user-agent": "tashan-syndicate/1.0"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            articles = json.loads(r.read().decode("utf-8"))
+        return {
+            a["canonical_url"].rstrip("/"): a["id"]
+            for a in (articles or [])
+            if isinstance(a, dict) and a.get("canonical_url") and a.get("id")
+        }
+    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, ValueError) as e:
+        print(f"syndicate(devto): failed listing existing articles ({e}) — proceeding without index")
+        return {}
+
+
+def pick_next_guide(existing_canonicals):
+    norm = {k.rstrip("/") for k in existing_canonicals}
+    for slug, tags in GUIDE_QUEUE:
+        canonical = f"{BASE}/learn/{slug}".rstrip("/")
+        if canonical in norm:
+            continue
+        guide = load_learn_guide(slug, tags)
+        if guide:
+            return guide
+    return None
+
+
+def link_facets(text):
+    facets = []
+    for m in re.finditer(r"https://[^\s]+", text):
+        url = m.group(0).rstrip(".,;:!?)")
+        if not url:
+            continue
+        start_byte = len(text[:m.start()].encode("utf-8"))
+        end_byte = start_byte + len(url.encode("utf-8"))
+        facets.append({
+            "index": {"byteStart": start_byte, "byteEnd": end_byte},
+            "features": [{"$type": "app.bsky.richtext.facet#link", "uri": url}],
+        })
+    return facets
 
 
 def build_digest(caps, gen_date):
@@ -60,7 +164,7 @@ def build_digest(caps, gen_date):
         "Or gate pull requests in 5 lines of GitHub Actions:",
         "",
         "```yaml",
-        "- uses: SerotoLabs/tashan@v0.4.1",
+        "- uses: SerotoLabs/tashan@v0.4.2",
         "  with:",
         "    fail-on: alert",
         "    comment: true",
@@ -88,9 +192,35 @@ def build_digest(caps, gen_date):
     }
 
 
+def _devto_write(url, method, payload, key):
+    req = urllib.request.Request(
+        url,
+        data=json.dumps(payload).encode("utf-8"),
+        method=method,
+        headers={"api-key": key, "content-type": "application/json", "user-agent": "tashan-syndicate/1.0"},
+    )
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
 def post_devto(digest, dry=False):
     key = os.environ.get("DEVTO_API_KEY", "").strip()
-    payload = {
+    if dry:
+        print(f"syndicate(devto): dry-run census title={digest['title']!r} canonical={digest['canonical_url']}")
+        guide = pick_next_guide({})
+        if guide:
+            print(f"syndicate(devto): dry-run next guide title={guide['title']!r} "
+                  f"canonical={guide['canonical_url']} tags={guide['tags']}")
+        return 0
+    if not key:
+        print("syndicate(devto): DEVTO_API_KEY not set — skipped")
+        return 0
+
+    existing = fetch_devto_mine(key)
+
+    # 1. Refresh existing Census article in place via PUT, or POST if not created yet.
+    canon_key = digest["canonical_url"].rstrip("/")
+    census_payload = {
         "article": {
             "title": digest["title"],
             "published": True,
@@ -99,32 +229,45 @@ def post_devto(digest, dry=False):
             "canonical_url": digest["canonical_url"],
         }
     }
-    if dry:
-        print(f"syndicate(devto): dry-run title={digest['title']!r} canonical={digest['canonical_url']}")
-        return 0
-    if not key:
-        print("syndicate(devto): DEVTO_API_KEY not set — skipped")
-        return 0
-    req = urllib.request.Request(
-        "https://dev.to/api/articles",
-        data=json.dumps(payload).encode("utf-8"),
-        method="POST",
-        headers={"api-key": key, "content-type": "application/json", "user-agent": "tashan-syndicate/1.0"},
-    )
     try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            res = json.loads(r.read().decode("utf-8"))
-            print("syndicate(devto): published", res.get("url", "(no url)"))
+        if canon_key in existing:
+            res = _devto_write(f"https://dev.to/api/articles/{existing[canon_key]}", "PUT", census_payload, key)
+            print("syndicate(devto): updated census", res.get("url", "(no url)"))
+        else:
+            res = _devto_write("https://dev.to/api/articles", "POST", census_payload, key)
+            print("syndicate(devto): published census", res.get("url", "(no url)"))
     except urllib.error.HTTPError as e:
-        print(f"syndicate(devto): HTTP {e.code} — {e.read().decode('utf-8', 'replace')[:200]}")
+        print(f"syndicate(devto): census HTTP {e.code} — {e.read().decode('utf-8', 'replace')[:200]}")
+
+    # 2. Rotate 1 new canonical /learn/*.md guide per weekly run.
+    guide = pick_next_guide(existing)
+    if guide is None:
+        print("syndicate(devto): all queued /learn/ guides already syndicated")
+        return 0
+    guide_payload = {
+        "article": {
+            "title": guide["title"],
+            "published": True,
+            "body_markdown": guide["body_markdown"],
+            "tags": guide["tags"],
+            "canonical_url": guide["canonical_url"],
+        }
+    }
+    try:
+        res = _devto_write("https://dev.to/api/articles", "POST", guide_payload, key)
+        print("syndicate(devto): published guide", res.get("url", "(no url)"))
+    except urllib.error.HTTPError as e:
+        print(f"syndicate(devto): guide HTTP {e.code} — {e.read().decode('utf-8', 'replace')[:200]}")
     return 0
 
 
 def post_bluesky(digest, dry=False):
     handle = os.environ.get("BSKY_HANDLE", "").strip()
     pw = os.environ.get("BSKY_APP_PASSWORD", "").strip()
+    facets = link_facets(digest["bluesky_text"])
     if dry:
-        print(f"syndicate(bluesky): dry-run ({len(digest['bluesky_text'])} chars)\n{digest['bluesky_text']}")
+        print(f"syndicate(bluesky): dry-run ({len(digest['bluesky_text'])} chars, {len(facets)} facet(s))\n"
+              f"{digest['bluesky_text']}")
         return 0
     if not handle or not pw:
         print("syndicate(bluesky): BSKY_HANDLE/BSKY_APP_PASSWORD not set — skipped")
@@ -139,14 +282,17 @@ def post_bluesky(digest, dry=False):
     try:
         with urllib.request.urlopen(sess_req, timeout=20) as r:
             sess = json.loads(r.read().decode("utf-8"))
+        record = {
+            "$type": "app.bsky.feed.post",
+            "text": digest["bluesky_text"],
+            "createdAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        }
+        if facets:
+            record["facets"] = facets
         rec = {
             "repo": sess["did"],
             "collection": "app.bsky.feed.post",
-            "record": {
-                "$type": "app.bsky.feed.post",
-                "text": digest["bluesky_text"],
-                "createdAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-            },
+            "record": record,
         }
         post_req = urllib.request.Request(
             "https://bsky.social/xrpc/com.atproto.repo.createRecord",
@@ -172,7 +318,32 @@ def main():
         assert d["canonical_url"] == "https://tashan.sh/learn/mcp-supply-chain-watch"
         assert len(d["bluesky_text"]) <= 300
         assert "50.0%" in d["body_markdown"]
-        print("ok — syndicate digest & Bluesky length invariants hold")
+        assert "@v0.4.2" in d["body_markdown"]
+
+        u_str = "Check — metric · https://tashan.sh/learn/mcp-supply-chain-watch now."
+        fs = link_facets(u_str)
+        assert len(fs) == 1
+        idx = fs[0]["index"]
+        assert u_str.encode("utf-8")[idx["byteStart"]:idx["byteEnd"]].decode("utf-8") == "https://tashan.sh/learn/mcp-supply-chain-watch"
+
+        seen_canon = set()
+        for slug, tags in GUIDE_QUEUE:
+            g = load_learn_guide(slug, tags)
+            assert g is not None, f"missing guide markdown: {slug}"
+            assert g["title"], f"empty title for {slug}"
+            assert g["canonical_url"].startswith(f"{BASE}/learn/")
+            assert g["canonical_url"] not in seen_canon, f"duplicate canonical: {slug}"
+            seen_canon.add(g["canonical_url"])
+            assert "&rsquo;" not in g["body_markdown"], f"unescaped &rsquo; in {slug}"
+            assert not g["body_markdown"].lstrip().startswith(("Canonical:", "Measured:", "Source:"))
+            assert 1 <= len(g["tags"]) <= 4, f"tag count out of bounds for {slug}"
+            assert all(re.fullmatch(r"[a-z0-9]+", t) for t in g["tags"]), f"bad tag in {slug}: {g['tags']}"
+
+        assert pick_next_guide({})["slug"] == GUIDE_QUEUE[0][0]
+        assert pick_next_guide({f"{BASE}/learn/{GUIDE_QUEUE[0][0]}": 1})["slug"] == GUIDE_QUEUE[1][0]
+        assert pick_next_guide({f"{BASE}/learn/{s}": i for i, (s, _) in enumerate(GUIDE_QUEUE)}) is None
+
+        print("ok — syndicate digest, Dev.to 14-guide queue, and Bluesky byte-facet invariants hold")
         return 0
 
     raw = json.load(open(DATA, encoding="utf-8"))
