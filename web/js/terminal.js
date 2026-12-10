@@ -65,8 +65,7 @@
     box.appendChild(head); box.appendChild(listEl); box.appendChild(foot);
     pal.appendChild(box);
     document.body.appendChild(pal);
-    var qTimer;                                            // debounce: don't rescan the whole index every keystroke
-    input.addEventListener("input", function () { clearTimeout(qTimer); qTimer = setTimeout(function () { query(input.value); }, 90); });
+    input.addEventListener("input", function () { query(input.value); });
     pal.addEventListener("click", function (e) { if (e.target === pal) close(); });
   }
   window.tashanSearch = function () { open(); };
@@ -74,17 +73,27 @@
   document.addEventListener("click", function (e) {
     if (e.target.closest && e.target.closest("#heroSearch, [data-search]")) open();
   });
-  var opener;
+  var opener, closeTimer = null, isOpen = false;
   function open() {
-    if (!pal || !pal.hidden) return;
-    opener = document.activeElement;
+    if (!pal || isOpen) return;
+    if (closeTimer) { clearTimeout(closeTimer); closeTimer = null; }
+    if (pal.hidden) opener = document.activeElement;
+    isOpen = true;
     loadSearch(); pal.hidden = false; document.body.classList.add("pal-open");
+    void pal.offsetWidth;
+    pal.classList.add("is-open");
     input.value = ""; query(""); input.focus();
   }
   function close() {
-    if (!pal) return;
-    pal.hidden = true; document.body.classList.remove("pal-open");
+    if (!pal || !isOpen) return;
+    isOpen = false;
+    pal.classList.remove("is-open"); document.body.classList.remove("pal-open");
     if (opener && opener.focus) opener.focus();
+    clearTimeout(closeTimer);
+    closeTimer = setTimeout(function () {
+      if (!isOpen) pal.hidden = true;
+      closeTimer = null;
+    }, 240);
   }
   // CAPABILITIES BY TOKEN, RANKED — not by raw substring on the whole query. Jobs above are already
   // scored on how many typed words they contain; capabilities were matched with indexOf(q), so this
@@ -184,6 +193,18 @@
       r.addEventListener("click", function () { location.href = r.getAttribute("data-href"); });
     });
   }
+  function moveSel(next) {
+    var rows = listEl ? listEl.querySelectorAll(".pal__row") : null;
+    if (!rows || !rows.length) return;
+    next = Math.max(0, Math.min(next, rows.length - 1));
+    if (next === sel && rows[sel] && rows[sel].classList.contains("is-sel")) return;
+    if (rows[sel]) rows[sel].classList.remove("is-sel");
+    sel = next;
+    if (rows[sel]) {
+      rows[sel].classList.add("is-sel");
+      if (rows[sel].scrollIntoView) rows[sel].scrollIntoView({ block: "nearest" });
+    }
+  }
   function go() { var o = view[sel]; if (!o) return; location.href = o.href || capHref(o); }
   // slug is derived EXCEPT where the export ships an override — see index.js capHref. The derivation
   // must match build.py slugify() byte for byte, and `o.slug` wins when a collision made it wrong.
@@ -198,13 +219,13 @@
   // ---------- keys ----------
   document.addEventListener("keydown", function (e) {
     var typing = /^(input|textarea|select)$/i.test((e.target.tagName || ""));
-    if ((e.key === "k" || e.key === "K") && (e.metaKey || e.ctrlKey)) { e.preventDefault(); pal.hidden ? open() : close(); return; }
-    if (e.key === "/" && !typing && pal.hidden) { e.preventDefault(); open(); return; }
-    if (pal.hidden) return;
+    if ((e.key === "k" || e.key === "K") && (e.metaKey || e.ctrlKey)) { e.preventDefault(); isOpen ? close() : open(); return; }
+    if (e.key === "/" && !typing && !isOpen) { e.preventDefault(); open(); return; }
+    if (!isOpen) return;
     if (e.key === "Tab") { e.preventDefault(); input.focus(); }
     else if (e.key === "Escape") { close(); }
-    else if (e.key === "ArrowDown") { e.preventDefault(); sel = Math.min(sel + 1, view.length - 1); renderList(); }
-    else if (e.key === "ArrowUp") { e.preventDefault(); sel = Math.max(sel - 1, 0); renderList(); }
+    else if (e.key === "ArrowDown") { e.preventDefault(); moveSel(sel + 1); }
+    else if (e.key === "ArrowUp") { e.preventDefault(); moveSel(sel - 1); }
     else if (e.key === "Enter") { e.preventDefault(); go(); }
   });
 
@@ -297,7 +318,7 @@
     searchReady = window.tashanIndex().then(function (d) {
     caps = (d.capabilities || []).filter(function (c) { return c.id.indexOf("key:") !== 0; });
     caps.forEach(function (c) { c._s = (c.name + " " + c.id).toLowerCase(); });   // precompute search field once
-    if (!pal.hidden) query(input.value);
+    if (isOpen) query(input.value);
   }).then(function () {
     return window.tashanTasks().then(function (t) {
       if (!t) return;
@@ -311,11 +332,11 @@
       });
     }).catch(function () {});
     }).then(function () {
-      if (!pal.hidden) query(input.value);
+      if (isOpen) query(input.value);
     }).catch(function () {
       searchReady = null;
       window.__tashanIndexP = null;
-      if (!pal.hidden) listEl.textContent = "Search unavailable. Reopen search to retry.";
+      if (isOpen) listEl.textContent = "Search unavailable. Reopen search to retry.";
     });
     return searchReady;
   }
