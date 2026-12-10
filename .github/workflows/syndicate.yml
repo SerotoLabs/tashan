@@ -11,6 +11,14 @@ on:
         description: Print payloads without posting
         type: boolean
         default: true
+      target:
+        description: Which platform(s) to publish to when dry_run is false
+        type: choice
+        default: both
+        options:
+          - both
+          - devto
+          - bluesky
 
 permissions:
   contents: read
@@ -30,9 +38,15 @@ jobs:
           DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
           BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
           BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          DRY_RUN: ${{ inputs.dry_run }}
+          TARGET: ${{ inputs.target }}
         run: |
-          if [ "${{ inputs.dry_run }}" = "true" ]; then
+          if [ "$DRY_RUN" = "true" ]; then
             python3 pipeline/syndicate.py --dry-run
           else
-            python3 pipeline/syndicate.py --devto --bluesky
+            case "${TARGET:-both}" in
+              devto)   python3 pipeline/syndicate.py --devto ;;
+              bluesky) python3 pipeline/syndicate.py --bluesky ;;
+              *)       python3 pipeline/syndicate.py --devto --bluesky ;;
+            esac
           fi
