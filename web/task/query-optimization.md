@@ -20,9 +20,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Geosql](https://tashan.sh/capability/plugin-dekart-xyz-geosql-geosql.html) | 56 | 558 ★ | active |
 | 8 | [Data Agent Kit Starter Pack](https://tashan.sh/capability/plugin-gemini-cli-extensions-data-agent-kit-starter-pack-data-agent-kit-starter-pack.html) | 55 | 151 ★ | active |
 | 9 | [Neon](https://tashan.sh/capability/plugin-neondatabase-agent-skills-neon.html) | 53 | 81 ★ | active |
-| 10 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 49 | 22 ★ | active |
-| 11 | [BigQuery Data Analytics](https://tashan.sh/capability/plugin-gemini-cli-extensions-bigquery-data-analytics-bigquery-data-analytics.html) | 49 | 47 ★ | active |
-| 12 | [Cloud SQL PostgreSQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-postgresql-cloud-sql-postgresql.html) | 49 | 41 ★ | active |
+| 10 | [BigQuery Data Analytics](https://tashan.sh/capability/plugin-gemini-cli-extensions-bigquery-data-analytics-bigquery-data-analytics.html) | 49 | 47 ★ | active |
+| 11 | [Cloud SQL PostgreSQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-postgresql-cloud-sql-postgresql.html) | 49 | 41 ★ | active |
+| 12 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 48 | 22 ★ | active |
 | 13 | [Cloud SQL MySQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-mysql-cloud-sql-mysql.html) | 44 | 11 ★ | active |
 | 14 | [Cloud SQL Sqlserver](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-sqlserver-cloud-sql-sqlserver.html) | 43 | 7 ★ | active |
 | 15 | [Alloydb Omni](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-omni-alloydb-omni.html) | 41 | 4 ★ | active |
@@ -41,7 +41,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 28 | [Altimate Code](https://tashan.sh/capability/plugin-altimateai-altimate-claude-plugin-altimate-code.html) | 35 | 3 ★ | active |
 | 29 | [PostgreSQL](https://tashan.sh/capability/pkg-yawlabs-postgres-mcp.html) | 70 | 2k/wk | active |
 | 30 | [Querydig](https://tashan.sh/capability/pkg-querydig.html) | 67 | 1k/wk | active |
-| 31 | [Prodcheck](https://tashan.sh/capability/pkg-prodcheck.html) | 48 | 282/wk | active |
+| 31 | [Prodcheck · FarzamHabibi](https://tashan.sh/capability/pkg-prodcheck.html) | 48 | 282/wk | active |
 | 32 | [Sqlserver](https://tashan.sh/capability/pkg-cevelas-mcp-sqlserver.html) | 39 | 82/wk | active |
 
 ## What these numbers are not

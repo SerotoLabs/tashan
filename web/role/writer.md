@@ -22,12 +22,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Codedna](https://tashan.sh/capability/plugin-larens94-codedna-codedna.html) | 49 | 143 ★ | active |
 | 5 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 47 | 14 ★ | active |
 | 6 | [SEO Skills](https://tashan.sh/capability/plugin-seranking-seo-skills-seo-skills.html) | 46 | 100 ★ | active |
-| 7 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 45 | 381 ★ | active |
+| 7 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 44 | 381 ★ | active |
 | 8 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 43 | 32 ★ | active |
 | 9 | [Ru Text](https://tashan.sh/capability/plugin-talkstream-ru-text-ru-text.html) | 40 | 169 ★ | active |
 | 10 | [Natural Japanese](https://tashan.sh/capability/plugin-coji-natural-japanese-natural-japanese.html) | 37 | 123 ★ | active |
 | 11 | [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) | 71 | 5k/wk | active |
-| 12 | [Docusaurus Plugin](https://tashan.sh/capability/pkg-docusaurus-plugin-mcp-server.html) | 70 | 8k/wk | active |
+| 12 | [Docusaurus Plugin](https://tashan.sh/capability/pkg-docusaurus-plugin-mcp-server.html) | 69 | 8k/wk | active |
 | 13 | [Sanity](https://tashan.sh/capability/plugin-sanity-io-agent-toolkit-sanity.html) | 56 | 168 ★ | active |
 | 14 | [Imqueue](https://tashan.sh/capability/pkg-imqueue-mcp.html) | 56 | 315/wk | active |
 | 15 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 51 | 137 ★ | active |
@@ -40,9 +40,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 22 | [Openhop](https://tashan.sh/capability/plugin-naorsabag-openhop-openhop.html) | 42 | 40 ★ | active |
 | 23 | [Sdd · applica-software-guru](https://tashan.sh/capability/plugin-applica-software-guru-sdd-sdd.html) | 41 | 11 ★ | active |
 | 24 | [Bengo Toolkit](https://tashan.sh/capability/plugin-llamadrive-bengo-toolkit-bengo-toolkit.html) | 40 | 4 ★ | active |
-| 25 | [Akii SEO AI Search Optimizer](https://tashan.sh/capability/plugin-akii-technologies-ltd-akii-seo-ai-search-optimizer-akii-seo-ai-search-optimizer.html) | 38 | 73 ★ | active |
-| 26 | [Drift Detect](https://tashan.sh/capability/plugin-agent-sh-drift-detect-drift-detect.html) | 38 | 4 ★ | active |
-| 27 | [Adr Kit](https://tashan.sh/capability/plugin-rvdbreemen-adr-kit-adr-kit.html) | 38 | 4 ★ | active |
+| 25 | [Drift Detect](https://tashan.sh/capability/plugin-agent-sh-drift-detect-drift-detect.html) | 38 | 4 ★ | active |
+| 26 | [Adr Kit](https://tashan.sh/capability/plugin-rvdbreemen-adr-kit-adr-kit.html) | 38 | 4 ★ | active |
+| 27 | [Akii SEO AI Search Optimizer](https://tashan.sh/capability/plugin-akii-technologies-ltd-akii-seo-ai-search-optimizer-akii-seo-ai-search-optimizer.html) | 37 | 73 ★ | active |
 | 28 | [Jamdesk](https://tashan.sh/capability/plugin-jamdesk-jamdesk-claude-plugin-jamdesk.html) | 37 | 3 ★ | active |
 | 29 | [Sync Docs](https://tashan.sh/capability/plugin-agent-sh-sync-docs-sync-docs.html) | 37 | 3 ★ | active |
 | 30 | [Carbone Skill](https://tashan.sh/capability/plugin-carboneio-carbone-skill-carbone-skill.html) | 35 | 4 ★ | active |
@@ -51,13 +51,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 33 | [Adspirer Ads Agent](https://tashan.sh/capability/plugin-amekala-adspirer-mcp-plugin-adspirer-ads-agent.html) | 34 | 3 ★ | active |
 | 34 | [Html Skills](https://tashan.sh/capability/plugin-f-labs-io-agent-html-skills-html-skills.html) | 33 | 40 ★ | active |
 | 35 | [Idiolect](https://tashan.sh/capability/plugin-nagisanzenin-idiolect-idiolect.html) | 31 | 19 ★ | active |
-| 36 | [Post Bridge](https://tashan.sh/capability/plugin-post-bridge-hq-agent-mode-post-bridge.html) | 31 | 13 ★ | active |
-| 37 | [Excalidrawer](https://tashan.sh/capability/plugin-guohaonan-shy-excalidrawer-excalidrawer.html) | 31 | 3 ★ | active |
-| 38 | [Socials](https://tashan.sh/capability/plugin-brainrot-creations-socials-claude-code-plugin-socials.html) | 30 | 22 ★ | active |
+| 36 | [Excalidrawer](https://tashan.sh/capability/plugin-guohaonan-shy-excalidrawer-excalidrawer.html) | 31 | 3 ★ | active |
+| 37 | [Socials](https://tashan.sh/capability/plugin-brainrot-creations-socials-claude-code-plugin-socials.html) | 30 | 22 ★ | active |
+| 38 | [Post Bridge](https://tashan.sh/capability/plugin-post-bridge-hq-agent-mode-post-bridge.html) | 30 | 13 ★ | active |
 | 39 | [AI Slop](https://tashan.sh/capability/plugin-se-uhd-ai-slop-skill-ai-slop.html) | 30 | 8 ★ | active |
 | 40 | [Kroki Diagrams](https://tashan.sh/capability/plugin-smoldrago-kroki-diagrams-kroki-diagrams.html) | 27 | 5 ★ | active |
 
-Showing the top 40 of 208. The full ranked shelf is at https://tashan.sh/role/writer.html.
+Showing the top 40 of 222. The full ranked shelf is at https://tashan.sh/role/writer.html.
 
 ## What these numbers are not
 

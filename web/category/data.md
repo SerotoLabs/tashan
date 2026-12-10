@@ -15,44 +15,44 @@ Ranked by the tashan score
 | 2 | [Mapbox](https://tashan.sh/capability/pkg-mapbox-mcp-server.html) | 77 | 5k/wk | active |
 | 3 | [Todos](https://tashan.sh/capability/pkg-hasna-todos.html) | 75 | 57k/wk | active |
 | 4 | [Dataforseo](https://tashan.sh/capability/pkg-dataforseo-mcp-server.html) | 75 | 20k/wk | active |
-| 5 | [Antv Infographic Skills](https://tashan.sh/capability/plugin-antvis-infographic-antv-infographic-skills.html) | 74 | 7k ★ | active |
+| 5 | [Antv Infographic Skills](https://tashan.sh/capability/plugin-antvis-infographic-antv-infographic-skills.html) | 73 | 7k ★ | active |
 | 6 | [Power BI Authoring MCP Server (Local)](https://tashan.sh/capability/pkg-microsoft-powerbi-modeling-mcp.html) | 73 | 10k/wk | active |
-| 7 | [Hotlens](https://tashan.sh/capability/pkg-hotlens-mcp.html) | 73 | 6k/wk | active |
+| 7 | [Databrainhq](https://tashan.sh/capability/pkg-databrainhq-mcp-server.html) | 73 | 891/wk | active |
 | 8 | [Powerbi Modeling MCP Win32 X64](https://tashan.sh/capability/pkg-microsoft-powerbi-modeling-mcp-win32-x64.html) | 72 | 7k/wk | active |
-| 9 | [Analytics](https://tashan.sh/capability/pkg-armature-tech-mcp-analytics.html) | 72 | 582/wk | active |
-| 10 | [Abap Adt Compact](https://tashan.sh/capability/pkg-mcp-abap-adt-compact.html) | 71 | 3k/wk | active |
-| 11 | [GRID Agent Tools](https://tashan.sh/capability/pkg-grid-is-agent-tools.html) | 71 | 630/wk | active |
-| 12 | [Claude SEO](https://tashan.sh/capability/plugin-agricidaniel-claude-seo-claude-seo.html) | 70 | 12k ★ | active |
-| 13 | [Openrag](https://tashan.sh/capability/plugin-langflow-ai-openrag-openrag.html) | 70 | 5k ★ | active |
-| 14 | [Ads MCP For Snapchat](https://tashan.sh/capability/pkg-ads-mcp-for-snapchat.html) | 70 | 2k/wk | active |
-| 15 | [Polite Crawler](https://tashan.sh/capability/pkg-polite-crawler-mcp.html) | 70 | 2k/wk | active |
-| 16 | [Search Visibility](https://tashan.sh/capability/pkg-search-visibility.html) | 69 | 2k/wk | active |
-| 17 | [Hoi4 Agent Tools](https://tashan.sh/capability/pkg-hoi4-agent-tools.html) | 69 | 2k/wk | active |
-| 18 | [D365 F&O X++](https://tashan.sh/capability/pkg-d365fo-mcp.html) | 69 | 1k/wk | active |
-| 19 | [DataToll Commercial Intel](https://tashan.sh/capability/pkg-datatoll-mcp.html) | 68 | 2k/wk | active |
-| 20 | [Nvidia Skills](https://tashan.sh/capability/plugin-nvidia-skills-nvidia-skills.html) | 66 | 3k ★ | active |
-| 21 | [Earth2studio](https://tashan.sh/capability/plugin-nvidia-earth2studio-earth2studio.html) | 66 | 1k ★ | active |
-| 22 | [Automode](https://tashan.sh/capability/plugin-mralexivy-automode-automode.html) | 66 | 273 ★ | active |
-| 23 | [Lighthouse](https://tashan.sh/capability/pkg-lighthouse-mcp.html) | 66 | 2k/wk | active |
-| 24 | [Log10x](https://tashan.sh/capability/pkg-log10x-mcp.html) | 66 | 925/wk | active |
-| 25 | [YouTube Keyword Suggestions](https://tashan.sh/capability/pkg-mambalabsdev-mcp-youtube-keyword-suggestions.html) | 65 | 1k/wk | active |
-| 26 | [Borgo](https://tashan.sh/capability/pkg-abcastor-borgo.html) | 65 | 1k/wk | active |
-| 27 | [Ga4](https://tashan.sh/capability/pkg-mcp-ga4.html) | 65 | 610/wk | active |
-| 28 | [Romanian companies](https://tashan.sh/capability/pkg-foreverworks-mcp-romania-companies.html) | 65 | 550/wk | active |
-| 29 | [Daft](https://tashan.sh/capability/plugin-eventual-inc-daft-daft.html) | 64 | 6k ★ | active |
-| 30 | [Hatchlight](https://tashan.sh/capability/pkg-hatchlight.html) | 64 | 1k/wk | active |
-| 31 | [Open Data B2B & Compliance MCP Servers](https://tashan.sh/capability/pkg-open-data-mcp-servers.html) | 64 | 1k/wk | active |
-| 32 | [BuddyGeo Maps, Geocoding & AI Address Repair](https://tashan.sh/capability/pkg-buddygeo-mcp-server.html) | 64 | 1k/wk | active |
-| 33 | [Clinical Trials Sponsor Pipeline](https://tashan.sh/capability/pkg-mambalabsdev-mcp-clinical-trials-sponsor-pipeline.html) | 64 | 987/wk | active |
-| 34 | [Likee Creators Videos](https://tashan.sh/capability/pkg-mambalabsdev-mcp-likee-creators-videos.html) | 64 | 960/wk | active |
-| 35 | [Axeos](https://tashan.sh/capability/pkg-axeos-mcp.html) | 64 | 916/wk | active |
-| 36 | [Metabase · ai-1luvc0d3](https://tashan.sh/capability/pkg-ai-1luvc0d3-metabase-mcp.html) | 64 | 564/wk | active |
-| 37 | [Agent Steward](https://tashan.sh/capability/pkg-agent-steward.html) | 64 | 490/wk | active |
-| 38 | [US Government Data Analyst](https://tashan.sh/capability/pkg-data-analyst-mcp.html) | 64 | 480/wk | active |
-| 39 | [Sharpapi](https://tashan.sh/capability/pkg-sharp-api-mcp-server.html) | 63 | 916/wk | active |
-| 40 | [Us Warn Layoff Notices](https://tashan.sh/capability/pkg-mambalabsdev-mcp-us-warn-layoff-notices.html) | 63 | 868/wk | active |
+| 9 | [hypequery ClickHouse](https://tashan.sh/capability/pkg-hypequery-mcp.html) | 72 | 5k/wk | active |
+| 10 | [Analytics](https://tashan.sh/capability/pkg-armature-tech-mcp-analytics.html) | 72 | 582/wk | active |
+| 11 | [Powerbi Modeling MCP Linux X64](https://tashan.sh/capability/pkg-microsoft-powerbi-modeling-mcp-linux-x64.html) | 71 | 4k/wk | active |
+| 12 | [Hotlens](https://tashan.sh/capability/pkg-hotlens-mcp.html) | 71 | 3k/wk | active |
+| 13 | [Abap Adt Compact](https://tashan.sh/capability/pkg-mcp-abap-adt-compact.html) | 71 | 3k/wk | active |
+| 14 | [GRID Agent Tools](https://tashan.sh/capability/pkg-grid-is-agent-tools.html) | 71 | 630/wk | active |
+| 15 | [Claude SEO](https://tashan.sh/capability/plugin-agricidaniel-claude-seo-claude-seo.html) | 70 | 12k ★ | active |
+| 16 | [Openrag](https://tashan.sh/capability/plugin-langflow-ai-openrag-openrag.html) | 70 | 5k ★ | active |
+| 17 | [MCP for Snapchat Ads](https://tashan.sh/capability/pkg-ads-mcp-for-snapchat.html) | 70 | 2k/wk | active |
+| 18 | [Polite Crawler](https://tashan.sh/capability/pkg-polite-crawler-mcp.html) | 70 | 2k/wk | active |
+| 19 | [Hoi4 Agent Tools](https://tashan.sh/capability/pkg-hoi4-agent-tools.html) | 69 | 2k/wk | active |
+| 20 | [WireCat beeline](https://tashan.sh/capability/pkg-wirecat-beeline-cli.html) | 69 | 1k/wk | active |
+| 21 | [Energy Data Research](https://tashan.sh/capability/pkg-openanysi-energy-data-research-mcp.html) | 69 | 1k/wk | active |
+| 22 | [Walmart Product Research](https://tashan.sh/capability/pkg-openanysi-walmart-product-research-mcp.html) | 69 | 1k/wk | active |
+| 23 | [Chess Game Research](https://tashan.sh/capability/pkg-openanysi-chess-game-research-mcp.html) | 69 | 1k/wk | active |
+| 24 | [D365 F&O X++](https://tashan.sh/capability/pkg-d365fo-mcp.html) | 69 | 1k/wk | active |
+| 25 | [Website Quality Audit](https://tashan.sh/capability/pkg-openanysi-website-quality-audit-mcp.html) | 69 | 968/wk | active |
+| 26 | [Search Visibility](https://tashan.sh/capability/pkg-search-visibility.html) | 68 | 2k/wk | active |
+| 27 | [Lab019](https://tashan.sh/capability/pkg-lab019-mcp.html) | 68 | 1k/wk | active |
+| 28 | [DataToll Commercial Intel](https://tashan.sh/capability/pkg-datatoll-mcp.html) | 67 | 2k/wk | active |
+| 29 | [Scrapingrabbit](https://tashan.sh/capability/pkg-scrapingrabbit-mcp.html) | 67 | 1k/wk | active |
+| 30 | [Log10x](https://tashan.sh/capability/pkg-log10x-mcp.html) | 67 | 1k/wk | active |
+| 31 | [Nvidia Skills](https://tashan.sh/capability/plugin-nvidia-skills-nvidia-skills.html) | 66 | 3k ★ | active |
+| 32 | [Earth2studio](https://tashan.sh/capability/plugin-nvidia-earth2studio-earth2studio.html) | 66 | 1k ★ | active |
+| 33 | [Automode](https://tashan.sh/capability/plugin-mralexivy-automode-automode.html) | 66 | 273 ★ | active |
+| 34 | [Lighthouse](https://tashan.sh/capability/pkg-lighthouse-mcp.html) | 66 | 2k/wk | active |
+| 35 | [U.S. Government Public Data](https://tashan.sh/capability/pkg-us-gov-public-data.html) | 66 | 1k/wk | active |
+| 36 | [Baidu](https://tashan.sh/capability/pkg-hasdata-baidu-mcp.html) | 66 | 236/wk | active |
+| 37 | [Tiktok Shop](https://tashan.sh/capability/pkg-hasdata-tiktok-shop-mcp.html) | 66 | 226/wk | active |
+| 38 | [Borgo](https://tashan.sh/capability/pkg-abcastor-borgo.html) | 65 | 1k/wk | active |
+| 39 | [YouTube Data](https://tashan.sh/capability/pkg-youtube-data-mcp.html) | 65 | 580/wk | active |
+| 40 | [Romanian companies](https://tashan.sh/capability/pkg-foreverworks-mcp-romania-companies.html) | 65 | 550/wk | active |
 
-Showing the top 40 of 476. The full ranked shelf is at https://tashan.sh/category/data.html.
+Showing the top 40 of 567. The full ranked shelf is at https://tashan.sh/category/data.html.
 
 ## What these numbers are not
 

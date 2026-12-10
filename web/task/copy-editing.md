@@ -30,7 +30,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Xcomet](https://tashan.sh/capability/pkg-xcomet-mcp-server.html) | 41 | 148/wk | active |
 | 18 | [Langapi](https://tashan.sh/capability/pkg-langapi-mcp-server.html) | 39 | 39/wk | active |
 | 19 | [Getlinnk](https://tashan.sh/capability/pkg-getlinnk-mcp-server.html) | 39 | 30/wk | active |
-| 20 | [I18n Le](https://tashan.sh/capability/pkg-i18n-le-mcp.html) | 46 | 190/wk | active |
+| 20 | [L10n.dev - AI Localization Agent](https://tashan.sh/capability/pkg-ai-l10n-mcp.html) | 37 | 70/wk | active |
+| 21 | [I18n Codelens](https://tashan.sh/capability/pkg-i18n-codelens-mcp.html) | 37 | 43/wk | active |
+| 22 | [I18n Le](https://tashan.sh/capability/pkg-i18n-le-mcp.html) | 46 | 190/wk | active |
 
 ## What these numbers are not
 

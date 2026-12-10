@@ -1,12 +1,12 @@
 {
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
-  "full": 1123,
+  "full": 1122,
   "grade": 3817,
-  "n": 147309,
-  "scan": 11096,
-  "score": 89184,
-  "task": 5935
+  "n": 151522,
+  "scan": 11287,
+  "score": 91153,
+  "task": 6032
  },
  "axes": [
   {
@@ -31,7 +31,7 @@
   }
  ],
  "headline": {
-  "graded_pct": 22,
+  "graded_pct": 23,
   "scanned_pct": 100,
   "scored_pct": 97,
   "tasked_pct": 50,
@@ -133,6 +133,15 @@
    "name": "@copilotkit/aimock"
   },
   {
+   "downloads": 417822,
+   "id": "pkg:@oh-my-pi/pi-mnemopi",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "@oh-my-pi/pi-mnemopi"
+  },
+  {
    "downloads": 416905,
    "id": "pkg:mcporter",
    "kind": "npm",
@@ -140,15 +149,6 @@
     "grade"
    ],
    "name": "mcporter"
-  },
-  {
-   "downloads": 381059,
-   "id": "pkg:@oh-my-pi/pi-mnemopi",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@oh-my-pi/pi-mnemopi"
   },
   {
    "downloads": 328553,
@@ -312,6 +312,16 @@
    "name": "figma-developer-mcp"
   },
   {
+   "downloads": 133599,
+   "id": "pkg:@azure/mcp-win32-x64",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@azure/mcp-win32-x64"
+  },
+  {
    "downloads": 124337,
    "id": "pkg:@shopify/dev-mcp",
    "kind": "npm",
@@ -405,33 +415,24 @@
     "task"
    ],
    "name": "@eslint/mcp"
-  },
-  {
-   "downloads": 87383,
-   "id": "pkg:@tobilu/qmd",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@tobilu/qmd"
   }
  ],
  "tiers": {
   "top100": {
-   "full": 42,
-   "grade": 46,
+   "full": 40,
+   "grade": 44,
    "n": 100,
    "scan": 100,
    "score": 97,
-   "task": 72
+   "task": 69
   },
   "top1000": {
-   "full": 186,
-   "grade": 224,
+   "full": 190,
+   "grade": 234,
    "n": 1000,
    "scan": 1000,
-   "score": 972,
-   "task": 500
+   "score": 973,
+   "task": 503
   }
  }
 }

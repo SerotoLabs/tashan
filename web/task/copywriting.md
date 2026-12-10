@@ -21,9 +21,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 8 | [Etincel Nonfiction](https://tashan.sh/capability/pkg-etincel.html) | 43 | 209/wk | active |
 | 9 | [Humanize · smykla-skalski](https://tashan.sh/capability/plugin-smykla-skalski-sai-humanize.html) | 42 | 1 marketplaces | — |
 | 10 | [Velocms](https://tashan.sh/capability/pkg-velocms-mcp.html) | 42 | 67/wk | active |
-| 11 | [Overgrow](https://tashan.sh/capability/plugin-zhizdev-overgrow-overgrow.html) | 29 | 7 ★ | abandoned |
+| 11 | [Overgrow](https://tashan.sh/capability/plugin-zhizdev-overgrow-overgrow.html) | 28 | 7 ★ | abandoned |
 | 12 | [Cmskite](https://tashan.sh/capability/pkg-cmskite-mcp.html) | not scored | 58/wk | abandoned |
-| 13 | [Misarblog](https://tashan.sh/capability/pkg-misarblog-mcp.html) | 48 | 161/wk | active |
+| 13 | [Misarblog](https://tashan.sh/capability/pkg-misarblog-mcp.html) | 47 | 161/wk | active |
 
 ## What these numbers are not
 

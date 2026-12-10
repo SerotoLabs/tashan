@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Orchestra](https://tashan.sh/capability/plugin-orchestra-hq-orchestra-skills-orchestra.html) | 41 | 9 ★ | active |
+| 1 | [Orchestra](https://tashan.sh/capability/plugin-orchestra-hq-orchestra-skills-orchestra.html) | 40 | 9 ★ | active |
 | 2 | [Whodb](https://tashan.sh/capability/plugin-clidey-whodb-whodb.html) | 63 | 5k ★ | active |
 | 3 | [Fiftyone](https://tashan.sh/capability/plugin-voxel51-fiftyone-skills-fiftyone.html) | 49 | 37 ★ | active |
 | 4 | [Akf](https://tashan.sh/capability/plugin-hmakt99-akf-akf.html) | 41 | 13 ★ | active |
@@ -19,7 +19,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Alation](https://tashan.sh/capability/plugin-alation-alation-plugins-alation.html) | 39 | 6 ★ | active |
 | 7 | [Monte Carlo Agent Toolkit](https://tashan.sh/capability/plugin-monte-carlo-data-mc-agent-toolkit-monte-carlo-agent-toolkit.html) | 49 | 90 ★ | active |
 | 8 | [Atlan](https://tashan.sh/capability/plugin-atlanhq-agent-toolkit-atlan.html) | 48 | 32 ★ | active |
-| 9 | [Knowledge Catalog](https://tashan.sh/capability/plugin-gemini-cli-extensions-knowledge-catalog-knowledge-catalog.html) | 48 | 25 ★ | active |
+| 9 | [Knowledge Catalog](https://tashan.sh/capability/plugin-gemini-cli-extensions-knowledge-catalog-knowledge-catalog.html) | 47 | 25 ★ | active |
 | 10 | [Sift](https://tashan.sh/capability/pkg-heyife-siftdata.html) | 69 | 2k/wk | active |
 | 11 | [Icedq](https://tashan.sh/capability/pkg-icedq-mcp-server.html) | 47 | 205/wk | active |
 | 12 | [Mxstage](https://tashan.sh/capability/pkg-mxstage-mxstage.html) | 47 | 185/wk | active |

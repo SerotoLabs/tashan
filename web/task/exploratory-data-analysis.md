@@ -26,33 +26,33 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 13 | [Fullstory · fullstorydev](https://tashan.sh/capability/plugin-fullstorydev-fullstory-skills-fullstory.html) | 36 | 9 ★ | abandoned |
 | 14 | [Samarth Gtm](https://tashan.sh/capability/pkg-samarth-gtm-mcp.html) | 67 | 2k/wk | active |
 | 15 | [Scopewalker](https://tashan.sh/capability/pkg-scopewalker-mcp.html) | 41 | 370/wk | active |
-| 16 | [Apple Podcasts](https://tashan.sh/capability/pkg-conorbronsdon-apple-podcasts-mcp.html) | 39 | 248/wk | active |
+| 16 | [Apple Podcasts](https://tashan.sh/capability/pkg-conorbronsdon-apple-podcasts-mcp.html) | 38 | 248/wk | active |
 | 17 | [Docs Skills](https://tashan.sh/capability/pkg-docs-skills.html) | 48 | 371/wk | active |
-| 18 | [Appfigures](https://tashan.sh/capability/pkg-appfigures-cli.html) | 46 | 159/wk | abandoned |
+| 18 | [Appfigures](https://tashan.sh/capability/pkg-appfigures-cli.html) | 45 | 159/wk | abandoned |
 | 19 | [Nevent](https://tashan.sh/capability/pkg-mcp-nevent.html) | 41 | 210/wk | active |
 | 20 | [Ainative Gtm](https://tashan.sh/capability/pkg-ainative-gtm-mcp.html) | 40 | 124/wk | active |
 | 21 | [Rolli](https://tashan.sh/capability/pkg-rolli-mcp.html) | 38 | 148/wk | abandoned |
-| 22 | [Clarity](https://tashan.sh/capability/pkg-microsoft-clarity-mcp-server.html) | 75 | 33k/wk | active |
-| 23 | [Memlab](https://tashan.sh/capability/pkg-memlab-mcp-server.html) | 75 | 4k/wk | active |
-| 24 | [Analytics](https://tashan.sh/capability/pkg-armature-tech-mcp-analytics.html) | 72 | 582/wk | active |
-| 25 | [Metabase · ai-1luvc0d3](https://tashan.sh/capability/pkg-ai-1luvc0d3-metabase-mcp.html) | 64 | 564/wk | active |
-| 26 | [Tokentrace](https://tashan.sh/capability/pkg-tokentrace.html) | 63 | 365/wk | active |
-| 27 | [Nextanalytica](https://tashan.sh/capability/pkg-nextanalytica-mcp.html) | 60 | 625/wk | active |
-| 28 | [IRIS Data & Analytics](https://tashan.sh/capability/pkg-iris-mcp-data.html) | 60 | 623/wk | active |
-| 29 | [Umami Compass](https://tashan.sh/capability/pkg-umami-compass.html) | 60 | 291/wk | active |
-| 30 | [GA4 + Google Search Console + Bing](https://tashan.sh/capability/pkg-ga4-gsc-mcp.html) | 59 | 510/wk | active |
-| 31 | [Census Data Guide Compare](https://tashan.sh/capability/pkg-mrfentmen-census-data-guide-mcp.html) | 56 | 376/wk | active |
-| 32 | [data label tracker Tracker](https://tashan.sh/capability/pkg-mrfentmen-data-label-tracker-mcp.html) | 49 | 75/wk | active |
-| 33 | [Oecd](https://tashan.sh/capability/pkg-mrfentmen-oecd-mcp.html) | 47 | 354/wk | active |
-| 34 | [Umami](https://tashan.sh/capability/pkg-asif2bd-umami-mcp.html) | 46 | 352/wk | active |
-| 35 | [CSV](https://tashan.sh/capability/pkg-mrfentmen-csv-mcp.html) | 46 | 308/wk | active |
-| 36 | [Cryptoquant](https://tashan.sh/capability/pkg-cryptoquant-mcp.html) | 46 | 259/wk | active |
-| 37 | [X402 Ads](https://tashan.sh/capability/pkg-forgemeshlabs-x402-ads-mcp.html) | 46 | 256/wk | active |
-| 38 | [Umami · mikusnuz](https://tashan.sh/capability/pkg-mikusnuz-umami-mcp.html) | 46 | 97/wk | active |
-| 39 | [Rybbit](https://tashan.sh/capability/pkg-rybbit-mcp.html) | 45 | 273/wk | active |
-| 40 | [College Scorecard](https://tashan.sh/capability/pkg-college-scorecard-mcp.html) | 45 | 262/wk | active |
+| 22 | [Yandex Metrica · BoxLab-Ltd](https://tashan.sh/capability/pkg-yandex-metrica-mcp.html) | 37 | 146/wk | active |
+| 23 | [Clarity](https://tashan.sh/capability/pkg-microsoft-clarity-mcp-server.html) | 75 | 33k/wk | active |
+| 24 | [Memlab](https://tashan.sh/capability/pkg-memlab-mcp-server.html) | 75 | 4k/wk | active |
+| 25 | [hypequery ClickHouse](https://tashan.sh/capability/pkg-hypequery-mcp.html) | 72 | 5k/wk | active |
+| 26 | [Analytics](https://tashan.sh/capability/pkg-armature-tech-mcp-analytics.html) | 72 | 582/wk | active |
+| 27 | [Lodd](https://tashan.sh/capability/pkg-lodd-mcp-server.html) | 67 | 692/wk | active |
+| 28 | [Tokentrace](https://tashan.sh/capability/pkg-tokentrace.html) | 62 | 365/wk | active |
+| 29 | [YouTube Advanced Suite](https://tashan.sh/capability/pkg-plaudo-yt.html) | 61 | 615/wk | active |
+| 30 | [Nextanalytica](https://tashan.sh/capability/pkg-nextanalytica-mcp.html) | 60 | 625/wk | active |
+| 31 | [Mitr Analytics](https://tashan.sh/capability/pkg-mitr-analytics-mcp.html) | 60 | 346/wk | active |
+| 32 | [Umami Compass](https://tashan.sh/capability/pkg-umami-compass.html) | 60 | 291/wk | active |
+| 33 | [Metabase · ai-1luvc0d3](https://tashan.sh/capability/pkg-ai-1luvc0d3-metabase-mcp.html) | 60 | 276/wk | active |
+| 34 | [GA4 + Google Search Console + Bing](https://tashan.sh/capability/pkg-ga4-gsc-mcp.html) | 59 | 510/wk | active |
+| 35 | [Census Data Guide Compare](https://tashan.sh/capability/pkg-mrfentmen-census-data-guide-mcp.html) | 56 | 376/wk | active |
+| 36 | [IRIS Data & Analytics](https://tashan.sh/capability/pkg-iris-mcp-data.html) | 52 | 88/wk | active |
+| 37 | [data label tracker Tracker](https://tashan.sh/capability/pkg-mrfentmen-data-label-tracker-mcp.html) | 49 | 75/wk | active |
+| 38 | [Oecd](https://tashan.sh/capability/pkg-mrfentmen-oecd-mcp.html) | 47 | 354/wk | active |
+| 39 | [Umami](https://tashan.sh/capability/pkg-asif2bd-umami-mcp.html) | 46 | 352/wk | active |
+| 40 | [CSV](https://tashan.sh/capability/pkg-mrfentmen-csv-mcp.html) | 46 | 308/wk | active |
 
-Showing the top 40 of 54. The full ranked shelf is at https://tashan.sh/task/exploratory-data-analysis.html.
+Showing the top 40 of 65. The full ranked shelf is at https://tashan.sh/task/exploratory-data-analysis.html.
 
 ## What these numbers are not
 

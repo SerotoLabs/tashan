@@ -18,14 +18,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Wooyun Legacy](https://tashan.sh/capability/plugin-tanweai-wooyun-legacy-wooyun-legacy.html) | not scored | 2k ★ | abandoned |
 | 6 | [Cybersecurity Skills](https://tashan.sh/capability/plugin-mukul975-anthropic-cybersecurity-skills-cybersecurity-skills.html) | 71 | 33k ★ | active |
 | 7 | [Ifixai](https://tashan.sh/capability/plugin-ifixai-ai-ifixai-ifixai.html) | 70 | 13k ★ | active |
-| 8 | [PR Risk Score (opendrs)](https://tashan.sh/capability/pkg-error-path-opendrs.html) | 61 | 379/wk | active |
-| 9 | [Risk Calculation](https://tashan.sh/capability/pkg-risk-calculation-mcp.html) | 60 | 432/wk | active |
+| 8 | [PR Risk Score (opendrs)](https://tashan.sh/capability/pkg-error-path-opendrs.html) | 60 | 379/wk | active |
+| 9 | [Risk Calculation](https://tashan.sh/capability/pkg-risk-calculation-mcp.html) | 59 | 432/wk | active |
 | 10 | [Grc](https://tashan.sh/capability/pkg-nozomtechs-grc-mcp.html) | 51 | 239/wk | active |
-| 11 | [Reins](https://tashan.sh/capability/pkg-r2rlabs-reins.html) | 49 | 508/wk | active |
+| 11 | [Reins](https://tashan.sh/capability/pkg-r2rlabs-reins.html) | 46 | 105/wk | active |
 | 12 | [Chainward](https://tashan.sh/capability/pkg-chainward-mcp-server.html) | 45 | 196/wk | active |
-| 13 | [Deadchannel](https://tashan.sh/capability/pkg-deadchannel-mcp.html) | 43 | 353/wk | active |
-| 14 | [Crypto Signals](https://tashan.sh/capability/pkg-forgemeshlabs-crypto-signals-mcp.html) | 43 | 186/wk | active |
+| 13 | [Deadchannel](https://tashan.sh/capability/pkg-deadchannel-mcp.html) | 42 | 353/wk | active |
+| 14 | [Crypto Signals](https://tashan.sh/capability/pkg-forgemeshlabs-crypto-signals-mcp.html) | 42 | 186/wk | active |
 | 15 | [Walletbureau](https://tashan.sh/capability/pkg-walletbureau-mcp.html) | 38 | 152/wk | active |
+| 16 | [Legal Doc Analyzer](https://tashan.sh/capability/pkg-legal-doc-analyzer.html) | 37 | 139/wk | active |
+| 17 | [Pairbook](https://tashan.sh/capability/pkg-pairbook-mcp.html) | not scored | 120/wk | abandoned |
 
 ## What these numbers are not
 

@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Comfyui](https://tashan.sh/capability/pkg-comfyui-mcp.html) | 70 | 16k/wk | active |
-| 2 | [Webmotion](https://tashan.sh/capability/plugin-superhq-ai-webmotion-webmotion.html) | 39 | 5 ★ | active |
+| 2 | [Webmotion](https://tashan.sh/capability/plugin-superhq-ai-webmotion-webmotion.html) | 38 | 5 ★ | active |
 | 3 | [Sanzaru](https://tashan.sh/capability/plugin-tjc-lp-sanzaru-sanzaru.html) | 28 | 6 ★ | active |
 | 4 | [Touchdesigner](https://tashan.sh/capability/pkg-touchdesigner-mcp-server.html) | 71 | 4k/wk | active |
 | 5 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 51 | 137 ★ | active |
@@ -25,13 +25,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Animated Sketch Diagram](https://tashan.sh/capability/plugin-oldyade-animated-sketch-diagram-animated-sketch-diagram.html) | 30 | 11 ★ | active |
 | 13 | [Gemini](https://tashan.sh/capability/pkg-chrischall-gemini-mcp.html) | 60 | 464/wk | active |
 | 14 | [Raven](https://tashan.sh/capability/pkg-raven-mcp.html) | 55 | 184/wk | active |
-| 15 | [Agent Canvas](https://tashan.sh/capability/pkg-modellix-agent-canvas.html) | 45 | 276/wk | active |
+| 15 | [Agent Canvas](https://tashan.sh/capability/pkg-modellix-agent-canvas.html) | 44 | 276/wk | active |
 | 16 | [Rendobar](https://tashan.sh/capability/pkg-rendobar-mcp.html) | 43 | 197/wk | active |
-| 17 | [Image](https://tashan.sh/capability/pkg-mcp-image.html) | 65 | 1k/wk | active |
+| 17 | [Image](https://tashan.sh/capability/pkg-mcp-image.html) | 64 | 1k/wk | active |
 | 18 | [Runware](https://tashan.sh/capability/pkg-runware-mcp.html) | 54 | 305/wk | active |
-| 19 | [Vaaya](https://tashan.sh/capability/pkg-vaaya-mcp.html) | 53 | 197/wk | active |
-| 20 | [Runapi](https://tashan.sh/capability/pkg-runapi-ai-mcp.html) | 52 | 468/wk | active |
-| 21 | [Rivemcp](https://tashan.sh/capability/pkg-rivemcp.html) | 52 | 362/wk | active |
+| 19 | [Runapi](https://tashan.sh/capability/pkg-runapi-ai-mcp.html) | 52 | 468/wk | active |
+| 20 | [Rivemcp](https://tashan.sh/capability/pkg-rivemcp.html) | 52 | 362/wk | active |
+| 21 | [Vaaya](https://tashan.sh/capability/pkg-vaaya-mcp.html) | 52 | 197/wk | active |
 | 22 | [Kodelyth Ecc](https://tashan.sh/capability/pkg-kodelyth-ecc.html) | 44 | 307/wk | active |
 | 23 | [GlianaAI](https://tashan.sh/capability/pkg-gliana-ai-mcp.html) | 43 | 239/wk | active |
 | 24 | [Vaaya CLI](https://tashan.sh/capability/pkg-vaaya-cli.html) | 43 | 164/wk | active |
@@ -42,17 +42,17 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 29 | [Gpt Image 2](https://tashan.sh/capability/pkg-runapi-ai-gpt-image-2-mcp.html) | 41 | 210/wk | active |
 | 30 | [Chutes Media](https://tashan.sh/capability/pkg-chutes-media-mcp.html) | 40 | 98/wk | active |
 | 31 | [Qwen Image](https://tashan.sh/capability/pkg-runapi-ai-qwen-image-mcp.html) | 37 | 181/wk | active |
-| 32 | [Pixel Plugin](https://tashan.sh/capability/plugin-willibrandon-pixel-plugin-pixel-plugin.html) | 36 | 291 ★ | stable |
-| 33 | [Codesign](https://tashan.sh/capability/pkg-imgly-codesign-mcp.html) | 83 | 64k/wk | active |
-| 34 | [Diffusers](https://tashan.sh/capability/plugin-huggingface-diffusers-diffusers.html) | 73 | 35k ★ | active |
-| 35 | [Kolbo](https://tashan.sh/capability/pkg-kolbo-mcp.html) | 72 | 5k/wk | active |
-| 36 | [Cc0 Library](https://tashan.sh/capability/pkg-cc0-library-mcp.html) | 69 | 2k/wk | active |
-| 37 | [Svg To Video](https://tashan.sh/capability/pkg-gehdoc-svg-to-video.html) | 69 | 1k/wk | active |
-| 38 | [Pixeldojo](https://tashan.sh/capability/pkg-pixeldojo-mcp.html) | 68 | 1k/wk | active |
-| 39 | [Wiro](https://tashan.sh/capability/pkg-wiro-ai-wiro-mcp.html) | 68 | 820/wk | active |
-| 40 | [Nudg](https://tashan.sh/capability/pkg-nudg-core.html) | 67 | 899/wk | active |
+| 32 | [Distribea](https://tashan.sh/capability/pkg-distribea-mcp.html) | 37 | 98/wk | active |
+| 33 | [Corent](https://tashan.sh/capability/pkg-corent-mcp.html) | 37 | 57/wk | active |
+| 34 | [Pixel Plugin](https://tashan.sh/capability/plugin-willibrandon-pixel-plugin-pixel-plugin.html) | 36 | 291 ★ | stable |
+| 35 | [Codesign](https://tashan.sh/capability/pkg-imgly-codesign-mcp.html) | 84 | 75k/wk | active |
+| 36 | [Diffusers](https://tashan.sh/capability/plugin-huggingface-diffusers-diffusers.html) | 73 | 35k ★ | active |
+| 37 | [Kolbo](https://tashan.sh/capability/pkg-kolbo-mcp.html) | 72 | 5k/wk | active |
+| 38 | [Pixeldojo](https://tashan.sh/capability/pkg-pixeldojo-mcp.html) | 71 | 2k/wk | active |
+| 39 | [Cutpro](https://tashan.sh/capability/pkg-cutpro-mcp.html) | 69 | 1k/wk | active |
+| 40 | [Svg To Video](https://tashan.sh/capability/pkg-gehdoc-svg-to-video.html) | 69 | 1k/wk | active |
 
-Showing the top 40 of 90. The full ranked shelf is at https://tashan.sh/task/animation.html.
+Showing the top 40 of 97. The full ranked shelf is at https://tashan.sh/task/animation.html.
 
 ## What these numbers are not
 
