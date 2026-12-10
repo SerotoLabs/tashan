@@ -12,7 +12,7 @@ DESIGN RULES:
 - Strictly factual numbers derived from web/data/capabilities.json — zero hype, zero unverified claims.
 Stdlib only.
 """
-import html, json, os, re, sys, urllib.error, urllib.request
+import html, io, json, os, re, sys, time, urllib.error, urllib.request
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -192,15 +192,40 @@ def build_digest(caps, gen_date):
     }
 
 
-def _devto_write(url, method, payload, key):
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(payload).encode("utf-8"),
-        method=method,
-        headers={"api-key": key, "content-type": "application/json", "user-agent": "tashan-syndicate/1.0"},
-    )
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read().decode("utf-8"))
+DEVTO_WRITE_COOLDOWN = 32
+
+
+def _retry_after_seconds(headers, default=32.0):
+    raw = headers.get("Retry-After") if headers else None
+    if raw is not None:
+        try:
+            val = float(str(raw).strip())
+            if val > 0:
+                return min(val, 120.0)
+        except ValueError:
+            pass
+    return float(default)
+
+
+def _devto_write(url, method, payload, key, max_attempts=3, sleep_fn=time.sleep, opener=urllib.request.urlopen):
+    body = json.dumps(payload).encode("utf-8")
+    headers = {"api-key": key, "content-type": "application/json", "user-agent": "tashan-syndicate/1.0"}
+    for attempt in range(1, max_attempts + 1):
+        req = urllib.request.Request(url, data=body, method=method, headers=headers)
+        try:
+            with opener(req, timeout=30) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < max_attempts:
+                wait = _retry_after_seconds(e.headers, default=32.0 * attempt)
+                try:
+                    e.read()
+                except Exception:
+                    pass
+                print(f"syndicate(devto): HTTP 429 on {method}, waiting {wait:.0f}s before retry ({attempt}/{max_attempts - 1})...")
+                sleep_fn(wait)
+                continue
+            raise
 
 
 def post_devto(digest, dry=False):
@@ -244,6 +269,7 @@ def post_devto(digest, dry=False):
     if guide is None:
         print("syndicate(devto): all queued /learn/ guides already syndicated")
         return 0
+    time.sleep(DEVTO_WRITE_COOLDOWN)
     guide_payload = {
         "article": {
             "title": guide["title"],
@@ -342,6 +368,35 @@ def main():
         assert pick_next_guide({})["slug"] == GUIDE_QUEUE[0][0]
         assert pick_next_guide({f"{BASE}/learn/{GUIDE_QUEUE[0][0]}": 1})["slug"] == GUIDE_QUEUE[1][0]
         assert pick_next_guide({f"{BASE}/learn/{s}": i for i, (s, _) in enumerate(GUIDE_QUEUE)}) is None
+
+        assert _retry_after_seconds({"Retry-After": "12"}) == 12.0
+        assert _retry_after_seconds({"Retry-After": "999"}, default=10.0) == 120.0
+        assert _retry_after_seconds(None, default=32.0) == 32.0
+        assert _retry_after_seconds({"Retry-After": "bad"}, default=32.0) == 32.0
+
+        calls = 0
+        sleeps = []
+
+        def fake_opener(req, timeout=30):
+            nonlocal calls
+            calls += 1
+            if calls == 1:
+                raise urllib.error.HTTPError(
+                    req.full_url, 429, "Too Many Requests", {"Retry-After": "12"}, io.BytesIO(b"Retry later")
+                )
+            return io.BytesIO(b'{"url": "https://dev.to/serolabs/test-guide"}')
+
+        retry_res = _devto_write(
+            "https://dev.to/api/articles",
+            "POST",
+            {"article": {"title": "Test"}},
+            "fake-key",
+            sleep_fn=sleeps.append,
+            opener=fake_opener,
+        )
+        assert calls == 2, f"expected 2 attempts, got {calls}"
+        assert sleeps == [12.0], f"expected [12.0] sleep, got {sleeps}"
+        assert retry_res == {"url": "https://dev.to/serolabs/test-guide"}
 
         print("ok — syndicate digest, Dev.to 14-guide queue, and Bluesky byte-facet invariants hold")
         return 0
