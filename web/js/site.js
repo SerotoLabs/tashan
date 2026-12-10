@@ -10,6 +10,21 @@
     else a.removeAttribute("aria-current");
   });
 
+  // ---- scroll-edge nav separation ----
+  var navEl = document.querySelector && document.querySelector(".nav");
+  if (navEl && typeof window.addEventListener === "function") {
+    var navScrolled = false;
+    var syncNav = function () {
+      var next = (window.scrollY || 0) > 8;
+      if (next !== navScrolled) {
+        navScrolled = next;
+        navEl.classList.toggle("is-scrolled", next);
+      }
+    };
+    syncNav();
+    window.addEventListener("scroll", syncNav, { passive: true });
+  }
+
 
   // ---- session state in the nav, on every page ---------------------------------------------------
   // The site never showed whether you were signed in. A customer who had paid saw exactly the page a
@@ -141,10 +156,15 @@
     if (btn) {
       var val = btn.getAttribute("data-copy");
       if (val && !btn.hasAttribute("data-copy-el") && navigator.clipboard && navigator.clipboard.writeText) {
-        var orig = btn.textContent;
+        if (btn.__copyOrig === undefined) btn.__copyOrig = btn.textContent;
         navigator.clipboard.writeText(val).then(function () {
+          clearTimeout(btn.__copyTimer);
           btn.textContent = "copied";
-          setTimeout(function () { btn.textContent = orig; }, 1600);
+          btn.classList.add("is-copied");
+          btn.__copyTimer = setTimeout(function () {
+            btn.textContent = btn.__copyOrig;
+            btn.classList.remove("is-copied");
+          }, 1600);
         }).catch(function () {});
       }
       var what = btn.className.indexOf("embed") >= 0 ? "badge"
@@ -207,6 +227,37 @@
   var label = { month: cta.getAttribute("data-monthly-label"), year: cta.getAttribute("data-annual-label") };
   if (!url.month || !url.year || url.month === url.year) return;   // never offer a cadence that bills another
 
+  var thumb = null;
+  function placeThumb(btn, instant) {
+    if (!thumb || !btn || !btn.offsetWidth) return;
+    if (instant) thumb.style.transition = "none";
+    thumb.style.width = btn.offsetWidth + "px";
+    thumb.style.transform = "translateX(" + btn.offsetLeft + "px)";
+    if (instant) {
+      void thumb.offsetWidth;
+      thumb.style.transition = "";
+    }
+  }
+  if (typeof document.createElement === "function") {
+    thumb = document.createElement("span");
+    thumb.className = "ptoggle__thumb";
+    thumb.setAttribute("aria-hidden", "true");
+    wrap.insertBefore(thumb, wrap.firstChild);
+    wrap.classList.add("has-thumb");
+    var initBtn = wrap.querySelector(".ptoggle__b.is-on") || wrap.querySelector(".ptoggle__b");
+    placeThumb(initBtn, true);
+    if (typeof window.addEventListener === "function") {
+      window.addEventListener("resize", function () {
+        placeThumb(wrap.querySelector(".ptoggle__b.is-on"), true);
+      }, { passive: true });
+    }
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(function () {
+        placeThumb(wrap.querySelector(".ptoggle__b.is-on"), true);
+      });
+    }
+  }
+
   wrap.addEventListener("click", function (e) {
     var b = e.target.closest(".ptoggle__b");
     if (!b) return;
@@ -217,6 +268,7 @@
       x.classList.toggle("is-on", on);
       x.setAttribute("aria-pressed", on ? "true" : "false");
     });
+    placeThumb(b, false);
     cta.setAttribute("href", url[cad]);
     cta.textContent = label[cad] + " ›";
     // The headline price moves with the button. Leaving it behind showed "$6 /mo" above a "$50
@@ -225,7 +277,13 @@
     var pr = document.getElementById("proPrice");
     var amt = cta.getAttribute("data-" + (cad === "year" ? "annual" : "monthly") + "-price");
     var per = cta.getAttribute("data-" + (cad === "year" ? "annual" : "monthly") + "-cad");
-    if (pr && amt && per) { pr.textContent = amt; pr.insertAdjacentHTML("beforeend", "<small>" + per + "</small>"); }
+    if (pr && amt && per) {
+      pr.textContent = amt;
+      pr.insertAdjacentHTML("beforeend", "<small>" + per + "</small>");
+      pr.classList.remove("is-tick");
+      void pr.offsetWidth;
+      pr.classList.add("is-tick");
+    }
     // The trial line carries a price too ("7 days free, then $6/mo"), so it moves as well or it
     // contradicts the button directly above it.
     var tm = document.getElementById("proTerms");
