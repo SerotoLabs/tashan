@@ -99,7 +99,7 @@ export function isSelfEntry(entry) {
 
 /** Wrap a local stdio MCP server entry with `tashan wrap [flags...] -- <cmd> [args...]`
  *  or `npx -y tashan-cli wrap [flags...] -- <cmd> [args...]`. */
-export function wrapEntry(entry, flags = ["--prune", "--redact"], binOrRunner = "tashan") {
+export function wrapEntry(entry, flags = ["--prune", "--table", "--redact"], binOrRunner = "tashan") {
   if (!entry || typeof entry !== "object" || entry.url || !entry.command) return null;
   if (isSelfEntry(entry)) return null;
   const runner = typeof binOrRunner === "string"
@@ -127,7 +127,7 @@ export function planGuard(locations, opts = {}, deps = {}) {
   const exists = deps.exists || existsSync;
   const read = deps.read || readFileSync;
   const mode = opts.restore ? "restore" : "wrap";
-  const flags = opts.flags || ["--prune", "--redact"];
+  const flags = opts.flags || ["--prune", "--table", "--redact"];
   const runner = opts.runner || opts.bin || "tashan";
   const files = [];
   const problems = [];

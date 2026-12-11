@@ -49,14 +49,14 @@ Guard all local stdio MCP servers in one command (dry-run by default; `--apply` 
 
 ```bash
 npx tashan-cli guard                    # preview which local MCP configs can be guarded
-npx tashan-cli guard --apply            # wrap with --prune --redact (saves *.tashan.bak)
+npx tashan-cli guard --apply            # wrap with --prune --table --redact (saves *.tashan.bak)
 npx tashan-cli guard --restore --apply  # restore original commands and arguments
 ```
 
 Or wrap one local stdio MCP server by hand:
 
 ```json
-{"command":"tashan","args":["wrap","--prune","--redact","--","node","/path/server.js"]}
+{"command":"tashan","args":["wrap","--prune","--table","--redact","--","node","/path/server.js"]}
 ```
 
 Reconnect the server and use the tool as usual:

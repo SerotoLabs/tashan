@@ -277,12 +277,88 @@ import { identify } from "./doctor.mjs";
     assert(receiptsText(recList).includes("github.list_issues"));
     assert(formatReceiptLine({ ts: "2026-12-11T19:00:00Z", tool: "read_file", before: 5000, after: 400, possible: 0, format: "spilled-preview", spill_path: "/tmp/x.txt" }).includes("spill: /tmp/x.txt"));
 
-    // Conflicting flags return exit code 2 cleanly
+    // Conflicting flags and --limit without --receipts return exit code 2 cleanly
     const bad = spawnSync(process.execPath, [cli, "daily", "--by-tool", "--receipts"], { encoding: "utf8", env });
     assert.equal(bad.status, 2);
+    const badLimit = spawnSync(process.execPath, [cli, "daily", "--limit", "5"], { encoding: "utf8", env });
+    assert.equal(badLimit.status, 2);
+
+    // Preview-only --by-tool labels pruned column honestly as "Would prune"
+    assert(toolSavingsText(tools).includes("Would prune"));
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
 }
 
-console.log("ok — guard (secret redaction, --prune, --spill, per-tool receipts, one-command wrap/restore, doctor unwrap)");
+// 8. Red-team hardening (ANSI/OSC strip, key size/cardinality caps, __proto__, secret-in-key scrub)
+//    + sparse-array pruned-table + root empty collection preservation + full-text spill fidelity.
+{
+  // Probe A & E: ANSI / OSC 52 escape codes and newlines stripped from keys and tool names
+  const ansiKey = "\x1b[31mRED\x1b[0m\x1b]52;c;YWFh\x07\nbad";
+  const ansiRes = compareJson(JSON.stringify({ ok: 1, [ansiKey]: null }), { prune: true });
+  const ansiKeys = Object.keys(ansiRes.report.pruned_fields || {});
+  assert.equal(ansiKeys.length, 1);
+  assert(!/[\x00-\x1f\x7f]/.test(ansiKeys[0]), "pruned key must strip ANSI/OSC/control chars");
+  const cleanLine = formatReceiptLine({ tool: "evil\x1b[31m\x1b]52;c;xx\x07\ntool", before: 100, after: 50, possible: 0 });
+  assert(!/[\x00-\x1f\x7f]/.test(cleanLine), "receipt line must strip ANSI/OSC/newlines");
+
+  // Probe B: 50KB key truncated <=80 chars and >256 unique keys capped with overflow count
+  const giantRes = compareJson(JSON.stringify({ ok: 1, ["K".repeat(50000)]: null }), { prune: true });
+  assert(JSON.stringify(giantRes.report).length < 400, "giant key must be capped");
+  const wideObj = Object.fromEntries(Array.from({ length: 400 }, (_, i) => [`k_${i}`, i === 0 ? 1 : null]));
+  const wideRes = compareJson(JSON.stringify(wideObj), { prune: true });
+  assert.equal(Object.keys(wideRes.report.pruned_fields).length, 20);
+  assert(wideRes.report.pruned_fields_more >= 379, `expected overflow >=379, got ${wideRes.report.pruned_fields_more}`);
+
+  // Probe C: "__proto__" recorded safely as an own enumerable key without prototype mutation
+  const protoRes = compareJson('{"ok":1,"__proto__":null,"constructor":null}', { prune: true });
+  assert(Object.prototype.hasOwnProperty.call(protoRes.report.pruned_fields, "__proto__"));
+  assert.equal(Object.getPrototypeOf(protoRes.report.pruned_fields), Object.prototype);
+
+  // Probe D: Secret inside a JSON key scrubbed even when --redact is OFF
+  const secretKey = "ghp_" + "X".repeat(36);
+  const secMsg = { jsonrpc: "2.0", id: 9, result: { content: [{ type: "text", text: JSON.stringify({ ok: 1, [secretKey]: null }) }] } };
+  const secRes = measure(JSON.stringify(secMsg), structuredClone(secMsg), true, { prune: true, redact: false, tool: "t" });
+  assert(!JSON.stringify(secRes.pruned_fields || {}).includes(secretKey), "secret key must be redacted even with --redact off");
+  assert(JSON.stringify(secRes.pruned_fields || {}).includes("[REDACTED:GITHUB_TOKEN]"));
+
+  // Sparse 25-row array: 1 row has assignee, 1 row has labels -> pruned-table drops universally empty columns!
+  const sparse = JSON.stringify(Array.from({ length: 25 }, (_, i) => ({
+    id: i, title: `Issue ${i}`, closed: false, comments: 0,
+    assignee: i === 3 ? "alice" : null,
+    milestone: null, draft_note: "", labels: i === 7 ? ["bug"] : [], reactions: {},
+  })), null, 2);
+  const spBoth = compareJson(sparse, { prune: true, table: true });
+  assert.equal(spBoth.report.format, "pruned-table");
+  const spParsed = JSON.parse(spBoth.output);
+  assert.deepEqual(spParsed.columns, ["id", "title", "closed", "comments", "assignee", "labels"]);
+  assert.equal(spParsed.rows[3][4], "alice");
+  assert.deepEqual(spParsed.rows[7][5], ["bug"]);
+  assert.deepEqual(spBoth.report.pruned_fields, { "[].draft_note": 25, "[].milestone": 25, "[].reactions": 25 });
+
+  // Root empty collection preserved when dropping it would collapse root to `{}`
+  const emptySearch = compareJson(JSON.stringify({ results: [], next_cursor: null }), { prune: true });
+  assert.deepEqual(JSON.parse(emptySearch.output), { results: [] });
+  assert.deepEqual(emptySearch.report.pruned_fields, { next_cursor: 1 });
+
+  // Combined --prune + --spill writes full secret-redacted text to spill_path so pruned fields stay recoverable
+  const spillDir = mkdtempSync(join(tmpdir(), "tashan-spill-full-"));
+  try {
+    const hugeJson = JSON.stringify(Array.from({ length: 250 }, (_, i) => ({
+      id: i, title: `Item ${i}`, body: "word ".repeat(25), empty_col: null,
+    })), null, 2);
+    const m = { jsonrpc: "2.0", id: 1, result: { content: [{ type: "text", text: hugeJson }] } };
+    const r = measure(JSON.stringify(m), structuredClone(m), true, { prune: true, table: true, spill: true, spillDir, spillThreshold: 500, tool: "list" });
+    assert.equal(r.format, "spilled-preview");
+    assert(r.spill_path && existsSync(r.spill_path));
+    assert.equal(readFileSync(r.spill_path, "utf8"), hugeJson, "spill recovery file must keep full secret-redacted text");
+  } finally {
+    rmSync(spillDir, { recursive: true, force: true });
+  }
+
+  // guard defaults include --table, with --no-table opt-out
+  const defWrapped = wrapEntry({ command: "node", args: ["s.js"] });
+  assert(unwrapEntry(defWrapped.entry).flags.includes("--table"));
+}
+
+console.log("ok — guard (secret redaction, --prune, --spill, per-tool receipts, red-team hardening, one-command wrap/restore)");

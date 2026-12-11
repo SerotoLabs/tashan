@@ -927,7 +927,7 @@ export async function main(argv) {
       const apply = rest.includes("--apply");
       const restore = rest.includes("--restore");
       const asJson = rest.includes("--json");
-      const table = rest.includes("--table");
+      const table = !rest.includes("--no-table");
       const spill = rest.includes("--spill");
       const receipts = rest.includes("--receipts");
       const prune = !rest.includes("--no-prune");
@@ -936,8 +936,8 @@ export async function main(argv) {
       const cfgPath = cfgIdx >= 0 ? rest[cfgIdx + 1] : null;
       const flags = [];
       if (prune) flags.push("--prune");
-      if (redact) flags.push("--redact");
       if (table) flags.push("--table");
+      if (redact) flags.push("--redact");
       if (spill) flags.push("--spill");
       if (receipts) flags.push("--receipts");
       const locations = cfgPath
@@ -974,19 +974,21 @@ export async function main(argv) {
         toolSavings, toolSavingsText, recentReceipts, receiptsText,
       } = await import("./savings.mjs");
       if (argv[0] === "daily") {
-        let asJson = false, byTool = false, showReceipts = false, limit = 20, toolFilter = null;
+        let asJson = false, byTool = false, showReceipts = false, limit = 20, hasLimit = false, toolFilter = null;
         for (let i = 1; i < argv.length; i++) {
           const t = argv[i];
           if (t === "--json") asJson = true;
           else if (t === "--by-tool") byTool = true;
           else if (t === "--receipts") showReceipts = true;
           else if (t === "--limit" && argv[i + 1]) {
+            hasLimit = true;
             limit = parseInt(argv[++i], 10);
             if (!Number.isFinite(limit) || limit < 1) {
               process.stderr.write("Usage: tashan daily [--by-tool | --receipts [--limit <n>] [--tool <name>]] [--json]\n");
               return 2;
             }
           } else if (t.startsWith("--limit=")) {
+            hasLimit = true;
             limit = parseInt(t.slice(8), 10);
             if (!Number.isFinite(limit) || limit < 1) {
               process.stderr.write("Usage: tashan daily [--by-tool | --receipts [--limit <n>] [--tool <name>]] [--json]\n");
@@ -1001,7 +1003,7 @@ export async function main(argv) {
             return 2;
           }
         }
-        if (byTool && showReceipts) {
+        if ((byTool && showReceipts) || (hasLimit && !showReceipts)) {
           process.stderr.write("Usage: tashan daily [--by-tool | --receipts [--limit <n>] [--tool <name>]] [--json]\n");
           return 2;
         }
