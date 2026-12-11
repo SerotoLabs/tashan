@@ -5,7 +5,7 @@ import { spawn } from "node:child_process";
 import { createInterface } from "node:readline";
 import { dirname, join } from "node:path";
 import { randomBytes } from "node:crypto";
-import { compareJson, spillText, summarizePrunedFields } from "./tokens.mjs";
+import { compareJson, spillText, summarizePrunedFields, sanitizeReceiptLabel } from "./tokens.mjs";
 import { redactSecrets } from "./guard.mjs";
 
 const MAX_PENDING = 4096;
@@ -20,10 +20,11 @@ export function appendReceipt(path, entryOrBefore, after, possible, secrets = 0)
     ? entryOrBefore
     : { before: entryOrBefore, after, possible, secrets };
   const date = entry.date || now.toLocaleDateString("en-CA");
+  const safeTool = entry.tool ? sanitizeReceiptLabel(entry.tool, 128) : "";
   const rec = {
     ts: entry.ts || now.toISOString(),
     date,
-    ...(entry.tool ? { tool: entry.tool } : {}),
+    ...(safeTool ? { tool: safeTool } : {}),
     ...(entry.format ? { format: entry.format } : {}),
     before: entry.before,
     after: entry.after,
@@ -71,7 +72,7 @@ export async function dailySavings(path) {
 export async function toolSavings(path) {
   const tools = new Map();
   for (const rec of await readReceipts(path)) {
-    const tool = rec.tool || "(untracked)";
+    const tool = (rec.tool && sanitizeReceiptLabel(rec.tool, 128)) || "(untracked)";
     const row = tools.get(tool) || {
       tool,
       calls: 0,
@@ -94,7 +95,8 @@ export async function toolSavings(path) {
     if (rec.spill_path) row.spills++;
     if (rec.pruned_fields && typeof rec.pruned_fields === "object") {
       for (const [k, n] of Object.entries(rec.pruned_fields)) {
-        row._pruned.set(k, (row._pruned.get(k) || 0) + (Number(n) || 0));
+        const safeKey = sanitizeReceiptLabel(k) || "(empty-key)";
+        row._pruned.set(safeKey, (row._pruned.get(safeKey) || 0) + (Number(n) || 0));
       }
     }
     tools.set(tool, row);
@@ -121,7 +123,7 @@ function formatPrunedSummary(prunedFields, more = 0, limit = 5) {
   if (!prunedFields || typeof prunedFields !== "object") return "";
   const entries = Object.entries(prunedFields);
   if (!entries.length) return "";
-  const shown = entries.slice(0, limit).map(([k, n]) => `${k}(${n})`);
+  const shown = entries.slice(0, limit).map(([k, n]) => `${sanitizeReceiptLabel(k) || "(empty-key)"}(${n})`);
   const extra = Math.max(0, entries.length - limit) + (more || 0);
   if (extra > 0) shown.push(`+${extra} more`);
   return shown.join(", ");
@@ -131,16 +133,16 @@ function formatPrunedSummary(prunedFields, more = 0, limit = 5) {
 export function formatReceiptLine(rec, opts = {}) {
   const parts = [];
   if (opts.prefix) parts.push(opts.prefix);
-  else if (rec.ts) parts.push(String(rec.ts).replace("T", " ").slice(0, 19) + "Z");
-  else if (rec.date) parts.push(rec.date);
+  else if (rec.ts) parts.push(sanitizeReceiptLabel(String(rec.ts).replace("T", " ").slice(0, 19) + "Z", 32));
+  else if (rec.date) parts.push(sanitizeReceiptLabel(rec.date, 32));
 
-  parts.push(rec.tool || "(untracked)");
+  parts.push((rec.tool && sanitizeReceiptLabel(rec.tool, 128)) || "(untracked)");
 
   const before = rec.before || 0;
   const after = rec.after || 0;
   const removed = Math.max(0, before - after);
   const possible = rec.possible || 0;
-  const fmt = rec.format && rec.format !== "original" ? `, ${rec.format}` : "";
+  const fmt = rec.format && rec.format !== "original" ? `, ${sanitizeReceiptLabel(rec.format, 32)}` : "";
 
   if (removed > 0) {
     parts.push(`${before.toLocaleString()} -> ${after.toLocaleString()} tok (-${removed.toLocaleString()}${fmt})`);
@@ -158,7 +160,7 @@ export function formatReceiptLine(rec, opts = {}) {
     parts.push(`secrets: ${rec.secrets}`);
   }
   if (rec.spill_path) {
-    parts.push(`spill: ${rec.spill_path}`);
+    parts.push(`spill: ${sanitizeReceiptLabel(rec.spill_path, 200)}`);
   } else if (rec.would_spill) {
     parts.push("would spill: >threshold");
   }
@@ -206,11 +208,12 @@ export function toolSavingsText(tools) {
   if (!tools.length) return "No tool results measured yet. Connect a local MCP server with `tashan guard --apply` or `tashan wrap`.\n";
   const hasSecrets = tools.some(r => r.secrets > 0);
   const hasPruned = tools.some(r => r.pruned_fields && Object.keys(r.pruned_fields).length > 0);
+  const previewOnly = tools.every(r => r.removed === 0);
   const columns = ["Tool", "Calls", "Original", "Returned", "Removed", "Available", "Spills"];
   if (hasSecrets) columns.push("Secrets");
-  if (hasPruned) columns.push("Pruned fields");
+  if (hasPruned) columns.push(previewOnly ? "Would prune" : "Pruned fields");
   const rows = tools.map(r => {
-    const base = [r.tool, r.calls, r.original, r.returned, r.removed, r.available, r.spills].map(String);
+    const base = [sanitizeReceiptLabel(r.tool, 128) || "(untracked)", r.calls, r.original, r.returned, r.removed, r.available, r.spills].map(String);
     if (hasSecrets) base.push(String(r.secrets));
     if (hasPruned) base.push(formatPrunedSummary(r.pruned_fields, r.pruned_fields_more, 3) || "-");
     return base;
@@ -241,12 +244,13 @@ export function measure(line, msg, pro, optsOrTable = false) {
   const spill = Boolean(opts.spill);
   const spillDir = opts.spillDir || null;
   const spillThreshold = opts.spillThreshold || 4000;
-  const tool = typeof opts.tool === "string" && opts.tool ? opts.tool : null;
+  const tool = typeof opts.tool === "string" && opts.tool ? sanitizeReceiptLabel(opts.tool, 128) : null;
 
   if (msg.error || msg.result?.isError || !Array.isArray(msg.result?.content)) return null;
   let before = 0, delta = 0, matched = false, secrets = 0, mutated = false;
   let format = "original";
   let wouldSpill = false;
+  let prunedOverflow = 0;
   const prunedCounts = new Map();
   const spillPaths = [];
 
@@ -267,12 +271,14 @@ export function measure(line, msg, pro, optsOrTable = false) {
 
     // 2. JSON compression (compact, --table, --prune).
     let blockBefore = null;
+    let blockAfter = null;
     let candidate = text;
     if (/^\s*(?:\[|\{)/.test(text)) {
       try {
         const value = compareJson(text, { table, prune });
         matched = true;
         blockBefore = value.report.before;
+        blockAfter = value.report.after;
         candidate = value.output;
         if (value.report.format && value.report.format !== "original" && format !== "spilled-preview") {
           format = value.report.format;
@@ -282,31 +288,35 @@ export function measure(line, msg, pro, optsOrTable = false) {
             prunedCounts.set(k, (prunedCounts.get(k) || 0) + n);
           }
         }
+        if (value.report.pruned_fields_more) prunedOverflow += value.report.pruned_fields_more;
       } catch { /* non-JSON text falls through to spill check */ }
     }
 
     // 3. Oversized payload spill-to-file pointer (optional --spill).
+    // When spilling, persist the secret-redacted FULL `text` (so pruned/base64 data remains
+    // recoverable locally) while using the compact `candidate` for the inline preview.
     if (spill) {
-      const id = Date.now().toString(36) + "-" + randomBytes(4).toString("hex");
+      const id = Date.now().toString(36) + "-" + randomBytes(6).toString("hex");
       const targetPath = spillDir ? join(spillDir, `${id}.txt`) : `/tmp/tashan-spill-${id}.txt`;
-      const sp = spillText(candidate, targetPath, spillThreshold);
+      const sp = spillText(candidate, targetPath, spillThreshold, 2400, 800, Buffer.byteLength(text, "utf8"));
       if (blockBefore === null && sp.spilled) blockBefore = sp.report.before;
       if (sp.spilled) {
         matched = true;
         format = "spilled-preview";
         if (pro && spillDir) {
           mkdirSync(spillDir, { recursive: true, mode: 0o700 });
-          writeFileSync(targetPath, candidate, { mode: 0o600 });
+          writeFileSync(targetPath, text, { mode: 0o600, flag: "wx" });
           spillPaths.push(targetPath);
         } else {
           wouldSpill = true;
         }
         candidate = sp.output;
+        blockAfter = sp.report.after;
       }
     }
 
     if (blockBefore !== null) {
-      const saved = candidate === text ? 0 : Math.max(0, blockBefore - spillText(candidate, "", Number.MAX_SAFE_INTEGER).report.before);
+      const saved = candidate === text ? 0 : Math.max(0, blockBefore - (blockAfter ?? blockBefore));
       before += blockBefore;
       delta += saved;
       if (pro && candidate !== text && saved > 0) {
@@ -326,7 +336,7 @@ export function measure(line, msg, pro, optsOrTable = false) {
     }
     output = JSON.stringify(msg);
   }
-  const { pruned_fields, pruned_fields_more } = summarizePrunedFields(prunedCounts);
+  const { pruned_fields, pruned_fields_more } = summarizePrunedFields(prunedCounts, 20, prunedOverflow);
   const res = {
     output,
     before,
@@ -365,9 +375,7 @@ export async function wrapServer(command, args, { path, table, prune = false, re
       const msg = parse(line);
       if (msg?.method === "tools/call" && msg.id != null) {
         if (pending.size >= MAX_PENDING) pending.delete(pending.keys().next().value);
-        const name = typeof msg.params?.name === "string" && msg.params.name.trim()
-          ? msg.params.name.trim().slice(0, 128)
-          : "unknown";
+        const name = (typeof msg.params?.name === "string" && sanitizeReceiptLabel(msg.params.name, 128)) || "unknown";
         pending.set(msg.id, name);
       }
       await writeLine(child.stdin, line);

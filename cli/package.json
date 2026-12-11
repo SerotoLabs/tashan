@@ -1,6 +1,6 @@
 {
   "name": "tashan-cli",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "mcpName": "sh.tashan/tashan",
   "description": "Local steward for Claude Code, Cursor & Codex: audit CLAUDE.md/AGENTS.md context tax & MCP security, scrub leaked secrets free (--redact), and compact MCP JSON tokens.",
   "type": "module",
