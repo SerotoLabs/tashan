@@ -17,23 +17,53 @@ function asTable(value, compact) {
 
 const BASE64_URI = /^data:[^;,]+;base64,[A-Za-z0-9+/=]{256,}$/;
 
+function bumpCount(map, key, n = 1) {
+  map.set(key, (map.get(key) || 0) + n);
+}
+
+/** Deterministically summarize a Map<fieldPath, count> into at most `limit` keys. */
+export function summarizePrunedFields(counts, limit = 20) {
+  if (!counts || counts.size === 0) return { pruned_fields: {}, pruned_fields_more: 0 };
+  const entries = [...counts.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  const pruned_fields = {};
+  for (const [k, n] of entries.slice(0, limit)) pruned_fields[k] = n;
+  return { pruned_fields, pruned_fields_more: Math.max(0, entries.length - limit) };
+}
+
 /** Recursively drop empty noise fields (null, "", [], {}) from objects and collapse huge data URIs.
- *  Preserves false, 0, non-empty strings, and array element order. */
-export function pruneValue(v) {
+ *  Preserves false, 0, non-empty strings, and array element order.
+ *  When `stats` (a Map) is supplied, records normalized key paths removed — key names only, never values. */
+export function pruneValue(v, stats = null, prefix = "") {
   if (typeof v === "string") {
-    return BASE64_URI.test(v) ? `[omitted base64: ${v.length} chars]` : v;
+    if (BASE64_URI.test(v)) {
+      if (stats) bumpCount(stats, prefix ? `${prefix} (base64)` : "(base64)");
+      return `[omitted base64: ${v.length} chars]`;
+    }
+    return v;
   }
   if (Array.isArray(v)) {
-    return v.map(pruneValue);
+    const elemPrefix = `${prefix}[]`;
+    return v.map(item => pruneValue(item, stats, elemPrefix));
   }
   if (v && typeof v === "object") {
     const out = {};
     for (const [k, raw] of Object.entries(v)) {
-      if (raw === null || raw === undefined || raw === "") continue;
-      const pv = pruneValue(raw);
-      if (pv === "" || pv === null || pv === undefined) continue;
-      if (Array.isArray(pv) && pv.length === 0) continue;
-      if (pv && typeof pv === "object" && !Array.isArray(pv) && Object.keys(pv).length === 0) continue;
+      const path = prefix ? `${prefix}.${k}` : k;
+      if (raw === null || raw === undefined || raw === "") {
+        if (stats) bumpCount(stats, path);
+        continue;
+      }
+      const sub = stats ? new Map() : null;
+      const pv = pruneValue(raw, sub, path);
+      if (pv === "" || pv === null || pv === undefined ||
+          (Array.isArray(pv) && pv.length === 0) ||
+          (pv && typeof pv === "object" && !Array.isArray(pv) && Object.keys(pv).length === 0)) {
+        if (stats) bumpCount(stats, path);
+        continue;
+      }
+      if (sub && sub.size) {
+        for (const [sk, sn] of sub) bumpCount(stats, sk, sn);
+      }
       out[k] = pv;
     }
     return out;
@@ -71,13 +101,21 @@ export function compareJson(input, tableOrOpts = false) {
   }
   compare(compact, "compact-json");
   if (table) compare(asTable(value, compact), "columns-and-rows");
+  let pruneStats = null;
   if (prune) {
-    const pruned = pruneValue(value);
+    pruneStats = new Map();
+    const pruned = pruneValue(value, pruneStats);
     const prunedJson = JSON.stringify(pruned);
     compare(prunedJson, "pruned-json");
     if (table) compare(asTableValue(pruned), "pruned-table");
   }
-  return { output, report: { encoding: "o200k_base", format, before, after, saved: before - after } };
+  const report = { encoding: "o200k_base", format, before, after, saved: before - after };
+  if ((format === "pruned-json" || format === "pruned-table") && pruneStats && pruneStats.size > 0) {
+    const { pruned_fields, pruned_fields_more } = summarizePrunedFields(pruneStats);
+    report.pruned_fields = pruned_fields;
+    if (pruned_fields_more > 0) report.pruned_fields_more = pruned_fields_more;
+  }
+  return { output, report };
 }
 
 /** Collapse an oversized text payload into a head+tail preview pointing at a local spill file. */

@@ -63,12 +63,13 @@ Reconnect the server and use the tool as usual:
 
 - **`--redact` (always free):** scrubs high-confidence API keys, tokens and PEM private keys locally before tool text enters model context.
 - **`--prune` / `--table` / `--spill`:** Free mode measures removable JSON tokens (`Available`). An active Pro licence automatically removes redundant whitespace, drops empty noise fields (`null`, `""`, `[]`, `{}` with `--prune`), packs uniform arrays (`--table`), and spills oversized outputs (`>4,000` tokens with `--spill`) to a local `0600` file with a compact head+tail pointer.
+- **`--receipts` (optional, stderr only):** emits a one-line per-tool before/after receipt (`tokens`, pruned key names, and local `spill_path`) to `stderr` (never `stdout` or model context; also enabled via `TASHAN_RECEIPTS=1`).
 
-Run `tashan daily` or `tashan daily --json`. **Removed** counts tokens actually taken out of returned text. **Available** shows additional reductions seen in free mode. **Secrets** counts credentials scrubbed locally. Counts cover measured tool text in `o200k_base`. The local ledger beside your Tashan licence stores the date and counts only. For whole-task spend, compare paired runs with `tashan costs`.
+Run `tashan daily`, `tashan daily --by-tool`, or `tashan daily --receipts` (all accept `--json`, and `--receipts` accepts `--limit <n>` and `--tool <name>`). **Removed** counts tokens actually taken out of returned text. **Available** shows additional reductions seen in free mode. **Secrets** counts credentials scrubbed locally. Counts cover measured tool text in `o200k_base`. The local `0600` ledger beside your Tashan licence stores timestamps, tool names, token counts, pruned key names (never field values), and spill paths. For whole-task spend, compare paired runs with `tashan costs`.
 
 ## Use fewer tokens for tool results
 
-Run `tashan tokens response.json` (add `--prune` and/or `--table`) for a free before/after count in `o200k_base`. Use `-` to read stdin or `--json` for a machine-readable receipt. With `--table`, uniform arrays become a JSON object containing `columns` and `rows`. With `--prune`, empty noise fields (`null`, `""`, `[]`, `{}`) are dropped and huge inline base64 data URIs are collapsed while preserving `false`, `0`, and array order.
+Run `tashan tokens response.json` (add `--prune` and/or `--table`) for a free before/after count in `o200k_base` — including which key paths `--prune` drops. Use `-` to read stdin or `--json` for a machine-readable receipt. With `--table`, uniform arrays become a JSON object containing `columns` and `rows`. With `--prune`, empty noise fields (`null`, `""`, `[]`, `{}`) are dropped and huge inline base64 data URIs are collapsed while preserving `false`, `0`, and array order.
 
 With an active Pro licence, `tashan tokens response.json --emit` writes the chosen payload to stdout. The input stays on your machine. Only licence validation uses the network. Counts measure this text in the named encoding. Provider billing and Claude token counts require run usage.
 

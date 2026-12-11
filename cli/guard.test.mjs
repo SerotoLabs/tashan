@@ -7,7 +7,7 @@ import { fileURLToPath } from "node:url";
 
 import { redactSecrets, unwrapEntry, wrapEntry, restoreEntry, planGuard, applyGuard } from "./guard.mjs";
 import { compareJson, pruneValue, spillText } from "./tokens.mjs";
-import { measure, dailyText } from "./savings.mjs";
+import { measure, dailyText, appendReceipt, dailySavings, toolSavings, recentReceipts, toolSavingsText, receiptsText, formatReceiptLine } from "./savings.mjs";
 import { identify } from "./doctor.mjs";
 
 // 1. Local secret redaction — catches real credentials, ignores normal code/JSON.
@@ -32,7 +32,8 @@ import { identify } from "./doctor.mjs";
   assert.deepEqual(clean.types, []);
 }
 
-// 2. Structural JSON pruning (--prune + --table) cuts bloated MCP payloads >50% while preserving false/0.
+// 2. Structural JSON pruning (--prune + --table) cuts bloated MCP payloads >50% while preserving false/0
+//    and reporting minimal pruned key paths (never payload values).
 {
   const bigImg = "data:image/png;base64," + "A".repeat(400);
   const issues = Array.from({ length: 25 }, (_, i) => ({
@@ -58,10 +59,27 @@ import { identify } from "./doctor.mjs";
   assert.equal(parsed.rows[0][2], false);
   assert.equal(parsed.rows[0][3], 0);
   assert(parsed.rows[0][4].startsWith("[omitted base64:"));
+  assert.deepEqual(pruned.report.pruned_fields, {
+    "[].assignee": 25,
+    "[].avatar_preview (base64)": 25,
+    "[].draft_note": 25,
+    "[].labels": 25,
+    "[].milestone": 25,
+    "[].reactions": 25,
+  });
   assert.deepEqual(pruneValue({ a: false, b: 0, c: null, d: "", e: [], f: { g: null } }), { a: false, b: 0 });
+
+  // Nested empty subtree reports only the dropped parent key (`empty_sub`), while partial subtrees report the leaf (`kept_sub.drop`).
+  const nested = compareJson(JSON.stringify({
+    keep: "SECRET_VALUE_DO_NOT_LOG",
+    empty_sub: { a: null, b: "" },
+    kept_sub: { stay: 1, drop: null },
+  }, null, 2), { prune: true });
+  assert.deepEqual(nested.report.pruned_fields, { empty_sub: 1, "kept_sub.drop": 1 });
+  assert(!JSON.stringify(nested.report).includes("SECRET_VALUE_DO_NOT_LOG"));
 }
 
-// 3. Oversized payload spill-to-file preview + local recovery file.
+// 3. Oversized payload spill-to-file preview + local recovery file + receipt metadata.
 {
   const dir = mkdtempSync(join(tmpdir(), "tashan-spill-"));
   try {
@@ -71,20 +89,26 @@ import { identify } from "./doctor.mjs";
     assert(sp.report.saved > sp.report.before * 0.7);
     assert(sp.output.includes("saved locally:"));
 
-    // Wire-level measure(): Pro writes spill file and returns preview; Free only measures available.
+    // Wire-level measure(): Pro writes spill file and records spill_path; Free measures without faking spill_path.
     const envMsg = { jsonrpc: "2.0", id: 7, result: { content: [{ type: "text", text: huge }] } };
     const line = JSON.stringify(envMsg);
 
-    const freeRes = measure(line, JSON.parse(line), false, { spill: true, spillDir: dir, spillThreshold: 500 });
+    const freeRes = measure(line, JSON.parse(line), false, { spill: true, spillDir: dir, spillThreshold: 500, tool: "read_logs" });
     assert.equal(freeRes.output, line, "free mode must not alter non-secret payload");
     assert(freeRes.possible > 500);
+    assert.equal(freeRes.tool, "read_logs");
+    assert.equal(freeRes.spill_path, undefined, "free mode must not claim a non-existent spill_path");
+    assert.equal(freeRes.would_spill, true);
 
-    const proRes = measure(line, JSON.parse(line), true, { spill: true, spillDir: dir, spillThreshold: 500 });
+    const proRes = measure(line, JSON.parse(line), true, { spill: true, spillDir: dir, spillThreshold: 500, tool: "read_logs" });
     assert.equal(proRes.possible, 0);
     assert(proRes.after < proRes.before);
+    assert.equal(proRes.tool, "read_logs");
+    assert.equal(proRes.format, "spilled-preview");
     const outText = JSON.parse(proRes.output).result.content[0].text;
     const match = outText.match(/saved locally: "([^"]+)"/);
     assert(match && existsSync(match[1]), "Pro spill must persist local recovery file");
+    assert.equal(proRes.spill_path, match[1], "receipt spill_path must match persisted file");
     assert.equal(readFileSync(match[1], "utf8"), huge);
   } finally {
     rmSync(dir, { recursive: true, force: true });
@@ -97,11 +121,12 @@ import { identify } from "./doctor.mjs";
   const payload = JSON.stringify({ token: secret, empty: null, pad: "   " }, null, 2);
   const msg = { jsonrpc: "2.0", id: 2, result: { content: [{ type: "text", text: payload }] } };
   const line = JSON.stringify(msg);
-  const res = measure(line, JSON.parse(line), false, { prune: true, redact: true });
+  const res = measure(line, JSON.parse(line), false, { prune: true, redact: true, tool: "get_env" });
   assert.equal(res.secrets, 1);
   assert(!res.output.includes(secret), "free mode must still redact secrets on the wire");
   assert(res.output.includes("[REDACTED:GITHUB_TOKEN]"));
   assert(res.possible > 0, "free mode still reports removable token savings");
+  assert.deepEqual(res.pruned_fields, { empty: 1 });
 }
 
 // 5. One-command guard / unwrap / identify / restore lifecycle (plus backup & idempotency).
@@ -144,8 +169,9 @@ import { identify } from "./doctor.mjs";
     assert.deepEqual(ident, { kind: "npm", id: "@upstash/context7-mcp", version: "1.0.0", wrapped: true });
 
     // Second apply with different flags updates entry WITHOUT clobbering original .tashan.bak
-    const updated = spawnSync(process.execPath, [cli, "guard", "--config", cfgPath, "--table", "--apply", "--json"], { encoding: "utf8" });
+    const updated = spawnSync(process.execPath, [cli, "guard", "--config", cfgPath, "--table", "--receipts", "--apply", "--json"], { encoding: "utf8" });
     assert.equal(updated.status, 0, updated.stderr);
+    assert(unwrapEntry(JSON.parse(readFileSync(cfgPath, "utf8")).mcpServers.context7).flags.includes("--receipts"));
     assert.equal(readFileSync(cfgPath + ".tashan.bak", "utf8"), bakBefore, "original .tashan.bak must never be overwritten");
 
     // Restore unwraps cleanly back to exact original command/args
@@ -182,4 +208,81 @@ import { identify } from "./doctor.mjs";
   assert(heavy.includes("pays for itself") && heavy.includes("tashan.sh/pricing"), "high volume should show break-even upgrade cue");
 }
 
-console.log("ok — guard (secret redaction, --prune, --spill, one-command wrap/restore, doctor unwrap)");
+// 7. Per-tool receipts: wrap --receipts stderr, JSONL persistence (no payload values),
+//    legacy JSONL backwards compatibility, and daily --by-tool / --receipts CLI inspection.
+{
+  const dir = mkdtempSync(join(tmpdir(), "tashan-receipts-"));
+  try {
+    const cli = fileURLToPath(new URL("./tashan.mjs", import.meta.url));
+    const usageFile = join(dir, "tashan", "tool-usage.jsonl");
+    // Seed a legacy line (date/counts only, no tool or ts) to verify backwards compatibility.
+    appendReceipt(usageFile, 100, 100, 20, 0);
+    // Simulate a wrapped MCP server returning JSON with empty noise fields and a sentinel value.
+    const serverScript = join(dir, "srv.cjs");
+    const sentinel = "SUPER_PRIVATE_BODY_TEXT_9981";
+    const payload = JSON.stringify({
+      title: sentinel,
+      assignee: null,
+      draft: "",
+      labels: [],
+      meta: { etag: null },
+    }, null, 2);
+    writeFileSync(serverScript, `const rl = require("node:readline");
+      rl.createInterface({ input: process.stdin }).on("line", line => {
+        const { id } = JSON.parse(line);
+        const result = { content: [{ type: "text", text: ${JSON.stringify(payload)} }] };
+        process.stdout.write(JSON.stringify({ jsonrpc: "2.0", id, result }) + "\\n");
+      });\n`);
+    const env = { ...process.env, XDG_CONFIG_HOME: dir };
+    delete env.TASHAN_KEY;
+    const reqLine = JSON.stringify({ jsonrpc: "2.0", id: 1, method: "tools/call", params: { name: "github.list_issues", arguments: {} } }) + "\n";
+    const wrapped = spawnSync(process.execPath, [cli, "wrap", "--prune", "--receipts", "--", process.execPath, serverScript], {
+      input: reqLine,
+      encoding: "utf8",
+      env,
+    });
+    assert.equal(wrapped.status, 0, wrapped.stderr);
+    // stdout must remain valid MCP JSON-RPC only
+    const rpc = JSON.parse(wrapped.stdout.trim());
+    assert.equal(rpc.id, 1);
+    // stderr must contain the human receipt line naming tool and pruned fields, never payload values
+    assert(wrapped.stderr.includes("tashan receipt"), `expected stderr receipt, got: ${wrapped.stderr}`);
+    assert(wrapped.stderr.includes("github.list_issues"));
+    assert(wrapped.stderr.includes("assignee(1)"));
+    assert(!wrapped.stderr.includes(sentinel), "stderr receipt must never log payload values");
+
+    // Local JSONL ledger must never contain payload values
+    const ledger = readFileSync(usageFile, "utf8");
+    assert(!ledger.includes(sentinel), "tool-usage.jsonl must never store payload values");
+    assert(ledger.includes("github.list_issues"));
+
+    // Verify dailySavings, toolSavings, recentReceipts, and CLI flags
+    const days = await dailySavings(usageFile);
+    assert.equal(days[0].calls, 2);
+    const tools = await toolSavings(usageFile);
+    const gh = tools.find(t => t.tool === "github.list_issues");
+    assert(gh && gh.calls === 1 && gh.pruned_fields.assignee === 1 && gh.pruned_fields.meta === 1);
+    assert(toolSavingsText(tools).includes("github.list_issues"));
+
+    const byToolCli = spawnSync(process.execPath, [cli, "daily", "--by-tool", "--json"], { encoding: "utf8", env });
+    assert.equal(byToolCli.status, 0, byToolCli.stderr);
+    assert(JSON.parse(byToolCli.stdout).tools.some(t => t.tool === "github.list_issues"));
+
+    const receiptsCli = spawnSync(process.execPath, [cli, "daily", "--receipts", "--tool", "github.list_issues", "--limit", "5", "--json"], { encoding: "utf8", env });
+    assert.equal(receiptsCli.status, 0, receiptsCli.stderr);
+    const recList = JSON.parse(receiptsCli.stdout).receipts;
+    assert.equal(recList.length, 1);
+    assert.equal(recList[0].tool, "github.list_issues");
+    assert.equal(recList[0].pruned_fields.assignee, 1);
+    assert(receiptsText(recList).includes("github.list_issues"));
+    assert(formatReceiptLine({ ts: "2026-12-11T19:00:00Z", tool: "read_file", before: 5000, after: 400, possible: 0, format: "spilled-preview", spill_path: "/tmp/x.txt" }).includes("spill: /tmp/x.txt"));
+
+    // Conflicting flags return exit code 2 cleanly
+    const bad = spawnSync(process.execPath, [cli, "daily", "--by-tool", "--receipts"], { encoding: "utf8", env });
+    assert.equal(bad.status, 2);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+}
+
+console.log("ok — guard (secret redaction, --prune, --spill, per-tool receipts, one-command wrap/restore, doctor unwrap)");

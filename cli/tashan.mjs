@@ -668,8 +668,8 @@ ${bold("tashan")} — keep your agent's toolbox lean and safe ${dim("· " + SITE
 
   ${jade("tashan")}                      check your stack: risks, advisories, dead or unused tools ${dim("(default)")}
   ${jade("tashan guard")} [--apply]      guard local MCP configs (prune tokens + scrub secrets; --restore undoes)
-  ${jade("tashan wrap")} [--prune --redact --table --spill] -- <cmd> [args]   wrap one stdio MCP server
-  ${jade("tashan daily")}                show daily tokens removed, available savings, and secrets scrubbed
+  ${jade("tashan wrap")} [--prune --redact --table --spill --receipts] -- <cmd> [args]   wrap one stdio MCP server
+  ${jade("tashan daily")} [--by-tool | --receipts]  tokens removed, per-tool rollup, or call receipts
   ${jade("tashan tokens")} <file|->      preview input tokens (--prune / --table / --ci, --emit with Pro)
   ${jade("tashan costs")} <file>         compare usage and spend for paired runs
   ${jade("tashan search")} <query>       find MCP servers & skills, ranked on public evidence
@@ -929,6 +929,7 @@ export async function main(argv) {
       const asJson = rest.includes("--json");
       const table = rest.includes("--table");
       const spill = rest.includes("--spill");
+      const receipts = rest.includes("--receipts");
       const prune = !rest.includes("--no-prune");
       const redact = !rest.includes("--no-redact");
       const cfgIdx = rest.indexOf("--config");
@@ -938,6 +939,7 @@ export async function main(argv) {
       if (redact) flags.push("--redact");
       if (table) flags.push("--table");
       if (spill) flags.push("--spill");
+      if (receipts) flags.push("--receipts");
       const locations = cfgPath
         ? [{ client: "Custom", scope: "custom", path: absolutePath(cfgPath), key: "mcpServers" }]
         : configLocations();
@@ -967,27 +969,69 @@ export async function main(argv) {
     const path = join(baseDir, "tool-usage.jsonl");
     const spillDir = join(baseDir, "spill");
     try {
-      const { wrapServer, dailySavings, dailyText } = await import("./savings.mjs");
+      const {
+        wrapServer, dailySavings, dailyText,
+        toolSavings, toolSavingsText, recentReceipts, receiptsText,
+      } = await import("./savings.mjs");
       if (argv[0] === "daily") {
-        if (argv.length > 2 || (argv.length === 2 && argv[1] !== "--json")) {
-          process.stderr.write("Usage: tashan daily [--json]\n");
+        let asJson = false, byTool = false, showReceipts = false, limit = 20, toolFilter = null;
+        for (let i = 1; i < argv.length; i++) {
+          const t = argv[i];
+          if (t === "--json") asJson = true;
+          else if (t === "--by-tool") byTool = true;
+          else if (t === "--receipts") showReceipts = true;
+          else if (t === "--limit" && argv[i + 1]) {
+            limit = parseInt(argv[++i], 10);
+            if (!Number.isFinite(limit) || limit < 1) {
+              process.stderr.write("Usage: tashan daily [--by-tool | --receipts [--limit <n>] [--tool <name>]] [--json]\n");
+              return 2;
+            }
+          } else if (t.startsWith("--limit=")) {
+            limit = parseInt(t.slice(8), 10);
+            if (!Number.isFinite(limit) || limit < 1) {
+              process.stderr.write("Usage: tashan daily [--by-tool | --receipts [--limit <n>] [--tool <name>]] [--json]\n");
+              return 2;
+            }
+          } else if (t === "--tool" && argv[i + 1]) {
+            toolFilter = argv[++i];
+          } else if (t.startsWith("--tool=")) {
+            toolFilter = t.slice(7);
+          } else {
+            process.stderr.write("Usage: tashan daily [--by-tool | --receipts [--limit <n>] [--tool <name>]] [--json]\n");
+            return 2;
+          }
+        }
+        if (byTool && showReceipts) {
+          process.stderr.write("Usage: tashan daily [--by-tool | --receipts [--limit <n>] [--tool <name>]] [--json]\n");
           return 2;
         }
+        if (byTool) {
+          const tools = await toolSavings(path);
+          const filtered = toolFilter ? tools.filter(r => r.tool === toolFilter) : tools;
+          process.stdout.write(asJson ? JSON.stringify({ encoding: "o200k_base", tools: filtered }) + "\n" : toolSavingsText(filtered));
+          return 0;
+        }
+        if (showReceipts) {
+          const receipts = await recentReceipts(path, { limit, tool: toolFilter });
+          process.stdout.write(asJson ? JSON.stringify({ encoding: "o200k_base", receipts }) + "\n" : receiptsText(receipts));
+          return 0;
+        }
         const days = await dailySavings(path);
-        process.stdout.write(argv[1] === "--json" ? JSON.stringify({ encoding: "o200k_base", days }) + "\n" : dailyText(days));
+        process.stdout.write(asJson ? JSON.stringify({ encoding: "o200k_base", days }) + "\n" : dailyText(days));
         return 0;
       }
       const split = argv.indexOf("--");
       const wrapFlags = split > 0 ? argv.slice(1, split) : [];
-      const known = new Set(["--table", "--prune", "--redact", "--spill"]);
+      const known = new Set(["--table", "--prune", "--redact", "--spill", "--receipts"]);
       if (split < 1 || !argv[split + 1] || wrapFlags.some(f => !known.has(f))) {
-        process.stderr.write("Usage: tashan wrap [--table] [--prune] [--redact] [--spill] -- <MCP server command> [arguments]\n");
+        process.stderr.write("Usage: tashan wrap [--table] [--prune] [--redact] [--spill] [--receipts] -- <MCP server command> [arguments]\n");
         return 2;
       }
       const table = wrapFlags.includes("--table");
       const prune = wrapFlags.includes("--prune");
       const redact = wrapFlags.includes("--redact");
       const spill = wrapFlags.includes("--spill");
+      const receipts = wrapFlags.includes("--receipts") || process.env.TASHAN_RECEIPTS === "1";
       let active = false, expires = 0;
       async function getPro() {
         if (Date.now() >= expires) {
@@ -999,7 +1043,7 @@ export async function main(argv) {
         }
         return active;
       }
-      return await wrapServer(argv[split + 1], argv.slice(split + 2), { path, table, prune, redact, spill, spillDir, getPro });
+      return await wrapServer(argv[split + 1], argv.slice(split + 2), { path, table, prune, redact, spill, receipts, spillDir, getPro });
     } catch (err) {
       process.stderr.write(err.message + "\n");
       return 1;
@@ -1077,7 +1121,16 @@ export async function main(argv) {
       const { output, report } = ci ? compareCiLog(input, absolutePath(files[0])) : compareJson(input, { table, prune });
       if (emit) process.stdout.write(output);
       else if (a.json) process.stdout.write(JSON.stringify(report) + "\n");
-      else process.stdout.write(`${report.encoding} input tokens  ${report.before} → ${report.after}  (${report.saved} fewer)\nFormat: ${report.format}\n`);
+      else {
+        let out = `${report.encoding} input tokens  ${report.before} → ${report.after}  (${report.saved} fewer)\nFormat: ${report.format}\n`;
+        if (report.pruned_fields && Object.keys(report.pruned_fields).length) {
+          const items = Object.entries(report.pruned_fields).slice(0, 8).map(([k, n]) => `${k}(${n})`);
+          const extra = Math.max(0, Object.keys(report.pruned_fields).length - 8) + (report.pruned_fields_more || 0);
+          if (extra > 0) items.push(`+${extra} more`);
+          out += `Pruned: ${items.join(", ")}\n`;
+        }
+        process.stdout.write(out);
+      }
       return 0;
     } catch (err) {
       process.stderr.write(err instanceof SyntaxError ? "Expected one valid JSON document.\n" : err.message + "\n");
