@@ -1714,9 +1714,9 @@ def export(con):
     # 404ing and anyone who had already installed it learned nothing. A page that says DISCONTINUED,
     # with the author's own notice and no install command, is the useful answer — the same shape as
     # the catalogued tier above, which is browsable without being ranked.
-    rows += take(f"(self_unmaintained IS NOT NULL OR npm_deprecated=1 OR registry_status='deprecated') "
+    rows += take(f"(NULLIF(TRIM(self_unmaintained), '') IS NOT NULL OR npm_deprecated=1 OR registry_status='deprecated') "
                  f"AND tashan_score IS NULL AND {DESC_OK}",
-                 "(self_unmaintained IS NOT NULL) DESC, config_reach DESC NULLS LAST, npm_downloads DESC NULLS LAST, name",
+                 "(NULLIF(TRIM(self_unmaintained), '') IS NOT NULL) DESC, config_reach DESC NULLS LAST, npm_downloads DESC NULLS LAST, name",
                  1000)
     # bare single-word generic names carry no identity in a ranking (registry ingest skips the scraper's filter)
     # Descriptions come from READMEs and manifests and arrive full of markup. One row on the Database hub
@@ -2540,7 +2540,7 @@ def export(con):
     extra_discontinued = []
     for r in con.execute(
         f"SELECT {_cols} FROM capabilities "
-        f"WHERE (self_unmaintained IS NOT NULL OR npm_deprecated=1 OR registry_status='deprecated')"
+        f"WHERE (NULLIF(TRIM(self_unmaintained), '') IS NOT NULL OR npm_deprecated=1 OR registry_status='deprecated')"
     ):
         d = dict(zip(_sel, r))
         if d["id"] in seen_lookup:
