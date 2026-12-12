@@ -3,10 +3,10 @@
  "all": {
   "full": 1122,
   "grade": 3817,
-  "n": 151522,
-  "scan": 11287,
-  "score": 91153,
-  "task": 6032
+  "n": 153241,
+  "scan": 11392,
+  "score": 91818,
+  "task": 6063
  },
  "axes": [
   {
@@ -31,7 +31,7 @@
   }
  ],
  "headline": {
-  "graded_pct": 23,
+  "graded_pct": 24,
   "scanned_pct": 100,
   "scored_pct": 97,
   "tasked_pct": 50,
@@ -419,20 +419,20 @@
  ],
  "tiers": {
   "top100": {
-   "full": 40,
-   "grade": 44,
+   "full": 39,
+   "grade": 43,
    "n": 100,
    "scan": 100,
    "score": 97,
    "task": 69
   },
   "top1000": {
-   "full": 190,
-   "grade": 234,
+   "full": 189,
+   "grade": 235,
    "n": 1000,
    "scan": 1000,
-   "score": 973,
-   "task": 503
+   "score": 971,
+   "task": 500
   }
  }
 }

@@ -19,8 +19,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Slack · sigmacomputing](https://tashan.sh/capability/pkg-sigmacomputing-slack-mcp-server.html) | 41 | 4k/wk | abandoned |
 | 7 | [Apple Mail](https://tashan.sh/capability/pkg-apple-mail-mcp.html) | 73 | 8k/wk | active |
 | 8 | [Patchcord](https://tashan.sh/capability/pkg-patchcord.html) | 52 | 427/wk | active |
-| 9 | [Microsoft Teams API](https://tashan.sh/capability/pkg-teams-api.html) | 51 | 350/wk | active |
-| 10 | [Mailwarden](https://tashan.sh/capability/pkg-mailwarden.html) | 51 | 323/wk | active |
+| 9 | [Mailwarden](https://tashan.sh/capability/pkg-mailwarden.html) | 51 | 323/wk | active |
+| 10 | [Microsoft Teams API](https://tashan.sh/capability/pkg-teams-api.html) | 50 | 350/wk | active |
 | 11 | [Slack · jtalk22](https://tashan.sh/capability/pkg-jtalk22-slack-mcp.html) | 47 | 262/wk | active |
 | 12 | [Clize](https://tashan.sh/capability/pkg-clize-clize.html) | 46 | 174/wk | active |
 | 13 | [Shipmail](https://tashan.sh/capability/pkg-shipmail-mcp.html) | 46 | 159/wk | active |
@@ -32,7 +32,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Gmail MCP Server](https://tashan.sh/capability/pkg-artymclabin-gmail-mcp.html) | 38 | 333/wk | active |
 | 20 | [Emailmd](https://tashan.sh/capability/pkg-emailmd.html) | 74 | 27k/wk | active |
 | 21 | [Local](https://tashan.sh/capability/pkg-local-mcp.html) | 71 | 4k/wk | active |
-| 22 | [Imap](https://tashan.sh/capability/pkg-imap-mcp-server.html) | 58 | 1k/wk | active |
+| 22 | [Imap](https://tashan.sh/capability/pkg-imap-mcp-server.html) | 57 | 1k/wk | active |
 | 23 | [Modelcontextprotocol](https://tashan.sh/capability/pkg-atomicmail-mcp-modelcontextprotocol.html) | 56 | 358/wk | active |
 | 24 | [Agent Skill Modelcontextprotocol](https://tashan.sh/capability/pkg-atomicmail-agent-skill-modelcontextprotocol.html) | 53 | 260/wk | active |
 | 25 | [Mail · yunfeizhu](https://tashan.sh/capability/pkg-mcp-mail-server.html) | 44 | 353/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Inference Gateway](https://tashan.sh/capability/pkg-inference-gateway-cli.html) | 70 | 2k/wk | active |
 | 40 | [Buccanet](https://tashan.sh/capability/pkg-buccanet.html) | 70 | 2k/wk | active |
 
-Showing the top 40 of 177. The full ranked shelf is at https://tashan.sh/task/messaging-and-email.html.
+Showing the top 40 of 178. The full ranked shelf is at https://tashan.sh/task/messaging-and-email.html.
 
 ## What these numbers are not
 

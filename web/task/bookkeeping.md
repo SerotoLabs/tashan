@@ -20,7 +20,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Tres Finance Plugin](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-tres-finance-plugin.html) | 42 | 1 marketplaces | — |
 | 8 | [Q402](https://tashan.sh/capability/pkg-quackai-q402-mcp.html) | 67 | 719/wk | active |
 | 9 | [E Arveldaja](https://tashan.sh/capability/pkg-e-arveldaja-mcp.html) | 47 | 189/wk | active |
-| 10 | [Tebra](https://tashan.sh/capability/pkg-tebra-mcp-server.html) | 44 | 266/wk | active |
+| 10 | [Tebra](https://tashan.sh/capability/pkg-tebra-mcp-server.html) | 43 | 266/wk | active |
 | 11 | [Pdfops](https://tashan.sh/capability/pkg-pdfops-mcp.html) | 41 | 353/wk | active |
 | 12 | [X402 List](https://tashan.sh/capability/pkg-x402-list-mcp.html) | 40 | 227/wk | active |
 | 13 | [Bexio](https://tashan.sh/capability/pkg-promptpartner-bexio-mcp-server.html) | 38 | 161/wk | active |
@@ -28,14 +28,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Visa](https://tashan.sh/capability/pkg-visa-cli.html) | 74 | 3k/wk | active |
 | 16 | [Connect](https://tashan.sh/capability/pkg-quidli-connect-mcp.html) | 72 | 2k/wk | active |
 | 17 | [Agent Wallet](https://tashan.sh/capability/pkg-keyban-cli.html) | 72 | 680/wk | active |
-| 18 | [Accord](https://tashan.sh/capability/pkg-getaccord-mcp.html) | 70 | 2k/wk | active |
+| 18 | [Accord](https://tashan.sh/capability/pkg-getaccord-mcp.html) | 69 | 2k/wk | active |
 | 19 | [Paydlux](https://tashan.sh/capability/pkg-paydlux-agent.html) | 69 | 1k/wk | active |
 | 20 | [Nirium](https://tashan.sh/capability/pkg-nirium-mcp.html) | 69 | 837/wk | active |
 | 21 | [1c Odata](https://tashan.sh/capability/pkg-1c-odata-mcp.html) | 68 | 1k/wk | active |
 | 22 | [Paymos](https://tashan.sh/capability/pkg-paymos-mcp.html) | 65 | 754/wk | active |
 | 23 | [Gloam](https://tashan.sh/capability/pkg-gloamtrade-mcp.html) | 65 | 672/wk | active |
-| 24 | [Stables](https://tashan.sh/capability/pkg-stables-mcp-server.html) | 65 | 501/wk | active |
-| 25 | [Plata wallet](https://tashan.sh/capability/pkg-plata-mcp.html) | 64 | 713/wk | active |
+| 24 | [Plata wallet](https://tashan.sh/capability/pkg-plata-mcp.html) | 64 | 713/wk | active |
+| 25 | [Stables](https://tashan.sh/capability/pkg-stables-mcp-server.html) | 64 | 501/wk | active |
 | 26 | [EdgeRail](https://tashan.sh/capability/pkg-edgerailmcp.html) | 63 | 669/wk | active |
 | 27 | [Cigalpay](https://tashan.sh/capability/pkg-cigalpay-mcp.html) | 60 | 494/wk | active |
 | 28 | [SAGA C. (Romanian accounting)](https://tashan.sh/capability/pkg-saga-c-mcp.html) | 59 | 539/wk | active |
@@ -44,8 +44,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 31 | [bango-mcp](https://tashan.sh/capability/pkg-bango-mcp.html) | 57 | 374/wk | active |
 | 32 | [Askell](https://tashan.sh/capability/pkg-askell-mcp.html) | 57 | 185/wk | active |
 | 33 | [Request Network Invoices](https://tashan.sh/capability/pkg-req-invoice-mcp.html) | 56 | 433/wk | active |
-| 34 | [Agent Wallet · keyban](https://tashan.sh/capability/pkg-keyban-agent-wallet-mcp.html) | 56 | 284/wk | active |
-| 35 | [sevdesk (unofficial)](https://tashan.sh/capability/pkg-altipard-sevdesk-mcp.html) | 56 | 214/wk | active |
+| 34 | [sevdesk (unofficial)](https://tashan.sh/capability/pkg-altipard-sevdesk-mcp.html) | 56 | 214/wk | active |
+| 35 | [Agent Wallet · keyban](https://tashan.sh/capability/pkg-keyban-agent-wallet-mcp.html) | 55 | 284/wk | active |
 | 36 | [Tex402](https://tashan.sh/capability/pkg-tex402-mcp.html) | 55 | 200/wk | active |
 | 37 | [Agentcash](https://tashan.sh/capability/pkg-agentcash.html) | 51 | 2k/wk | active |
 | 38 | [bookkeeping compare Compare](https://tashan.sh/capability/pkg-mrfentmen-bookkeeping-compare-mcp.html) | 50 | 86/wk | active |

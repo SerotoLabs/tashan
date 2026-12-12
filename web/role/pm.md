@@ -25,7 +25,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Huly](https://tashan.sh/capability/pkg-firfi-huly-mcp.html) | 51 | 387/wk | active |
 | 4 | [Vikunja Fastmcp](https://tashan.sh/capability/pkg-vikunja-fastmcp.html) | 46 | 306/wk | active |
 | 5 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 45 | 191 ★ | active |
-| 6 | [Kiwoom Securities](https://tashan.sh/capability/pkg-kiwoom-mcp-server.html) | 44 | 92/wk | active |
+| 6 | [Kiwoom Securities](https://tashan.sh/capability/pkg-kiwoom-mcp-server.html) | 43 | 92/wk | active |
 | 7 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 41 | 13 ★ | active |
 | 8 | [Ideonomy](https://tashan.sh/capability/plugin-latentwill-ideonomy-skill-ideonomy.html) | 41 | 39 ★ | abandoned |
 | 9 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 40 | 3 ★ | active |
@@ -43,12 +43,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 69 | 1k/wk | active |
 | 22 | [Frog](https://tashan.sh/capability/pkg-frog.html) | 69 | 50k/wk | active |
 | 23 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 68 | 54k ★ | active |
-| 24 | [AI Devkit](https://tashan.sh/capability/plugin-codeaholicguy-ai-devkit-ai-devkit.html) | 60 | 2k ★ | active |
-| 25 | [Scf](https://tashan.sh/capability/pkg-mcp-server-scf.html) | 60 | 283/wk | active |
+| 24 | [AI Devkit](https://tashan.sh/capability/plugin-codeaholicguy-ai-devkit-ai-devkit.html) | 59 | 2k ★ | active |
+| 25 | [Scf](https://tashan.sh/capability/pkg-mcp-server-scf.html) | 59 | 283/wk | active |
 | 26 | [Cookiy](https://tashan.sh/capability/plugin-cookiy-ai-user-research-skill-cookiy.html) | 57 | 1k ★ | active |
 | 27 | [Adversarial Spec](https://tashan.sh/capability/plugin-zscole-adversarial-spec-adversarial-spec.html) | 52 | 554 ★ | stable |
 | 28 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 51 | 326 ★ | active |
-| 29 | [Linear Claude Skill](https://tashan.sh/capability/plugin-wrsmith108-linear-claude-skill-linear-claude-skill.html) | 49 | 118 ★ | active |
+| 29 | [Linear Claude Skill](https://tashan.sh/capability/plugin-wrsmith108-linear-claude-skill-linear-claude-skill.html) | 48 | 118 ★ | active |
 | 30 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 48 | 18 ★ | active |
 | 31 | [Jira · mulhamna](https://tashan.sh/capability/plugin-mulhamna-jira-commands-jira.html) | 47 | 46 ★ | active |
 | 32 | [Session Orchestrator](https://tashan.sh/capability/plugin-kanevry-session-orchestrator-session-orchestrator.html) | 47 | 48 ★ | active |
@@ -58,10 +58,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 36 | [Karma](https://tashan.sh/capability/plugin-show-karma-skills-karma.html) | 44 | 27 ★ | active |
 | 37 | [Don Cheli Sdd Framework](https://tashan.sh/capability/plugin-doncheli-don-cheli-sdd-don-cheli-sdd-framework.html) | 44 | 56 ★ | stable |
 | 38 | [Draft](https://tashan.sh/capability/plugin-mayurpise-draft-draft.html) | 44 | 39 ★ | active |
-| 39 | [Eurostat](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 44 | 214/wk | active |
-| 40 | [AI Adoption Playbook](https://tashan.sh/capability/plugin-adimango-ai-adoption-playbook-ai-adoption-playbook.html) | 43 | 20 ★ | active |
+| 39 | [AI Adoption Playbook](https://tashan.sh/capability/plugin-adimango-ai-adoption-playbook-ai-adoption-playbook.html) | 43 | 20 ★ | active |
+| 40 | [Claude Ops](https://tashan.sh/capability/plugin-lifecycle-innovations-limited-claude-ops-claude-ops.html) | 43 | 20 ★ | active |
 
-Showing the top 40 of 214. The full ranked shelf is at https://tashan.sh/role/pm.html.
+Showing the top 40 of 215. The full ranked shelf is at https://tashan.sh/role/pm.html.
 
 ## What these numbers are not
 

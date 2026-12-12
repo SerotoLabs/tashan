@@ -14,9 +14,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Humanize Korean](https://tashan.sh/capability/plugin-epoko77-ai-im-not-ai-humanize-korean.html) | 62 | 4k ★ | active |
 | 2 | [Natural Japanese](https://tashan.sh/capability/plugin-coji-natural-japanese-natural-japanese.html) | 37 | 123 ★ | active |
 | 3 | [Claude Blog](https://tashan.sh/capability/plugin-agricidaniel-claude-blog-claude-blog.html) | 51 | 1k ★ | active |
-| 4 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 46 | 238 ★ | active |
+| 4 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 45 | 238 ★ | active |
 | 5 | [Idiolect](https://tashan.sh/capability/plugin-nagisanzenin-idiolect-idiolect.html) | 31 | 19 ★ | active |
-| 6 | [Claude Scholar](https://tashan.sh/capability/plugin-galaxy-dawn-claude-scholar-claude-scholar.html) | 62 | 5k ★ | active |
+| 6 | [Claude Scholar](https://tashan.sh/capability/plugin-galaxy-dawn-claude-scholar-claude-scholar.html) | 61 | 5k ★ | active |
 | 7 | [Humanifyme](https://tashan.sh/capability/pkg-humanifyme.html) | 45 | 208/wk | active |
 | 8 | [Etincel Nonfiction](https://tashan.sh/capability/pkg-etincel.html) | 43 | 209/wk | active |
 | 9 | [Humanize · smykla-skalski](https://tashan.sh/capability/plugin-smykla-skalski-sai-humanize.html) | 42 | 1 marketplaces | — |

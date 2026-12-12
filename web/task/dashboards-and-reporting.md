@@ -30,22 +30,22 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Amplitude](https://tashan.sh/capability/plugin-amplitude-mcp-marketplace-amplitude.html) | 49 | 30 ★ | active |
 | 18 | [Preset CLI Skills](https://tashan.sh/capability/plugin-preset-io-agent-skills-preset-cli-skills.html) | 45 | 10 ★ | active |
 | 19 | [Flint Chart](https://tashan.sh/capability/pkg-flint-chart-mcp.html) | 68 | 2k/wk | active |
-| 20 | [Ellmos Controlcenter](https://tashan.sh/capability/pkg-ellmos-controlcenter-mcp.html) | 43 | 74/wk | active |
-| 21 | [Excalidraw](https://tashan.sh/capability/pkg-mcp-excalidraw-server.html) | 68 | 3k/wk | active |
+| 20 | [Ellmos Controlcenter](https://tashan.sh/capability/pkg-ellmos-controlcenter-mcp.html) | 42 | 74/wk | active |
+| 21 | [Excalidraw](https://tashan.sh/capability/pkg-mcp-excalidraw-server.html) | 67 | 3k/wk | active |
 | 22 | [Redash · seob717](https://tashan.sh/capability/pkg-redash-mcp.html) | 48 | 305/wk | active |
 | 23 | [Dashboards](https://tashan.sh/capability/pkg-mcp-dashboards.html) | 38 | 212/wk | active |
 | 24 | [Antv Infographic Skills](https://tashan.sh/capability/plugin-antvis-infographic-antv-infographic-skills.html) | 73 | 7k ★ | active |
 | 25 | [Metabase](https://tashan.sh/capability/pkg-serdnaley-metabase-mcp.html) | 71 | 39k/wk | active |
 | 26 | [Kibana](https://tashan.sh/capability/pkg-tocharianou-mcp-server-kibana.html) | 70 | 6k/wk | active |
 | 27 | [Task Eta](https://tashan.sh/capability/pkg-task-eta-mcp.html) | 68 | 1k/wk | active |
-| 28 | [Thingd](https://tashan.sh/capability/pkg-thingd-cli.html) | 68 | 850/wk | active |
+| 28 | [Thingd](https://tashan.sh/capability/pkg-thingd-cli.html) | 67 | 850/wk | active |
 | 29 | [Garphield](https://tashan.sh/capability/pkg-garphield-mcp.html) | 64 | 1k/wk | active |
 | 30 | [Bid Manager](https://tashan.sh/capability/pkg-cesteral-dbm-mcp.html) | 64 | 641/wk | active |
 | 31 | [Klar charts](https://tashan.sh/capability/pkg-klar-mcp.html) | 62 | 631/wk | active |
 | 32 | [Opencad](https://tashan.sh/capability/plugin-caid-technologies-opencad-opencad.html) | 61 | 66 ★ | active |
 | 33 | [Aiusagemcp](https://tashan.sh/capability/pkg-aiusagewebmcp.html) | 60 | 531/wk | active |
-| 34 | [Repomap](https://tashan.sh/capability/pkg-sylphx-repomap.html) | 58 | 183/wk | active |
-| 35 | [Lopebase](https://tashan.sh/capability/pkg-lopebase.html) | 57 | 385/wk | active |
+| 34 | [Lopebase](https://tashan.sh/capability/pkg-lopebase.html) | 57 | 385/wk | active |
+| 35 | [Repomap](https://tashan.sh/capability/pkg-sylphx-repomap.html) | 57 | 183/wk | active |
 | 36 | [Xenon Widgets](https://tashan.sh/capability/pkg-xenon-mcp.html) | 56 | 252/wk | active |
 | 37 | [Grafana](https://tashan.sh/capability/pkg-dockndevai-mcp-grafana.html) | 52 | 80/wk | active |
 | 38 | [PIO Agent](https://tashan.sh/capability/pkg-platformio-mcp.html) | 50 | 548/wk | active |

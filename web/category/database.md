@@ -35,24 +35,24 @@ Ranked by the tashan score
 | 22 | [Firenook](https://tashan.sh/capability/pkg-firenook.html) | 67 | 2k/wk | active |
 | 23 | [Querydig](https://tashan.sh/capability/pkg-querydig.html) | 67 | 1k/wk | active |
 | 24 | [Cubibasehq](https://tashan.sh/capability/pkg-cubibasehq-mcp.html) | 67 | 1k/wk | active |
-| 25 | [Homebutler](https://tashan.sh/capability/pkg-homebutler.html) | 67 | 845/wk | active |
-| 26 | [IBM Db2 for i](https://tashan.sh/capability/pkg-mcp-server-db2i.html) | 67 | 687/wk | active |
-| 27 | [Atrium](https://tashan.sh/capability/pkg-lacneu-atrium-mcp.html) | 67 | 673/wk | active |
+| 25 | [Dcxv CLI](https://tashan.sh/capability/pkg-dcxv-cli.html) | 67 | 877/wk | active |
+| 26 | [Homebutler](https://tashan.sh/capability/pkg-homebutler.html) | 67 | 845/wk | active |
+| 27 | [IBM Db2 for i](https://tashan.sh/capability/pkg-mcp-server-db2i.html) | 67 | 687/wk | active |
 | 28 | [Redis](https://tashan.sh/capability/pkg-upstash-redis-mcp.html) | 67 | 413/wk | active |
 | 29 | [SqlWard SQL Lineage & Security Guardrail](https://tashan.sh/capability/pkg-szdatatalk-sqlward-mcp.html) | 66 | 1k/wk | active |
-| 30 | [3D Database Visualizer](https://tashan.sh/capability/pkg-daydream-technologies-3d-db-mcp.html) | 65 | 1k/wk | active |
-| 31 | [Mr Studio](https://tashan.sh/capability/pkg-mrstudio-mcp.html) | 65 | 1k/wk | active |
-| 32 | [Nuthatch](https://tashan.sh/capability/pkg-nuthatch-indexer.html) | 65 | 1k/wk | active |
-| 33 | [Querymoat](https://tashan.sh/capability/pkg-querymoat-mcp.html) | 65 | 944/wk | active |
-| 34 | [Cloud ALM by Didro](https://tashan.sh/capability/pkg-cloud-alm-mcp-server.html) | 65 | 702/wk | active |
-| 35 | [Neosql](https://tashan.sh/capability/pkg-neosql-mcp.html) | 65 | 595/wk | active |
-| 36 | [Querith](https://tashan.sh/capability/pkg-querith.html) | 64 | 790/wk | active |
+| 30 | [Atrium](https://tashan.sh/capability/pkg-lacneu-atrium-mcp.html) | 66 | 673/wk | active |
+| 31 | [3D Database Visualizer](https://tashan.sh/capability/pkg-daydream-technologies-3d-db-mcp.html) | 65 | 1k/wk | active |
+| 32 | [Mr Studio](https://tashan.sh/capability/pkg-mrstudio-mcp.html) | 65 | 1k/wk | active |
+| 33 | [Nuthatch](https://tashan.sh/capability/pkg-nuthatch-indexer.html) | 65 | 1k/wk | active |
+| 34 | [Querymoat](https://tashan.sh/capability/pkg-querymoat-mcp.html) | 65 | 944/wk | active |
+| 35 | [Cloud ALM by Didro](https://tashan.sh/capability/pkg-cloud-alm-mcp-server.html) | 65 | 702/wk | active |
+| 36 | [Neosql](https://tashan.sh/capability/pkg-neosql-mcp.html) | 65 | 595/wk | active |
 | 37 | [Streamflow](https://tashan.sh/capability/pkg-streamflow-mcp.html) | 64 | 722/wk | active |
 | 38 | [Sashido](https://tashan.sh/capability/pkg-sashido-mcp-server.html) | 64 | 226/wk | active |
 | 39 | [Whodb](https://tashan.sh/capability/plugin-clidey-whodb-whodb.html) | 63 | 5k ★ | active |
 | 40 | [Sessions](https://tashan.sh/capability/pkg-hasna-sessions.html) | 63 | 17k/wk | active |
 
-Showing the top 40 of 371. The full ranked shelf is at https://tashan.sh/category/database.html.
+Showing the top 40 of 375. The full ranked shelf is at https://tashan.sh/category/database.html.
 
 ## What these numbers are not
 

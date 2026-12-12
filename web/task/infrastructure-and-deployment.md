@@ -16,7 +16,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Vercel · vercel](https://tashan.sh/capability/plugin-vercel-vercel-plugin-vercel.html) | 58 | 246 ★ | active |
 | 4 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 51 | 41 ★ | active |
 | 5 | [Cockroachdb](https://tashan.sh/capability/plugin-cockroachdb-claude-plugin-cockroachdb.html) | 43 | 3 ★ | active |
-| 6 | [Local CI](https://tashan.sh/capability/plugin-mrpuls-local-ci-local-ci.html) | 34 | 3 ★ | active |
+| 6 | [Local CI](https://tashan.sh/capability/plugin-mrpuls-local-ci-local-ci.html) | 34 | 3 ★ | abandoned |
 | 7 | [SSH — policy-gated remote access](https://tashan.sh/capability/pkg-ssh-mcp.html) | 75 | 18k/wk | active |
 | 8 | [Expo](https://tashan.sh/capability/plugin-expo-skills-expo.html) | 67 | 2k ★ | active |
 | 9 | [Azure · microsoft](https://tashan.sh/capability/plugin-microsoft-azure-skills-azure.html) | 63 | 1k ★ | active |
@@ -31,7 +31,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 18 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 48 | 22 ★ | active |
 | 19 | [Insforge](https://tashan.sh/capability/plugin-insforge-insforge-skills-insforge.html) | 48 | 33 ★ | active |
 | 20 | [Autocode](https://tashan.sh/capability/plugin-ilang-ai-autocode-autocode.html) | 46 | 85 ★ | active |
-| 21 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 45 | 21 ★ | active |
+| 21 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 44 | 21 ★ | active |
 | 22 | [Confidence](https://tashan.sh/capability/plugin-spotify-confidence-ai-plugins-confidence.html) | 43 | 7 ★ | active |
 | 23 | [Launchdarkly · launchdarkly](https://tashan.sh/capability/plugin-launchdarkly-ai-tooling-launchdarkly.html) | 43 | 20 ★ | active |
 | 24 | [Mirrord Agent Skills](https://tashan.sh/capability/plugin-metalbear-co-skills-mirrord-agent-skills.html) | 43 | 21 ★ | active |
@@ -42,8 +42,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 29 | [Teamcity · daghis](https://tashan.sh/capability/pkg-daghis-teamcity-mcp.html) | 38 | 493/wk | abandoned |
 | 30 | [Basicdeploy](https://tashan.sh/capability/pkg-basicdeploy-mcp.html) | 38 | 97/wk | active |
 | 31 | [Zilliz](https://tashan.sh/capability/plugin-zilliztech-zilliz-plugin-zilliz.html) | 36 | 3 ★ | abandoned |
-| 32 | [Nyann](https://tashan.sh/capability/plugin-thettwe-nyann-nyann.html) | 35 | 6 ★ | active |
-| 33 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 34 | 45 ★ | active |
+| 32 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 34 | 45 ★ | active |
+| 33 | [Nyann](https://tashan.sh/capability/plugin-thettwe-nyann-nyann.html) | 34 | 6 ★ | active |
 | 34 | [Dotsecenv](https://tashan.sh/capability/plugin-dotsecenv-dotsecenv-dotsecenv.html) | 34 | 5 ★ | active |
 | 35 | [Anglesite](https://tashan.sh/capability/plugin-anglesite-anglesite-skills-anglesite.html) | 33 | 4 ★ | active |
 | 36 | [Cpln](https://tashan.sh/capability/plugin-controlplane-com-ai-plugin-cpln.html) | 30 | 10 ★ | active |

@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 96 | 895k/wk | active |
+| 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 98 | 1.8m/wk | active |
 | 2 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 40 | 7 ★ | active |
 | 3 | [Writ](https://tashan.sh/capability/plugin-infinri-writ-writ.html) | 38 | 163 ★ | active |
 | 4 | [Qmd Ja](https://tashan.sh/capability/plugin-joycodetech-qmd-ja-qmd-ja.html) | 37 | 3 ★ | active |
@@ -47,12 +47,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 34 | [Infino AI](https://tashan.sh/capability/pkg-infino-ai-mcp-server.html) | 40 | 180/wk | active |
 | 35 | [Scrivener](https://tashan.sh/capability/pkg-scrivener-mcp.html) | 40 | 141/wk | active |
 | 36 | [Memory Graph](https://tashan.sh/capability/pkg-mcp-memory-graph.html) | 39 | 141/wk | active |
-| 37 | [Agentdb](https://tashan.sh/capability/pkg-agentdb.html) | 76 | 97k/wk | active |
+| 37 | [Agentdb](https://tashan.sh/capability/pkg-agentdb.html) | 76 | 102k/wk | active |
 | 38 | [Docdex](https://tashan.sh/capability/pkg-docdex.html) | 67 | 991/wk | active |
 | 39 | [Obsidian Hybrid Search](https://tashan.sh/capability/pkg-obsidian-hybrid-search.html) | 59 | 1k/wk | active |
 | 40 | [Octocode](https://tashan.sh/capability/pkg-octocode-mcp.html) | 58 | 3k/wk | active |
 
-Showing the top 40 of 120. The full ranked shelf is at https://tashan.sh/task/retrieval-systems.html.
+Showing the top 40 of 122. The full ranked shelf is at https://tashan.sh/task/retrieval-systems.html.
 
 ## What these numbers are not
 

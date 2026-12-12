@@ -19,13 +19,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Phd Deepread](https://tashan.sh/capability/plugin-heleninsights-dot-phd-deepread-workflow-phd-deepread.html) | 34 | 56 ★ | active |
 | 7 | [Research Co Pilot](https://tashan.sh/capability/plugin-marazii-research-co-pilot-research-co-pilot.html) | 34 | 5 ★ | abandoned |
 | 8 | [Research · alirezarezvani](https://tashan.sh/capability/skill-alirezarezvani-research.html) | not scored | 12 repos | active |
-| 9 | [Claude Scholar](https://tashan.sh/capability/plugin-galaxy-dawn-claude-scholar-claude-scholar.html) | 62 | 5k ★ | active |
+| 9 | [Claude Scholar](https://tashan.sh/capability/plugin-galaxy-dawn-claude-scholar-claude-scholar.html) | 61 | 5k ★ | active |
 | 10 | [Bettercallclaude](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-bettercallclaude.html) | 47 | 33 ★ | active |
-| 11 | [Bettercallclaude Italia](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-italia-bettercallclaude-italia.html) | 40 | 41 ★ | active |
-| 12 | [Pubcrawl](https://tashan.sh/capability/pkg-pharmatools-pubcrawl.html) | 42 | 334/wk | active |
+| 11 | [Bettercallclaude Italia](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-italia-bettercallclaude-italia.html) | 39 | 41 ★ | active |
+| 12 | [Pubcrawl](https://tashan.sh/capability/pkg-pharmatools-pubcrawl.html) | 41 | 334/wk | active |
 | 13 | [Openalex Research](https://tashan.sh/capability/pkg-openalex-research-mcp.html) | 37 | 224/wk | active |
 | 14 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 62 | 501/wk | active |
-| 15 | [Europepmc](https://tashan.sh/capability/pkg-europepmc-mcp.html) | 45 | 251/wk | active |
+| 15 | [Europepmc](https://tashan.sh/capability/pkg-europepmc-mcp.html) | 44 | 251/wk | active |
 | 16 | [Imbad0202 Academic Research Skills](https://tashan.sh/capability/plugin-imbad0202-academic-research-skills-imbad0202-academic-research-skills.html) | 43 | 1 marketplaces | active |
 | 17 | [Pubmed · mrfentmen](https://tashan.sh/capability/pkg-mrfentmen-pubmed-mcp.html) | 43 | 146/wk | active |
 

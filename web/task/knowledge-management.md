@@ -34,25 +34,25 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 69 | 62k ★ | active |
 | 22 | [Faf CLI](https://tashan.sh/capability/pkg-faf-cli.html) | 69 | 2k/wk | active |
 | 23 | [Notion · suekou](https://tashan.sh/capability/pkg-suekou-mcp-notion-server.html) | 64 | 2k/wk | active |
-| 24 | [Seekstone](https://tashan.sh/capability/pkg-seekstone.html) | 55 | 452/wk | active |
-| 25 | [Outline](https://tashan.sh/capability/plugin-vortiago-mcp-outline-mcp-outline.html) | 54 | 154 ★ | active |
-| 26 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
-| 27 | [Miro](https://tashan.sh/capability/plugin-miroapp-miro-ai-miro.html) | 52 | 142 ★ | active |
-| 28 | [Slack · slackapi](https://tashan.sh/capability/plugin-slackapi-slack-mcp-plugin-slack.html) | 52 | 86 ★ | active |
-| 29 | [Claude Self Reflect](https://tashan.sh/capability/plugin-ramakay-claude-self-reflect-claude-self-reflect.html) | 52 | 219 ★ | active |
-| 30 | [Mind](https://tashan.sh/capability/plugin-memvid-claude-brain-mind.html) | 52 | 533 ★ | stable |
+| 24 | [Outline](https://tashan.sh/capability/plugin-vortiago-mcp-outline-mcp-outline.html) | 54 | 154 ★ | active |
+| 25 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
+| 26 | [Seekstone](https://tashan.sh/capability/pkg-seekstone.html) | 54 | 452/wk | active |
+| 27 | [Slack · slackapi](https://tashan.sh/capability/plugin-slackapi-slack-mcp-plugin-slack.html) | 52 | 86 ★ | active |
+| 28 | [Claude Self Reflect](https://tashan.sh/capability/plugin-ramakay-claude-self-reflect-claude-self-reflect.html) | 52 | 219 ★ | active |
+| 29 | [Mind](https://tashan.sh/capability/plugin-memvid-claude-brain-mind.html) | 52 | 533 ★ | stable |
+| 30 | [Miro](https://tashan.sh/capability/plugin-miroapp-miro-ai-miro.html) | 51 | 142 ★ | active |
 | 31 | [Open Ontologies](https://tashan.sh/capability/plugin-fabio-rovai-open-ontologies-open-ontologies.html) | 51 | 212 ★ | active |
 | 32 | [Immich Photo Manager](https://tashan.sh/capability/plugin-drolosoft-immich-photo-manager-immich-photo-manager.html) | 45 | 33 ★ | active |
 | 33 | [LLM Wiki Compiler](https://tashan.sh/capability/plugin-ussumant-llm-wiki-compiler-llm-wiki-compiler.html) | 44 | 303 ★ | active |
 | 34 | [Box · box](https://tashan.sh/capability/plugin-box-box-for-ai-box.html) | 43 | 5 ★ | active |
 | 35 | [Mycelium](https://tashan.sh/capability/plugin-arjunrajlaboratory-mycelium-mycelium.html) | 43 | 54 ★ | active |
 | 36 | [Private Journal](https://tashan.sh/capability/plugin-obra-private-journal-mcp-private-journal-mcp.html) | 43 | 416 ★ | active |
-| 37 | [Dark Memory](https://tashan.sh/capability/pkg-opitacode-dark-memory-mcp.html) | 43 | 119/wk | active |
-| 38 | [Oh My Obsidian](https://tashan.sh/capability/plugin-hongdangmoo49-oh-my-obsidian-oh-my-obsidian.html) | 42 | 27 ★ | stable |
-| 39 | [Loreconvo](https://tashan.sh/capability/plugin-labyrinth-analytics-loreconvo-loreconvo.html) | 41 | 10 ★ | active |
-| 40 | [Origin](https://tashan.sh/capability/plugin-7xuanlu-origin-origin.html) | 41 | 47 ★ | active |
+| 37 | [Oh My Obsidian](https://tashan.sh/capability/plugin-hongdangmoo49-oh-my-obsidian-oh-my-obsidian.html) | 42 | 27 ★ | stable |
+| 38 | [Dark Memory](https://tashan.sh/capability/pkg-opitacode-dark-memory-mcp.html) | 42 | 119/wk | active |
+| 39 | [Origin](https://tashan.sh/capability/plugin-7xuanlu-origin-origin.html) | 41 | 47 ★ | active |
+| 40 | [Loreconvo](https://tashan.sh/capability/plugin-labyrinth-analytics-loreconvo-loreconvo.html) | 40 | 10 ★ | active |
 
-Showing the top 40 of 314. The full ranked shelf is at https://tashan.sh/task/knowledge-management.html.
+Showing the top 40 of 316. The full ranked shelf is at https://tashan.sh/task/knowledge-management.html.
 
 ## What these numbers are not
 

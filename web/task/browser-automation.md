@@ -16,7 +16,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Superpowers Chrome](https://tashan.sh/capability/plugin-obra-superpowers-chrome-superpowers-chrome.html) | 50 | 335 ★ | stable |
 | 4 | [Playwright](https://tashan.sh/capability/pkg-playwright-mcp.html) | 84 | 9.1m/wk | active |
 | 5 | [Chrome DevTools Axi](https://tashan.sh/capability/pkg-chrome-devtools-axi.html) | 69 | 8k/wk | active |
-| 6 | [Browser Harness](https://tashan.sh/capability/plugin-browser-use-browser-harness-browser-harness.html) | 68 | 16k ★ | active |
+| 6 | [Browser Harness](https://tashan.sh/capability/plugin-browser-use-browser-harness-browser-harness.html) | 67 | 16k ★ | active |
 | 7 | [Subtext](https://tashan.sh/capability/plugin-fullstorydev-subtext-subtext.html) | 47 | 64 ★ | active |
 | 8 | [Tap](https://tashan.sh/capability/pkg-taprun-cli.html) | 45 | 282/wk | active |
 | 9 | [Browser Use](https://tashan.sh/capability/plugin-browser-use-plugins-browser-use.html) | 38 | 7 ★ | active |
@@ -27,12 +27,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 14 | [Socials](https://tashan.sh/capability/plugin-brainrot-creations-socials-claude-code-plugin-socials.html) | 30 | 22 ★ | active |
 | 15 | [Metaharness](https://tashan.sh/capability/pkg-metaharness.html) | 77 | 58k/wk | active |
 | 16 | [Browsermcp](https://tashan.sh/capability/pkg-browsermcp-mcp.html) | 71 | 22k/wk | active |
-| 17 | [Playwright Pro](https://tashan.sh/capability/plugin-alirezarezvani-claude-skills-playwright-pro.html) | 67 | 23k ★ | active |
+| 17 | [Playwright Pro](https://tashan.sh/capability/plugin-alirezarezvani-claude-skills-playwright-pro.html) | 66 | 23k ★ | active |
 | 18 | [Fastpilot](https://tashan.sh/capability/pkg-fastpilot.html) | 65 | 698/wk | active |
-| 19 | [Shiplight](https://tashan.sh/capability/pkg-shiplightai-mcp.html) | 61 | 653/wk | active |
+| 19 | [Shiplight](https://tashan.sh/capability/pkg-shiplightai-mcp.html) | 59 | 458/wk | active |
 | 20 | [Chrome Bridge · frsorrentino](https://tashan.sh/capability/pkg-chrome-bridge-mcp.html) | 38 | 104/wk | active |
 | 21 | [Puppeteer](https://tashan.sh/capability/pkg-modelcontextprotocol-server-puppeteer.html) | not scored | 26k/wk | abandoned |
-| 22 | [Actionbook](https://tashan.sh/capability/plugin-actionbook-actionbook-actionbook.html) | 59 | 2k ★ | active |
+| 22 | [Actionbook](https://tashan.sh/capability/plugin-actionbook-actionbook-actionbook.html) | 58 | 2k ★ | active |
 | 23 | [Tinyfish](https://tashan.sh/capability/plugin-tinyfish-io-tinyfish-web-agent-integrations-tinyfish.html) | 45 | 14 ★ | active |
 | 24 | [Cypress · cypress-io](https://tashan.sh/capability/plugin-cypress-io-ai-toolkit-cypress.html) | 43 | 37 ★ | active |
 | 25 | [Browser Act](https://tashan.sh/capability/plugin-browser-act-claude-code-browser-act-browser-act.html) | 37 | 21 ★ | active |
@@ -47,10 +47,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 34 | [Camoufox · RobithYusuf](https://tashan.sh/capability/pkg-mcp-camoufox.html) | 42 | 83/wk | active |
 | 35 | [Getcourse](https://tashan.sh/capability/pkg-getcourse-mcp.html) | 38 | 37/wk | active |
 | 36 | [Playwright · executeautomation](https://tashan.sh/capability/pkg-executeautomation-playwright-mcp-server.html) | 71 | 13k/wk | stable |
-| 37 | [Stock SDK](https://tashan.sh/capability/pkg-stock-sdk.html) | 71 | 3k/wk | active |
+| 37 | [Stock SDK](https://tashan.sh/capability/pkg-stock-sdk.html) | 70 | 3k/wk | active |
 | 38 | [Vibium](https://tashan.sh/capability/pkg-vibium.html) | 65 | 1k/wk | active |
-| 39 | [Camofox Browser](https://tashan.sh/capability/pkg-camofox-browser.html) | 47 | 298/wk | active |
-| 40 | [Cloakbrowser](https://tashan.sh/capability/pkg-cloakbrowser-mcp.html) | 47 | 231/wk | active |
+| 39 | [Cloakbrowser](https://tashan.sh/capability/pkg-cloakbrowser-mcp.html) | 47 | 231/wk | active |
+| 40 | [Camofox Browser](https://tashan.sh/capability/pkg-camofox-browser.html) | 46 | 298/wk | active |
 
 Showing the top 40 of 165. The full ranked shelf is at https://tashan.sh/task/browser-automation.html.
 

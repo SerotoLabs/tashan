@@ -11,8 +11,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 86 | 46k/wk | active |
-| 2 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 72 | 4k/wk | active |
+| 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 85 | 46k/wk | active |
+| 2 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 71 | 4k/wk | active |
 | 3 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-cli-firecrawl.html) | 56 | 542 ★ | active |
 | 4 | [Redditapis](https://tashan.sh/capability/pkg-redditapis-mcp.html) | 44 | 228/wk | active |
 | 5 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 43 | 32 ★ | active |
@@ -30,8 +30,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Serpapi Claude Plugin](https://tashan.sh/capability/plugin-serpapi-serpapi-claude-plugin-serpapi-claude-plugin.html) | 42 | 13 ★ | active |
 | 18 | [Releases](https://tashan.sh/capability/plugin-buildinternet-releases-cli-releases.html) | 36 | 3 ★ | active |
 | 19 | [Deepwiki](https://tashan.sh/capability/pkg-mcp-deepwiki.html) | not scored | 2k/wk | abandoned |
-| 20 | [Brave Search](https://tashan.sh/capability/pkg-brave-brave-search-mcp-server.html) | 82 | 35k/wk | active |
-| 21 | [Aventure](https://tashan.sh/capability/pkg-aventurevc-mcp-server.html) | 75 | 11k/wk | active |
+| 20 | [Brave Search](https://tashan.sh/capability/pkg-brave-brave-search-mcp-server.html) | 81 | 35k/wk | active |
+| 21 | [Aventure](https://tashan.sh/capability/pkg-aventurevc-mcp-server.html) | 74 | 11k/wk | active |
 | 22 | [Travel Search And Booking API And Skills](https://tashan.sh/capability/plugin-alibaba-flyai-flyai-skill-travel-search-and-booking-api-and-skills.html) | 53 | 880 ★ | stable |
 | 23 | [Brightdata Plugin](https://tashan.sh/capability/plugin-brightdata-skills-brightdata-plugin.html) | 50 | 4 marketplaces | — |
 | 24 | [Context7 · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-context7.html) | 46 | 2 marketplaces | — |

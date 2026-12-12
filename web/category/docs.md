@@ -11,7 +11,7 @@ Ranked by the tashan score
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 96 | 895k/wk | active |
+| 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 98 | 1.8m/wk | active |
 | 2 | [Notion](https://tashan.sh/capability/pkg-notionhq-notion-mcp-server.html) | 87 | 279k/wk | active |
 | 3 | [Docs](https://tashan.sh/capability/pkg-mastra-mcp-docs-server.html) | 86 | 97k/wk | active |
 | 4 | [Inventory](https://tashan.sh/capability/pkg-transcend-io-mcp-server-inventory.html) | 85 | 53k/wk | active |
@@ -33,26 +33,26 @@ Ranked by the tashan score
 | 20 | [Humanizer Ru](https://tashan.sh/capability/plugin-ilyautov-humanizer-ru-humanizer-ru.html) | 71 | 606 ★ | active |
 | 21 | [Pubmed](https://tashan.sh/capability/pkg-cyanheads-pubmed-mcp-server.html) | 71 | 4k/wk | active |
 | 22 | [Clinicaltrialsgov](https://tashan.sh/capability/pkg-clinicaltrialsgov-mcp-server.html) | 71 | 4k/wk | active |
-| 23 | [Savvy Web](https://tashan.sh/capability/pkg-savvy-web-mcp.html) | 71 | 3k/wk | active |
-| 24 | [Openqodex](https://tashan.sh/capability/pkg-openqodex.html) | 71 | 2k/wk | active |
-| 25 | [Webnovel Writer](https://tashan.sh/capability/plugin-lingfengqaq-webnovel-writer-webnovel-writer.html) | 70 | 7k ★ | active |
-| 26 | [Docs · arabold](https://tashan.sh/capability/pkg-arabold-docs-mcp-server.html) | 70 | 3k/wk | active |
+| 23 | [Clipform](https://tashan.sh/capability/pkg-clipform-mcp-server.html) | 71 | 3k/wk | active |
+| 24 | [Savvy Web](https://tashan.sh/capability/pkg-savvy-web-mcp.html) | 71 | 3k/wk | active |
+| 25 | [Openqodex](https://tashan.sh/capability/pkg-openqodex.html) | 71 | 2k/wk | active |
+| 26 | [Webnovel Writer](https://tashan.sh/capability/plugin-lingfengqaq-webnovel-writer-webnovel-writer.html) | 70 | 7k ★ | active |
 | 27 | [Layermap](https://tashan.sh/capability/pkg-layermap.html) | 70 | 2k/wk | active |
 | 28 | [Context7 · upstash](https://tashan.sh/capability/plugin-upstash-context7-context7.html) | 69 | 60k ★ | active |
 | 29 | [Simple English](https://tashan.sh/capability/plugin-aminblg-simpleenglish-simple-english.html) | 69 | 3k ★ | active |
 | 30 | [Docusaurus Plugin](https://tashan.sh/capability/pkg-docusaurus-plugin-mcp-server.html) | 69 | 8k/wk | active |
-| 31 | [FERS Structural Analysis](https://tashan.sh/capability/pkg-ferscloud-fers-mcp.html) | 69 | 2k/wk | active |
-| 32 | [WireCat notion](https://tashan.sh/capability/pkg-wirecat-notion-cli.html) | 69 | 2k/wk | active |
-| 33 | [S1000D Writer (S1000D Stack)](https://tashan.sh/capability/pkg-shuji-bonji-s1000d-writer-mcp.html) | 69 | 2k/wk | active |
-| 34 | [Dsh Novel Writer](https://tashan.sh/capability/pkg-dsh-novel-writer.html) | 69 | 1k/wk | active |
+| 31 | [Docs · arabold](https://tashan.sh/capability/pkg-arabold-docs-mcp-server.html) | 69 | 3k/wk | active |
+| 32 | [FERS Structural Analysis](https://tashan.sh/capability/pkg-ferscloud-fers-mcp.html) | 69 | 2k/wk | active |
+| 33 | [WireCat notion](https://tashan.sh/capability/pkg-wirecat-notion-cli.html) | 69 | 2k/wk | active |
+| 34 | [S1000D Writer (S1000D Stack)](https://tashan.sh/capability/pkg-shuji-bonji-s1000d-writer-mcp.html) | 69 | 2k/wk | active |
 | 35 | [Eur Lex](https://tashan.sh/capability/pkg-cyanheads-eur-lex-mcp-server.html) | 69 | 1k/wk | active |
-| 36 | [Context](https://tashan.sh/capability/pkg-neuledge-context.html) | 69 | 1k/wk | active |
-| 37 | [Proofmarks](https://tashan.sh/capability/pkg-tortastudios-proofmarks.html) | 69 | 883/wk | active |
-| 38 | [Pdfsift](https://tashan.sh/capability/pkg-vitorsilverio-pdfsift.html) | 68 | 2k/wk | active |
-| 39 | [Italy Legislation](https://tashan.sh/capability/pkg-cyanheads-italy-legislation-mcp-server.html) | 68 | 2k/wk | active |
-| 40 | [Sceneview](https://tashan.sh/capability/pkg-sceneview-mcp.html) | 68 | 1k/wk | active |
+| 36 | [Dsh Novel Writer](https://tashan.sh/capability/pkg-dsh-novel-writer.html) | 69 | 1k/wk | active |
+| 37 | [Context](https://tashan.sh/capability/pkg-neuledge-context.html) | 69 | 1k/wk | active |
+| 38 | [Proofmarks](https://tashan.sh/capability/pkg-tortastudios-proofmarks.html) | 69 | 883/wk | active |
+| 39 | [Babylon.js Smart Filters Editor](https://tashan.sh/capability/pkg-babylonjs-smart-filters-mcp-server.html) | 69 | 553/wk | active |
+| 40 | [Pdfsift](https://tashan.sh/capability/pkg-vitorsilverio-pdfsift.html) | 68 | 2k/wk | active |
 
-Showing the top 40 of 497. The full ranked shelf is at https://tashan.sh/category/docs.html.
+Showing the top 40 of 502. The full ranked shelf is at https://tashan.sh/category/docs.html.
 
 ## What these numbers are not
 

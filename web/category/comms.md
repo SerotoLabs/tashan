@@ -22,37 +22,37 @@ Ranked by the tashan score
 | 9 | [SEO Skill](https://tashan.sh/capability/pkg-seo.html) | 73 | 7k/wk | active |
 | 10 | [Ziggs](https://tashan.sh/capability/pkg-ziggs-ai-ziggs-mcp.html) | 72 | 5k/wk | active |
 | 11 | [WireCat WhatsApp](https://tashan.sh/capability/pkg-wirecat-whatsapp-cli.html) | 72 | 4k/wk | active |
-| 12 | [Rankrush](https://tashan.sh/capability/pkg-rankrush-ai-mcp.html) | 72 | 1k/wk | active |
-| 13 | [Marketing Skills](https://tashan.sh/capability/plugin-coreyhaines31-marketingskills-marketing-skills.html) | 71 | 51k ★ | active |
-| 14 | [Conduyt CRM](https://tashan.sh/capability/pkg-conduyt-mcp.html) | 71 | 3k/wk | active |
-| 15 | [Sendora](https://tashan.sh/capability/pkg-sendora-mcp.html) | 71 | 3k/wk | active |
-| 16 | [Msteams](https://tashan.sh/capability/pkg-msteams-mcp.html) | 71 | 3k/wk | active |
-| 17 | [WireCat Mail](https://tashan.sh/capability/pkg-wirecat-mail-cli.html) | 70 | 2k/wk | active |
-| 18 | [WireCat attio](https://tashan.sh/capability/pkg-wirecat-attio-cli.html) | 70 | 2k/wk | active |
-| 19 | [Email](https://tashan.sh/capability/pkg-n24q02m-email.html) | 70 | 2k/wk | active |
-| 20 | [Notfair](https://tashan.sh/capability/plugin-nowork-studio-notfair-plugin-notfair.html) | 69 | 4k ★ | active |
-| 21 | [Google Workspace · taylorwilsdon](https://tashan.sh/capability/plugin-taylorwilsdon-google-workspace-mcp-google-workspace-mcp.html) | 69 | 3k ★ | active |
-| 22 | [Workiq](https://tashan.sh/capability/pkg-microsoft-workiq.html) | 69 | 11k/wk | active |
+| 12 | [Marketing Skills](https://tashan.sh/capability/plugin-coreyhaines31-marketingskills-marketing-skills.html) | 71 | 51k ★ | active |
+| 13 | [Conduyt CRM](https://tashan.sh/capability/pkg-conduyt-mcp.html) | 71 | 3k/wk | active |
+| 14 | [Sendora](https://tashan.sh/capability/pkg-sendora-mcp.html) | 71 | 3k/wk | active |
+| 15 | [Msteams](https://tashan.sh/capability/pkg-msteams-mcp.html) | 71 | 3k/wk | active |
+| 16 | [WireCat Mail](https://tashan.sh/capability/pkg-wirecat-mail-cli.html) | 70 | 2k/wk | active |
+| 17 | [Email](https://tashan.sh/capability/pkg-n24q02m-email.html) | 70 | 2k/wk | active |
+| 18 | [Rankrush](https://tashan.sh/capability/pkg-rankrush-ai-mcp.html) | 70 | 852/wk | active |
+| 19 | [Notfair](https://tashan.sh/capability/plugin-nowork-studio-notfair-plugin-notfair.html) | 69 | 4k ★ | active |
+| 20 | [Google Workspace · taylorwilsdon](https://tashan.sh/capability/plugin-taylorwilsdon-google-workspace-mcp-google-workspace-mcp.html) | 69 | 3k ★ | active |
+| 21 | [Workiq](https://tashan.sh/capability/pkg-microsoft-workiq.html) | 69 | 12k/wk | active |
+| 22 | [WireCat attio](https://tashan.sh/capability/pkg-wirecat-attio-cli.html) | 69 | 2k/wk | active |
 | 23 | [Screencast](https://tashan.sh/capability/pkg-tmhs-screencast-mcp.html) | 69 | 2k/wk | active |
 | 24 | [Langmail MCP: mail, calendar and contacts](https://tashan.sh/capability/pkg-langmail-mcp.html) | 69 | 1k/wk | active |
 | 25 | [Groundmail](https://tashan.sh/capability/pkg-groundmail-mcp.html) | 69 | 1k/wk | active |
 | 26 | [Office Outlook](https://tashan.sh/capability/pkg-chrischall-office-outlook-mcp.html) | 69 | 1k/wk | active |
-| 27 | [Socialneuron](https://tashan.sh/capability/pkg-socialneuron-mcp-server.html) | 69 | 941/wk | active |
-| 28 | [Google Docs](https://tashan.sh/capability/pkg-a-bonus-google-docs-mcp.html) | 68 | 2k/wk | active |
-| 29 | [Busca para Agentes](https://tashan.sh/capability/pkg-busca-agentes-mcp.html) | 68 | 2k/wk | active |
-| 30 | [Sendmock](https://tashan.sh/capability/pkg-sendmock.html) | 68 | 2k/wk | active |
-| 31 | [Parallelsandbox](https://tashan.sh/capability/pkg-parallelsandbox-mcp.html) | 68 | 2k/wk | active |
-| 32 | [Iris](https://tashan.sh/capability/pkg-jclvsh-iris.html) | 68 | 808/wk | active |
+| 27 | [Google Docs](https://tashan.sh/capability/pkg-a-bonus-google-docs-mcp.html) | 68 | 2k/wk | active |
+| 28 | [Busca para Agentes](https://tashan.sh/capability/pkg-busca-agentes-mcp.html) | 68 | 2k/wk | active |
+| 29 | [Sendmock](https://tashan.sh/capability/pkg-sendmock.html) | 68 | 2k/wk | active |
+| 30 | [Socialneuron](https://tashan.sh/capability/pkg-socialneuron-mcp-server.html) | 68 | 941/wk | active |
+| 31 | [Iris](https://tashan.sh/capability/pkg-jclvsh-iris.html) | 68 | 808/wk | active |
+| 32 | [Threads Conversation Research](https://tashan.sh/capability/pkg-openanysi-threads-conversation-research-mcp.html) | 68 | 799/wk | active |
 | 33 | [X Twitter Scraper](https://tashan.sh/capability/plugin-xquik-dev-x-twitter-scraper-x-twitter-scraper.html) | 67 | 233 ★ | active |
 | 34 | [Samarth Gtm](https://tashan.sh/capability/pkg-samarth-gtm-mcp.html) | 67 | 2k/wk | active |
-| 35 | [WhatsApp Agent: WhatsApp Team Inbox & CRM](https://tashan.sh/capability/pkg-calypsohq-whatsapp-agent-mcp-server.html) | 67 | 1k/wk | active |
-| 36 | [LinkedIn Ads](https://tashan.sh/capability/pkg-cesteral-linkedin-mcp.html) | 67 | 963/wk | active |
-| 37 | [aamio rendezvous](https://tashan.sh/capability/pkg-aamio.html) | 67 | 849/wk | active |
-| 38 | [Threads Skills](https://tashan.sh/capability/plugin-sergebulaev-threads-skills-threads-skills.html) | 66 | 81 ★ | active |
-| 39 | [Nahual](https://tashan.sh/capability/pkg-mcp-nahual.html) | 66 | 1k/wk | active |
+| 35 | [aamio rendezvous](https://tashan.sh/capability/pkg-aamio.html) | 67 | 849/wk | active |
+| 36 | [Outlook](https://tashan.sh/capability/pkg-mcp-z-mcp-outlook.html) | 67 | 598/wk | active |
+| 37 | [WhatsApp Agent: WhatsApp Team Inbox & CRM](https://tashan.sh/capability/pkg-calypsohq-whatsapp-agent-mcp-server.html) | 66 | 1k/wk | active |
+| 38 | [Nahual](https://tashan.sh/capability/pkg-mcp-nahual.html) | 66 | 1k/wk | active |
+| 39 | [LinkedIn Ads](https://tashan.sh/capability/pkg-cesteral-linkedin-mcp.html) | 66 | 963/wk | active |
 | 40 | [Anaella](https://tashan.sh/capability/pkg-anaella-mcp.html) | 66 | 805/wk | active |
 
-Showing the top 40 of 439. The full ranked shelf is at https://tashan.sh/category/comms.html.
+Showing the top 40 of 446. The full ranked shelf is at https://tashan.sh/category/comms.html.
 
 ## What these numbers are not
 

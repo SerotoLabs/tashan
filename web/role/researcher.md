@@ -10,8 +10,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 ## The short answer
 
 - **Knowledge management** — [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) · tashan score 72
-- **Web scraping** — [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) · tashan score 86
-- **Web research** — [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) · tashan score 72
+- **Web scraping** — [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) · tashan score 85
+- **Web research** — [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) · tashan score 71
 - **Scientific research** — [Clinicaltrialsgov](https://tashan.sh/capability/pkg-clinicaltrialsgov-mcp-server.html) · tashan score 71
 - **Literature review** — [Exa · exa-labs](https://tashan.sh/capability/plugin-exa-labs-exa-mcp-server-exa.html) · tashan score 68
 
@@ -19,9 +19,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 86 | 46k/wk | active |
+| 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 85 | 46k/wk | active |
 | 2 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 72 | 6k/wk | active |
-| 3 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 72 | 4k/wk | active |
+| 3 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 71 | 4k/wk | active |
 | 4 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 70 | 2k/wk | active |
 | 5 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 70 | 2k/wk | active |
 | 6 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 68 | 5k/wk | active |
@@ -58,9 +58,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 37 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 68 | 54k ★ | active |
 | 38 | [Notion · suekou](https://tashan.sh/capability/pkg-suekou-mcp-notion-server.html) | 64 | 2k/wk | active |
 | 39 | [Tavily · tavily-ai](https://tashan.sh/capability/plugin-tavily-ai-skills-tavily.html) | 56 | 433 ★ | stable |
-| 40 | [Seekstone](https://tashan.sh/capability/pkg-seekstone.html) | 55 | 452/wk | active |
+| 40 | [Outline](https://tashan.sh/capability/plugin-vortiago-mcp-outline-mcp-outline.html) | 54 | 154 ★ | active |
 
-Showing the top 40 of 474. The full ranked shelf is at https://tashan.sh/role/researcher.html.
+Showing the top 40 of 477. The full ranked shelf is at https://tashan.sh/role/researcher.html.
 
 ## What these numbers are not
 

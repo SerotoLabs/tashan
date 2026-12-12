@@ -22,7 +22,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 51 | 41 ★ | active |
 | 5 | [Langfuse Observability](https://tashan.sh/capability/plugin-langfuse-claude-observability-plugin-langfuse-observability.html) | 47 | 15 ★ | active |
 | 6 | [Cockroachdb](https://tashan.sh/capability/plugin-cockroachdb-claude-plugin-cockroachdb.html) | 43 | 3 ★ | active |
-| 7 | [Local CI](https://tashan.sh/capability/plugin-mrpuls-local-ci-local-ci.html) | 34 | 3 ★ | active |
+| 7 | [Local CI](https://tashan.sh/capability/plugin-mrpuls-local-ci-local-ci.html) | 34 | 3 ★ | abandoned |
 | 8 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 81 | 20k/wk | active |
 | 9 | [SSH — policy-gated remote access](https://tashan.sh/capability/pkg-ssh-mcp.html) | 75 | 18k/wk | active |
 | 10 | [Dynatrace Managed](https://tashan.sh/capability/pkg-dynatrace-oss-dynatrace-managed-mcp-server.html) | 69 | 876/wk | active |
@@ -42,8 +42,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 24 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 48 | 22 ★ | active |
 | 25 | [Insforge](https://tashan.sh/capability/plugin-insforge-insforge-skills-insforge.html) | 48 | 33 ★ | active |
 | 26 | [Autocode](https://tashan.sh/capability/plugin-ilang-ai-autocode-autocode.html) | 46 | 85 ★ | active |
-| 27 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 45 | 21 ★ | active |
-| 28 | [Mine](https://tashan.sh/capability/plugin-anipotts-claude-code-tips-mine.html) | 45 | 27 ★ | active |
+| 27 | [Mine](https://tashan.sh/capability/plugin-anipotts-claude-code-tips-mine.html) | 45 | 27 ★ | active |
+| 28 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 44 | 21 ★ | active |
 | 29 | [Datadog · datadog-labs](https://tashan.sh/capability/plugin-datadog-labs-claude-code-plugin-datadog.html) | 44 | 8 ★ | active |
 | 30 | [Confidence](https://tashan.sh/capability/plugin-spotify-confidence-ai-plugins-confidence.html) | 43 | 7 ★ | active |
 | 31 | [Launchdarkly · launchdarkly](https://tashan.sh/capability/plugin-launchdarkly-ai-tooling-launchdarkly.html) | 43 | 20 ★ | active |

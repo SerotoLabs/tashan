@@ -15,14 +15,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 46 | 284 ★ | active |
 | 3 | [Rocketsmith](https://tashan.sh/capability/plugin-ppak10-rocketsmith-rocketsmith.html) | 35 | 18 ★ | abandoned |
 | 4 | [Classcad](https://tashan.sh/capability/pkg-classcad-mcp.html) | 68 | 299/wk | active |
-| 5 | [Claykit](https://tashan.sh/capability/pkg-claykit.html) | 63 | 746/wk | active |
+| 5 | [Claykit](https://tashan.sh/capability/pkg-claykit.html) | 62 | 746/wk | active |
 | 6 | [Turnery](https://tashan.sh/capability/pkg-turnery-mcp.html) | 59 | 425/wk | active |
 | 7 | [Techdrawai](https://tashan.sh/capability/pkg-techdrawai-mcp.html) | 57 | 308/wk | active |
 | 8 | [Surfcad](https://tashan.sh/capability/pkg-surfcad-mcp.html) | 53 | 144/wk | active |
 | 9 | [Bitbybit CAD](https://tashan.sh/capability/pkg-bitbybit-dev-mcp.html) | 47 | 425/wk | active |
-| 10 | [Onshape](https://tashan.sh/capability/pkg-gpambrozio-onshape-mcp.html) | 47 | 355/wk | active |
-| 11 | [Document Svg](https://tashan.sh/capability/plugin-ryusui-hiro-document-svg-document-svg.html) | 46 | 2 ★ | active |
-| 12 | [Shapeitup](https://tashan.sh/capability/pkg-shapeitup-mcp-server.html) | 43 | 99/wk | active |
+| 10 | [Document Svg](https://tashan.sh/capability/plugin-ryusui-hiro-document-svg-document-svg.html) | 46 | 2 ★ | active |
+| 11 | [Onshape](https://tashan.sh/capability/pkg-gpambrozio-onshape-mcp.html) | 46 | 355/wk | active |
+| 12 | [Shapeitup](https://tashan.sh/capability/pkg-shapeitup-mcp-server.html) | 42 | 99/wk | active |
 | 13 | [Onshape · altendky](https://tashan.sh/capability/pkg-onshape-mcp.html) | 41 | 307/wk | active |
 | 14 | [Zelpi](https://tashan.sh/capability/pkg-zelpi.html) | 41 | 138/wk | active |
 

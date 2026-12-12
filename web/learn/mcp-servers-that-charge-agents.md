@@ -1,10 +1,10 @@
 # How many MCP servers charge agents per call?
 
 Canonical: https://tashan.sh/learn/mcp-servers-that-charge-agents
-Measured: 2026-12-10
+Measured: 2026-12-12
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** **262** of the **13,580** capabilities tashan tracks mention **x402** in their own npm description, and **305** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
+> **Quick answer.** **262** of the **13,594** capabilities tashan tracks mention **x402** in their own npm description, and **306** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
 
 ## Which ones, by adoption?
 
@@ -13,6 +13,7 @@ Source: tashan (https://tashan.sh)
 | shinjuku-shield | 10,217 | Private x402 payments on Solana: shield, pay, and unshield USDC with optional spending lim | measured |
 | run402-mcp | 6,024 | x402 pay-per-call infra for agents: $0.03 image generation, Postgres, auth, storage, funct | measured |
 | @agent402-dev/pay-mcp | 3,589 | Pay x402 APIs in USDC from your own wallet on Solana or Base, within limits you set. | measured |
+| agent402-mcp | 3,152 | Agentic Finance: your AI acts on live pages, market data, images and voice, paid over x402 | measured |
 | @paystage/preflight | 2,923 | x402 payment safety: agent spend policy enforced before the wallet signs. | measured |
 | agentwallet-mcp | 2,462 | Wallet infrastructure for Ai agents. EVM + Solana. x402 payments. No KYC. | measured |
 | @blockrun/mcp | 2,415 | Web search, deep research, prediction markets & crypto data for AI agents. Pay per call vi | measured |
@@ -24,7 +25,6 @@ Source: tashan (https://tashan.sh)
 | latam-market-mcp | 1,300 | Real-time LATAM FX rates (ARS, BRL, MXN, CLP) & KYB credit risk checks via x402 on Base. | measured |
 | asrai-mcp | 1,230 | Crypto signals, screeners, TA, sentiment & AI insights for 5,000 coins. Pay per call via x | measured |
 | x402-domain-trust-mcp | 1,135 | Audit domain trust, DNS posture, and HTTP redirects (10 free calls/day, then x402 USDC). | measured |
-| aegis-swap-mcp | 1,074 | Zero-custody DeFi rug scanner, KKT split router, MEV shield & local calldata firewall via | measured |
 
 ## Why does the distinction between 'says' and 'does' matter here?
 

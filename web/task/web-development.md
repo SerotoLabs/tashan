@@ -26,10 +26,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 13 | [Workos](https://tashan.sh/capability/plugin-workos-skills-workos.html) | 50 | 43 ★ | active |
 | 14 | [Domscribe](https://tashan.sh/capability/plugin-patchorbit-domscribe-domscribe.html) | 47 | 179 ★ | active |
 | 15 | [Autocode](https://tashan.sh/capability/plugin-ilang-ai-autocode-autocode.html) | 46 | 85 ★ | active |
-| 16 | [Aptos Agent Skills](https://tashan.sh/capability/plugin-aptos-labs-aptos-agent-skills-aptos-agent-skills.html) | 42 | 19 ★ | active |
-| 17 | [Dx Aem](https://tashan.sh/capability/plugin-easingthemes-dx-aem-flow-dx-aem.html) | 41 | 6 ★ | active |
+| 16 | [Dx Aem](https://tashan.sh/capability/plugin-easingthemes-dx-aem-flow-dx-aem.html) | 41 | 6 ★ | active |
+| 17 | [Aptos Agent Skills](https://tashan.sh/capability/plugin-aptos-labs-aptos-agent-skills-aptos-agent-skills.html) | 41 | 19 ★ | active |
 | 18 | [Claude2figma](https://tashan.sh/capability/plugin-senlindesign-claude2figma-claude2figma.html) | 35 | 180 ★ | stable |
-| 19 | [Build With WordPress](https://tashan.sh/capability/plugin-automattic-claude-code-wordpress-com-build-with-wordpress.html) | 35 | 38 ★ | abandoned |
+| 19 | [Build With WordPress](https://tashan.sh/capability/plugin-automattic-claude-code-wordpress-com-build-with-wordpress.html) | 34 | 38 ★ | abandoned |
 | 20 | [Agentic Commerce](https://tashan.sh/capability/plugin-orcaqubits-agentic-commerce-claude-plugins-agentic-commerce.html) | 33 | 35 ★ | abandoned |
 | 21 | [The Design Library](https://tashan.sh/capability/plugin-zeta92-design-library-plugin-the-design-library.html) | 33 | 10 ★ | stable |
 | 22 | [Get Design Done](https://tashan.sh/capability/plugin-hegemonart-get-design-done-get-design-done.html) | 33 | 4 ★ | active |
@@ -37,12 +37,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 24 | [Buildable](https://tashan.sh/capability/plugin-suntay44-buildable-plugin-skills-buildable.html) | 32 | 52 ★ | active |
 | 25 | [Brilliant Directories · brilliantdirectories](https://tashan.sh/capability/plugin-brilliantdirectories-brilliant-directories-mcp-brilliant-directories.html) | 32 | 17 ★ | active |
 | 26 | [Primevue](https://tashan.sh/capability/pkg-primevue-mcp.html) | 73 | 4k/wk | active |
-| 27 | [Respira WordPress](https://tashan.sh/capability/pkg-respira-wordpress-mcp-server.html) | 71 | 3k/wk | active |
+| 27 | [Respira WordPress](https://tashan.sh/capability/pkg-respira-wordpress-mcp-server.html) | 70 | 3k/wk | active |
 | 28 | [Daisyui Blueprint](https://tashan.sh/capability/pkg-daisyui-blueprint.html) | 63 | 3k/wk | active |
 | 29 | [Shopify AI Toolkit](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-ai-toolkit.html) | 60 | 476 ★ | active |
 | 30 | [Shopify Plugin](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-plugin.html) | 58 | 476 ★ | active |
 | 31 | [Sap Fiori](https://tashan.sh/capability/plugin-sap-open-ux-tools-sap-fiori-mcp-server.html) | 55 | 153 ★ | active |
-| 32 | [WordPress](https://tashan.sh/capability/pkg-mcp-wordpress.html) | 51 | 396/wk | active |
+| 32 | [WordPress](https://tashan.sh/capability/pkg-mcp-wordpress.html) | 50 | 396/wk | active |
 | 33 | [Frontend Design](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-frontend-design.html) | 46 | 2 marketplaces | — |
 | 34 | [Laravel Boost](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-laravel-boost.html) | 46 | 2 marketplaces | — |
 | 35 | [Playground](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-playground.html) | 46 | 2 marketplaces | — |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Sap Sac Custom Widget](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-sac-custom-widget.html) | 42 | 1 marketplaces | — |
 | 40 | [Sapui5](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sapui5.html) | 42 | 1 marketplaces | — |
 
-Showing the top 40 of 116. The full ranked shelf is at https://tashan.sh/task/web-development.html.
+Showing the top 40 of 119. The full ranked shelf is at https://tashan.sh/task/web-development.html.
 
 ## What these numbers are not
 

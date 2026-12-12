@@ -40,17 +40,17 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 27 | [Bilibili Huasheng Video](https://tashan.sh/capability/pkg-huasheng-labs-hs.html) | 67 | 1k/wk | active |
 | 28 | [Tourwright](https://tashan.sh/capability/pkg-tourwright.html) | 65 | 542/wk | active |
 | 29 | [Ffmpeg](https://tashan.sh/capability/pkg-ash-j1997-ffmpeg-mcp-server.html) | 64 | 698/wk | active |
-| 30 | [Halfsize](https://tashan.sh/capability/pkg-halfsize.html) | 64 | 431/wk | active |
+| 30 | [Halfsize](https://tashan.sh/capability/pkg-halfsize.html) | 63 | 431/wk | active |
 | 31 | [Opencaptions](https://tashan.sh/capability/pkg-opencaptions.html) | 61 | 561/wk | active |
 | 32 | [Makersmcp](https://tashan.sh/capability/pkg-makersmcp.html) | 61 | 374/wk | active |
 | 33 | [Amberflip](https://tashan.sh/capability/pkg-amberflip-cli.html) | 59 | 459/wk | active |
-| 34 | [Dinoctor](https://tashan.sh/capability/pkg-dinoctor-mcp.html) | 59 | 392/wk | active |
-| 35 | [Vargai](https://tashan.sh/capability/pkg-vargai-mcp.html) | 59 | 219/wk | active |
-| 36 | [Tutdub](https://tashan.sh/capability/pkg-tutdub-mcp.html) | 58 | 448/wk | active |
+| 34 | [Vargai](https://tashan.sh/capability/pkg-vargai-mcp.html) | 59 | 219/wk | active |
+| 35 | [Tutdub](https://tashan.sh/capability/pkg-tutdub-mcp.html) | 58 | 448/wk | active |
+| 36 | [Dinoctor](https://tashan.sh/capability/pkg-dinoctor-mcp.html) | 58 | 392/wk | active |
 | 37 | [Json2video](https://tashan.sh/capability/pkg-json2video-cli.html) | 58 | 274/wk | active |
 | 38 | [Claude Popcorn](https://tashan.sh/capability/pkg-claude-popcorn.html) | 56 | 343/wk | active |
 | 39 | [Gopro Video Guide Tracker](https://tashan.sh/capability/pkg-mrfentmen-gopro-video-guide-mcp.html) | 54 | 273/wk | active |
-| 40 | [Relay Cut](https://tashan.sh/capability/pkg-relay-cut-mcp.html) | 53 | 139/wk | active |
+| 40 | [VideoRecompress Studio](https://tashan.sh/capability/pkg-contentasoft-videorecompress-mcp.html) | 53 | 117/wk | active |
 
 Showing the top 40 of 64. The full ranked shelf is at https://tashan.sh/task/video-editing.html.
 

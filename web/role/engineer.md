@@ -11,25 +11,25 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 - **Application development** — [React Native AI DevTools](https://tashan.sh/capability/pkg-react-native-ai-devtools.html) · tashan score 74
 - **Browser automation** — [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) · tashan score 90
-- **Code review** — [Sem](https://tashan.sh/capability/pkg-ataraxy-labs-sem.html) · tashan score 71
+- **Code review** — [Sem](https://tashan.sh/capability/pkg-ataraxy-labs-sem.html) · tashan score 70
 - **Test automation** — [MCP Appium - Mobile Development and Automation Server](https://tashan.sh/capability/pkg-appium-mcp.html) · tashan score 82
-- **Web scraping** — [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) · tashan score 86
+- **Web scraping** — [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) · tashan score 85
 - **Database access** — [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server.html) · tashan score 85
 
 ## Ranked
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 96 | 895k/wk | active |
+| 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 98 | 1.8m/wk | active |
 | 2 | [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) | 90 | 3.3m/wk | active |
-| 3 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 86 | 46k/wk | active |
+| 3 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 85 | 46k/wk | active |
 | 4 | [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server.html) | 85 | 256k/wk | active |
 | 5 | [MCP Appium - Mobile Development and Automation Server](https://tashan.sh/capability/pkg-appium-mcp.html) | 82 | 21k/wk | active |
 | 6 | [Trusty Squire](https://tashan.sh/capability/pkg-trusty-squire-mcp.html) | 77 | 5k/wk | active |
 | 7 | [React Native AI DevTools](https://tashan.sh/capability/pkg-react-native-ai-devtools.html) | 74 | 8k/wk | active |
-| 8 | [Sem](https://tashan.sh/capability/pkg-ataraxy-labs-sem.html) | 71 | 7k/wk | active |
-| 9 | [Execbro](https://tashan.sh/capability/pkg-execbro.html) | 71 | 3k/wk | active |
-| 10 | [Ios Simulator](https://tashan.sh/capability/pkg-ios-simulator-mcp.html) | 70 | 6k/wk | active |
+| 8 | [Execbro](https://tashan.sh/capability/pkg-execbro.html) | 71 | 3k/wk | active |
+| 9 | [Sem](https://tashan.sh/capability/pkg-ataraxy-labs-sem.html) | 70 | 7k/wk | active |
+| 10 | [Ios Simulator](https://tashan.sh/capability/pkg-ios-simulator-mcp.html) | 69 | 6k/wk | active |
 | 11 | [Cocoindex Code](https://tashan.sh/capability/plugin-cocoindex-io-cocoindex-code-cocoindex-code.html) | 60 | 3k ★ | active |
 | 12 | [Safety Net](https://tashan.sh/capability/plugin-kenryu42-claude-code-safety-net-safety-net.html) | 59 | 1k ★ | active |
 | 13 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-cli-firecrawl.html) | 56 | 542 ★ | active |
@@ -37,7 +37,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Unicli](https://tashan.sh/capability/plugin-yucchiy-unicli-unicli.html) | 52 | 248 ★ | active |
 | 16 | [Superpowers Chrome](https://tashan.sh/capability/plugin-obra-superpowers-chrome-superpowers-chrome.html) | 50 | 335 ★ | stable |
 | 17 | [Reolink CLI](https://tashan.sh/capability/plugin-reolink-reolink-cli-reolink-cli.html) | 50 | 80 ★ | active |
-| 18 | [Codedna](https://tashan.sh/capability/plugin-larens94-codedna-codedna.html) | 49 | 143 ★ | active |
+| 18 | [Codedna](https://tashan.sh/capability/plugin-larens94-codedna-codedna.html) | 48 | 143 ★ | active |
 | 19 | [Growthbook · growthbook](https://tashan.sh/capability/plugin-growthbook-skills-growthbook.html) | 47 | 18 ★ | active |
 | 20 | [Weavatrix](https://tashan.sh/capability/pkg-weavatrix.html) | 47 | 358/wk | active |
 | 21 | [Roundtable](https://tashan.sh/capability/plugin-wan-huiyan-agent-review-panel-roundtable.html) | 46 | 30 ★ | active |
@@ -61,7 +61,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Minecraft Java](https://tashan.sh/capability/plugin-chapmanjw-minecraft-java-fabric-claude-plugin-minecraft-java.html) | 39 | 5 ★ | active |
 | 40 | [Archy](https://tashan.sh/capability/plugin-hslee16-archy-archy.html) | 39 | 6 ★ | active |
 
-Showing the top 40 of 1,083. The full ranked shelf is at https://tashan.sh/role/engineer.html.
+Showing the top 40 of 1,093. The full ranked shelf is at https://tashan.sh/role/engineer.html.
 
 ## What these numbers are not
 

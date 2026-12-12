@@ -16,13 +16,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 50 | 363/wk | active |
 | 4 | [Openstates](https://tashan.sh/capability/pkg-cyanheads-openstates-mcp-server.html) | 47 | 317/wk | active |
 | 5 | [GitHub Autopilot](https://tashan.sh/capability/plugin-shweta-mishra-ai-github-autopilot-github-autopilot.html) | 44 | 23 ★ | active |
-| 6 | [Courtlistener · cyanheads](https://tashan.sh/capability/pkg-cyanheads-courtlistener-mcp-server.html) | 43 | 157/wk | active |
+| 6 | [Courtlistener · cyanheads](https://tashan.sh/capability/pkg-cyanheads-courtlistener-mcp-server.html) | 42 | 157/wk | active |
 | 7 | [Agentic Security](https://tashan.sh/capability/plugin-clear-capabilities-agentic-security-agentic-security.html) | 38 | 73 ★ | active |
 | 8 | [Tax Law](https://tashan.sh/capability/pkg-tax-law-mcp.html) | 68 | 3k/wk | active |
-| 9 | [Scf](https://tashan.sh/capability/pkg-mcp-server-scf.html) | 60 | 283/wk | active |
+| 9 | [Scf](https://tashan.sh/capability/pkg-mcp-server-scf.html) | 59 | 283/wk | active |
 | 10 | [Js Reverse](https://tashan.sh/capability/pkg-js-reverse-mcp.html) | 55 | 1k/wk | active |
-| 11 | [Sonarqube](https://tashan.sh/capability/plugin-sonarsource-sonarqube-agent-plugins-sonarqube.html) | 53 | 98 ★ | active |
-| 12 | [Qodo](https://tashan.sh/capability/plugin-qodo-ai-qodo-skills-qodo.html) | 52 | 44 ★ | active |
+| 11 | [Qodo](https://tashan.sh/capability/plugin-qodo-ai-qodo-skills-qodo.html) | 52 | 44 ★ | active |
+| 12 | [Sonarqube](https://tashan.sh/capability/plugin-sonarsource-sonarqube-agent-plugins-sonarqube.html) | 52 | 98 ★ | active |
 | 13 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 51 | 326 ★ | active |
 | 14 | [NPM Sentinel](https://tashan.sh/capability/pkg-nekzus-mcp-server.html) | 50 | 541/wk | active |
 | 15 | [AI Agent Firewall](https://tashan.sh/capability/pkg-fidacy-mcp.html) | 50 | 304/wk | active |
@@ -30,12 +30,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 49 | 22 ★ | active |
 | 18 | [Armorclaude](https://tashan.sh/capability/plugin-armoriq-armorclaude-armorclaude.html) | 49 | 44 ★ | active |
 | 19 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 46 | 284 ★ | active |
-| 20 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 45 | 21 ★ | active |
+| 20 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 44 | 21 ★ | active |
 | 21 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 44 | 27 ★ | active |
 | 22 | [Nist Nvd](https://tashan.sh/capability/pkg-cyanheads-nist-nvd-mcp-server.html) | 44 | 139/wk | active |
 | 23 | [Malchela](https://tashan.sh/capability/plugin-dwmetz-malchela-malchela.html) | 43 | 114 ★ | active |
 | 24 | [Akf](https://tashan.sh/capability/plugin-hmakt99-akf-akf.html) | 41 | 13 ★ | active |
-| 25 | [Descope Skills](https://tashan.sh/capability/plugin-descope-skills-descope-skills.html) | 40 | 12 ★ | active |
+| 25 | [Descope Skills](https://tashan.sh/capability/plugin-descope-skills-descope-skills.html) | 39 | 12 ★ | active |
 | 26 | [Ris Austria](https://tashan.sh/capability/pkg-cyanheads-ris-austria-mcp-server.html) | 39 | 82/wk | active |
 | 27 | [Onepassword Agent](https://tashan.sh/capability/pkg-onepassword-agent-mcp.html) | 38 | 90/wk | active |
 | 28 | [Usap Skills](https://tashan.sh/capability/plugin-jaskaranhundal-usap-skills-usap-skills.html) | 35 | 3 ★ | active |

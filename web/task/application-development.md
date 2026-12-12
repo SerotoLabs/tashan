@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [React Native AI DevTools](https://tashan.sh/capability/pkg-react-native-ai-devtools.html) | 74 | 8k/wk | active |
-| 2 | [Ios Simulator](https://tashan.sh/capability/pkg-ios-simulator-mcp.html) | 70 | 6k/wk | active |
+| 2 | [Ios Simulator](https://tashan.sh/capability/pkg-ios-simulator-mcp.html) | 69 | 6k/wk | active |
 | 3 | [Unicli](https://tashan.sh/capability/plugin-yucchiy-unicli-unicli.html) | 52 | 248 ★ | active |
 | 4 | [Growthbook · growthbook](https://tashan.sh/capability/plugin-growthbook-skills-growthbook.html) | 47 | 18 ★ | active |
 | 5 | [Scandit SDK](https://tashan.sh/capability/plugin-scandit-scandit-sdk-skills-scandit-sdk.html) | 43 | 15 ★ | active |
@@ -25,9 +25,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Claude Xcindex](https://tashan.sh/capability/plugin-drewalth-claude-xcindex-claude-xcindex.html) | 37 | 3 ★ | active |
 | 13 | [Nanostack](https://tashan.sh/capability/plugin-garagon-nanostack-nanostack.html) | 34 | 204 ★ | active |
 | 14 | [Dominion Flow](https://tashan.sh/capability/plugin-thierryn-fire-flow-dominion-flow.html) | 33 | 77 ★ | active |
-| 15 | [Zoom Plugin · zoom](https://tashan.sh/capability/plugin-zoom-zoom-plugin-zoom-plugin.html) | 32 | 5 ★ | active |
+| 15 | [Zoom Plugin](https://tashan.sh/capability/plugin-zoom-zoom-plugin-zoom-plugin.html) | 32 | 5 ★ | active |
 | 16 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 80 | 71k/wk | active |
-| 17 | [GraphQL Enhanced](https://tashan.sh/capability/pkg-letoribo-mcp-graphql-enhanced.html) | 77 | 47k/wk | active |
+| 17 | [GraphQL Enhanced](https://tashan.sh/capability/pkg-letoribo-mcp-graphql-enhanced.html) | 76 | 47k/wk | active |
 | 18 | [Mdk](https://tashan.sh/capability/pkg-sap-mdk-mcp-server.html) | 74 | 7k/wk | active |
 | 19 | [Ponytail](https://tashan.sh/capability/plugin-dietrichgebert-ponytail-ponytail.html) | 70 | 90k ★ | active |
 | 20 | [Expo](https://tashan.sh/capability/plugin-expo-skills-expo.html) | 67 | 2k ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 48 | 167 ★ | active |
 | 40 | [Salesforce Metadata](https://tashan.sh/capability/pkg-salesforce-metadata-mcp.html) | 48 | 274/wk | active |
 
-Showing the top 40 of 279. The full ranked shelf is at https://tashan.sh/task/application-development.html.
+Showing the top 40 of 282. The full ranked shelf is at https://tashan.sh/task/application-development.html.
 
 ## What these numbers are not
 

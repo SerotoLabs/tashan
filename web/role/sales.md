@@ -12,14 +12,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 39 | 6 ★ | active |
-| 2 | [Apollo · adelaidasofia](https://tashan.sh/capability/plugin-adelaidasofia-apollo-mcp-apollo-mcp.html) | 33 | 3 ★ | active |
+| 2 | [Apollo](https://tashan.sh/capability/plugin-adelaidasofia-apollo-mcp-apollo-mcp.html) | 33 | 3 ★ | active |
 | 3 | [Ghl Command](https://tashan.sh/capability/pkg-elitedcs-ghl-mcp.html) | 70 | 2k/wk | active |
 | 4 | [Opendirectory](https://tashan.sh/capability/plugin-varnan-tech-opendirectory-opendirectory.html) | 53 | 558 ★ | active |
 | 5 | [Gongio](https://tashan.sh/capability/pkg-gongio-mcp.html) | 51 | 5k/wk | active |
 | 6 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 48 | 18 ★ | active |
 | 7 | [Zoominfo](https://tashan.sh/capability/plugin-zoominfo-zoominfo-mcp-plugin-zoominfo.html) | 41 | 3 ★ | active |
 | 8 | [Lusha](https://tashan.sh/capability/plugin-lusha-oss-lusha-mcp-plugin-lusha.html) | 40 | 3 ★ | active |
-| 9 | [Hubspot Admin](https://tashan.sh/capability/plugin-tomgranot-hubspot-admin-skills-hubspot-admin.html) | 40 | 56 ★ | active |
+| 9 | [Hubspot Admin](https://tashan.sh/capability/plugin-tomgranot-hubspot-admin-skills-hubspot-admin.html) | 39 | 56 ★ | active |
 | 10 | [Monday CRM](https://tashan.sh/capability/plugin-mondaycom-mcp-monday-crm.html) | 59 | 417 ★ | active |
 | 11 | [Carta CRM](https://tashan.sh/capability/plugin-carta-plugins-carta-crm.html) | 37 | 3 marketplaces | active |
 | 12 | [Boondmanager](https://tashan.sh/capability/pkg-boondmanager-mcp-server.html) | 49 | 152/wk | active |
@@ -32,8 +32,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Conduyt CRM](https://tashan.sh/capability/pkg-conduyt-mcp.html) | 71 | 3k/wk | active |
 | 20 | [Lagueco](https://tashan.sh/capability/pkg-altiusanalytics-lagueco-mcp.html) | 63 | 939/wk | active |
 | 21 | [Revnu](https://tashan.sh/capability/pkg-revnu-cli.html) | 61 | 303/wk | active |
-| 22 | [GhostPaw Affinity](https://tashan.sh/capability/pkg-ghostpaw-affinity.html) | 59 | 228/wk | active |
-| 23 | [Generect](https://tashan.sh/capability/pkg-generect-ultimate-mcp.html) | 58 | 325/wk | active |
+| 22 | [Generect](https://tashan.sh/capability/pkg-generect-ultimate-mcp.html) | 58 | 325/wk | active |
+| 23 | [GhostPaw Affinity](https://tashan.sh/capability/pkg-ghostpaw-affinity.html) | 58 | 228/wk | active |
 | 24 | [sales tax audit Audit](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-audit-mcp.html) | 57 | 465/wk | active |
 | 25 | [Alter HubSpot CRM](https://tashan.sh/capability/pkg-alter-ai-hubspot-mcp.html) | 57 | 113/wk | active |
 | 26 | [Affinity](https://tashan.sh/capability/pkg-alludium-affinity-mcp-server.html) | 54 | 364/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Misarreach](https://tashan.sh/capability/pkg-misarreach-mcp.html) | 40 | 44/wk | active |
 | 40 | [Founders OS](https://tashan.sh/capability/pkg-ourthinktank-founders-os.html) | 40 | 39/wk | active |
 
-Showing the top 40 of 47. The full ranked shelf is at https://tashan.sh/role/sales.html.
+Showing the top 40 of 46. The full ranked shelf is at https://tashan.sh/role/sales.html.
 
 ## What these numbers are not
 

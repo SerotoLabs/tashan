@@ -1,7 +1,7 @@
 # Audit CLAUDE.md and AGENTS.md token bloat
 
 Canonical: https://tashan.sh/learn/claude-md-agents-md-context-budget
-Measured: 2026-12-10
+Measured: 2026-12-12
 Source: tashan (https://tashan.sh)
 
 > **Quick answer.** Every line in `CLAUDE.md`, `AGENTS.md`, `.cursorrules` and `alwaysApply` Cursor rules is paid on every coding turn before you type a prompt. Run `npx tashan-cli doctor` in any repo to measure exact `o200k_base` startup tokens and flag always-loaded files over 200 lines or 4,000 tokens.

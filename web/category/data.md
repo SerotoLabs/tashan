@@ -28,31 +28,31 @@ Ranked by the tashan score
 | 15 | [Claude SEO](https://tashan.sh/capability/plugin-agricidaniel-claude-seo-claude-seo.html) | 70 | 12k ★ | active |
 | 16 | [Openrag](https://tashan.sh/capability/plugin-langflow-ai-openrag-openrag.html) | 70 | 5k ★ | active |
 | 17 | [MCP for Snapchat Ads](https://tashan.sh/capability/pkg-ads-mcp-for-snapchat.html) | 70 | 2k/wk | active |
-| 18 | [Polite Crawler](https://tashan.sh/capability/pkg-polite-crawler-mcp.html) | 70 | 2k/wk | active |
-| 19 | [Hoi4 Agent Tools](https://tashan.sh/capability/pkg-hoi4-agent-tools.html) | 69 | 2k/wk | active |
-| 20 | [WireCat beeline](https://tashan.sh/capability/pkg-wirecat-beeline-cli.html) | 69 | 1k/wk | active |
-| 21 | [Energy Data Research](https://tashan.sh/capability/pkg-openanysi-energy-data-research-mcp.html) | 69 | 1k/wk | active |
-| 22 | [Walmart Product Research](https://tashan.sh/capability/pkg-openanysi-walmart-product-research-mcp.html) | 69 | 1k/wk | active |
-| 23 | [Chess Game Research](https://tashan.sh/capability/pkg-openanysi-chess-game-research-mcp.html) | 69 | 1k/wk | active |
-| 24 | [D365 F&O X++](https://tashan.sh/capability/pkg-d365fo-mcp.html) | 69 | 1k/wk | active |
-| 25 | [Website Quality Audit](https://tashan.sh/capability/pkg-openanysi-website-quality-audit-mcp.html) | 69 | 968/wk | active |
-| 26 | [Search Visibility](https://tashan.sh/capability/pkg-search-visibility.html) | 68 | 2k/wk | active |
-| 27 | [Lab019](https://tashan.sh/capability/pkg-lab019-mcp.html) | 68 | 1k/wk | active |
-| 28 | [DataToll Commercial Intel](https://tashan.sh/capability/pkg-datatoll-mcp.html) | 67 | 2k/wk | active |
-| 29 | [Scrapingrabbit](https://tashan.sh/capability/pkg-scrapingrabbit-mcp.html) | 67 | 1k/wk | active |
-| 30 | [Log10x](https://tashan.sh/capability/pkg-log10x-mcp.html) | 67 | 1k/wk | active |
-| 31 | [Nvidia Skills](https://tashan.sh/capability/plugin-nvidia-skills-nvidia-skills.html) | 66 | 3k ★ | active |
-| 32 | [Earth2studio](https://tashan.sh/capability/plugin-nvidia-earth2studio-earth2studio.html) | 66 | 1k ★ | active |
-| 33 | [Automode](https://tashan.sh/capability/plugin-mralexivy-automode-automode.html) | 66 | 273 ★ | active |
-| 34 | [Lighthouse](https://tashan.sh/capability/pkg-lighthouse-mcp.html) | 66 | 2k/wk | active |
-| 35 | [U.S. Government Public Data](https://tashan.sh/capability/pkg-us-gov-public-data.html) | 66 | 1k/wk | active |
-| 36 | [Baidu](https://tashan.sh/capability/pkg-hasdata-baidu-mcp.html) | 66 | 236/wk | active |
-| 37 | [Tiktok Shop](https://tashan.sh/capability/pkg-hasdata-tiktok-shop-mcp.html) | 66 | 226/wk | active |
-| 38 | [Borgo](https://tashan.sh/capability/pkg-abcastor-borgo.html) | 65 | 1k/wk | active |
-| 39 | [YouTube Data](https://tashan.sh/capability/pkg-youtube-data-mcp.html) | 65 | 580/wk | active |
-| 40 | [Romanian companies](https://tashan.sh/capability/pkg-foreverworks-mcp-romania-companies.html) | 65 | 550/wk | active |
+| 18 | [Search Console](https://tashan.sh/capability/pkg-search-console-mcp.html) | 70 | 2k/wk | active |
+| 19 | [Polite Crawler](https://tashan.sh/capability/pkg-polite-crawler-mcp.html) | 70 | 2k/wk | active |
+| 20 | [Hoi4 Agent Tools](https://tashan.sh/capability/pkg-hoi4-agent-tools.html) | 69 | 2k/wk | active |
+| 21 | [WireCat beeline](https://tashan.sh/capability/pkg-wirecat-beeline-cli.html) | 69 | 1k/wk | active |
+| 22 | [Email and Phone Validation](https://tashan.sh/capability/pkg-openanysi-contact-hygiene-mcp.html) | 69 | 1k/wk | active |
+| 23 | [Energy Data Research](https://tashan.sh/capability/pkg-openanysi-energy-data-research-mcp.html) | 69 | 1k/wk | active |
+| 24 | [Walmart Product Research](https://tashan.sh/capability/pkg-openanysi-walmart-product-research-mcp.html) | 69 | 1k/wk | active |
+| 25 | [Chess Game Research](https://tashan.sh/capability/pkg-openanysi-chess-game-research-mcp.html) | 69 | 1k/wk | active |
+| 26 | [Website Quality Audit](https://tashan.sh/capability/pkg-openanysi-website-quality-audit-mcp.html) | 69 | 968/wk | active |
+| 27 | [Search Visibility](https://tashan.sh/capability/pkg-search-visibility.html) | 68 | 2k/wk | active |
+| 28 | [D365 F&O X++](https://tashan.sh/capability/pkg-d365fo-mcp.html) | 68 | 1k/wk | active |
+| 29 | [Shopify Store Research](https://tashan.sh/capability/pkg-openanysi-shopify-store-research-mcp.html) | 68 | 762/wk | active |
+| 30 | [Lab019](https://tashan.sh/capability/pkg-lab019-mcp.html) | 67 | 1k/wk | active |
+| 31 | [Log10x](https://tashan.sh/capability/pkg-log10x-mcp.html) | 67 | 1k/wk | active |
+| 32 | [Nvidia Skills](https://tashan.sh/capability/plugin-nvidia-skills-nvidia-skills.html) | 66 | 3k ★ | active |
+| 33 | [Earth2studio](https://tashan.sh/capability/plugin-nvidia-earth2studio-earth2studio.html) | 66 | 1k ★ | active |
+| 34 | [Automode](https://tashan.sh/capability/plugin-mralexivy-automode-automode.html) | 66 | 273 ★ | active |
+| 35 | [DataToll Commercial Intel](https://tashan.sh/capability/pkg-datatoll-mcp.html) | 66 | 2k/wk | active |
+| 36 | [Lighthouse](https://tashan.sh/capability/pkg-lighthouse-mcp.html) | 66 | 2k/wk | active |
+| 37 | [Scrapingrabbit](https://tashan.sh/capability/pkg-scrapingrabbit-mcp.html) | 66 | 1k/wk | active |
+| 38 | [U.S. Government Public Data](https://tashan.sh/capability/pkg-us-gov-public-data.html) | 66 | 1k/wk | active |
+| 39 | [Baidu](https://tashan.sh/capability/pkg-hasdata-baidu-mcp.html) | 66 | 236/wk | active |
+| 40 | [Tiktok Shop](https://tashan.sh/capability/pkg-hasdata-tiktok-shop-mcp.html) | 66 | 226/wk | active |
 
-Showing the top 40 of 567. The full ranked shelf is at https://tashan.sh/category/data.html.
+Showing the top 40 of 577. The full ranked shelf is at https://tashan.sh/category/data.html.
 
 ## What these numbers are not
 

@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Help Scout](https://tashan.sh/capability/pkg-help-scout-mcp-server.html) | 42 | 188/wk | active |
+| 1 | [Help Scout](https://tashan.sh/capability/pkg-help-scout-mcp-server.html) | 41 | 188/wk | active |
 | 2 | [Freescout](https://tashan.sh/capability/pkg-verygoodplugins-mcp-freescout.html) | 38 | 239/wk | abandoned |
 | 3 | [Zendesk](https://tashan.sh/capability/pkg-fruggr-zendesk-mcp-server.html) | 71 | 988/wk | active |
 | 4 | [Connectwise Psa](https://tashan.sh/capability/pkg-mcp-connectwise-psa.html) | 42 | 368/wk | active |

@@ -41,18 +41,18 @@ Ranked by the tashan score
 | 28 | [Supergateway](https://tashan.sh/capability/pkg-supergateway.html) | 78 | 138k/wk | active |
 | 29 | [Xmcp](https://tashan.sh/capability/pkg-xmcp.html) | 78 | 28k/wk | active |
 | 30 | [Mcpjam](https://tashan.sh/capability/pkg-mcpjam-cli.html) | 78 | 20k/wk | active |
-| 31 | [Install](https://tashan.sh/capability/pkg-sellable-install.html) | 78 | 14k/wk | active |
-| 32 | [Mcporter](https://tashan.sh/capability/pkg-mcporter.html) | 77 | 417k/wk | active |
-| 33 | [Context Mode](https://tashan.sh/capability/pkg-context-mode.html) | 77 | 65k/wk | active |
-| 34 | [Agnix](https://tashan.sh/capability/pkg-agnix.html) | 77 | 62k/wk | active |
-| 35 | [Metaharness](https://tashan.sh/capability/pkg-metaharness.html) | 77 | 58k/wk | active |
-| 36 | [GraphQL Enhanced](https://tashan.sh/capability/pkg-letoribo-mcp-graphql-enhanced.html) | 77 | 47k/wk | active |
-| 37 | [Endform](https://tashan.sh/capability/pkg-endform.html) | 77 | 10k/wk | active |
-| 38 | [DevTools](https://tashan.sh/capability/pkg-ironbee-ai-devtools.html) | 77 | 10k/wk | active |
-| 39 | [Ix MCP Angular](https://tashan.sh/capability/pkg-siemens-ix-mcp-angular.html) | 77 | 4k/wk | active |
-| 40 | [0xmonaco](https://tashan.sh/capability/pkg-0xmonaco-mcp-server.html) | 77 | 4k/wk | active |
+| 31 | [Mcporter](https://tashan.sh/capability/pkg-mcporter.html) | 77 | 417k/wk | active |
+| 32 | [Context Mode](https://tashan.sh/capability/pkg-context-mode.html) | 77 | 65k/wk | active |
+| 33 | [Agnix](https://tashan.sh/capability/pkg-agnix.html) | 77 | 62k/wk | active |
+| 34 | [Metaharness](https://tashan.sh/capability/pkg-metaharness.html) | 77 | 58k/wk | active |
+| 35 | [Install](https://tashan.sh/capability/pkg-sellable-install.html) | 77 | 14k/wk | active |
+| 36 | [Endform](https://tashan.sh/capability/pkg-endform.html) | 77 | 10k/wk | active |
+| 37 | [DevTools](https://tashan.sh/capability/pkg-ironbee-ai-devtools.html) | 77 | 10k/wk | active |
+| 38 | [0xmonaco](https://tashan.sh/capability/pkg-0xmonaco-mcp-server.html) | 77 | 4k/wk | active |
+| 39 | [Doit](https://tashan.sh/capability/pkg-doitintl-doit-mcp-server.html) | 77 | 3k/wk | active |
+| 40 | [Builder Skills](https://tashan.sh/capability/plugin-builderio-skills-builder-skills.html) | 76 | 5k ★ | active |
 
-Showing the top 40 of 1,932. The full ranked shelf is at https://tashan.sh/category/devtools.html.
+Showing the top 40 of 1,928. The full ranked shelf is at https://tashan.sh/category/devtools.html.
 
 ## What these numbers are not
 

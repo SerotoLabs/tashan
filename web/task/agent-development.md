@@ -20,7 +20,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Claude Relay](https://tashan.sh/capability/plugin-innestic-claude-relay-claude-relay.html) | 39 | 62 ★ | active |
 | 8 | [Mistral](https://tashan.sh/capability/plugin-swih-mistral-mcp-mistral-mcp.html) | 36 | 14 ★ | active |
 | 9 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 35 | 7 ★ | active |
-| 10 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 34 | 27 ★ | active |
+| 10 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 33 | 27 ★ | active |
 | 11 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 86 | 2.1m/wk | active |
 | 12 | [Handler](https://tashan.sh/capability/pkg-mcp-handler.html) | 85 | 2m/wk | active |
 | 13 | [Use](https://tashan.sh/capability/pkg-mcp-use.html) | 85 | 64k/wk | active |
@@ -29,9 +29,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 69 | 62k ★ | active |
 | 17 | [Atomic Agents](https://tashan.sh/capability/plugin-brainblend-ai-atomic-agents-atomic-agents.html) | 68 | 6k ★ | active |
 | 18 | [Harness](https://tashan.sh/capability/plugin-revfactory-harness-harness.html) | 67 | 9k ★ | active |
-| 19 | [Parser](https://tashan.sh/capability/pkg-mcp-parser.html) | 64 | 2k/wk | active |
+| 19 | [Parser](https://tashan.sh/capability/pkg-mcp-parser.html) | 63 | 2k/wk | active |
 | 20 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 59 | 426 ★ | active |
-| 21 | [Prjct CLI](https://tashan.sh/capability/pkg-prjct-cli.html) | 57 | 2k/wk | active |
+| 21 | [Prjct CLI](https://tashan.sh/capability/pkg-prjct-cli.html) | 56 | 2k/wk | active |
 | 22 | [Create MCP Use App](https://tashan.sh/capability/pkg-create-mcp-use-app.html) | 55 | 132/wk | active |
 | 23 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 54 | 93 ★ | active |
 | 24 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 53 | 482 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Claudelance Worker](https://tashan.sh/capability/plugin-yeheskieltame-claudelance-claudelance-worker.html) | 37 | 4 ★ | active |
 | 40 | [Tap · HUA-Labs](https://tashan.sh/capability/plugin-hua-labs-tap-tap.html) | 35 | 23 ★ | active |
 
-Showing the top 40 of 556. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
+Showing the top 40 of 543. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
 
 ## What these numbers are not
 

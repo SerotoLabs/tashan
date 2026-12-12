@@ -17,12 +17,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Imessage · linq-team](https://tashan.sh/capability/plugin-linq-team-claude-code-imessage-channel-imessage.html) | 42 | 24 ★ | active |
 | 5 | [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) | 86 | 1.2m/wk | active |
 | 6 | [N8n](https://tashan.sh/capability/pkg-n8n-mcp.html) | 77 | 54k/wk | active |
-| 7 | [Open Computer Use](https://tashan.sh/capability/pkg-open-computer-use.html) | 72 | 8k/wk | active |
-| 8 | [Bunqueue](https://tashan.sh/capability/pkg-bunqueue.html) | 70 | 5k/wk | active |
+| 7 | [Bunqueue](https://tashan.sh/capability/pkg-bunqueue.html) | 74 | 7k/wk | active |
+| 8 | [Open Computer Use](https://tashan.sh/capability/pkg-open-computer-use.html) | 72 | 8k/wk | active |
 | 9 | [Nvidia Skills](https://tashan.sh/capability/plugin-nvidia-skills-nvidia-skills.html) | 66 | 3k ★ | active |
 | 10 | [Claude Harness](https://tashan.sh/capability/plugin-chachamaru127-claude-code-harness-claude-harness.html) | 62 | 3k ★ | active |
 | 11 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 59 | 426 ★ | active |
-| 12 | [Revolut X](https://tashan.sh/capability/plugin-revolut-engineering-revolut-x-api-revolut-x.html) | 48 | 49 ★ | active |
+| 12 | [Revolut X](https://tashan.sh/capability/plugin-revolut-engineering-revolut-x-api-revolut-x.html) | 47 | 49 ★ | active |
 | 13 | [Android Remote Control](https://tashan.sh/capability/plugin-danielealbano-android-remote-control-mcp-android-remote-control.html) | 44 | 171 ★ | active |
 | 14 | [Claude Ops](https://tashan.sh/capability/plugin-lifecycle-innovations-limited-claude-ops-claude-ops.html) | 43 | 20 ★ | active |
 | 15 | [Join Meeting](https://tashan.sh/capability/plugin-pattern-ai-labs-agentcall-join-meeting.html) | 41 | 127 ★ | active |
@@ -31,8 +31,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 18 | [Conductor](https://tashan.sh/capability/plugin-conductor-oss-conductor-skills-conductor.html) | 39 | 14 ★ | active |
 | 19 | [Itential Builder](https://tashan.sh/capability/plugin-itential-builder-skills-itential-builder.html) | 39 | 12 ★ | active |
 | 20 | [Outlook · anasahmed07](https://tashan.sh/capability/plugin-anasahmed07-outlook-classic-mcp-outlook.html) | 38 | 10 ★ | active |
-| 21 | [Nyann](https://tashan.sh/capability/plugin-thettwe-nyann-nyann.html) | 35 | 6 ★ | active |
-| 22 | [Jobpilot](https://tashan.sh/capability/plugin-suxrobgm-jobpilot-jobpilot.html) | 34 | 38 ★ | active |
+| 21 | [Jobpilot](https://tashan.sh/capability/plugin-suxrobgm-jobpilot-jobpilot.html) | 34 | 38 ★ | active |
+| 22 | [Nyann](https://tashan.sh/capability/plugin-thettwe-nyann-nyann.html) | 34 | 6 ★ | active |
 | 23 | [Conversiontools](https://tashan.sh/capability/plugin-conversiontools-agent-skills-conversiontools.html) | 34 | 5 ★ | active |
 | 24 | [Flow Studio Power Automate](https://tashan.sh/capability/plugin-ninihen1-power-automate-mcp-skills-flow-studio-power-automate.html) | 32 | 26 ★ | abandoned |
 | 25 | [AI](https://tashan.sh/capability/pkg-tanstack-ai-mcp.html) | 84 | 249k/wk | active |
@@ -48,8 +48,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Sn](https://tashan.sh/capability/plugin-tehubersheezy-servicenow-cli-sn.html) | 29 | 3 ★ | active |
 | 36 | [Zapier](https://tashan.sh/capability/plugin-zapier-zapier-mcp-zapier.html) | 58 | 363 ★ | active |
 | 37 | [Servicenow SDK](https://tashan.sh/capability/plugin-servicenow-sdk-servicenow-sdk.html) | 54 | 104 ★ | active |
-| 38 | [Airtable · airtable](https://tashan.sh/capability/plugin-airtable-skills-airtable.html) | 50 | 38 ★ | active |
-| 39 | [Agenticmail](https://tashan.sh/capability/plugin-agenticmail-agenticmail-agenticmail.html) | 50 | 180 ★ | active |
+| 38 | [Agenticmail](https://tashan.sh/capability/plugin-agenticmail-agenticmail-agenticmail.html) | 50 | 180 ★ | active |
+| 39 | [Airtable · airtable](https://tashan.sh/capability/plugin-airtable-skills-airtable.html) | 49 | 38 ★ | active |
 | 40 | [Rk Skills](https://tashan.sh/capability/plugin-richkuo-rk-skills-rk-skills.html) | 46 | 43 ★ | active |
 
 Showing the top 40 of 48. The full ranked shelf is at https://tashan.sh/task/process-automation.html.

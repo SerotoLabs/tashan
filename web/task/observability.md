@@ -27,28 +27,28 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 14 | [Neat](https://tashan.sh/capability/pkg-neat-is-mcp.html) | 56 | 159/wk | active |
 | 15 | [Datadog](https://tashan.sh/capability/pkg-winor30-mcp-server-datadog.html) | 52 | 33k/wk | active |
 | 16 | [Grafana Assistant](https://tashan.sh/capability/plugin-grafana-ai-marketplace-grafana-assistant.html) | 50 | 4 marketplaces | — |
-| 17 | [Monte Carlo Agent Toolkit](https://tashan.sh/capability/plugin-monte-carlo-data-mc-agent-toolkit-monte-carlo-agent-toolkit.html) | 49 | 90 ★ | active |
-| 18 | [Grafana · grafana](https://tashan.sh/capability/plugin-grafana-ai-marketplace-grafana-mcp.html) | 48 | 3 marketplaces | — |
+| 17 | [Grafana · grafana](https://tashan.sh/capability/plugin-grafana-ai-marketplace-grafana-mcp.html) | 48 | 3 marketplaces | — |
+| 18 | [Monte Carlo Agent Toolkit](https://tashan.sh/capability/plugin-monte-carlo-data-mc-agent-toolkit-monte-carlo-agent-toolkit.html) | 48 | 90 ★ | active |
 | 19 | [Sap Btp Cloud Logging](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-btp-cloud-logging.html) | 42 | 1 marketplaces | — |
 | 20 | [Render](https://tashan.sh/capability/plugin-render-oss-render-plugin-claude-code-render.html) | 36 | 0 ★ | active |
 | 21 | [Railway](https://tashan.sh/capability/plugin-railwayapp-railway-skills-railway.html) | 57 | 300 ★ | active |
-| 22 | [Honeycomb · honeycombio](https://tashan.sh/capability/plugin-honeycombio-agent-skill-honeycomb.html) | 48 | 18 ★ | active |
+| 22 | [Honeycomb · honeycombio](https://tashan.sh/capability/plugin-honeycombio-agent-skill-honeycomb.html) | 47 | 18 ★ | active |
 | 23 | [Claude Code Wakatime](https://tashan.sh/capability/plugin-wakatime-claude-code-wakatime-claude-code-wakatime.html) | 47 | 88 ★ | active |
-| 24 | [Lightrun](https://tashan.sh/capability/plugin-lightrun-platform-lightrun-ai-lightrun.html) | 45 | 27 ★ | active |
+| 24 | [Lightrun](https://tashan.sh/capability/plugin-lightrun-platform-lightrun-ai-lightrun.html) | 44 | 27 ★ | active |
 | 25 | [Dash0](https://tashan.sh/capability/plugin-dash0hq-dash0-agent-plugin-dash0.html) | 42 | 4 ★ | active |
 | 26 | [Noibu](https://tashan.sh/capability/plugin-noibu-ai-plugin-noibu.html) | 40 | 5 ★ | active |
 | 27 | [Datadog · TANTIOPE](https://tashan.sh/capability/pkg-datadog-mcp.html) | 47 | 2k/wk | active |
 | 28 | [Newrelic](https://tashan.sh/capability/pkg-newrelic-mcp.html) | 42 | 1k/wk | active |
 | 29 | [Observability](https://tashan.sh/capability/pkg-thotischner-observability-mcp.html) | 50 | 324/wk | active |
-| 30 | [Docs Skills](https://tashan.sh/capability/pkg-docs-skills.html) | 48 | 371/wk | active |
+| 30 | [Docs Skills](https://tashan.sh/capability/pkg-docs-skills.html) | 47 | 371/wk | active |
 | 31 | [Argosvix](https://tashan.sh/capability/pkg-argosvix-mcp-server.html) | 45 | 280/wk | active |
-| 32 | [Mlflow Tracing](https://tashan.sh/capability/plugin-mlflow-mlflow-mlflow-tracing.html) | 73 | 28k ★ | active |
-| 33 | [Lensmcp](https://tashan.sh/capability/pkg-lensmcp.html) | 73 | 5k/wk | active |
+| 32 | [Lensmcp](https://tashan.sh/capability/pkg-lensmcp.html) | 73 | 5k/wk | active |
+| 33 | [Mlflow Tracing](https://tashan.sh/capability/plugin-mlflow-mlflow-mlflow-tracing.html) | 72 | 28k ★ | active |
 | 34 | [Gasp Standard](https://tashan.sh/capability/pkg-gasp-standard-mcp.html) | 67 | 740/wk | active |
 | 35 | [Lighthouse](https://tashan.sh/capability/pkg-lighthouse-mcp.html) | 66 | 2k/wk | active |
 | 36 | [Graphmyanything](https://tashan.sh/capability/pkg-graphmyanything-mcp.html) | 66 | 550/wk | active |
 | 37 | [Checkleaked](https://tashan.sh/capability/pkg-checkleakedcc.html) | 57 | 272/wk | active |
-| 38 | [Langfuse · avivsinai](https://tashan.sh/capability/plugin-avivsinai-langfuse-mcp-langfuse.html) | 55 | 105 ★ | active |
+| 38 | [Langfuse · avivsinai](https://tashan.sh/capability/plugin-avivsinai-langfuse-mcp-langfuse.html) | 54 | 105 ★ | active |
 | 39 | [Statuser](https://tashan.sh/capability/pkg-statuser-mcp.html) | 49 | 168/wk | active |
 | 40 | [Uptime](https://tashan.sh/capability/pkg-hasna-uptime.html) | 48 | 293/wk | active |
 
