@@ -12,13 +12,22 @@ DESIGN RULES:
 - Strictly factual numbers derived from web/data/capabilities.json — zero hype, zero unverified claims.
 Stdlib only.
 """
-import html, io, json, os, re, sys, time, urllib.error, urllib.request
+import html, io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "web", "data", "capabilities.json")
 LEARN_DIR = os.path.join(ROOT, "web", "learn")
+ASSETS_DIR = os.path.join(ROOT, "web", "assets")
 BASE = "https://tashan.sh"
+
+BSKY_DISPLAY_NAME = "tashan"
+BSKY_BIO = (
+    "Public MCP server index & local CLI for Claude Code, Cursor and Codex.\n"
+    "Security audits, deprecation watch, and local token savings.\n\n"
+    "https://tashan.sh\n"
+    "https://github.com/SerotoLabs/tashan"
+)
 
 # Prioritized high-intent /learn/*.md guides rotated 1 per weekly run on Dev.to.
 # All tags strictly lowercase alphanumeric [a-z0-9]+ (max 4) per Dev.to API validation.
@@ -121,6 +130,15 @@ def link_facets(text):
             "index": {"byteStart": start_byte, "byteEnd": end_byte},
             "features": [{"$type": "app.bsky.richtext.facet#link", "uri": url}],
         })
+    for m in re.finditer(r"(?:^|(?<=\s))#([A-Za-z][A-Za-z0-9_]{0,63})\b", text):
+        tag = m.group(1)
+        start_byte = len(text[:m.start()].encode("utf-8"))
+        end_byte = len(text[:m.end()].encode("utf-8"))
+        facets.append({
+            "index": {"byteStart": start_byte, "byteEnd": end_byte},
+            "features": [{"$type": "app.bsky.richtext.facet#tag", "tag": tag}],
+        })
+    facets.sort(key=lambda f: f["index"]["byteStart"])
     return facets
 
 
@@ -178,7 +196,8 @@ def build_digest(caps, gen_date):
         f"{pct_no_prov:.1f}% lack CI provenance, {n_install:,} run install scripts, and "
         f"{len(dead_off)} official reference servers are deprecated.\n\n"
         f"Check locally: npx tashan-cli doctor\n"
-        f"{canonical}"
+        f"{canonical}\n\n"
+        f"#MCP #ClaudeCode"
     )
     assert len(bsky_text) <= 300, f"Bluesky post too long: {len(bsky_text)} chars"
 
@@ -186,6 +205,7 @@ def build_digest(caps, gen_date):
         "date": gen_date,
         "title": title,
         "canonical_url": canonical,
+        "card_description": f"Live measurements across {n_scan:,} scanned npm MCP packages: provenance, install scripts, and deprecated official servers.",
         "tags": ["mcp", "ai", "security", "devtools"],
         "body_markdown": body_md,
         "bluesky_text": bsky_text,
@@ -287,27 +307,123 @@ def post_devto(digest, dry=False):
     return 0
 
 
-def post_bluesky(digest, dry=False):
-    handle = os.environ.get("BSKY_HANDLE", "").strip()
-    pw = os.environ.get("BSKY_APP_PASSWORD", "").strip()
-    facets = link_facets(digest["bluesky_text"])
-    if dry:
-        print(f"syndicate(bluesky): dry-run ({len(digest['bluesky_text'])} chars, {len(facets)} facet(s))\n"
-              f"{digest['bluesky_text']}")
-        return 0
-    if not handle or not pw:
-        print("syndicate(bluesky): BSKY_HANDLE/BSKY_APP_PASSWORD not set — skipped")
-        return 0
-    # 1. Create session
+def _bsky_session(handle, pw):
     sess_req = urllib.request.Request(
         "https://bsky.social/xrpc/com.atproto.server.createSession",
         data=json.dumps({"identifier": handle, "password": pw}).encode("utf-8"),
         method="POST",
         headers={"content-type": "application/json"},
     )
+    with urllib.request.urlopen(sess_req, timeout=20) as r:
+        return json.loads(r.read().decode("utf-8"))
+
+
+def _bsky_upload_blob(sess, file_path, mime="image/png"):
+    if not os.path.exists(file_path):
+        return None
+    data = open(file_path, "rb").read()
+    if not data or len(data) > 950_000:
+        return None
+    req = urllib.request.Request(
+        "https://bsky.social/xrpc/com.atproto.repo.uploadBlob",
+        data=data,
+        method="POST",
+        headers={"content-type": mime, "authorization": f"Bearer {sess['accessJwt']}"},
+    )
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return json.loads(r.read().decode("utf-8")).get("blob")
+
+
+def sync_bluesky_profile(sess=None, dry=False):
+    if dry:
+        print(f"syndicate(bluesky): dry-run profile displayName={BSKY_DISPLAY_NAME!r} ({len(BSKY_BIO)} chars)")
+        return 0
+    if sess is None:
+        handle = os.environ.get("BSKY_HANDLE", "").strip()
+        pw = os.environ.get("BSKY_APP_PASSWORD", "").strip()
+        if not handle or not pw:
+            print("syndicate(bluesky): BSKY_HANDLE/BSKY_APP_PASSWORD not set — profile skipped")
+            return 0
+        try:
+            sess = _bsky_session(handle, pw)
+        except urllib.error.HTTPError as e:
+            print(f"syndicate(bluesky): session HTTP {e.code} — {e.read().decode('utf-8', 'replace')[:200]}")
+            return 0
+
+    current = {}
+    q = urllib.parse.urlencode({"repo": sess["did"], "collection": "app.bsky.actor.profile", "rkey": "self"})
+    get_req = urllib.request.Request(
+        f"https://bsky.social/xrpc/com.atproto.repo.getRecord?{q}",
+        method="GET",
+        headers={"authorization": f"Bearer {sess['accessJwt']}"},
+    )
     try:
-        with urllib.request.urlopen(sess_req, timeout=20) as r:
-            sess = json.loads(r.read().decode("utf-8"))
+        with urllib.request.urlopen(get_req, timeout=20) as r:
+            current = json.loads(r.read().decode("utf-8")).get("value") or {}
+    except urllib.error.HTTPError as e:
+        if e.code not in (400, 404):
+            print(f"syndicate(bluesky): getRecord HTTP {e.code} — {e.read().decode('utf-8', 'replace')[:200]}")
+            return 0
+
+    changed = False
+    record = dict(current)
+    record["$type"] = "app.bsky.actor.profile"
+    if record.get("displayName") != BSKY_DISPLAY_NAME:
+        record["displayName"] = BSKY_DISPLAY_NAME
+        changed = True
+    if record.get("description") != BSKY_BIO:
+        record["description"] = BSKY_BIO
+        changed = True
+    if not record.get("avatar"):
+        blob = _bsky_upload_blob(sess, os.path.join(ASSETS_DIR, "apple-touch-icon.png"))
+        if blob:
+            record["avatar"] = blob
+            changed = True
+    if not record.get("banner"):
+        blob = _bsky_upload_blob(sess, os.path.join(ASSETS_DIR, "og.png"))
+        if blob:
+            record["banner"] = blob
+            changed = True
+
+    if not changed:
+        print("syndicate(bluesky): profile already up to date")
+        return 0
+
+    put_req = urllib.request.Request(
+        "https://bsky.social/xrpc/com.atproto.repo.putRecord",
+        data=json.dumps({
+            "repo": sess["did"],
+            "collection": "app.bsky.actor.profile",
+            "rkey": "self",
+            "record": record,
+        }).encode("utf-8"),
+        method="POST",
+        headers={"content-type": "application/json", "authorization": f"Bearer {sess['accessJwt']}"},
+    )
+    try:
+        with urllib.request.urlopen(put_req, timeout=20) as r:
+            res = json.loads(r.read().decode("utf-8"))
+            print("syndicate(bluesky): updated profile", res.get("uri", "(ok)"))
+    except urllib.error.HTTPError as e:
+        print(f"syndicate(bluesky): putRecord HTTP {e.code} — {e.read().decode('utf-8', 'replace')[:200]}")
+    return 0
+
+
+def post_bluesky(digest, dry=False):
+    handle = os.environ.get("BSKY_HANDLE", "").strip()
+    pw = os.environ.get("BSKY_APP_PASSWORD", "").strip()
+    facets = link_facets(digest["bluesky_text"])
+    if dry:
+        sync_bluesky_profile(dry=True)
+        print(f"syndicate(bluesky): dry-run ({len(digest['bluesky_text'])} chars, {len(facets)} facet(s))\n"
+              f"{digest['bluesky_text']}")
+        return 0
+    if not handle or not pw:
+        print("syndicate(bluesky): BSKY_HANDLE/BSKY_APP_PASSWORD not set — skipped")
+        return 0
+    try:
+        sess = _bsky_session(handle, pw)
+        sync_bluesky_profile(sess=sess, dry=False)
         record = {
             "$type": "app.bsky.feed.post",
             "text": digest["bluesky_text"],
@@ -315,6 +431,15 @@ def post_bluesky(digest, dry=False):
         }
         if facets:
             record["facets"] = facets
+        external = {
+            "uri": digest["canonical_url"],
+            "title": digest["title"],
+            "description": digest.get("card_description", digest["title"]),
+        }
+        thumb = _bsky_upload_blob(sess, os.path.join(ASSETS_DIR, "og.png"))
+        if thumb:
+            external["thumb"] = thumb
+        record["embed"] = {"$type": "app.bsky.embed.external", "external": external}
         rec = {
             "repo": sess["did"],
             "collection": "app.bsky.feed.post",
@@ -343,14 +468,23 @@ def main():
         d = build_digest(sample, "2026-12-06")
         assert d["canonical_url"] == "https://tashan.sh/learn/mcp-supply-chain-watch"
         assert len(d["bluesky_text"]) <= 300
+        assert "#MCP" in d["bluesky_text"] and "#ClaudeCode" in d["bluesky_text"]
         assert "50.0%" in d["body_markdown"]
         assert "@v0.4.2" in d["body_markdown"]
+        assert len(BSKY_BIO) <= 256
+        for asset in ("apple-touch-icon.png", "og.png"):
+            p = os.path.join(ASSETS_DIR, asset)
+            assert os.path.exists(p) and 0 < os.path.getsize(p) < 950_000, f"bad Bluesky asset: {asset}"
 
-        u_str = "Check — metric · https://tashan.sh/learn/mcp-supply-chain-watch now."
+        u_str = "Check — metric · https://tashan.sh/learn/mcp-supply-chain-watch #MCP #ClaudeCode"
         fs = link_facets(u_str)
-        assert len(fs) == 1
-        idx = fs[0]["index"]
-        assert u_str.encode("utf-8")[idx["byteStart"]:idx["byteEnd"]].decode("utf-8") == "https://tashan.sh/learn/mcp-supply-chain-watch"
+        assert len(fs) == 3, f"expected 3 facets (1 link + 2 tags), got {len(fs)}"
+        raw_bytes = u_str.encode("utf-8")
+        assert raw_bytes[fs[0]["index"]["byteStart"]:fs[0]["index"]["byteEnd"]].decode("utf-8") == "https://tashan.sh/learn/mcp-supply-chain-watch"
+        assert fs[1]["features"][0] == {"$type": "app.bsky.richtext.facet#tag", "tag": "MCP"}
+        assert raw_bytes[fs[1]["index"]["byteStart"]:fs[1]["index"]["byteEnd"]].decode("utf-8") == "#MCP"
+        assert fs[2]["features"][0] == {"$type": "app.bsky.richtext.facet#tag", "tag": "ClaudeCode"}
+        assert raw_bytes[fs[2]["index"]["byteStart"]:fs[2]["index"]["byteEnd"]].decode("utf-8") == "#ClaudeCode"
 
         seen_canon = set()
         for slug, tags in GUIDE_QUEUE:
@@ -398,14 +532,18 @@ def main():
         assert sleeps == [12.0], f"expected [12.0] sleep, got {sleeps}"
         assert retry_res == {"url": "https://dev.to/serolabs/test-guide"}
 
-        print("ok — syndicate digest, Dev.to 14-guide queue, and Bluesky byte-facet invariants hold")
+        print("ok — syndicate digest, Dev.to 14-guide queue, and Bluesky profile/facet invariants hold")
+        return 0
+
+    dry = "--dry-run" in sys.argv
+    if "--bluesky-profile" in sys.argv:
+        sync_bluesky_profile(dry=dry)
         return 0
 
     raw = json.load(open(DATA, encoding="utf-8"))
     caps = raw["capabilities"]
     gen_date = (raw.get("generated_at") or datetime.now(timezone.utc).isoformat())[:10]
     digest = build_digest(caps, gen_date)
-    dry = "--dry-run" in sys.argv
     if "--devto" in sys.argv or dry:
         post_devto(digest, dry=dry)
     if "--bluesky" in sys.argv or dry:
