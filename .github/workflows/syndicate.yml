@@ -19,6 +19,7 @@ on:
           - both
           - devto
           - bluesky
+          - bluesky_profile
 
 permissions:
   contents: read
@@ -45,8 +46,9 @@ jobs:
             python3 pipeline/syndicate.py --dry-run
           else
             case "${TARGET:-both}" in
-              devto)   python3 pipeline/syndicate.py --devto ;;
-              bluesky) python3 pipeline/syndicate.py --bluesky ;;
-              *)       python3 pipeline/syndicate.py --devto --bluesky ;;
+              devto)           python3 pipeline/syndicate.py --devto ;;
+              bluesky)         python3 pipeline/syndicate.py --bluesky ;;
+              bluesky_profile) python3 pipeline/syndicate.py --bluesky-profile ;;
+              *)               python3 pipeline/syndicate.py --devto --bluesky ;;
             esac
           fi
