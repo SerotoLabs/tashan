@@ -21,14 +21,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 8 | [Management Consulting](https://tashan.sh/capability/plugin-anotb-management-consulting-plugin-management-consulting.html) | 40 | 43 ★ | active |
 | 9 | [Siigo Pyme](https://tashan.sh/capability/pkg-siigo-pyme-mcp.html) | 39 | 81/wk | active |
 | 10 | [Financial Planner](https://tashan.sh/capability/plugin-cjpatten-canadian-finance-planner-skill-financial-planner.html) | 39 | 43 ★ | active |
-| 11 | [Paddle · paddlehq](https://tashan.sh/capability/plugin-paddlehq-paddle-agent-skills-paddle.html) | 38 | 3 ★ | active |
-| 12 | [Mnemopay](https://tashan.sh/capability/plugin-mnemopay-mnemopay-sdk-mnemopay.html) | 37 | 6 ★ | active |
+| 11 | [Mnemopay](https://tashan.sh/capability/plugin-mnemopay-mnemopay-sdk-mnemopay.html) | 37 | 6 ★ | active |
+| 12 | [Paddle · paddlehq](https://tashan.sh/capability/plugin-paddlehq-paddle-agent-skills-paddle.html) | 37 | 3 ★ | active |
 | 13 | [Datarails Financeos](https://tashan.sh/capability/plugin-datarails-dr-claude-code-plugins-re-datarails-financeos.html) | 37 | 3 ★ | active |
 | 14 | [Parallax](https://tashan.sh/capability/plugin-bencharoenwong-parallax-workflows-parallax.html) | 37 | 3 ★ | active |
 | 15 | [Qmt Skills](https://tashan.sh/capability/plugin-dfkai-xtquantai-qmt-skills.html) | 35 | 151 ★ | stable |
 | 16 | [Slice Global](https://tashan.sh/capability/plugin-global-slice-claude-plugin-slice-global.html) | 35 | 9 ★ | active |
-| 17 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 34 | 45 ★ | active |
-| 18 | [Daloopa](https://tashan.sh/capability/plugin-daloopa-plugin-daloopa.html) | 32 | 7 ★ | active |
+| 17 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 33 | 45 ★ | active |
+| 18 | [Daloopa](https://tashan.sh/capability/plugin-daloopa-plugin-daloopa.html) | 31 | 7 ★ | active |
 | 19 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 63 | 257k/wk | abandoned |
 | 20 | [Tres Finance Plugin](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-tres-finance-plugin.html) | 42 | 1 marketplaces | — |
 | 21 | [Sap Sac Planning](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-sac-planning.html) | 42 | 1 marketplaces | — |
@@ -49,10 +49,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 36 | [Bastion](https://tashan.sh/capability/pkg-mcp-bastion.html) | 43 | 328/wk | active |
 | 37 | [Tebra](https://tashan.sh/capability/pkg-tebra-mcp-server.html) | 43 | 266/wk | active |
 | 38 | [Zola](https://tashan.sh/capability/pkg-zola-mcp.html) | 43 | 142/wk | active |
-| 39 | [Nexus Agents · nexus-substrate](https://tashan.sh/capability/pkg-nexus-agents.html) | 42 | 194/wk | active |
+| 39 | [Nexus Agents](https://tashan.sh/capability/pkg-nexus-agents.html) | 42 | 194/wk | active |
 | 40 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 42 | 302/wk | active |
 
-Showing the top 40 of 250. The full ranked shelf is at https://tashan.sh/role/finance.html.
+Showing the top 40 of 254. The full ranked shelf is at https://tashan.sh/role/finance.html.
 
 ## What these numbers are not
 

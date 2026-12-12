@@ -11,18 +11,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 51 | 41 ★ | active |
+| 1 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 50 | 41 ★ | active |
 | 2 | [GitHub Autopilot](https://tashan.sh/capability/plugin-shweta-mishra-ai-github-autopilot-github-autopilot.html) | 44 | 23 ★ | active |
-| 3 | [Agentic Security](https://tashan.sh/capability/plugin-clear-capabilities-agentic-security-agentic-security.html) | 38 | 73 ★ | active |
-| 4 | [Js Reverse](https://tashan.sh/capability/pkg-js-reverse-mcp.html) | 55 | 1k/wk | active |
-| 5 | [Qodo](https://tashan.sh/capability/plugin-qodo-ai-qodo-skills-qodo.html) | 52 | 44 ★ | active |
-| 6 | [Sonarqube](https://tashan.sh/capability/plugin-sonarsource-sonarqube-agent-plugins-sonarqube.html) | 52 | 98 ★ | active |
-| 7 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 51 | 326 ★ | active |
-| 8 | [NPM Sentinel](https://tashan.sh/capability/pkg-nekzus-mcp-server.html) | 50 | 541/wk | active |
+| 3 | [Agentic Security](https://tashan.sh/capability/plugin-clear-capabilities-agentic-security-agentic-security.html) | 37 | 73 ★ | active |
+| 4 | [NPM Sentinel](https://tashan.sh/capability/pkg-nekzus-mcp-server.html) | 67 | 863/wk | active |
+| 5 | [Js Reverse](https://tashan.sh/capability/pkg-js-reverse-mcp.html) | 54 | 1k/wk | active |
+| 6 | [Qodo](https://tashan.sh/capability/plugin-qodo-ai-qodo-skills-qodo.html) | 52 | 44 ★ | active |
+| 7 | [Sonarqube](https://tashan.sh/capability/plugin-sonarsource-sonarqube-agent-plugins-sonarqube.html) | 52 | 98 ★ | active |
+| 8 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 50 | 326 ★ | active |
 | 9 | [AI Agent Firewall](https://tashan.sh/capability/pkg-fidacy-mcp.html) | 50 | 304/wk | active |
 | 10 | [Shieldcortex](https://tashan.sh/capability/pkg-shieldcortex.html) | 50 | 281/wk | active |
-| 11 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 49 | 22 ★ | active |
-| 12 | [Armorclaude](https://tashan.sh/capability/plugin-armoriq-armorclaude-armorclaude.html) | 49 | 44 ★ | active |
+| 11 | [Armorclaude](https://tashan.sh/capability/plugin-armoriq-armorclaude-armorclaude.html) | 49 | 44 ★ | active |
+| 12 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 48 | 22 ★ | active |
 | 13 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 44 | 21 ★ | active |
 | 14 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 44 | 27 ★ | active |
 | 15 | [Nist Nvd](https://tashan.sh/capability/pkg-cyanheads-nist-nvd-mcp-server.html) | 44 | 139/wk | active |
@@ -34,7 +34,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [Dotsecenv](https://tashan.sh/capability/plugin-dotsecenv-dotsecenv-dotsecenv.html) | 34 | 5 ★ | active |
 | 22 | [Kernel Vuln Analyzer](https://tashan.sh/capability/plugin-winmin-kernel-vuln-analyzer-kernel-vuln-analyzer.html) | 33 | 39 ★ | active |
 | 23 | [Dreamforge Audit](https://tashan.sh/capability/plugin-brainit-consulting-dreamforgesoftwareagentskills-dreamforge-audit.html) | 33 | 6 ★ | active |
-| 24 | [Secure Sdlc Agents](https://tashan.sh/capability/plugin-kaademos-secure-sdlc-agents-secure-sdlc-agents.html) | 31 | 12 ★ | active |
+| 24 | [Secure Sdlc Agents](https://tashan.sh/capability/plugin-kaademos-secure-sdlc-agents-secure-sdlc-agents.html) | 30 | 12 ★ | active |
 | 25 | [Rugproof](https://tashan.sh/capability/plugin-omermaksutii-rugproof-rugproof.html) | 29 | 9 ★ | active |
 | 26 | [Vanta MCP Plugin](https://tashan.sh/capability/plugin-vantainc-vanta-mcp-plugin-vanta-mcp-plugin.html) | 50 | 4 marketplaces | — |
 | 27 | [Claude Security](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-claude-security.html) | 46 | 2 marketplaces | — |
@@ -48,9 +48,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Stackhawk Hawkscan](https://tashan.sh/capability/plugin-stackhawk-agent-skills-stackhawk-hawkscan.html) | 36 | 3 marketplaces | active |
 | 36 | [Stackhawk API](https://tashan.sh/capability/plugin-stackhawk-agent-skills-stackhawk-api.html) | 36 | 3 marketplaces | active |
 | 37 | [Gomboc AI Community](https://tashan.sh/capability/plugin-gomboc-ai-gomboc-community-skills-gomboc-ai-community.html) | 34 | 6 ★ | active |
-| 38 | [Codeguard Security](https://tashan.sh/capability/plugin-cosai-oasis-project-codeguard-codeguard-security.html) | 53 | 276 ★ | active |
+| 38 | [Codeguard Security](https://tashan.sh/capability/plugin-cosai-oasis-project-codeguard-codeguard-security.html) | 52 | 276 ★ | active |
 | 39 | [Aikido](https://tashan.sh/capability/plugin-aikidosec-aikido-claude-plugin-aikido.html) | 45 | 11 ★ | active |
-| 40 | [Semgrep](https://tashan.sh/capability/plugin-semgrep-mcp-marketplace-semgrep.html) | 45 | 10 ★ | active |
+| 40 | [Semgrep](https://tashan.sh/capability/plugin-semgrep-mcp-marketplace-semgrep.html) | 44 | 10 ★ | active |
 
 Showing the top 40 of 123. The full ranked shelf is at https://tashan.sh/task/security-review.html.
 

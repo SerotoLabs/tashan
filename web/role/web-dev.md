@@ -22,8 +22,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [Modern Web Guidance](https://tashan.sh/capability/plugin-googlechrome-modern-web-guidance-modern-web-guidance.html) | 63 | 2k ★ | active |
 | 10 | [Base44](https://tashan.sh/capability/plugin-base44-skills-base44.html) | 56 | 86 ★ | active |
 | 11 | [Auth0 · auth0](https://tashan.sh/capability/plugin-auth0-agent-skills-auth0.html) | 51 | 40 ★ | active |
-| 12 | [Wix](https://tashan.sh/capability/plugin-wix-skills-wix.html) | 50 | 23 ★ | active |
-| 13 | [Workos](https://tashan.sh/capability/plugin-workos-skills-workos.html) | 50 | 43 ★ | active |
+| 12 | [Workos](https://tashan.sh/capability/plugin-workos-skills-workos.html) | 50 | 43 ★ | active |
+| 13 | [Wix](https://tashan.sh/capability/plugin-wix-skills-wix.html) | 49 | 23 ★ | active |
 | 14 | [Domscribe](https://tashan.sh/capability/plugin-patchorbit-domscribe-domscribe.html) | 47 | 179 ★ | active |
 | 15 | [Autocode](https://tashan.sh/capability/plugin-ilang-ai-autocode-autocode.html) | 46 | 85 ★ | active |
 | 16 | [Dx Aem](https://tashan.sh/capability/plugin-easingthemes-dx-aem-flow-dx-aem.html) | 41 | 6 ★ | active |
@@ -39,8 +39,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [Primevue](https://tashan.sh/capability/pkg-primevue-mcp.html) | 73 | 4k/wk | active |
 | 27 | [Respira WordPress](https://tashan.sh/capability/pkg-respira-wordpress-mcp-server.html) | 70 | 3k/wk | active |
 | 28 | [Daisyui Blueprint](https://tashan.sh/capability/pkg-daisyui-blueprint.html) | 63 | 3k/wk | active |
-| 29 | [Shopify AI Toolkit](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-ai-toolkit.html) | 60 | 476 ★ | active |
-| 30 | [Shopify Plugin](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-plugin.html) | 58 | 476 ★ | active |
+| 29 | [Shopify AI Toolkit](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-ai-toolkit.html) | 59 | 476 ★ | active |
+| 30 | [Shopify Plugin](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-plugin.html) | 57 | 476 ★ | active |
 | 31 | [Sap Fiori](https://tashan.sh/capability/plugin-sap-open-ux-tools-sap-fiori-mcp-server.html) | 55 | 153 ★ | active |
 | 32 | [WordPress](https://tashan.sh/capability/pkg-mcp-wordpress.html) | 50 | 396/wk | active |
 | 33 | [Frontend Design](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-frontend-design.html) | 46 | 2 marketplaces | — |

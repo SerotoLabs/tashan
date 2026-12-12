@@ -21,8 +21,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 8 | [Parallax](https://tashan.sh/capability/plugin-bencharoenwong-parallax-workflows-parallax.html) | 37 | 3 ★ | active |
 | 9 | [Qmt Skills](https://tashan.sh/capability/plugin-dfkai-xtquantai-qmt-skills.html) | 35 | 151 ★ | stable |
 | 10 | [Slice Global](https://tashan.sh/capability/plugin-global-slice-claude-plugin-slice-global.html) | 35 | 9 ★ | active |
-| 11 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 34 | 45 ★ | active |
-| 12 | [Daloopa](https://tashan.sh/capability/plugin-daloopa-plugin-daloopa.html) | 32 | 7 ★ | active |
+| 11 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 33 | 45 ★ | active |
+| 12 | [Daloopa](https://tashan.sh/capability/plugin-daloopa-plugin-daloopa.html) | 31 | 7 ★ | active |
 | 13 | [Sap Sac Planning](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-sac-planning.html) | 42 | 1 marketplaces | — |
 | 14 | [Bigdata Com](https://tashan.sh/capability/plugin-bigdata-com-bigdata-plugins-marketplace-bigdata-com.html) | 38 | 2 ★ | abandoned |
 | 15 | [Carta Cap Table](https://tashan.sh/capability/plugin-carta-plugins-carta-cap-table.html) | 38 | 4 marketplaces | active |
@@ -38,7 +38,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 25 | [Crypto Price](https://tashan.sh/capability/pkg-mcp-crypto-price.html) | 40 | 205/wk | active |
 | 26 | [Next Finance](https://tashan.sh/capability/pkg-next-finance-mcp.html) | 70 | 2k/wk | active |
 | 27 | [Actual Budget](https://tashan.sh/capability/pkg-ellamaxine-actual-budget-mcp.html) | 62 | 793/wk | active |
-| 28 | [Travel Ball Budget Planner](https://tashan.sh/capability/pkg-mrfentmen-travel-ball-budget-mcp.html) | 55 | 309/wk | active |
+| 28 | [Travel Ball Budget Planner](https://tashan.sh/capability/pkg-mrfentmen-travel-ball-budget-mcp.html) | 54 | 309/wk | active |
 | 29 | [Agents · Joel-hub-dotcom](https://tashan.sh/capability/pkg-xpenvo-mcp.html) | 54 | 100/wk | active |
 | 30 | [Wedding Budget Split Planner](https://tashan.sh/capability/pkg-mrfentmen-wedding-budget-split-mcp.html) | 50 | 96/wk | active |
 | 31 | [Eodhd API](https://tashan.sh/capability/plugin-eodhistoricaldata-eodhd-claude-skills-eodhd-api.html) | 49 | 39 ★ | active |

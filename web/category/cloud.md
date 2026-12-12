@@ -11,7 +11,7 @@ Ranked by the tashan score
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Hostinger API](https://tashan.sh/capability/pkg-hostinger-api-mcp.html) | 90 | 214k/wk | active |
+| 1 | [Hostinger API](https://tashan.sh/capability/pkg-hostinger-api-mcp.html) | 89 | 214k/wk | active |
 | 2 | [Kubernetes](https://tashan.sh/capability/pkg-mcp-server-kubernetes.html) | 86 | 36k/wk | active |
 | 3 | [Win32 X64](https://tashan.sh/capability/pkg-azure-mcp-win32-x64.html) | 86 | 134k/wk | active |
 | 4 | [Kubernetes · containers](https://tashan.sh/capability/pkg-kubernetes-mcp-server.html) | 85 | 56k/wk | active |
@@ -44,15 +44,15 @@ Ranked by the tashan score
 | 31 | [One](https://tashan.sh/capability/pkg-noodleseed-one.html) | 71 | 985/wk | active |
 | 32 | [Shipstatic](https://tashan.sh/capability/pkg-shipstatic-mcp.html) | 70 | 3k/wk | active |
 | 33 | [Flinger](https://tashan.sh/capability/pkg-flinger-mcp.html) | 70 | 2k/wk | active |
-| 34 | [Syncky Health](https://tashan.sh/capability/pkg-syncky-agent.html) | 70 | 2k/wk | active |
-| 35 | [Coolify](https://tashan.sh/capability/pkg-masonator-coolify-mcp.html) | 69 | 3k/wk | active |
-| 36 | [Opute Host Agent](https://tashan.sh/capability/pkg-opute-host-agent.html) | 69 | 2k/wk | active |
-| 37 | [SSH MCP Pro](https://tashan.sh/capability/pkg-ssh-mcp-pro.html) | 69 | 2k/wk | active |
-| 38 | [Vpndetection](https://tashan.sh/capability/pkg-vpndetection-mcp.html) | 69 | 1k/wk | active |
-| 39 | [Domain Hound](https://tashan.sh/capability/pkg-domain-hound.html) | 69 | 1k/wk | active |
-| 40 | [Ateam AI](https://tashan.sh/capability/pkg-ateam-ai-mcp.html) | 69 | 1k/wk | active |
+| 34 | [Coolify](https://tashan.sh/capability/pkg-masonator-coolify-mcp.html) | 69 | 3k/wk | active |
+| 35 | [Opute Host Agent](https://tashan.sh/capability/pkg-opute-host-agent.html) | 69 | 2k/wk | active |
+| 36 | [Synapse Brain](https://tashan.sh/capability/pkg-synapse-brain.html) | 69 | 2k/wk | active |
+| 37 | [Syncky Health](https://tashan.sh/capability/pkg-syncky-agent.html) | 69 | 2k/wk | active |
+| 38 | [SSH MCP Pro](https://tashan.sh/capability/pkg-ssh-mcp-pro.html) | 69 | 2k/wk | active |
+| 39 | [Vpndetection](https://tashan.sh/capability/pkg-vpndetection-mcp.html) | 69 | 1k/wk | active |
+| 40 | [Domain Hound](https://tashan.sh/capability/pkg-domain-hound.html) | 69 | 1k/wk | active |
 
-Showing the top 40 of 352. The full ranked shelf is at https://tashan.sh/category/cloud.html.
+Showing the top 40 of 353. The full ranked shelf is at https://tashan.sh/category/cloud.html.
 
 ## What these numbers are not
 

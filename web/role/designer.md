@@ -41,7 +41,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [Pencil Dev Skill](https://tashan.sh/capability/plugin-nisus74-pencil-skill-pencil-dev-skill.html) | 39 | 15 ★ | active |
 | 22 | [Debate](https://tashan.sh/capability/plugin-agent-sh-debate-debate.html) | 37 | 3 ★ | active |
 | 23 | [Claude2figma](https://tashan.sh/capability/plugin-senlindesign-claude2figma-claude2figma.html) | 35 | 180 ★ | stable |
-| 24 | [Gpt Image 2 Prompts](https://tashan.sh/capability/plugin-youmind-openlab-gpt-image-2-prompts-search-gpt-image-2-prompts.html) | 35 | 6 ★ | active |
+| 24 | [Gpt Image 2 Prompts](https://tashan.sh/capability/plugin-youmind-openlab-gpt-image-2-prompts-search-gpt-image-2-prompts.html) | 34 | 6 ★ | active |
 | 25 | [Deepmiro](https://tashan.sh/capability/plugin-kakarot-dev-deepmiro-deepmiro.html) | 34 | 7 ★ | abandoned |
 | 26 | [Perception First Design](https://tashan.sh/capability/plugin-skovalik-perception-first-design-perception-first-design.html) | 33 | 80 ★ | active |
 | 27 | [The Design Library](https://tashan.sh/capability/plugin-zeta92-design-library-plugin-the-design-library.html) | 33 | 10 ★ | stable |
@@ -59,7 +59,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 39 | 9 ★ | active |
 | 40 | [Mzizi](https://tashan.sh/capability/pkg-nyuchi-mzizi-mcp.html) | 38 | 43/wk | active |
 
-Showing the top 40 of 212. The full ranked shelf is at https://tashan.sh/role/designer.html.
+Showing the top 40 of 211. The full ranked shelf is at https://tashan.sh/role/designer.html.
 
 ## What these numbers are not
 

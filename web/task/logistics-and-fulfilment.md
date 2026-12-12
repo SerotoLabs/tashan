@@ -13,46 +13,46 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Freightutils](https://tashan.sh/capability/pkg-freightutils-mcp.html) | 47 | 311/wk | active |
 | 2 | [Fluf](https://tashan.sh/capability/pkg-fluf-mcp.html) | 39 | 154/wk | active |
-| 3 | [Npx Vibe](https://tashan.sh/capability/pkg-npx-vibe.html) | 37 | 100/wk | active |
-| 4 | [AI Rulez](https://tashan.sh/capability/pkg-ai-rulez.html) | 75 | 14k/wk | active |
-| 5 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 42 | 302/wk | active |
-| 6 | [Daiso](https://tashan.sh/capability/pkg-daiso.html) | 40 | 281/wk | active |
-| 7 | [Trustcard](https://tashan.sh/capability/pkg-mcp-trustcard.html) | 40 | 177/wk | active |
-| 8 | [AI Trust](https://tashan.sh/capability/pkg-ai-trust.html) | 39 | 185/wk | active |
+| 3 | [AI Rulez](https://tashan.sh/capability/pkg-ai-rulez.html) | 74 | 14k/wk | active |
+| 4 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 42 | 302/wk | active |
+| 5 | [Daiso](https://tashan.sh/capability/pkg-daiso.html) | 40 | 281/wk | active |
+| 6 | [Trustcard](https://tashan.sh/capability/pkg-mcp-trustcard.html) | 40 | 177/wk | active |
+| 7 | [AI Trust](https://tashan.sh/capability/pkg-ai-trust.html) | 39 | 185/wk | active |
+| 8 | [Repo Forensics](https://tashan.sh/capability/plugin-alexgreensh-repo-forensics-repo-forensics.html) | 70 | 217 ★ | active |
 | 9 | [1c Odata](https://tashan.sh/capability/pkg-1c-odata-mcp.html) | 68 | 1k/wk | active |
 | 10 | [Import Supply Chain Research](https://tashan.sh/capability/pkg-openanysi-import-supply-chain-research-mcp.html) | 68 | 754/wk | active |
 | 11 | [Custoden](https://tashan.sh/capability/pkg-custoden-mcp.html) | 66 | 1k/wk | active |
 | 12 | [Penthera](https://tashan.sh/capability/pkg-penthera.html) | 65 | 614/wk | active |
 | 13 | [Supply Chain Guard](https://tashan.sh/capability/pkg-supply-chain-guard.html) | 64 | 2k/wk | active |
-| 14 | [Pkgxray](https://tashan.sh/capability/pkg-pkgxray.html) | 61 | 311/wk | active |
-| 15 | [Rugsnare](https://tashan.sh/capability/pkg-rugsnare.html) | 60 | 347/wk | active |
-| 16 | [Repo Forensics](https://tashan.sh/capability/plugin-alexgreensh-repo-forensics-repo-forensics.html) | 59 | 181 ★ | active |
+| 14 | [Mapmira](https://tashan.sh/capability/pkg-mapmira-mcp.html) | 63 | 732/wk | active |
+| 15 | [Pkgxray](https://tashan.sh/capability/pkg-pkgxray.html) | 61 | 311/wk | active |
+| 16 | [Rugsnare](https://tashan.sh/capability/pkg-rugsnare.html) | 60 | 347/wk | active |
 | 17 | [Fairhaul Freight Bill Audit](https://tashan.sh/capability/pkg-fairhaul-freight-bill-audit.html) | 58 | 548/wk | active |
 | 18 | [Postnl](https://tashan.sh/capability/pkg-postnl-mcp.html) | 58 | 357/wk | active |
 | 19 | [Cashfloow](https://tashan.sh/capability/pkg-cashfloow.html) | 57 | 324/wk | active |
 | 20 | [BuddyGeo Maps, Geocoding & AI Address Repair](https://tashan.sh/capability/pkg-buddygeo-mcp-server.html) | 57 | 266/wk | active |
 | 21 | [Warp Agent](https://tashan.sh/capability/pkg-warp-agent-mcp.html) | 56 | 336/wk | active |
-| 22 | [Security Guard](https://tashan.sh/capability/pkg-mcp-security-guard.html) | 52 | 104/wk | active |
-| 23 | [Agentgate](https://tashan.sh/capability/pkg-zhiliangtech-agentgate.html) | 51 | 449/wk | active |
-| 24 | [Savesavesavesave](https://tashan.sh/capability/pkg-savesavesavesave.html) | 50 | 500/wk | active |
-| 25 | [Fairhaul Freight Claims](https://tashan.sh/capability/pkg-fairhaul-freight-claims.html) | 50 | 98/wk | active |
-| 26 | [Fairhaul Freight Emissions](https://tashan.sh/capability/pkg-fairhaul-freight-emissions.html) | 50 | 96/wk | active |
-| 27 | [Fairhaul Parcel Refunds](https://tashan.sh/capability/pkg-fairhaul-parcel-refunds.html) | 50 | 94/wk | active |
-| 28 | [Fairhaul Air Freight Audit](https://tashan.sh/capability/pkg-fairhaul-air-freight-audit.html) | 50 | 93/wk | active |
+| 22 | [Security Guard](https://tashan.sh/capability/pkg-mcp-security-guard.html) | 51 | 104/wk | active |
+| 23 | [Savesavesavesave](https://tashan.sh/capability/pkg-savesavesavesave.html) | 50 | 500/wk | active |
+| 24 | [Fairhaul Freight Claims](https://tashan.sh/capability/pkg-fairhaul-freight-claims.html) | 50 | 98/wk | active |
+| 25 | [Fairhaul Freight Emissions](https://tashan.sh/capability/pkg-fairhaul-freight-emissions.html) | 50 | 96/wk | active |
+| 26 | [Fairhaul Parcel Refunds](https://tashan.sh/capability/pkg-fairhaul-parcel-refunds.html) | 50 | 94/wk | active |
+| 27 | [Fairhaul Air Freight Audit](https://tashan.sh/capability/pkg-fairhaul-air-freight-audit.html) | 50 | 93/wk | active |
+| 28 | [Fairhaul Load Tracking](https://tashan.sh/capability/pkg-fairhaul-load-tracking.html) | 50 | 93/wk | active |
 | 29 | [Fairshop 3pl Invoices](https://tashan.sh/capability/pkg-fairshop-3pl-invoices.html) | 50 | 93/wk | active |
 | 30 | [Fairhaul Carrier Scorecards](https://tashan.sh/capability/pkg-fairhaul-carrier-scorecards.html) | 50 | 92/wk | active |
 | 31 | [Fairhaul Ltl Reweighs](https://tashan.sh/capability/pkg-fairhaul-ltl-reweighs.html) | 50 | 92/wk | active |
 | 32 | [Fairhaul Freight Accruals](https://tashan.sh/capability/pkg-fairhaul-freight-accruals.html) | 49 | 89/wk | active |
 | 33 | [Fairhaul Fuel Surcharges](https://tashan.sh/capability/pkg-fairhaul-fuel-surcharges.html) | 49 | 89/wk | active |
-| 34 | [On va où ? Routing API](https://tashan.sh/capability/pkg-onvaou-itineraires-mcp.html) | 48 | 480/wk | active |
-| 35 | [Model Scanner](https://tashan.sh/capability/pkg-guardbee-mcp-model-scanner.html) | 48 | 473/wk | active |
-| 36 | [Attestd](https://tashan.sh/capability/pkg-attestd-mcp.html) | 48 | 216/wk | active |
-| 37 | [Stateset](https://tashan.sh/capability/pkg-stateset-cli.html) | 47 | 146/wk | active |
-| 38 | [Cloud Devops](https://tashan.sh/capability/pkg-cloud-devops-mcp-server.html) | 47 | 120/wk | active |
-| 39 | [Shopscout](https://tashan.sh/capability/pkg-forgemeshlabs-shopscout-mcp.html) | 44 | 225/wk | active |
-| 40 | [Arcnautical](https://tashan.sh/capability/pkg-arcnautical-mcp.html) | 44 | 124/wk | active |
+| 34 | [Fairhaul Carrier Vetting](https://tashan.sh/capability/pkg-fairhaul-carrier-vetting.html) | 49 | 87/wk | active |
+| 35 | [On va où ? Routing API](https://tashan.sh/capability/pkg-onvaou-itineraires-mcp.html) | 48 | 480/wk | active |
+| 36 | [Model Scanner](https://tashan.sh/capability/pkg-guardbee-mcp-model-scanner.html) | 48 | 473/wk | active |
+| 37 | [Attestd](https://tashan.sh/capability/pkg-attestd-mcp.html) | 47 | 216/wk | active |
+| 38 | [Stateset](https://tashan.sh/capability/pkg-stateset-cli.html) | 47 | 146/wk | active |
+| 39 | [Cloud Devops](https://tashan.sh/capability/pkg-cloud-devops-mcp-server.html) | 47 | 120/wk | active |
+| 40 | [Agentgate](https://tashan.sh/capability/pkg-zhiliangtech-agentgate.html) | 45 | 87/wk | active |
 
-Showing the top 40 of 54. The full ranked shelf is at https://tashan.sh/task/logistics-and-fulfilment.html.
+Showing the top 40 of 56. The full ranked shelf is at https://tashan.sh/task/logistics-and-fulfilment.html.
 
 ## What these numbers are not
 

@@ -11,13 +11,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 47 | 14 ★ | active |
+| 1 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 46 | 14 ★ | active |
 | 2 | [Everyday Causal Skills](https://tashan.sh/capability/plugin-robsontigre-everyday-causal-skills-everyday-causal-skills.html) | 34 | 59 ★ | active |
 | 3 | [Adspirer Ads Agent](https://tashan.sh/capability/plugin-amekala-adspirer-mcp-plugin-adspirer-ads-agent.html) | 34 | 3 ★ | active |
 | 4 | [Windsor AI](https://tashan.sh/capability/plugin-windsor-ai-claude-windsor-ai-plugin-windsor-ai.html) | 36 | 0 ★ | active |
 | 5 | [Noibu](https://tashan.sh/capability/plugin-noibu-ai-plugin-noibu.html) | 40 | 5 ★ | active |
 | 6 | [Humansurvey](https://tashan.sh/capability/pkg-humansurvey-mcp.html) | 37 | 60/wk | active |
-| 7 | [Attrkit](https://tashan.sh/capability/pkg-attrkit-mcp.html) | 65 | 427/wk | active |
+| 7 | [Attrkit](https://tashan.sh/capability/pkg-attrkit-mcp.html) | 65 | 412/wk | active |
 
 ## What these numbers are not
 

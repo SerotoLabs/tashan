@@ -20,13 +20,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Understand Anything](https://tashan.sh/capability/plugin-lum1104-understand-anything-understand-anything.html) | 68 | 76k ★ | active |
 | 8 | [Adr Analysis](https://tashan.sh/capability/pkg-mcp-adr-analysis-server.html) | 65 | 212/wk | active |
 | 9 | [Opentrace Oss](https://tashan.sh/capability/plugin-opentrace-opentrace-opentrace-oss.html) | 48 | 104 ★ | active |
-| 10 | [AI Craftsman Superpowers](https://tashan.sh/capability/plugin-buldee-ai-craftsman-superpowers-ai-craftsman-superpowers.html) | 40 | 35 ★ | active |
-| 11 | [Reqvire](https://tashan.sh/capability/plugin-reqvire-org-reqvire-reqvire.html) | 40 | 15 ★ | active |
-| 12 | [Supergraph](https://tashan.sh/capability/plugin-datit309-supergraph-supergraph.html) | 39 | 22 ★ | active |
+| 10 | [Reqvire](https://tashan.sh/capability/plugin-reqvire-org-reqvire-reqvire.html) | 40 | 15 ★ | active |
+| 11 | [Supergraph](https://tashan.sh/capability/plugin-datit309-supergraph-supergraph.html) | 39 | 22 ★ | active |
+| 12 | [AI Craftsman Superpowers](https://tashan.sh/capability/plugin-buldee-ai-craftsman-superpowers-ai-craftsman-superpowers.html) | 39 | 35 ★ | active |
 | 13 | [Groundwork](https://tashan.sh/capability/plugin-etr-groundwork-groundwork.html) | 39 | 41 ★ | active |
 | 14 | [Nova Thesis](https://tashan.sh/capability/plugin-jerry7991-nova-thesis-nova-thesis.html) | 39 | 12 ★ | stable |
-| 15 | [Drift Detect](https://tashan.sh/capability/plugin-agent-sh-drift-detect-drift-detect.html) | 38 | 4 ★ | active |
-| 16 | [Adr Kit](https://tashan.sh/capability/plugin-rvdbreemen-adr-kit-adr-kit.html) | 38 | 4 ★ | active |
+| 15 | [Adr Kit](https://tashan.sh/capability/plugin-rvdbreemen-adr-kit-adr-kit.html) | 38 | 4 ★ | active |
+| 16 | [Drift Detect](https://tashan.sh/capability/plugin-agent-sh-drift-detect-drift-detect.html) | 37 | 4 ★ | active |
 | 17 | [Archcore](https://tashan.sh/capability/plugin-archcore-ai-archcore-plugin-archcore.html) | 35 | 50 ★ | active |
 | 18 | [Three Pillars](https://tashan.sh/capability/plugin-curtisthe-three-pillars-plugin-three-pillars.html) | 33 | 4 ★ | active |
 | 19 | [Excalidrawer](https://tashan.sh/capability/plugin-guohaonan-shy-excalidrawer-excalidrawer.html) | 31 | 3 ★ | active |

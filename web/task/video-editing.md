@@ -23,7 +23,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Adobe For Creativity](https://tashan.sh/capability/plugin-adobe-skills-adobe-for-creativity.html) | 56 | 150 ★ | active |
 | 11 | [Quickdesign](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-quickdesign.html) | 42 | 1 marketplaces | — |
 | 12 | [Hyperframes · heygen-com](https://tashan.sh/capability/plugin-heygen-com-hyperframes-hyperframes.html) | 37 | 3 marketplaces | active |
-| 13 | [Claude Video Vision](https://tashan.sh/capability/pkg-claude-video-vision.html) | 59 | 3k/wk | active |
+| 13 | [Claude Video Vision](https://tashan.sh/capability/pkg-claude-video-vision.html) | 58 | 3k/wk | active |
 | 14 | [Rendobar](https://tashan.sh/capability/pkg-rendobar-mcp.html) | 43 | 197/wk | active |
 | 15 | [Furlen](https://tashan.sh/capability/pkg-furlen-mcp.html) | 37 | 97/wk | active |
 | 16 | [Video Analyzer](https://tashan.sh/capability/pkg-mcp-video-analyzer.html) | 69 | 2k/wk | active |
@@ -37,22 +37,22 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 24 | [Screencast](https://tashan.sh/capability/pkg-tmhs-screencast-mcp.html) | 69 | 2k/wk | active |
 | 25 | [Svg To Video](https://tashan.sh/capability/pkg-gehdoc-svg-to-video.html) | 69 | 1k/wk | active |
 | 26 | [Demoreel](https://tashan.sh/capability/pkg-phil65-demoreel.html) | 68 | 2k/wk | active |
-| 27 | [Bilibili Huasheng Video](https://tashan.sh/capability/pkg-huasheng-labs-hs.html) | 67 | 1k/wk | active |
+| 27 | [Bilibili Huasheng Video](https://tashan.sh/capability/pkg-huasheng-labs-hs.html) | 66 | 1k/wk | active |
 | 28 | [Tourwright](https://tashan.sh/capability/pkg-tourwright.html) | 65 | 542/wk | active |
-| 29 | [Ffmpeg](https://tashan.sh/capability/pkg-ash-j1997-ffmpeg-mcp-server.html) | 64 | 698/wk | active |
+| 29 | [Ffmpeg](https://tashan.sh/capability/pkg-ash-j1997-ffmpeg-mcp-server.html) | 63 | 698/wk | active |
 | 30 | [Halfsize](https://tashan.sh/capability/pkg-halfsize.html) | 63 | 431/wk | active |
-| 31 | [Opencaptions](https://tashan.sh/capability/pkg-opencaptions.html) | 61 | 561/wk | active |
-| 32 | [Makersmcp](https://tashan.sh/capability/pkg-makersmcp.html) | 61 | 374/wk | active |
-| 33 | [Amberflip](https://tashan.sh/capability/pkg-amberflip-cli.html) | 59 | 459/wk | active |
-| 34 | [Vargai](https://tashan.sh/capability/pkg-vargai-mcp.html) | 59 | 219/wk | active |
-| 35 | [Tutdub](https://tashan.sh/capability/pkg-tutdub-mcp.html) | 58 | 448/wk | active |
-| 36 | [Dinoctor](https://tashan.sh/capability/pkg-dinoctor-mcp.html) | 58 | 392/wk | active |
-| 37 | [Json2video](https://tashan.sh/capability/pkg-json2video-cli.html) | 58 | 274/wk | active |
-| 38 | [Claude Popcorn](https://tashan.sh/capability/pkg-claude-popcorn.html) | 56 | 343/wk | active |
-| 39 | [Gopro Video Guide Tracker](https://tashan.sh/capability/pkg-mrfentmen-gopro-video-guide-mcp.html) | 54 | 273/wk | active |
-| 40 | [VideoRecompress Studio](https://tashan.sh/capability/pkg-contentasoft-videorecompress-mcp.html) | 53 | 117/wk | active |
+| 31 | [HappyWan (Black Falcon) Video MCP — BeatAPI](https://tashan.sh/capability/pkg-beatapi-happywan-mcp.html) | 63 | 395/wk | active |
+| 32 | [Opencaptions](https://tashan.sh/capability/pkg-opencaptions.html) | 61 | 561/wk | active |
+| 33 | [Makersmcp](https://tashan.sh/capability/pkg-makersmcp.html) | 60 | 374/wk | active |
+| 34 | [Amberflip](https://tashan.sh/capability/pkg-amberflip-cli.html) | 59 | 459/wk | active |
+| 35 | [Vargai](https://tashan.sh/capability/pkg-vargai-mcp.html) | 59 | 219/wk | active |
+| 36 | [Tutdub](https://tashan.sh/capability/pkg-tutdub-mcp.html) | 58 | 448/wk | active |
+| 37 | [Dinoctor](https://tashan.sh/capability/pkg-dinoctor-mcp.html) | 58 | 392/wk | active |
+| 38 | [Json2video](https://tashan.sh/capability/pkg-json2video-cli.html) | 58 | 274/wk | active |
+| 39 | [Claude Popcorn](https://tashan.sh/capability/pkg-claude-popcorn.html) | 55 | 343/wk | active |
+| 40 | [Gopro Video Guide Tracker](https://tashan.sh/capability/pkg-mrfentmen-gopro-video-guide-mcp.html) | 54 | 273/wk | active |
 
-Showing the top 40 of 64. The full ranked shelf is at https://tashan.sh/task/video-editing.html.
+Showing the top 40 of 65. The full ranked shelf is at https://tashan.sh/task/video-editing.html.
 
 ## What these numbers are not
 

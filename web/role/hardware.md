@@ -12,17 +12,17 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Kicad Happy](https://tashan.sh/capability/plugin-aklofas-kicad-happy-kicad-happy.html) | 56 | 829 ★ | active |
-| 2 | [Cad](https://tashan.sh/capability/plugin-earthtojake-text-to-cad-cad.html) | 67 | 11k ★ | active |
+| 2 | [Cad](https://tashan.sh/capability/plugin-earthtojake-text-to-cad-cad.html) | 66 | 11k ★ | active |
 | 3 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 46 | 284 ★ | active |
 | 4 | [Flexcompute](https://tashan.sh/capability/plugin-flexcompute-plugin-marketplace-flexcompute.html) | 37 | 5 ★ | active |
 | 5 | [Rocketsmith](https://tashan.sh/capability/plugin-ppak10-rocketsmith-rocketsmith.html) | 35 | 18 ★ | abandoned |
 | 6 | [Cwc Makers](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-cwc-makers.html) | 46 | 2 marketplaces | — |
-| 7 | [Easyeda MCP Pro](https://tashan.sh/capability/pkg-easyeda-mcp-pro.html) | 46 | 466/wk | active |
+| 7 | [Easyeda MCP Pro](https://tashan.sh/capability/pkg-easyeda-mcp-pro.html) | 45 | 466/wk | active |
 | 8 | [Classcad](https://tashan.sh/capability/pkg-classcad-mcp.html) | 68 | 299/wk | active |
-| 9 | [Bringup](https://tashan.sh/capability/pkg-bringup-mcp.html) | 64 | 964/wk | active |
+| 9 | [Bringup](https://tashan.sh/capability/pkg-bringup-mcp.html) | 63 | 964/wk | active |
 | 10 | [Malaysia Payroll](https://tashan.sh/capability/pkg-malaysia-payroll-mcp.html) | 63 | 598/wk | active |
 | 11 | [Claykit](https://tashan.sh/capability/pkg-claykit.html) | 62 | 746/wk | active |
-| 12 | [Turnery](https://tashan.sh/capability/pkg-turnery-mcp.html) | 59 | 425/wk | active |
+| 12 | [Turnery](https://tashan.sh/capability/pkg-turnery-mcp.html) | 58 | 425/wk | active |
 | 13 | [Techdrawai](https://tashan.sh/capability/pkg-techdrawai-mcp.html) | 57 | 308/wk | active |
 | 14 | [Copperflow](https://tashan.sh/capability/pkg-copperflow.html) | 57 | 157/wk | active |
 | 15 | [Surfcad](https://tashan.sh/capability/pkg-surfcad-mcp.html) | 53 | 144/wk | active |

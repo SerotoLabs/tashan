@@ -14,10 +14,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Agent Loops](https://tashan.sh/capability/plugin-gaasher-agent-loop-skills-agent-loops.html) | 35 | 143 ★ | active |
 | 2 | [Clinicaltrialsgov](https://tashan.sh/capability/pkg-clinicaltrialsgov-mcp-server.html) | 71 | 4k/wk | active |
 | 3 | [Sciagent Skills](https://tashan.sh/capability/plugin-jaechang-hits-sciagent-skills-sciagent-skills.html) | 52 | 284 ★ | active |
-| 4 | [Sciverse](https://tashan.sh/capability/plugin-opendatalab-sciverse-agent-tools-sciverse.html) | 50 | 78 ★ | active |
-| 5 | [Gyoshu](https://tashan.sh/capability/plugin-yeachan-heo-my-jogyo-gyoshu.html) | 49 | 240 ★ | stable |
+| 4 | [Gyoshu](https://tashan.sh/capability/plugin-yeachan-heo-my-jogyo-gyoshu.html) | 49 | 240 ★ | stable |
+| 5 | [Sciverse](https://tashan.sh/capability/plugin-opendatalab-sciverse-agent-tools-sciverse.html) | 49 | 78 ★ | active |
 | 6 | [Openephemeris](https://tashan.sh/capability/pkg-openephemeris-mcp-server.html) | 45 | 197/wk | active |
-| 7 | [Boltz](https://tashan.sh/capability/plugin-boltz-bio-boltz-api-skills-boltz.html) | 43 | 4 ★ | active |
+| 7 | [Boltz](https://tashan.sh/capability/plugin-boltz-bio-boltz-api-skills-boltz.html) | 42 | 4 ★ | active |
 | 8 | [Flexcompute](https://tashan.sh/capability/plugin-flexcompute-plugin-marketplace-flexcompute.html) | 37 | 5 ★ | active |
 | 9 | [Research Co Pilot](https://tashan.sh/capability/plugin-marazii-research-co-pilot-research-co-pilot.html) | 34 | 5 ★ | abandoned |
 | 10 | [Nnsight](https://tashan.sh/capability/plugin-ndif-team-skills-nnsight.html) | 33 | 9 ★ | active |
@@ -27,10 +27,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 14 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 62 | 501/wk | active |
 | 15 | [Biodata](https://tashan.sh/capability/pkg-biodata-mcp.html) | 51 | 109/wk | active |
 | 16 | [science fair audit Audit](https://tashan.sh/capability/pkg-mrfentmen-science-fair-audit-mcp.html) | 49 | 84/wk | active |
-| 17 | [Scios Skill](https://tashan.sh/capability/pkg-scios-skill.html) | 44 | 243/wk | active |
+| 17 | [Scios Skill](https://tashan.sh/capability/pkg-scios-skill.html) | 43 | 243/wk | active |
 | 18 | [Figshare](https://tashan.sh/capability/pkg-figshare-mcp.html) | 41 | 127/wk | active |
 | 19 | [Plos](https://tashan.sh/capability/pkg-plos-mcp.html) | 40 | 104/wk | active |
-| 20 | [Uniprot · cyanheads](https://tashan.sh/capability/pkg-cyanheads-uniprot-mcp-server.html) | 40 | 99/wk | active |
+| 20 | [Uniprot · cyanheads](https://tashan.sh/capability/pkg-cyanheads-uniprot-mcp-server.html) | 39 | 99/wk | active |
 
 ## What these numbers are not
 

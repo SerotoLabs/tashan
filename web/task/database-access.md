@@ -30,29 +30,29 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [SQLite](https://tashan.sh/capability/pkg-mcp-sqlite.html) | 53 | 488/wk | stable |
 | 18 | [Read Only Local MySQL](https://tashan.sh/capability/pkg-hovecapital-read-only-mysql-mcp-server.html) | 50 | 203/wk | active |
 | 19 | [Redash · seob717](https://tashan.sh/capability/pkg-redash-mcp.html) | 48 | 305/wk | active |
-| 20 | [Dm8](https://tashan.sh/capability/pkg-mcp-dm8-server.html) | 45 | 409/wk | active |
-| 21 | [Sqemo](https://tashan.sh/capability/pkg-sqemo-mcp.html) | 45 | 316/wk | active |
-| 22 | [PostgreSQL (hardened, read-only)](https://tashan.sh/capability/pkg-postgres-mcp-hardened.html) | 45 | 189/wk | active |
+| 20 | [Sqemo](https://tashan.sh/capability/pkg-sqemo-mcp.html) | 45 | 316/wk | active |
+| 21 | [PostgreSQL (hardened, read-only)](https://tashan.sh/capability/pkg-postgres-mcp-hardened.html) | 45 | 189/wk | active |
+| 22 | [Dm8](https://tashan.sh/capability/pkg-mcp-dm8-server.html) | 44 | 409/wk | active |
 | 23 | [Mssql · connorbritain](https://tashan.sh/capability/pkg-connorbritain-mssql-mcp-server.html) | 44 | 251/wk | active |
-| 24 | [DB Connect](https://tashan.sh/capability/pkg-mcp-db-connect.html) | 42 | 142/wk | active |
+| 24 | [DB Connect](https://tashan.sh/capability/pkg-mcp-db-connect.html) | 41 | 142/wk | active |
 | 25 | [TinyPivot — Data Analysis Studio for AI Agents](https://tashan.sh/capability/pkg-smallwebco-tinypivot-mcp.html) | 73 | 6k/wk | active |
 | 26 | [Spacetimedb](https://tashan.sh/capability/plugin-clockworklabs-spacetimedb-spacetimedb.html) | 72 | 25k ★ | active |
-| 27 | [Pgboxdb](https://tashan.sh/capability/plugin-pgrundev-pgboxdb-pgboxdb.html) | 68 | 755 ★ | active |
-| 28 | [Backwrite PostgreSQL 19](https://tashan.sh/capability/pkg-backwrite-mcp.html) | 68 | 2k/wk | active |
-| 29 | [Querydig](https://tashan.sh/capability/pkg-querydig.html) | 67 | 1k/wk | active |
-| 30 | [SqlWard SQL Lineage & Security Guardrail](https://tashan.sh/capability/pkg-szdatatalk-sqlward-mcp.html) | 66 | 1k/wk | active |
-| 31 | [Nuthatch](https://tashan.sh/capability/pkg-nuthatch-indexer.html) | 65 | 1k/wk | active |
-| 32 | [Querymoat](https://tashan.sh/capability/pkg-querymoat-mcp.html) | 65 | 944/wk | active |
-| 33 | [Neosql](https://tashan.sh/capability/pkg-neosql-mcp.html) | 65 | 595/wk | active |
-| 34 | [Sashido](https://tashan.sh/capability/pkg-sashido-mcp-server.html) | 64 | 226/wk | active |
-| 35 | [Querith](https://tashan.sh/capability/pkg-querith.html) | 63 | 790/wk | active |
-| 36 | [Zektor](https://tashan.sh/capability/pkg-zektor.html) | 62 | 356/wk | active |
-| 37 | [Dbmcp](https://tashan.sh/capability/pkg-haymon-ai-dbmcp.html) | 59 | 377/wk | active |
-| 38 | [Querysafe](https://tashan.sh/capability/pkg-querysafe-mcp.html) | 59 | 361/wk | active |
-| 39 | [DIVZ PostgreSQL](https://tashan.sh/capability/pkg-divz-mcp.html) | 58 | 420/wk | active |
-| 40 | [Rowstile](https://tashan.sh/capability/pkg-rowstile.html) | 58 | 319/wk | active |
+| 27 | [SAP HANA CLI](https://tashan.sh/capability/pkg-hana-cli.html) | 72 | 4k/wk | active |
+| 28 | [Pgboxdb](https://tashan.sh/capability/plugin-pgrundev-pgboxdb-pgboxdb.html) | 68 | 755 ★ | active |
+| 29 | [Backwrite PostgreSQL 19](https://tashan.sh/capability/pkg-backwrite-mcp.html) | 68 | 2k/wk | active |
+| 30 | [Querydig](https://tashan.sh/capability/pkg-querydig.html) | 67 | 1k/wk | active |
+| 31 | [SqlWard SQL Lineage & Security Guardrail](https://tashan.sh/capability/pkg-szdatatalk-sqlward-mcp.html) | 66 | 1k/wk | active |
+| 32 | [Nuthatch](https://tashan.sh/capability/pkg-nuthatch-indexer.html) | 65 | 1k/wk | active |
+| 33 | [Rebase](https://tashan.sh/capability/pkg-rebasepro-mcp.html) | 65 | 745/wk | active |
+| 34 | [Neosql](https://tashan.sh/capability/pkg-neosql-mcp.html) | 65 | 595/wk | active |
+| 35 | [Querymoat](https://tashan.sh/capability/pkg-querymoat-mcp.html) | 64 | 944/wk | active |
+| 36 | [Sashido](https://tashan.sh/capability/pkg-sashido-mcp-server.html) | 64 | 226/wk | active |
+| 37 | [Querith](https://tashan.sh/capability/pkg-querith.html) | 63 | 790/wk | active |
+| 38 | [Stoolap](https://tashan.sh/capability/pkg-stoolap-mcp.html) | 62 | 415/wk | active |
+| 39 | [Zektor](https://tashan.sh/capability/pkg-zektor.html) | 62 | 356/wk | active |
+| 40 | [Dbmcp](https://tashan.sh/capability/pkg-haymon-ai-dbmcp.html) | 59 | 377/wk | active |
 
-Showing the top 40 of 81. The full ranked shelf is at https://tashan.sh/task/database-access.html.
+Showing the top 40 of 83. The full ranked shelf is at https://tashan.sh/task/database-access.html.
 
 ## What these numbers are not
 

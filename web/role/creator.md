@@ -28,7 +28,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Letmewatch](https://tashan.sh/capability/plugin-binyamineden-letmewatch-letmewatch.html) | 37 | 9 ★ | active |
 | 11 | [Twelvelabs](https://tashan.sh/capability/plugin-twelvelabs-io-twelve-labs-claude-code-plugin-twelvelabs.html) | 37 | 20 ★ | abandoned |
 | 12 | [Hamel Tools](https://tashan.sh/capability/plugin-hamelsmu-hamel-hamel-tools.html) | 37 | 58 ★ | active |
-| 13 | [Gpt Image 2 Prompts](https://tashan.sh/capability/plugin-youmind-openlab-gpt-image-2-prompts-search-gpt-image-2-prompts.html) | 35 | 6 ★ | active |
+| 13 | [Gpt Image 2 Prompts](https://tashan.sh/capability/plugin-youmind-openlab-gpt-image-2-prompts-search-gpt-image-2-prompts.html) | 34 | 6 ★ | active |
 | 14 | [Davinci Resolve](https://tashan.sh/capability/pkg-davinci-resolve-mcp.html) | 75 | 15k/wk | active |
 | 15 | [Next AI Drawio · DayuanJiang](https://tashan.sh/capability/plugin-dayuanjiang-next-ai-draw-io-next-ai-drawio.html) | 68 | 34k ★ | active |
 | 16 | [Adobe For Creativity](https://tashan.sh/capability/plugin-adobe-skills-adobe-for-creativity.html) | 56 | 150 ★ | active |
@@ -36,7 +36,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 18 | [Hyperframes · heygen-com](https://tashan.sh/capability/plugin-heygen-com-hyperframes-hyperframes.html) | 37 | 3 marketplaces | active |
 | 19 | [Animated Sketch Diagram](https://tashan.sh/capability/plugin-oldyade-animated-sketch-diagram-animated-sketch-diagram.html) | 30 | 11 ★ | active |
 | 20 | [Gemini](https://tashan.sh/capability/pkg-chrischall-gemini-mcp.html) | 60 | 464/wk | active |
-| 21 | [Claude Video Vision](https://tashan.sh/capability/pkg-claude-video-vision.html) | 59 | 3k/wk | active |
+| 21 | [Claude Video Vision](https://tashan.sh/capability/pkg-claude-video-vision.html) | 58 | 3k/wk | active |
 | 22 | [Raven](https://tashan.sh/capability/pkg-raven-mcp.html) | 55 | 184/wk | active |
 | 23 | [Agent Canvas](https://tashan.sh/capability/pkg-modellix-agent-canvas.html) | 44 | 276/wk | active |
 | 24 | [Rendobar](https://tashan.sh/capability/pkg-rendobar-mcp.html) | 43 | 197/wk | active |
@@ -46,15 +46,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 28 | [Furlen](https://tashan.sh/capability/pkg-furlen-mcp.html) | 37 | 97/wk | active |
 | 29 | [Video Analyzer](https://tashan.sh/capability/pkg-mcp-video-analyzer.html) | 69 | 2k/wk | active |
 | 30 | [Image](https://tashan.sh/capability/pkg-mcp-image.html) | 64 | 1k/wk | active |
-| 31 | [Runware](https://tashan.sh/capability/pkg-runware-mcp.html) | 54 | 305/wk | active |
+| 31 | [Runware](https://tashan.sh/capability/pkg-runware-mcp.html) | 53 | 305/wk | active |
 | 32 | [Oh My Cassette](https://tashan.sh/capability/plugin-cassette-editor-oh-my-cassette-oh-my-cassette.html) | 53 | 138 ★ | active |
 | 33 | [Runapi](https://tashan.sh/capability/pkg-runapi-ai-mcp.html) | 52 | 468/wk | active |
 | 34 | [Vaaya](https://tashan.sh/capability/pkg-vaaya-mcp.html) | 52 | 197/wk | active |
 | 35 | [Rivemcp](https://tashan.sh/capability/pkg-rivemcp.html) | 51 | 362/wk | active |
 | 36 | [Paxalabs](https://tashan.sh/capability/pkg-paxalabs-mcp.html) | 48 | 253/wk | active |
 | 37 | [Kodelyth Ecc](https://tashan.sh/capability/pkg-kodelyth-ecc.html) | 44 | 307/wk | active |
-| 38 | [GlianaAI](https://tashan.sh/capability/pkg-gliana-ai-mcp.html) | 43 | 239/wk | active |
-| 39 | [Vaaya CLI](https://tashan.sh/capability/pkg-vaaya-cli.html) | 43 | 164/wk | active |
+| 38 | [Vaaya CLI](https://tashan.sh/capability/pkg-vaaya-cli.html) | 43 | 164/wk | active |
+| 39 | [GlianaAI](https://tashan.sh/capability/pkg-gliana-ai-mcp.html) | 42 | 239/wk | active |
 | 40 | [Media Gen](https://tashan.sh/capability/pkg-media-gen-mcp-server.html) | 42 | 141/wk | active |
 
 Showing the top 40 of 212. The full ranked shelf is at https://tashan.sh/role/creator.html.

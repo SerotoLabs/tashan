@@ -3,10 +3,10 @@
  "all": {
   "full": 1122,
   "grade": 3817,
-  "n": 153241,
-  "scan": 11392,
-  "score": 91818,
-  "task": 6063
+  "n": 154400,
+  "scan": 11498,
+  "score": 92487,
+  "task": 6091
  },
  "axes": [
   {
@@ -369,16 +369,6 @@
    "name": "@aikidosec/mcp"
   },
   {
-   "downloads": 97309,
-   "id": "pkg:agentic-flow",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "agentic-flow"
-  },
-  {
    "downloads": 96762,
    "id": "pkg:@mastra/mcp-docs-server",
    "kind": "npm",
@@ -395,6 +385,16 @@
     "grade"
    ],
    "name": "@launchdarkly/mcp-server"
+  },
+  {
+   "downloads": 92963,
+   "id": "pkg:agentic-flow",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "agentic-flow"
   },
   {
    "downloads": 91648,
@@ -427,11 +427,11 @@
    "task": 69
   },
   "top1000": {
-   "full": 189,
-   "grade": 235,
+   "full": 190,
+   "grade": 237,
    "n": 1000,
    "scan": 1000,
-   "score": 971,
+   "score": 970,
    "task": 500
   }
  }

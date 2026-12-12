@@ -15,7 +15,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 41 | 13 ★ | active |
 | 3 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 39 | 6 ★ | active |
 | 4 | [Mangrovetrader](https://tashan.sh/capability/plugin-mangrovetechnologies-mangrove-trader-plugin-mangrovetrader.html) | 36 | 3 ★ | active |
-| 5 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 76 | 2k/wk | active |
+| 5 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 75 | 2k/wk | active |
 | 6 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 69 | 1k/wk | active |
 | 7 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 68 | 54k ★ | active |
 | 8 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 48 | 18 ★ | active |
@@ -33,9 +33,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 20 | [Barker Stablecoin Skills](https://tashan.sh/capability/plugin-ybsbarker-barker-stablecoin-skills-barker-stablecoin-skills.html) | 37 | 3 ★ | active |
 | 21 | [Crypto Price](https://tashan.sh/capability/pkg-mcp-crypto-price.html) | 40 | 205/wk | active |
 | 22 | [Commercial Property Research](https://tashan.sh/capability/pkg-openanysi-commercial-property-research-mcp.html) | 69 | 939/wk | active |
-| 23 | [Research](https://tashan.sh/capability/pkg-userintuition-ai-mcp.html) | 61 | 328/wk | active |
+| 23 | [Research](https://tashan.sh/capability/pkg-userintuition-ai-mcp.html) | 60 | 328/wk | active |
 | 24 | [Sandbase Skills](https://tashan.sh/capability/plugin-sandbaseai-sandbase-skills-sandbase-skills.html) | 47 | 29 ★ | active |
-| 25 | [Cryptocapi](https://tashan.sh/capability/pkg-cryptocapi-mcp.html) | 45 | 278/wk | active |
+| 25 | [Cryptocapi](https://tashan.sh/capability/pkg-cryptocapi-mcp.html) | 44 | 278/wk | active |
 
 ## What these numbers are not
 

@@ -45,14 +45,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 32 | [Ainative Prd](https://tashan.sh/capability/pkg-ainative-prd-mcp.html) | 39 | 229/wk | active |
 | 33 | [Studio](https://tashan.sh/capability/pkg-aioproductoscom-mcp-studio.html) | 37 | 170/wk | active |
 | 34 | [Cloud ALM by Didro](https://tashan.sh/capability/pkg-cloud-alm-mcp-server.html) | 65 | 702/wk | active |
-| 35 | [Spectorque](https://tashan.sh/capability/pkg-spectorque.html) | 56 | 322/wk | active |
-| 36 | [Compliance](https://tashan.sh/capability/pkg-yawlabs-mcp-compliance.html) | 51 | 369/wk | active |
-| 37 | [Cloud](https://tashan.sh/capability/pkg-unified-product-graph-cloud-server.html) | 49 | 293/wk | active |
-| 38 | [Unified Product Graph · @unified-product-graph](https://tashan.sh/capability/pkg-unified-product-graph-mcp-server.html) | 49 | 293/wk | active |
-| 39 | [Qatouch](https://tashan.sh/capability/pkg-qatouch-mcp-server.html) | 44 | 274/wk | active |
-| 40 | [Pointcast](https://tashan.sh/capability/pkg-pointcast.html) | 44 | 58/wk | active |
+| 35 | [Lastro](https://tashan.sh/capability/pkg-nakyo-lastro.html) | 63 | 738/wk | active |
+| 36 | [Kibi](https://tashan.sh/capability/pkg-getkibi-mcp.html) | 60 | 636/wk | active |
+| 37 | [Spectorque](https://tashan.sh/capability/pkg-spectorque.html) | 55 | 322/wk | active |
+| 38 | [Compliance](https://tashan.sh/capability/pkg-yawlabs-mcp-compliance.html) | 51 | 369/wk | active |
+| 39 | [Cloud](https://tashan.sh/capability/pkg-unified-product-graph-cloud-server.html) | 49 | 293/wk | active |
+| 40 | [Unified Product Graph · @unified-product-graph](https://tashan.sh/capability/pkg-unified-product-graph-mcp-server.html) | 49 | 293/wk | active |
 
-Showing the top 40 of 67. The full ranked shelf is at https://tashan.sh/task/prd-and-specs.html.
+Showing the top 40 of 59. The full ranked shelf is at https://tashan.sh/task/prd-and-specs.html.
 
 ## What these numbers are not
 

@@ -14,14 +14,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Ckan](https://tashan.sh/capability/pkg-aborruso-ckan-mcp-server.html) | 51 | 415/wk | active |
 | 2 | [Oe](https://tashan.sh/capability/pkg-openenthrium-oe-mcp.html) | 50 | 301/wk | active |
 | 3 | [Orchestra](https://tashan.sh/capability/plugin-orchestra-hq-orchestra-skills-orchestra.html) | 40 | 9 ★ | active |
-| 4 | [ClickHouse Best Practices](https://tashan.sh/capability/plugin-clickhouse-agent-skills-clickhouse-best-practices.html) | 60 | 498 ★ | active |
+| 4 | [ClickHouse Best Practices](https://tashan.sh/capability/plugin-clickhouse-agent-skills-clickhouse-best-practices.html) | 59 | 498 ★ | active |
 | 5 | [Databricks](https://tashan.sh/capability/plugin-databricks-databricks-agent-skills-databricks.html) | 56 | 228 ★ | active |
-| 6 | [Data Agent Kit Starter Pack](https://tashan.sh/capability/plugin-gemini-cli-extensions-data-agent-kit-starter-pack-data-agent-kit-starter-pack.html) | 55 | 151 ★ | active |
+| 6 | [Data Agent Kit Starter Pack](https://tashan.sh/capability/plugin-gemini-cli-extensions-data-agent-kit-starter-pack-data-agent-kit-starter-pack.html) | 54 | 151 ★ | active |
 | 7 | [Open Ontologies](https://tashan.sh/capability/plugin-fabio-rovai-open-ontologies-open-ontologies.html) | 51 | 212 ★ | active |
-| 8 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 50 | 23 ★ | active |
+| 8 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 49 | 23 ★ | active |
 | 9 | [Datahub Skills](https://tashan.sh/capability/plugin-datahub-project-datahub-skills-datahub-skills.html) | 49 | 34 ★ | active |
 | 10 | [Snowflake Cortex Code](https://tashan.sh/capability/plugin-snowflake-labs-snowflake-ai-kit-snowflake-cortex-code.html) | 48 | 32 ★ | active |
-| 11 | [Sentio AI Kit](https://tashan.sh/capability/plugin-sentioxyz-sentio-ai-kit-sentio-ai-kit.html) | 47 | 100 ★ | active |
+| 11 | [Sentio AI Kit](https://tashan.sh/capability/plugin-sentioxyz-sentio-ai-kit-sentio-ai-kit.html) | 46 | 100 ★ | active |
 | 12 | [Dataproc](https://tashan.sh/capability/plugin-gemini-cli-extensions-dataproc-dataproc.html) | 38 | 1 ★ | active |
 | 13 | [Deepread](https://tashan.sh/capability/plugin-deepread-tech-skills-deepread.html) | 36 | 4 ★ | active |
 | 14 | [Daft](https://tashan.sh/capability/plugin-eventual-inc-daft-daft.html) | 63 | 6k ★ | active |
@@ -44,7 +44,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 31 | [Grape Kit](https://tashan.sh/capability/pkg-grape-dev-grape-kit.html) | 69 | 372/wk | active |
 | 32 | [Agent Tasks](https://tashan.sh/capability/pkg-agent-tasks.html) | 54 | 436/wk | active |
 | 33 | [String Utility Belt](https://tashan.sh/capability/pkg-string-utility-belt-mcp.html) | 53 | 138/wk | active |
-| 34 | [Cmf](https://tashan.sh/capability/plugin-hewlettpackard-cmf-cmf.html) | 51 | 36 ★ | active |
+| 34 | [Cmf](https://tashan.sh/capability/plugin-hewlettpackard-cmf-cmf.html) | 50 | 36 ★ | active |
 | 35 | [Agentic Kdd](https://tashan.sh/capability/pkg-agentic-kdd.html) | 44 | 243/wk | active |
 | 36 | [Dpf It](https://tashan.sh/capability/pkg-dpf-it-mcp-server.html) | not scored | 93/wk | abandoned |
 

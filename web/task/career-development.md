@@ -14,7 +14,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Trackly](https://tashan.sh/capability/pkg-trackly-cli.html) | 63 | 684/wk | active |
 | 2 | [Jobo Job Search](https://tashan.sh/capability/pkg-jobo-job-search-mcp.html) | 39 | 300/wk | active |
 | 3 | [JobAppAgent](https://tashan.sh/capability/pkg-job-application-agent.html) | 70 | 3k/wk | active |
-| 4 | [Getmattered](https://tashan.sh/capability/pkg-getmattered-mcp.html) | 69 | 997/wk | active |
+| 4 | [Getmattered](https://tashan.sh/capability/pkg-getmattered-mcp.html) | 68 | 997/wk | active |
 | 5 | [Remote Job Research](https://tashan.sh/capability/pkg-openanysi-remote-job-research-mcp.html) | 68 | 783/wk | active |
 | 6 | [Showoffer](https://tashan.sh/capability/pkg-showoffer.html) | 65 | 1k/wk | active |
 | 7 | [Remote Jobs](https://tashan.sh/capability/pkg-at-jobicy-mcp.html) | 62 | 777/wk | active |
@@ -30,9 +30,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Aiapplyd](https://tashan.sh/capability/pkg-aiapplyd-mcp.html) | 45 | 275/wk | active |
 | 18 | [Dreamworkhq](https://tashan.sh/capability/pkg-dreamworkhq-mcp.html) | 45 | 84/wk | active |
 | 19 | [Ashby](https://tashan.sh/capability/pkg-mcp-ashby.html) | 44 | 352/wk | active |
-| 20 | [Hiringindex](https://tashan.sh/capability/pkg-hiringindex-mcp.html) | 44 | 301/wk | active |
-| 21 | [Job Search](https://tashan.sh/capability/pkg-mrfentmen-job-search-mcp.html) | 44 | 221/wk | active |
-| 22 | [Santifer Career Ops](https://tashan.sh/capability/plugin-santifer-career-ops-santifer-career-ops.html) | 43 | 1 marketplaces | active |
+| 20 | [Job Search](https://tashan.sh/capability/pkg-mrfentmen-job-search-mcp.html) | 44 | 221/wk | active |
+| 21 | [Santifer Career Ops](https://tashan.sh/capability/plugin-santifer-career-ops-santifer-career-ops.html) | 43 | 1 marketplaces | active |
+| 22 | [Hiringindex](https://tashan.sh/capability/pkg-hiringindex-mcp.html) | 43 | 301/wk | active |
 | 23 | [Staff Resume](https://tashan.sh/capability/plugin-smykla-skalski-sai-staff-resume.html) | 42 | 1 marketplaces | — |
 | 24 | [Matchcv](https://tashan.sh/capability/pkg-matchcv-mcp.html) | 42 | 257/wk | active |
 | 25 | [Jobs by FoundRole](https://tashan.sh/capability/pkg-foundrole-ai-job-search-mcp.html) | 42 | 94/wk | active |
@@ -41,10 +41,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 28 | [cv.json — open CV data](https://tashan.sh/capability/pkg-cvjson-mcp.html) | 39 | 77/wk | active |
 | 29 | [Resume Optimizer](https://tashan.sh/capability/pkg-resume-optimizer.html) | 38 | 153/wk | active |
 | 30 | [Lever · smeet666](https://tashan.sh/capability/pkg-mcp-lever.html) | 38 | 60/wk | active |
-| 31 | [Otame4 Documents](https://tashan.sh/capability/plugin-ficilcom-otame4-work-skills-otame4-documents.html) | 37 | 1 marketplaces | active |
-| 32 | [Otame4 Research](https://tashan.sh/capability/plugin-ficilcom-otame4-work-skills-otame4-research.html) | 37 | 1 marketplaces | active |
-| 33 | [Mail Muncher](https://tashan.sh/capability/plugin-craigjmidwinter-mail-muncher-mail-muncher.html) | 29 | 3 ★ | active |
-| 34 | [Olegvg Resume Tailor Plugin](https://tashan.sh/capability/plugin-olegvg-resume-tailor-plugin-olegvg-resume-tailor-plugin.html) | 26 | 43 ★ | abandoned |
+| 31 | [Mail Muncher](https://tashan.sh/capability/plugin-craigjmidwinter-mail-muncher-mail-muncher.html) | 28 | 3 ★ | active |
+| 32 | [Olegvg Resume Tailor Plugin](https://tashan.sh/capability/plugin-olegvg-resume-tailor-plugin-olegvg-resume-tailor-plugin.html) | 26 | 43 ★ | abandoned |
 
 ## What these numbers are not
 

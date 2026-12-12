@@ -23,7 +23,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Drifts](https://tashan.sh/capability/pkg-mcp-drifts.html) | 48 | 290/wk | active |
 | 11 | [Gemini · houtini](https://tashan.sh/capability/pkg-houtini-gemini-mcp.html) | 47 | 368/wk | active |
 | 12 | [Gerbil](https://tashan.sh/capability/pkg-tryhamster-gerbil.html) | 47 | 100/wk | active |
-| 13 | [Grim](https://tashan.sh/capability/pkg-grim-mcp.html) | 46 | 120/wk | active |
+| 13 | [Grim](https://tashan.sh/capability/pkg-grim-mcp.html) | 45 | 120/wk | active |
 | 14 | [Inference](https://tashan.sh/capability/pkg-bsvkey-inference-mcp.html) | 44 | 173/wk | active |
 | 15 | [Neurarch](https://tashan.sh/capability/pkg-neurarch-mcp.html) | 44 | 94/wk | active |
 | 16 | [Ultralytics Platform](https://tashan.sh/capability/pkg-ultralytics-mcp.html) | 42 | 37/wk | active |

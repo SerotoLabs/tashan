@@ -20,18 +20,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 46 | 284 ★ | active |
 | 8 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 44 | 27 ★ | active |
 | 9 | [Akf](https://tashan.sh/capability/plugin-hmakt99-akf-akf.html) | 41 | 13 ★ | active |
-| 10 | [Ris Austria](https://tashan.sh/capability/pkg-cyanheads-ris-austria-mcp-server.html) | 39 | 82/wk | active |
+| 10 | [Ris Austria](https://tashan.sh/capability/pkg-cyanheads-ris-austria-mcp-server.html) | 38 | 82/wk | active |
 | 11 | [Fort](https://tashan.sh/capability/plugin-djadmin-fort-fort.html) | 34 | 73 ★ | active |
-| 12 | [Secure Sdlc Agents](https://tashan.sh/capability/plugin-kaademos-secure-sdlc-agents-secure-sdlc-agents.html) | 31 | 12 ★ | active |
+| 12 | [Secure Sdlc Agents](https://tashan.sh/capability/plugin-kaademos-secure-sdlc-agents-secure-sdlc-agents.html) | 30 | 12 ★ | active |
 | 13 | [Vanta MCP Plugin](https://tashan.sh/capability/plugin-vantainc-vanta-mcp-plugin-vanta-mcp-plugin.html) | 50 | 4 marketplaces | — |
 | 14 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 44 | 37 ★ | active |
 | 15 | [Langguard Scope](https://tashan.sh/capability/plugin-langguard-ai-scope-mcp-langguard-scope-mcp.html) | 34 | 5 ★ | active |
-| 16 | [Governance SDK](https://tashan.sh/capability/pkg-governance-sdk.html) | 50 | 811/wk | active |
+| 16 | [Governance SDK](https://tashan.sh/capability/pkg-governance-sdk.html) | 49 | 811/wk | active |
 | 17 | [GIA — Governed Intelligence Architecture](https://tashan.sh/capability/pkg-gia-mcp-server.html) | 39 | 95/wk | active |
 | 18 | [Dingdawg Compliance](https://tashan.sh/capability/pkg-dingdawg-compliance.html) | 38 | 88/wk | active |
 | 19 | [Agent Passport System — Cryptographic Identity for AI Agents](https://tashan.sh/capability/pkg-agent-passport-system-mcp.html) | 45 | 325/wk | active |
 | 20 | [SWT3 AI Witness](https://tashan.sh/capability/pkg-tenova-swt3-mcp.html) | 42 | 241/wk | active |
-| 21 | [Nexus Agents · nexus-substrate](https://tashan.sh/capability/pkg-nexus-agents.html) | 42 | 194/wk | active |
+| 21 | [Nexus Agents](https://tashan.sh/capability/pkg-nexus-agents.html) | 42 | 194/wk | active |
 | 22 | [Thesmos Governance](https://tashan.sh/capability/pkg-thesmos-governance.html) | 39 | 150/wk | active |
 | 23 | [Graph Aave](https://tashan.sh/capability/pkg-graph-aave-mcp.html) | 38 | 154/wk | abandoned |
 | 24 | [Lexvibe](https://tashan.sh/capability/pkg-lexvibe-mcp.html) | 38 | 81/wk | active |
@@ -41,9 +41,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 28 | [Arkwarden](https://tashan.sh/capability/pkg-arkwarden-mcp.html) | 63 | 819/wk | active |
 | 29 | [Obscurify](https://tashan.sh/capability/pkg-obscurify-mcp.html) | 62 | 535/wk | active |
 | 30 | [Lintsure](https://tashan.sh/capability/pkg-lintsure-mcp.html) | 61 | 243/wk | active |
-| 31 | [Liebreich B2B Enrich & EU Compliance](https://tashan.sh/capability/pkg-liebreich-mcp-compliance.html) | 60 | 566/wk | active |
+| 31 | [Liebreich B2B Enrich & EU Compliance](https://tashan.sh/capability/pkg-liebreich-mcp-compliance.html) | 59 | 566/wk | active |
 | 32 | [Dbmcp](https://tashan.sh/capability/pkg-haymon-ai-dbmcp.html) | 59 | 377/wk | active |
-| 33 | [Vanguard Frontier Agentic · VincentChuWaiChow](https://tashan.sh/capability/plugin-vincentchuwaichow-vanguard-frontier-agentic-vanguard-frontier-agentic.html) | 55 | 26 ★ | active |
+| 33 | [Vanguard Frontier Agentic · VincentChuWaiChow](https://tashan.sh/capability/plugin-vincentchuwaichow-vanguard-frontier-agentic-vanguard-frontier-agentic.html) | 54 | 26 ★ | active |
 | 34 | [Compliance](https://tashan.sh/capability/pkg-yawlabs-mcp-compliance.html) | 51 | 369/wk | active |
 | 35 | [Compliance Checker](https://tashan.sh/capability/pkg-guardbee-mcp-compliance-checker.html) | 49 | 383/wk | active |
 | 36 | [EU & UK Regulatory Compliance](https://tashan.sh/capability/pkg-eu-uk-compliance-mcp.html) | 49 | 67/wk | active |

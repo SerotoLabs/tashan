@@ -21,7 +21,7 @@ Every PR gets one updated summary table listing OSV advisories, literal `postins
 
 ## Why gate MCP config edits in pull requests?
 
-Across 7,417 scanned npm MCP packages in tashan’s index, 378 run install-time lifecycle hooks on `npx -y`. One unreviewed edit to `.mcp.json` runs automatically on every teammate’s laptop.
+Across 7,488 scanned npm MCP packages in tashan’s index, 378 run install-time lifecycle hooks on `npx -y`. One unreviewed edit to `.mcp.json` runs automatically on every teammate’s laptop.
 
 Read the [nightly supply-chain watch](https://tashan.sh/learn/mcp-supply-chain-watch) or [see all Action inputs and outputs](https://tashan.sh/start.html#ci).
 

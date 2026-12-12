@@ -4,17 +4,17 @@ Canonical: https://tashan.sh/learn/mcp-supply-chain-watch
 Measured: 2026-12-12
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** Across **7,417** security-scanned MCP packages in tashan’s nightly index, **4,623 (62.3%)** publish without npm CI build provenance, **378 (5.1%)** execute a lifecycle script during `npm install`, and **627** reach remote content. Every count below is derived nightly from public npm and OSV metadata.
+> **Quick answer.** Across **7,488** security-scanned MCP packages in tashan’s nightly index, **4,659 (62.2%)** publish without npm CI build provenance, **378 (5.0%)** execute a lifecycle script during `npm install`, and **631** reach remote content. Every count below is derived nightly from public npm and OSV metadata.
 
 ## What does the latest nightly scan show?
 
 | Signal | Packages | Share |
 | --- | --- | --- |
-| Security-scanned npm packages | 7,417 | of 13,594 |
-| No CI build provenance (dist.attestations) | 4,623 | 62.3% |
-| Published with CI build provenance | 2,794 | 37.7% |
-| Run an install-time script (postinstall / preinstall) | 378 | 5.1% |
-| Fetch or serve remote content | 627 | 8.5% |
+| Security-scanned npm packages | 7,488 | of 13,598 |
+| No CI build provenance (dist.attestations) | 4,659 | 62.2% |
+| Published with CI build provenance | 2,829 | 37.8% |
+| Run an install-time script (postinstall / preinstall) | 378 | 5.0% |
+| Fetch or serve remote content | 631 | 8.4% |
 | Known OSV advisories at latest release | 0 | latest |
 
 An install script or missing attestation is not proof of malice. It marks where code runs automatically or lacks a verifiable link to source.
@@ -33,7 +33,7 @@ Running `npx -y
 | @gitkraken/gk | 130,321 | node install.js | dossier |
 | @claude-flow/cli | 116,688 | node ./scripts/postinstall.cjs | dossier |
 | agentdb | 101,605 | node scripts/postinstall.cjs \|\| true | dossier |
-| agentic-flow | 97,309 | node scripts/postinstall.js \|\| true | dossier |
+| agentic-flow | 92,963 | node scripts/postinstall.js \|\| true | dossier |
 | cline | 64,766 | node ./postinstall.mjs \|\| true | dossier |
 | agnix | 62,260 | node install.js | dossier |
 | gitnexus | 61,685 | node scripts/build-tree-sitter-grammars.cjs | dossier |
@@ -51,13 +51,13 @@ tashan extracts declared capability reach from package metadata and tool schemas
 
 | Surface | Packages | Share |
 | --- | --- | --- |
-| credentials | 507 | 6.8% |
-| network | 461 | 6.2% |
-| database | 280 | 3.8% |
+| credentials | 511 | 6.8% |
+| network | 465 | 6.2% |
+| database | 283 | 3.8% |
 | browser | 199 | 2.7% |
-| filesystem | 187 | 2.5% |
+| filesystem | 188 | 2.5% |
 | shell | 74 | 1.0% |
-| cloud | 45 | 0.6% |
+| cloud | 46 | 0.6% |
 
 ## How can I audit my config locally or in pull requests?
 
