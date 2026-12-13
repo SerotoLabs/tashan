@@ -16,7 +16,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [SEO Skills](https://tashan.sh/capability/plugin-seranking-seo-skills-seo-skills.html) | 46 | 100 ★ | active |
 | 4 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 44 | 381 ★ | active |
 | 5 | [Sanity](https://tashan.sh/capability/plugin-sanity-io-agent-toolkit-sanity.html) | 55 | 168 ★ | active |
-| 6 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 51 | 137 ★ | active |
+| 6 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 50 | 137 ★ | active |
 | 7 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 45 | 238 ★ | active |
 | 8 | [Akii SEO AI Search Optimizer](https://tashan.sh/capability/plugin-akii-technologies-ltd-akii-seo-ai-search-optimizer-akii-seo-ai-search-optimizer.html) | 39 | 73 ★ | stable |
 | 9 | [Adspirer Ads Agent](https://tashan.sh/capability/plugin-amekala-adspirer-mcp-plugin-adspirer-ads-agent.html) | 34 | 3 ★ | active |
@@ -25,8 +25,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Post Bridge](https://tashan.sh/capability/plugin-post-bridge-hq-agent-mode-post-bridge.html) | 30 | 13 ★ | active |
 | 13 | [Resend](https://tashan.sh/capability/plugin-resend-resend-skills-resend.html) | 48 | 3 marketplaces | — |
 | 14 | [Botboard Biz](https://tashan.sh/capability/plugin-2389-research-claude-plugins-botboard-biz.html) | 42 | 1 marketplaces | — |
-| 15 | [Socialneuron](https://tashan.sh/capability/pkg-socialneuron-mcp-server.html) | 68 | 941/wk | active |
-| 16 | [Reddit](https://tashan.sh/capability/pkg-reddit-mcp-server.html) | 53 | 478/wk | active |
+| 15 | [Reddit](https://tashan.sh/capability/pkg-reddit-mcp-server.html) | 68 | 2k/wk | active |
+| 16 | [Socialneuron](https://tashan.sh/capability/pkg-socialneuron-mcp-server.html) | 68 | 941/wk | active |
 | 17 | [Postfast · peturgeorgievv-factory](https://tashan.sh/capability/pkg-postfast-mcp.html) | 41 | 103/wk | active |
 | 18 | [Opedd — Licensed Content for AI](https://tashan.sh/capability/pkg-opedd-mcp.html) | 46 | 122/wk | active |
 | 19 | [Socialclaw](https://tashan.sh/capability/pkg-socialclaw.html) | 43 | 242/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Posterly](https://tashan.sh/capability/pkg-posterly-mcp-server.html) | 45 | 310/wk | active |
 | 40 | [Postsider](https://tashan.sh/capability/pkg-postsider-mcp.html) | 45 | 274/wk | active |
 
-Showing the top 40 of 57. The full ranked shelf is at https://tashan.sh/task/content-marketing.html.
+Showing the top 40 of 56. The full ranked shelf is at https://tashan.sh/task/content-marketing.html.
 
 ## What these numbers are not
 

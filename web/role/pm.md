@@ -10,7 +10,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 ## The short answer
 
 - **Project management** — [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) · tashan score 81
-- **PRDs and specs** — [Paqad AI](https://tashan.sh/capability/pkg-paqad-ai.html) · tashan score 72
+- **PRDs and specs** — [Paqad AI](https://tashan.sh/capability/pkg-paqad-ai.html) · tashan score 71
 - **Market analysis** — [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) · tashan score 75
 - **Design critique** — [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) · tashan score 70
 - **User research** — [Frog](https://tashan.sh/capability/pkg-frog.html) · tashan score 69
@@ -21,21 +21,21 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) | 81 | 24k/wk | active |
-| 2 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 68 | 5k/wk | active |
+| 2 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 66 | 3k/wk | active |
 | 3 | [Huly](https://tashan.sh/capability/pkg-firfi-huly-mcp.html) | 51 | 387/wk | active |
 | 4 | [Vikunja Fastmcp](https://tashan.sh/capability/pkg-vikunja-fastmcp.html) | 46 | 306/wk | active |
-| 5 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 45 | 191 ★ | active |
+| 5 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 44 | 191 ★ | active |
 | 6 | [Kiwoom Securities](https://tashan.sh/capability/pkg-kiwoom-mcp-server.html) | 43 | 92/wk | active |
 | 7 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 41 | 13 ★ | active |
-| 8 | [Ideonomy](https://tashan.sh/capability/plugin-latentwill-ideonomy-skill-ideonomy.html) | 41 | 39 ★ | abandoned |
-| 9 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 40 | 3 ★ | active |
-| 10 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 40 | 10 ★ | active |
-| 11 | [Specrails](https://tashan.sh/capability/plugin-fjpulidop-specrails-core-specrails.html) | 40 | 9 ★ | active |
+| 8 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 40 | 3 ★ | active |
+| 9 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 40 | 10 ★ | active |
+| 10 | [Specrails](https://tashan.sh/capability/plugin-fjpulidop-specrails-core-specrails.html) | 40 | 9 ★ | active |
+| 11 | [Ideonomy](https://tashan.sh/capability/plugin-latentwill-ideonomy-skill-ideonomy.html) | 40 | 39 ★ | abandoned |
 | 12 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 39 | 6 ★ | active |
 | 13 | [Mangrovetrader](https://tashan.sh/capability/plugin-mangrovetechnologies-mangrove-trader-plugin-mangrovetrader.html) | 36 | 3 ★ | active |
 | 14 | [Dominion Flow](https://tashan.sh/capability/plugin-thierryn-fire-flow-dominion-flow.html) | 32 | 77 ★ | active |
 | 15 | [Astravue](https://tashan.sh/capability/plugin-astravueorg-astravue-mcp-server-astravue.html) | 32 | 12 ★ | abandoned |
-| 16 | [GitLab](https://tashan.sh/capability/pkg-zereight-mcp-gitlab.html) | 79 | 175k/wk | active |
+| 16 | [GitLab](https://tashan.sh/capability/pkg-zereight-mcp-gitlab.html) | 78 | 175k/wk | active |
 | 17 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 75 | 2k/wk | active |
 | 18 | [Growthbook](https://tashan.sh/capability/pkg-growthbook-mcp.html) | 71 | 11k/wk | active |
 | 19 | [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) | 70 | 51k ★ | active |
@@ -45,23 +45,23 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 68 | 54k ★ | active |
 | 24 | [AI Devkit](https://tashan.sh/capability/plugin-codeaholicguy-ai-devkit-ai-devkit.html) | 59 | 2k ★ | active |
 | 25 | [Scf](https://tashan.sh/capability/pkg-mcp-server-scf.html) | 59 | 283/wk | active |
-| 26 | [Cookiy](https://tashan.sh/capability/plugin-cookiy-ai-user-research-skill-cookiy.html) | 57 | 1k ★ | active |
+| 26 | [Cookiy](https://tashan.sh/capability/plugin-cookiy-ai-user-research-skill-cookiy.html) | 56 | 1k ★ | active |
 | 27 | [Adversarial Spec](https://tashan.sh/capability/plugin-zscole-adversarial-spec-adversarial-spec.html) | 52 | 554 ★ | stable |
 | 28 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 50 | 326 ★ | active |
 | 29 | [Linear Claude Skill](https://tashan.sh/capability/plugin-wrsmith108-linear-claude-skill-linear-claude-skill.html) | 48 | 118 ★ | active |
-| 30 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 48 | 18 ★ | active |
+| 30 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 47 | 18 ★ | active |
 | 31 | [Jira · mulhamna](https://tashan.sh/capability/plugin-mulhamna-jira-commands-jira.html) | 46 | 46 ★ | active |
 | 32 | [Session Orchestrator](https://tashan.sh/capability/plugin-kanevry-session-orchestrator-session-orchestrator.html) | 46 | 48 ★ | active |
 | 33 | [Gangsta](https://tashan.sh/capability/plugin-kucherenko-gangsta-gangsta.html) | 46 | 67 ★ | active |
 | 34 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 46 | 256/wk | active |
-| 35 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 45 | 28 ★ | active |
-| 36 | [Karma](https://tashan.sh/capability/plugin-show-karma-skills-karma.html) | 44 | 27 ★ | active |
-| 37 | [Don Cheli Sdd Framework](https://tashan.sh/capability/plugin-doncheli-don-cheli-sdd-don-cheli-sdd-framework.html) | 44 | 56 ★ | stable |
-| 38 | [Draft](https://tashan.sh/capability/plugin-mayurpise-draft-draft.html) | 44 | 39 ★ | active |
+| 35 | [Karma](https://tashan.sh/capability/plugin-show-karma-skills-karma.html) | 44 | 27 ★ | active |
+| 36 | [Don Cheli Sdd Framework](https://tashan.sh/capability/plugin-doncheli-don-cheli-sdd-don-cheli-sdd-framework.html) | 44 | 56 ★ | stable |
+| 37 | [Draft](https://tashan.sh/capability/plugin-mayurpise-draft-draft.html) | 44 | 39 ★ | active |
+| 38 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 44 | 28 ★ | active |
 | 39 | [AI Adoption Playbook](https://tashan.sh/capability/plugin-adimango-ai-adoption-playbook-ai-adoption-playbook.html) | 43 | 20 ★ | active |
 | 40 | [Claude Ops](https://tashan.sh/capability/plugin-lifecycle-innovations-limited-claude-ops-claude-ops.html) | 43 | 20 ★ | active |
 
-Showing the top 40 of 207. The full ranked shelf is at https://tashan.sh/role/pm.html.
+Showing the top 40 of 206. The full ranked shelf is at https://tashan.sh/role/pm.html.
 
 ## What these numbers are not
 

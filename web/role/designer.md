@@ -10,7 +10,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 ## The short answer
 
 - **Visual design** — [Shadcn UI](https://tashan.sh/capability/pkg-jpisnice-shadcn-ui-mcp-server.html) · tashan score 77
-- **Animation and generated imagery** — [Comfyui](https://tashan.sh/capability/pkg-comfyui-mcp.html) · tashan score 70
+- **Animation and generated imagery** — [Comfyui](https://tashan.sh/capability/pkg-comfyui-mcp.html) · tashan score 69
 - **Design critique** — [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) · tashan score 70
 - **User research** — [Frog](https://tashan.sh/capability/pkg-frog.html) · tashan score 69
 
@@ -18,7 +18,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Comfyui](https://tashan.sh/capability/pkg-comfyui-mcp.html) | 70 | 16k/wk | active |
+| 1 | [Comfyui](https://tashan.sh/capability/pkg-comfyui-mcp.html) | 69 | 16k/wk | active |
 | 2 | [Excalidraw Skill](https://tashan.sh/capability/plugin-edwingao28-excalidraw-toolkit-excalidraw-skill.html) | 42 | 182 ★ | stable |
 | 3 | [Obsidian Visual Skills](https://tashan.sh/capability/plugin-axtonliu-axton-obsidian-visual-skills-obsidian-visual-skills.html) | 42 | 3k ★ | active |
 | 4 | [Webmotion](https://tashan.sh/capability/plugin-superhq-ai-webmotion-webmotion.html) | 38 | 5 ★ | active |
@@ -29,11 +29,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) | 70 | 51k ★ | active |
 | 10 | [Frog](https://tashan.sh/capability/pkg-frog.html) | 69 | 50k/wk | active |
 | 11 | [Figma](https://tashan.sh/capability/plugin-figma-mcp-server-guide-figma.html) | 63 | 2k ★ | active |
-| 12 | [Cookiy](https://tashan.sh/capability/plugin-cookiy-ai-user-research-skill-cookiy.html) | 57 | 1k ★ | active |
-| 13 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 51 | 137 ★ | active |
+| 12 | [Cookiy](https://tashan.sh/capability/plugin-cookiy-ai-user-research-skill-cookiy.html) | 56 | 1k ★ | active |
+| 13 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 50 | 137 ★ | active |
 | 14 | [Canva](https://tashan.sh/capability/plugin-canva-sdks-canva-skills-canva.html) | 48 | 53 ★ | active |
-| 15 | [Microcharts](https://tashan.sh/capability/pkg-microcharts-mcp.html) | 46 | 315/wk | active |
-| 16 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 45 | 28 ★ | active |
+| 15 | [Microcharts](https://tashan.sh/capability/pkg-microcharts-mcp.html) | 45 | 315/wk | active |
+| 16 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 44 | 28 ★ | active |
 | 17 | [Naksha Studio](https://tashan.sh/capability/plugin-adityaraj0421-naksha-studio-naksha-studio.html) | 43 | 302 ★ | active |
 | 18 | [Openhop](https://tashan.sh/capability/plugin-naorsabag-openhop-openhop.html) | 42 | 40 ★ | active |
 | 19 | [Inference Sh](https://tashan.sh/capability/plugin-inference-sh-skills-inference-sh.html) | 42 | 660 ★ | active |
@@ -59,7 +59,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 39 | 9 ★ | active |
 | 40 | [Mzizi](https://tashan.sh/capability/pkg-nyuchi-mzizi-mcp.html) | 38 | 43/wk | active |
 
-Showing the top 40 of 211. The full ranked shelf is at https://tashan.sh/role/designer.html.
+Showing the top 40 of 206. The full ranked shelf is at https://tashan.sh/role/designer.html.
 
 ## What these numbers are not
 

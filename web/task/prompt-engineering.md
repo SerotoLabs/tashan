@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Genshijin](https://tashan.sh/capability/plugin-interfacex-co-jp-genshijin-genshijin.html) | 52 | 287 ★ | active |
-| 2 | [Reprompter](https://tashan.sh/capability/plugin-aytuncyildizli-reprompter-reprompter.html) | 50 | 111 ★ | active |
+| 2 | [Reprompter](https://tashan.sh/capability/plugin-aytuncyildizli-reprompter-reprompter.html) | 49 | 111 ★ | active |
 | 3 | [Cxpak](https://tashan.sh/capability/plugin-barnett-studios-cxpak-cxpak.html) | 43 | 19 ★ | active |
 | 4 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 33 | 27 ★ | active |
 | 5 | [Caveman](https://tashan.sh/capability/plugin-juliusbrussee-caveman-caveman.html) | 69 | 93k ★ | active |
@@ -26,16 +26,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 13 | [Sema](https://tashan.sh/capability/plugin-emergent-wisdom-sema-sema.html) | 35 | 9 ★ | active |
 | 14 | [Gpt Image 2 Prompts](https://tashan.sh/capability/plugin-youmind-openlab-gpt-image-2-prompts-search-gpt-image-2-prompts.html) | 34 | 6 ★ | active |
 | 15 | [LLM Transpile](https://tashan.sh/capability/plugin-epicsagas-llm-transpile-llm-transpile.html) | 34 | 5 ★ | active |
-| 16 | [Agent Runway](https://tashan.sh/capability/plugin-rennf93-agent-runway-agent-runway.html) | 32 | 3 ★ | active |
-| 17 | [Ferrox Core](https://tashan.sh/capability/plugin-ferroxlabs-ferrox-factory-ferrox-core.html) | 33 | 20 ★ | active |
-| 18 | [Langfuse](https://tashan.sh/capability/plugin-langfuse-skills-langfuse.html) | 58 | 218 ★ | active |
+| 16 | [Agent Runway](https://tashan.sh/capability/plugin-rennf93-agent-runway-agent-runway.html) | 31 | 3 ★ | active |
+| 17 | [Ferrox Core](https://tashan.sh/capability/plugin-ferroxlabs-ferrox-factory-ferrox-core.html) | 32 | 20 ★ | active |
+| 18 | [Langfuse](https://tashan.sh/capability/plugin-langfuse-skills-langfuse.html) | 57 | 218 ★ | active |
 | 19 | [Prompt Engineering Skills](https://tashan.sh/capability/plugin-treylom-prompt-engineering-skills-prompt-engineering-skills.html) | 50 | 168 ★ | active |
 | 20 | [Co Dialectic](https://tashan.sh/capability/plugin-thewhyman-prompt-engineering-in-action-co-dialectic.html) | 38 | 9 ★ | active |
 | 21 | [Contextecf Codeledger](https://tashan.sh/capability/pkg-contextecf-codeledger.html) | 47 | 283/wk | active |
 | 22 | [Claude Prompts](https://tashan.sh/capability/pkg-claude-prompts.html) | 42 | 110/wk | active |
-| 23 | [Clarifyprompt](https://tashan.sh/capability/pkg-clarifyprompt-mcp.html) | 39 | 81/wk | active |
-| 24 | [Tanuki Context](https://tashan.sh/capability/pkg-tanuki-context.html) | 39 | 60/wk | active |
-| 25 | [Forkmind](https://tashan.sh/capability/pkg-forkmind.html) | 38 | 143/wk | active |
+| 23 | [Tanuki Context](https://tashan.sh/capability/pkg-tanuki-context.html) | 39 | 60/wk | active |
+| 24 | [Forkmind](https://tashan.sh/capability/pkg-forkmind.html) | 38 | 143/wk | active |
+| 25 | [Clarifyprompt](https://tashan.sh/capability/pkg-clarifyprompt-mcp.html) | 38 | 81/wk | active |
 | 26 | [Kubernetes · containers](https://tashan.sh/capability/pkg-kubernetes-mcp-server.html) | 85 | 56k/wk | active |
 | 27 | [Lean Ctx Bin](https://tashan.sh/capability/pkg-lean-ctx-bin.html) | 52 | 473/wk | active |
 | 28 | [Framework](https://tashan.sh/capability/pkg-mcp-framework.html) | 50 | 67k/wk | abandoned |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Tokensafe](https://tashan.sh/capability/pkg-tokensafe.html) | 75 | 16k/wk | active |
 | 40 | [Prompts Chat](https://tashan.sh/capability/plugin-f-prompts-chat-prompts-chat.html) | 71 | 171k ★ | active |
 
-Showing the top 40 of 96. The full ranked shelf is at https://tashan.sh/task/prompt-engineering.html.
+Showing the top 40 of 97. The full ranked shelf is at https://tashan.sh/task/prompt-engineering.html.
 
 ## What these numbers are not
 

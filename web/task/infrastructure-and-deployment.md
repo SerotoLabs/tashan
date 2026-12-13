@@ -28,8 +28,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 53 | 482 ★ | active |
 | 16 | [Neon](https://tashan.sh/capability/plugin-neondatabase-agent-skills-neon.html) | 52 | 81 ★ | active |
 | 17 | [Defang](https://tashan.sh/capability/plugin-defanglabs-defang-defang.html) | 50 | 163 ★ | active |
-| 18 | [Cloud SQL PostgreSQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-postgresql-cloud-sql-postgresql.html) | 49 | 41 ★ | active |
-| 19 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 48 | 22 ★ | active |
+| 18 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 48 | 22 ★ | active |
+| 19 | [Cloud SQL PostgreSQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-postgresql-cloud-sql-postgresql.html) | 48 | 41 ★ | active |
 | 20 | [Insforge · insforge](https://tashan.sh/capability/plugin-insforge-insforge-skills-insforge.html) | 47 | 33 ★ | active |
 | 21 | [Autocode](https://tashan.sh/capability/plugin-ilang-ai-autocode-autocode.html) | 46 | 85 ★ | active |
 | 22 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 44 | 21 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Ohmyhost](https://tashan.sh/capability/pkg-amerged-ohmyhost-mcp.html) | 71 | 3k/wk | active |
 | 40 | [Otakit](https://tashan.sh/capability/pkg-otakit-cli.html) | 66 | 3k/wk | active |
 
-Showing the top 40 of 218. The full ranked shelf is at https://tashan.sh/task/infrastructure-and-deployment.html.
+Showing the top 40 of 215. The full ranked shelf is at https://tashan.sh/task/infrastructure-and-deployment.html.
 
 ## What these numbers are not
 

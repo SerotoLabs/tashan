@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) | 70 | 51k ★ | active |
-| 2 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 45 | 28 ★ | active |
+| 2 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 44 | 28 ★ | active |
 | 3 | [Naksha Studio](https://tashan.sh/capability/plugin-adityaraj0421-naksha-studio-naksha-studio.html) | 43 | 302 ★ | active |
 | 4 | [Debate](https://tashan.sh/capability/plugin-agent-sh-debate-debate.html) | 37 | 3 ★ | active |
 | 5 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 39 | 9 ★ | active |

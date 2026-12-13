@@ -15,14 +15,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Gogcli MCP Sheets](https://tashan.sh/capability/pkg-gogcli-mcp-sheets.html) | 49 | 212/wk | active |
 | 3 | [Carbone Skill](https://tashan.sh/capability/plugin-carboneio-carbone-skill-carbone-skill.html) | 35 | 4 ★ | active |
 | 4 | [Gogcli MCP Docs](https://tashan.sh/capability/pkg-gogcli-mcp-docs.html) | 59 | 354/wk | active |
-| 5 | [Gogcli MCP Slides](https://tashan.sh/capability/pkg-gogcli-mcp-slides.html) | 58 | 264/wk | active |
+| 5 | [Gogcli MCP Slides](https://tashan.sh/capability/pkg-gogcli-mcp-slides.html) | 57 | 264/wk | active |
 | 6 | [Htmlify](https://tashan.sh/capability/plugin-zakelfassi-htmlify-htmlify.html) | 32 | 13 ★ | abandoned |
 | 7 | [pdfnative MCP — PDF/A & PDF/X-4 generation, PAdES signing & introspection](https://tashan.sh/capability/pkg-pdfnative-mcp.html) | 41 | 337/wk | active |
 | 8 | [Magictex](https://tashan.sh/capability/pkg-magictex-mcp.html) | 40 | 196/wk | active |
 | 9 | [Kordoc](https://tashan.sh/capability/pkg-kordoc.html) | 79 | 129k/wk | active |
-| 10 | [Pdfops](https://tashan.sh/capability/pkg-pdfops-mcp.html) | 41 | 353/wk | active |
+| 10 | [Pdfops](https://tashan.sh/capability/pkg-pdfops-mcp.html) | 40 | 353/wk | active |
 | 11 | [Docx · knorq](https://tashan.sh/capability/pkg-knorq-docx-mcp-server.html) | 38 | 297/wk | abandoned |
-| 12 | [Md2word](https://tashan.sh/capability/plugin-cp-yu-md2word-md2word.html) | 29 | 13 ★ | active |
+| 12 | [Md2word](https://tashan.sh/capability/plugin-cp-yu-md2word-md2word.html) | 28 | 13 ★ | active |
 | 13 | [Anymd](https://tashan.sh/capability/pkg-sylphx-anymd.html) | 78 | 28k/wk | active |
 | 14 | [Ppt Master](https://tashan.sh/capability/plugin-hugohe3-ppt-master-ppt-master.html) | 73 | 50k ★ | active |
 | 15 | [Markdown PDF Export](https://tashan.sh/capability/pkg-markdown-pdf-export.html) | 70 | 4k/wk | active |
@@ -30,8 +30,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Linkbrief](https://tashan.sh/capability/pkg-linkbrief-mcp.html) | 69 | 3k/wk | active |
 | 18 | [Truecopy](https://tashan.sh/capability/pkg-truecopy.html) | 69 | 1k/wk | active |
 | 19 | [Pdfsift](https://tashan.sh/capability/pkg-vitorsilverio-pdfsift.html) | 68 | 2k/wk | active |
-| 20 | [Olcli](https://tashan.sh/capability/pkg-aloth-olcli.html) | 68 | 1k/wk | active |
-| 21 | [Elephant: PDF AI & Docs Q&A](https://tashan.sh/capability/pkg-calypsohq-elephant-mcp-server.html) | 66 | 1k/wk | active |
+| 20 | [Sprint Review](https://tashan.sh/capability/pkg-guuskeunen-sprint-review.html) | 68 | 1k/wk | active |
+| 21 | [Elephant: PDF AI & Docs Q&A](https://tashan.sh/capability/pkg-calypsohq-elephant-mcp-server.html) | 65 | 1k/wk | active |
 | 22 | [Image PDF OCR](https://tashan.sh/capability/pkg-mambalabsdev-mcp-image-pdf-ocr.html) | 64 | 1k/wk | active |
 | 23 | [Localpdf](https://tashan.sh/capability/pkg-localpdf-mcp.html) | 64 | 979/wk | active |
 | 24 | [Matrix](https://tashan.sh/capability/pkg-matthiasnordwig-matrix-mcp.html) | 64 | 693/wk | active |
@@ -46,13 +46,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 33 | [Word To Markdown](https://tashan.sh/capability/pkg-word-to-markdown.html) | 62 | 685/wk | active |
 | 34 | [On Document](https://tashan.sh/capability/pkg-on-munseo-local.html) | 62 | 389/wk | active |
 | 35 | [Crawl](https://tashan.sh/capability/pkg-crawlapi.html) | 60 | 577/wk | active |
-| 36 | [Onyxcine PDF & OG Card API](https://tashan.sh/capability/pkg-onyxcine-pdf-mcp.html) | 60 | 513/wk | active |
-| 37 | [Geo Figure](https://tashan.sh/capability/pkg-geo-figure-mcp.html) | 60 | 360/wk | active |
-| 38 | [Office](https://tashan.sh/capability/pkg-mroffice-mcp.html) | 59 | 668/wk | active |
-| 39 | [Marmalade Open Press](https://tashan.sh/capability/pkg-marmalade-open-press.html) | 59 | 567/wk | active |
-| 40 | [Weblitz](https://tashan.sh/capability/pkg-weblitz-mcp.html) | 59 | 558/wk | active |
+| 36 | [Geo Figure](https://tashan.sh/capability/pkg-geo-figure-mcp.html) | 60 | 360/wk | active |
+| 37 | [Office](https://tashan.sh/capability/pkg-mroffice-mcp.html) | 59 | 668/wk | active |
+| 38 | [Ondevicepdf](https://tashan.sh/capability/pkg-ondevicepdf-mcp.html) | 59 | 558/wk | active |
+| 39 | [Onyxcine PDF & OG Card API](https://tashan.sh/capability/pkg-onyxcine-pdf-mcp.html) | 59 | 513/wk | active |
+| 40 | [Rentley MCP (local, npm)](https://tashan.sh/capability/pkg-rentley-mcp.html) | 59 | 417/wk | active |
 
-Showing the top 40 of 95. The full ranked shelf is at https://tashan.sh/task/document-production.html.
+Showing the top 40 of 97. The full ranked shelf is at https://tashan.sh/task/document-production.html.
 
 ## What these numbers are not
 

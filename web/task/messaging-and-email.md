@@ -11,14 +11,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Agentmail](https://tashan.sh/capability/pkg-agentmail-mcp.html) | 69 | 2k/wk | active |
+| 1 | [Agentmail](https://tashan.sh/capability/pkg-agentmail-mcp.html) | 68 | 2k/wk | active |
 | 2 | [Discord · @discord-mcp](https://tashan.sh/capability/pkg-discord-mcp-cli.html) | 46 | 289/wk | active |
 | 3 | [Discord · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-discord.html) | 46 | 2 marketplaces | — |
 | 4 | [Imessage](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-imessage.html) | 46 | 2 marketplaces | — |
 | 5 | [Lark](https://tashan.sh/capability/pkg-larksuiteoapi-lark-mcp.html) | 41 | 15k/wk | abandoned |
 | 6 | [Slack · sigmacomputing](https://tashan.sh/capability/pkg-sigmacomputing-slack-mcp-server.html) | 41 | 4k/wk | abandoned |
 | 7 | [Apple Mail](https://tashan.sh/capability/pkg-apple-mail-mcp.html) | 73 | 8k/wk | active |
-| 8 | [Patchcord](https://tashan.sh/capability/pkg-patchcord.html) | 52 | 427/wk | active |
+| 8 | [Patchcord](https://tashan.sh/capability/pkg-patchcord.html) | 51 | 427/wk | active |
 | 9 | [Mailwarden](https://tashan.sh/capability/pkg-mailwarden.html) | 51 | 323/wk | active |
 | 10 | [Microsoft Teams API](https://tashan.sh/capability/pkg-teams-api.html) | 50 | 350/wk | active |
 | 11 | [Slack · jtalk22](https://tashan.sh/capability/pkg-jtalk22-slack-mcp.html) | 47 | 262/wk | active |
@@ -36,7 +36,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [Modelcontextprotocol](https://tashan.sh/capability/pkg-atomicmail-mcp-modelcontextprotocol.html) | 56 | 358/wk | active |
 | 24 | [Agent Skill Modelcontextprotocol](https://tashan.sh/capability/pkg-atomicmail-agent-skill-modelcontextprotocol.html) | 53 | 260/wk | active |
 | 25 | [Mail · yunfeizhu](https://tashan.sh/capability/pkg-mcp-mail-server.html) | 44 | 353/wk | active |
-| 26 | [Chronary](https://tashan.sh/capability/pkg-chronary-mcp.html) | 44 | 148/wk | active |
+| 26 | [Chronary](https://tashan.sh/capability/pkg-chronary-mcp.html) | 43 | 148/wk | active |
 | 27 | [Mailkite](https://tashan.sh/capability/pkg-mailkite-mcp.html) | 43 | 95/wk | active |
 | 28 | [Easyhook](https://tashan.sh/capability/pkg-easyhook-mcp-server.html) | 40 | 210/wk | active |
 | 29 | [Outlook · rlrghb](https://tashan.sh/capability/pkg-olkcli.html) | 40 | 200/wk | active |
@@ -46,13 +46,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 33 | [Agentchannels](https://tashan.sh/capability/plugin-agentchannels-agentchannels-agentchannels.html) | 30 | 13 ★ | abandoned |
 | 34 | [Sentvia](https://tashan.sh/capability/pkg-sentvia-mcp.html) | not scored | 128/wk | abandoned |
 | 35 | [Mailgun](https://tashan.sh/capability/pkg-mailgun-mcp-server.html) | 76 | 6k/wk | active |
-| 36 | [Caldav](https://tashan.sh/capability/pkg-caldav-mcp.html) | 71 | 3k/wk | active |
-| 37 | [Sendora](https://tashan.sh/capability/pkg-sendora-mcp.html) | 71 | 3k/wk | active |
-| 38 | [Google Calendar](https://tashan.sh/capability/pkg-cocal-google-calendar-mcp.html) | 70 | 8k/wk | active |
-| 39 | [Inference Gateway](https://tashan.sh/capability/pkg-inference-gateway-cli.html) | 70 | 2k/wk | active |
-| 40 | [Buccanet](https://tashan.sh/capability/pkg-buccanet.html) | 70 | 2k/wk | active |
+| 36 | [Inference Gateway](https://tashan.sh/capability/pkg-inference-gateway-cli.html) | 72 | 3k/wk | active |
+| 37 | [Caldav](https://tashan.sh/capability/pkg-caldav-mcp.html) | 71 | 3k/wk | active |
+| 38 | [Gmail](https://tashan.sh/capability/pkg-mcp-z-mcp-gmail.html) | 71 | 3k/wk | active |
+| 39 | [Sendora](https://tashan.sh/capability/pkg-sendora-mcp.html) | 71 | 3k/wk | active |
+| 40 | [Google Calendar](https://tashan.sh/capability/pkg-cocal-google-calendar-mcp.html) | 70 | 8k/wk | active |
 
-Showing the top 40 of 176. The full ranked shelf is at https://tashan.sh/task/messaging-and-email.html.
+Showing the top 40 of 175. The full ranked shelf is at https://tashan.sh/task/messaging-and-email.html.
 
 ## What these numbers are not
 

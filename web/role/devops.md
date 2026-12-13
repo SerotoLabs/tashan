@@ -20,7 +20,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 69 | 10k/wk | active |
 | 3 | [Vercel · vercel](https://tashan.sh/capability/plugin-vercel-vercel-plugin-vercel.html) | 58 | 246 ★ | active |
 | 4 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 50 | 41 ★ | active |
-| 5 | [Langfuse Observability](https://tashan.sh/capability/plugin-langfuse-claude-observability-plugin-langfuse-observability.html) | 47 | 15 ★ | active |
+| 5 | [Langfuse Observability](https://tashan.sh/capability/plugin-langfuse-claude-observability-plugin-langfuse-observability.html) | 46 | 15 ★ | active |
 | 6 | [Cockroachdb](https://tashan.sh/capability/plugin-cockroachdb-claude-plugin-cockroachdb.html) | 42 | 3 ★ | active |
 | 7 | [Local CI](https://tashan.sh/capability/plugin-mrpuls-local-ci-local-ci.html) | 34 | 3 ★ | abandoned |
 | 8 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 81 | 20k/wk | active |
@@ -38,9 +38,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 20 | [Neon](https://tashan.sh/capability/plugin-neondatabase-agent-skills-neon.html) | 52 | 81 ★ | active |
 | 21 | [Posthog](https://tashan.sh/capability/plugin-posthog-ai-plugin-posthog.html) | 51 | 64 ★ | active |
 | 22 | [Defang](https://tashan.sh/capability/plugin-defanglabs-defang-defang.html) | 50 | 163 ★ | active |
-| 23 | [Cloud SQL PostgreSQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-postgresql-cloud-sql-postgresql.html) | 49 | 41 ★ | active |
-| 24 | [Mlflow](https://tashan.sh/capability/plugin-mlflow-skills-mlflow.html) | 49 | 61 ★ | active |
-| 25 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 48 | 22 ★ | active |
+| 23 | [Mlflow](https://tashan.sh/capability/plugin-mlflow-skills-mlflow.html) | 49 | 61 ★ | active |
+| 24 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 48 | 22 ★ | active |
+| 25 | [Cloud SQL PostgreSQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-postgresql-cloud-sql-postgresql.html) | 48 | 41 ★ | active |
 | 26 | [Insforge · insforge](https://tashan.sh/capability/plugin-insforge-insforge-skills-insforge.html) | 47 | 33 ★ | active |
 | 27 | [Autocode](https://tashan.sh/capability/plugin-ilang-ai-autocode-autocode.html) | 46 | 85 ★ | active |
 | 28 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 44 | 21 ★ | active |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Basicdeploy](https://tashan.sh/capability/pkg-basicdeploy-mcp.html) | 38 | 97/wk | active |
 | 40 | [Graylog Log Search](https://tashan.sh/capability/plugin-pranavj17-mcp-server-graylog-graylog-log-search.html) | 37 | 6 ★ | active |
 
-Showing the top 40 of 289. The full ranked shelf is at https://tashan.sh/role/devops.html.
+Showing the top 40 of 286. The full ranked shelf is at https://tashan.sh/role/devops.html.
 
 ## What these numbers are not
 

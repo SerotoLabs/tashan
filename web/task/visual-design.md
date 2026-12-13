@@ -18,8 +18,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) | 70 | 51k ★ | active |
 | 6 | [Figma](https://tashan.sh/capability/plugin-figma-mcp-server-guide-figma.html) | 63 | 2k ★ | active |
 | 7 | [Canva](https://tashan.sh/capability/plugin-canva-sdks-canva-skills-canva.html) | 48 | 53 ★ | active |
-| 8 | [Microcharts](https://tashan.sh/capability/pkg-microcharts-mcp.html) | 46 | 315/wk | active |
-| 9 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 45 | 28 ★ | active |
+| 8 | [Microcharts](https://tashan.sh/capability/pkg-microcharts-mcp.html) | 45 | 315/wk | active |
+| 9 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 44 | 28 ★ | active |
 | 10 | [Naksha Studio](https://tashan.sh/capability/plugin-adityaraj0421-naksha-studio-naksha-studio.html) | 43 | 302 ★ | active |
 | 11 | [Openhop](https://tashan.sh/capability/plugin-naorsabag-openhop-openhop.html) | 42 | 40 ★ | active |
 | 12 | [Bridge Ds](https://tashan.sh/capability/plugin-noemuch-bridge-bridge-ds.html) | 41 | 155 ★ | stable |
@@ -36,23 +36,23 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 39 | 9 ★ | active |
 | 24 | [Mzizi](https://tashan.sh/capability/pkg-nyuchi-mzizi-mcp.html) | 38 | 43/wk | active |
 | 25 | [UI Theme Designer](https://tashan.sh/capability/plugin-sap-ui-theme-designer-plugins-for-coding-agents-ui-theme-designer.html) | 37 | 1 ★ | active |
-| 26 | [Pluginos Figma Operations Platform](https://tashan.sh/capability/plugin-lsdimi-pluginos-pluginos-figma-operations-platform.html) | 36 | 2 ★ | active |
+| 26 | [Frontend Design · anthropics](https://tashan.sh/capability/skill-anthropics-frontend-design.html) | not scored | 6 repos | active |
 | 27 | [Magicpath](https://tashan.sh/capability/plugin-magicpathai-agent-skills-magicpath.html) | 47 | 84 ★ | active |
 | 28 | [Figma Console](https://tashan.sh/capability/pkg-figma-console-mcp.html) | 88 | 77k/wk | active |
 | 29 | [Accessibility Scanner](https://tashan.sh/capability/pkg-mcp-accessibility-scanner.html) | 73 | 6k/wk | active |
 | 30 | [Raven](https://tashan.sh/capability/pkg-raven-mcp.html) | 55 | 184/wk | active |
-| 31 | [Figma MCP Express](https://tashan.sh/capability/pkg-figma-mcp-express.html) | 42 | 154/wk | active |
-| 32 | [Identityforge](https://tashan.sh/capability/pkg-identityforge.html) | 42 | 108/wk | active |
-| 33 | [Figma Edit](https://tashan.sh/capability/pkg-figma-edit-mcp.html) | 41 | 197/wk | active |
+| 31 | [Figma Edit](https://tashan.sh/capability/pkg-figma-edit-mcp.html) | 41 | 197/wk | active |
+| 32 | [Figma MCP Express](https://tashan.sh/capability/pkg-figma-mcp-express.html) | 41 | 154/wk | active |
+| 33 | [Identityforge](https://tashan.sh/capability/pkg-identityforge.html) | 41 | 108/wk | active |
 | 34 | [Agentic Design System](https://tashan.sh/capability/pkg-ads-mcp.html) | 40 | 277/wk | active |
 | 35 | [Figma · planetabhi](https://tashan.sh/capability/pkg-figma-mcp-server.html) | 59 | 779/wk | active |
 | 36 | [Rivemcp](https://tashan.sh/capability/pkg-rivemcp.html) | 51 | 362/wk | active |
 | 37 | [Stitch](https://tashan.sh/capability/pkg-stitch-mcp.html) | 43 | 391/wk | stable |
 | 38 | [Figma Relai](https://tashan.sh/capability/pkg-figma-relai.html) | 43 | 113/wk | active |
 | 39 | [Accessibility Scanner · Bishop81](https://tashan.sh/capability/pkg-accessibility-scanner-mcp.html) | 40 | 204/wk | active |
-| 40 | [Figma MCP Rust](https://tashan.sh/capability/pkg-alvinindra-figma-mcp-rust.html) | 40 | 99/wk | active |
+| 40 | [Figma MCP Rust](https://tashan.sh/capability/pkg-alvinindra-figma-mcp-rust.html) | 39 | 99/wk | active |
 
-Showing the top 40 of 101. The full ranked shelf is at https://tashan.sh/task/visual-design.html.
+Showing the top 40 of 100. The full ranked shelf is at https://tashan.sh/task/visual-design.html.
 
 ## What these numbers are not
 

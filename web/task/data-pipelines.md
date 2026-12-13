@@ -38,7 +38,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 25 | [Bigtable](https://tashan.sh/capability/plugin-googlecloudplatform-cloud-bigtable-ecosystem-bigtable.html) | 43 | 20 ★ | active |
 | 26 | [Versori Skills](https://tashan.sh/capability/plugin-versori-cli-versori-skills.html) | 41 | 12 ★ | active |
 | 27 | [Scylladb](https://tashan.sh/capability/plugin-scylladb-agent-skills-scylladb.html) | 39 | 6 ★ | active |
-| 28 | [Altimate Code](https://tashan.sh/capability/plugin-altimateai-altimate-claude-plugin-altimate-code.html) | 35 | 3 ★ | active |
+| 28 | [Altimate Code](https://tashan.sh/capability/plugin-altimateai-altimate-claude-plugin-altimate-code.html) | 34 | 3 ★ | active |
 | 29 | [Agentia MCP Server by Copado](https://tashan.sh/capability/pkg-copado-agentia-cli.html) | 77 | 4k/wk | active |
 | 30 | [Launch Kit](https://tashan.sh/capability/pkg-launchsecure-launch-kit.html) | 69 | 2k/wk | active |
 | 31 | [Grape Kit](https://tashan.sh/capability/pkg-grape-dev-grape-kit.html) | 69 | 372/wk | active |

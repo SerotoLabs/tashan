@@ -3,10 +3,10 @@
  "all": {
   "full": 1122,
   "grade": 3817,
-  "n": 154400,
-  "scan": 11498,
-  "score": 92487,
-  "task": 6091
+  "n": 155675,
+  "scan": 11609,
+  "score": 93120,
+  "task": 6118
  },
  "axes": [
   {
@@ -34,7 +34,7 @@
   "graded_pct": 24,
   "scanned_pct": 100,
   "scored_pct": 97,
-  "tasked_pct": 50,
+  "tasked_pct": 49,
   "tier": "top1000"
  },
  "queue": [
@@ -160,6 +160,15 @@
    "name": "@modelcontextprotocol/server-everything"
   },
   {
+   "downloads": 306903,
+   "id": "pkg:@raishin/vanguard-frontier-agentic",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "@raishin/vanguard-frontier-agentic"
+  },
+  {
    "downloads": 287514,
    "id": "pkg:@azure-devops/mcp",
    "kind": "npm",
@@ -244,15 +253,6 @@
     "grade"
    ],
    "name": "@modelcontextprotocol/server-slack"
-  },
-  {
-   "downloads": 173562,
-   "id": "pkg:@raishin/vanguard-frontier-agentic",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@raishin/vanguard-frontier-agentic"
   },
   {
    "downloads": 173273,
@@ -427,12 +427,12 @@
    "task": 69
   },
   "top1000": {
-   "full": 190,
-   "grade": 237,
+   "full": 191,
+   "grade": 239,
    "n": 1000,
    "scan": 1000,
    "score": 970,
-   "task": 500
+   "task": 492
   }
  }
 }

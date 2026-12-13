@@ -23,15 +23,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 46 | 14 ★ | active |
 | 6 | [SEO Skills](https://tashan.sh/capability/plugin-seranking-seo-skills-seo-skills.html) | 46 | 100 ★ | active |
 | 7 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 44 | 381 ★ | active |
-| 8 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 43 | 32 ★ | active |
+| 8 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 42 | 32 ★ | active |
 | 9 | [Ru Text](https://tashan.sh/capability/plugin-talkstream-ru-text-ru-text.html) | 40 | 169 ★ | active |
 | 10 | [Natural Japanese](https://tashan.sh/capability/plugin-coji-natural-japanese-natural-japanese.html) | 36 | 123 ★ | active |
 | 11 | [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) | 71 | 5k/wk | active |
 | 12 | [Docusaurus Plugin](https://tashan.sh/capability/pkg-docusaurus-plugin-mcp-server.html) | 69 | 8k/wk | active |
 | 13 | [Imqueue](https://tashan.sh/capability/pkg-imqueue-mcp.html) | 56 | 315/wk | active |
 | 14 | [Sanity](https://tashan.sh/capability/plugin-sanity-io-agent-toolkit-sanity.html) | 55 | 168 ★ | active |
-| 15 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 51 | 137 ★ | active |
-| 16 | [Claude Blog](https://tashan.sh/capability/plugin-agricidaniel-claude-blog-claude-blog.html) | 51 | 1k ★ | active |
+| 15 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 50 | 137 ★ | active |
+| 16 | [Claude Blog](https://tashan.sh/capability/plugin-agricidaniel-claude-blog-claude-blog.html) | 50 | 1k ★ | active |
 | 17 | [Gogcli MCP Sheets](https://tashan.sh/capability/pkg-gogcli-mcp-sheets.html) | 49 | 212/wk | active |
 | 18 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 48 | 167 ★ | active |
 | 19 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 45 | 238 ★ | active |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [AI Slop](https://tashan.sh/capability/plugin-se-uhd-ai-slop-skill-ai-slop.html) | 30 | 8 ★ | active |
 | 40 | [Kroki Diagrams](https://tashan.sh/capability/plugin-smoldrago-kroki-diagrams-kroki-diagrams.html) | 27 | 5 ★ | active |
 
-Showing the top 40 of 223. The full ranked shelf is at https://tashan.sh/role/writer.html.
+Showing the top 40 of 225. The full ranked shelf is at https://tashan.sh/role/writer.html.
 
 ## What these numbers are not
 

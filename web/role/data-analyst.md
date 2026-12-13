@@ -9,14 +9,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 ## The short answer
 
-- **Database access** — [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server.html) · tashan score 85
+- **Database access** — [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server.html) · tashan score 84
 - **Dashboards and reporting** — [Power BI Authoring MCP Server (Local)](https://tashan.sh/capability/pkg-microsoft-powerbi-modeling-mcp.html) · tashan score 73
 
 ## Ranked
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server.html) | 85 | 256k/wk | active |
+| 1 | [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server.html) | 84 | 256k/wk | active |
 | 2 | [DuckDB Skills](https://tashan.sh/capability/plugin-duckdb-duckdb-skills-duckdb-skills.html) | 56 | 523 ★ | stable |
 | 3 | [Growthbook · growthbook](https://tashan.sh/capability/plugin-growthbook-skills-growthbook.html) | 47 | 18 ★ | active |
 | 4 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 46 | 14 ★ | active |
@@ -30,13 +30,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Gyoshu](https://tashan.sh/capability/plugin-yeachan-heo-my-jogyo-gyoshu.html) | 49 | 240 ★ | stable |
 | 13 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 49 | 23 ★ | active |
 | 14 | [Sentio AI Kit](https://tashan.sh/capability/plugin-sentioxyz-sentio-ai-kit-sentio-ai-kit.html) | 46 | 100 ★ | active |
-| 15 | [Microcharts](https://tashan.sh/capability/pkg-microcharts-mcp.html) | 46 | 315/wk | active |
-| 16 | [Probabl Skills](https://tashan.sh/capability/plugin-probabl-ai-skills-probabl-skills.html) | 46 | 74 ★ | active |
+| 15 | [Probabl Skills](https://tashan.sh/capability/plugin-probabl-ai-skills-probabl-skills.html) | 46 | 74 ★ | active |
+| 16 | [Microcharts](https://tashan.sh/capability/pkg-microcharts-mcp.html) | 45 | 315/wk | active |
 | 17 | [Census · cyanheads](https://tashan.sh/capability/pkg-cyanheads-census-mcp-server.html) | 42 | 104/wk | active |
-| 18 | [Altertable](https://tashan.sh/capability/plugin-altertable-ai-skills-altertable.html) | 40 | 7 ★ | active |
-| 19 | [Pigment](https://tashan.sh/capability/plugin-gopigment-ai-plugins-pigment.html) | 40 | 12 ★ | active |
-| 20 | [Alation](https://tashan.sh/capability/plugin-alation-alation-plugins-alation.html) | 39 | 6 ★ | active |
-| 21 | [Stata](https://tashan.sh/capability/pkg-aliveranme-stata-mcp.html) | 39 | 87/wk | active |
+| 18 | [Alation](https://tashan.sh/capability/plugin-alation-alation-plugins-alation.html) | 39 | 6 ★ | active |
+| 19 | [Altertable](https://tashan.sh/capability/plugin-altertable-ai-skills-altertable.html) | 39 | 7 ★ | active |
+| 20 | [Stata](https://tashan.sh/capability/pkg-aliveranme-stata-mcp.html) | 39 | 87/wk | active |
+| 21 | [Pigment](https://tashan.sh/capability/plugin-gopigment-ai-plugins-pigment.html) | 39 | 12 ★ | active |
 | 22 | [Qmt Skills](https://tashan.sh/capability/plugin-dfkai-xtquantai-qmt-skills.html) | 35 | 151 ★ | stable |
 | 23 | [Everyday Causal Skills](https://tashan.sh/capability/plugin-robsontigre-everyday-causal-skills-everyday-causal-skills.html) | 34 | 59 ★ | active |
 | 24 | [Adspirer Ads Agent](https://tashan.sh/capability/plugin-amekala-adspirer-mcp-plugin-adspirer-ads-agent.html) | 34 | 3 ★ | active |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [RegiaBI apps](https://tashan.sh/capability/pkg-bicharts-chart-mcp.html) | 37 | 70/wk | active |
 | 40 | [Windsor AI](https://tashan.sh/capability/plugin-windsor-ai-claude-windsor-ai-plugin-windsor-ai.html) | 36 | 0 ★ | active |
 
-Showing the top 40 of 208. The full ranked shelf is at https://tashan.sh/role/data-analyst.html.
+Showing the top 40 of 209. The full ranked shelf is at https://tashan.sh/role/data-analyst.html.
 
 ## What these numbers are not
 

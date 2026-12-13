@@ -18,7 +18,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 75 | 2k/wk | active |
 | 6 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 69 | 1k/wk | active |
 | 7 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 68 | 54k ★ | active |
-| 8 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 48 | 18 ★ | active |
+| 8 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 47 | 18 ★ | active |
 | 9 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 46 | 256/wk | active |
 | 10 | [Eurostat · cyanheads](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 43 | 214/wk | active |
 | 11 | [Llamaventures](https://tashan.sh/capability/pkg-llamaventures-cli.html) | 43 | 125/wk | active |
@@ -27,7 +27,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 14 | [Parallax](https://tashan.sh/capability/plugin-bencharoenwong-parallax-workflows-parallax.html) | 37 | 3 ★ | active |
 | 15 | [Deepmiro](https://tashan.sh/capability/plugin-kakarot-dev-deepmiro-deepmiro.html) | 34 | 7 ★ | abandoned |
 | 16 | [Product Org OS](https://tashan.sh/capability/plugin-yohayetsion-product-org-os-product-org-os.html) | 32 | 4 ★ | active |
-| 17 | [Aventure](https://tashan.sh/capability/pkg-aventurevc-mcp-server.html) | 74 | 11k/wk | active |
+| 17 | [Aventure](https://tashan.sh/capability/pkg-aventurevc-mcp-server.html) | 74 | 10k/wk | active |
 | 18 | [Xrpl Utilities](https://tashan.sh/capability/pkg-xrpl-utilities-mcp.html) | 44 | 73/wk | active |
 | 19 | [Bigdata Com](https://tashan.sh/capability/plugin-bigdata-com-bigdata-plugins-marketplace-bigdata-com.html) | 38 | 2 ★ | abandoned |
 | 20 | [Barker Stablecoin Skills](https://tashan.sh/capability/plugin-ybsbarker-barker-stablecoin-skills-barker-stablecoin-skills.html) | 37 | 3 ★ | active |

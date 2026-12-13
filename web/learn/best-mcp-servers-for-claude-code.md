@@ -1,7 +1,7 @@
 # Best MCP servers for Claude Code (2026)
 
 Canonical: https://tashan.sh/learn/best-mcp-servers-for-claude-code
-Measured: 2026-12-12
+Measured: 2026-12-13
 Source: tashan (https://tashan.sh)
 
 > **Quick answer.** The most widely adopted and actively maintained MCP servers for Claude Code right now, by measured tashan score (upkeep + freshness, gated by real adoption): **context7**, **chrome-devtools**, and **filesystem** lead. The full ranked list below updates from public evidence — not stars, not sponsorships.
@@ -14,8 +14,8 @@ Ranked by tashan's tashan score — computed from npm downloads, release cadence
 | --- | --- | --- | --- | --- |
 | 1 | filesystem | 98.0 | thin | 1.4M/wk |
 | 2 | @upstash/context7 | 98.0 | deep | 1.8M/wk |
-| 3 | memory | 97.0 | — | 212k/wk |
-| 4 | @supabase/mcp-server-supabase | 97.0 | solid | 139k/wk |
+| 3 | @supabase/mcp-server-supabase | 97.0 | solid | 139k/wk |
+| 4 | memory | 96.0 | — | 212k/wk |
 | 5 | sequential-thinking | 92.0 | — | 273k/wk |
 | 6 | everything | 92.0 | — | 329k/wk |
 | 7 | firecrawl | 91.0 | solid | 73k/wk |

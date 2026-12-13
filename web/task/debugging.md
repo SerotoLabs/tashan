@@ -14,7 +14,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) | 89 | 3.3m/wk | active |
 | 2 | [React Native AI DevTools](https://tashan.sh/capability/pkg-react-native-ai-devtools.html) | 74 | 8k/wk | active |
 | 3 | [Execbro](https://tashan.sh/capability/pkg-execbro.html) | 71 | 2k/wk | active |
-| 4 | [Noosphere](https://tashan.sh/capability/plugin-jinning6-noosphere-noosphere.html) | 46 | 18 ★ | active |
+| 4 | [Noosphere](https://tashan.sh/capability/plugin-jinning6-noosphere-noosphere.html) | 45 | 18 ★ | active |
 | 5 | [Superpowers](https://tashan.sh/capability/plugin-obra-superpowers-superpowers.html) | 72 | 269k ★ | active |
 | 6 | [Teamcity CLI](https://tashan.sh/capability/plugin-jetbrains-teamcity-cli-teamcity-cli.html) | 53 | 119 ★ | active |
 | 7 | [Domscribe](https://tashan.sh/capability/plugin-patchorbit-domscribe-domscribe.html) | 47 | 179 ★ | active |

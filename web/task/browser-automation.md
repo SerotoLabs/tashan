@@ -35,14 +35,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 22 | [Actionbook](https://tashan.sh/capability/plugin-actionbook-actionbook-actionbook.html) | 58 | 2k ★ | active |
 | 23 | [Tinyfish](https://tashan.sh/capability/plugin-tinyfish-io-tinyfish-web-agent-integrations-tinyfish.html) | 44 | 14 ★ | active |
 | 24 | [Cypress · cypress-io](https://tashan.sh/capability/plugin-cypress-io-ai-toolkit-cypress.html) | 43 | 37 ★ | active |
-| 25 | [Browser Act](https://tashan.sh/capability/plugin-browser-act-claude-code-browser-act-browser-act.html) | 37 | 21 ★ | active |
+| 25 | [Browser Act](https://tashan.sh/capability/plugin-browser-act-claude-code-browser-act-browser-act.html) | 36 | 21 ★ | active |
 | 26 | [Bowmark](https://tashan.sh/capability/pkg-bowmark-mcp.html) | not scored | 82/wk | abandoned |
 | 27 | [Accessibility Scanner](https://tashan.sh/capability/pkg-mcp-accessibility-scanner.html) | 73 | 6k/wk | active |
 | 28 | [Safari](https://tashan.sh/capability/pkg-safari-mcp.html) | 67 | 1k/wk | active |
 | 29 | [Desktop Touch](https://tashan.sh/capability/pkg-harusame64-desktop-touch-mcp.html) | 48 | 286/wk | active |
 | 30 | [Machine Bridge](https://tashan.sh/capability/pkg-machine-bridge-mcp.html) | 46 | 588/wk | active |
 | 31 | [Pagebolt](https://tashan.sh/capability/pkg-pagebolt-mcp.html) | 45 | 349/wk | active |
-| 32 | [Crawlio Browser](https://tashan.sh/capability/pkg-crawlio-browser.html) | 45 | 234/wk | active |
+| 32 | [Crawlio Browser](https://tashan.sh/capability/pkg-crawlio-browser.html) | 44 | 234/wk | active |
 | 33 | [Sidebutton · sidebutton](https://tashan.sh/capability/pkg-sidebutton.html) | 42 | 174/wk | active |
 | 34 | [Camoufox · RobithYusuf](https://tashan.sh/capability/pkg-mcp-camoufox.html) | 42 | 83/wk | active |
 | 35 | [Getcourse](https://tashan.sh/capability/pkg-getcourse-mcp.html) | 38 | 37/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Cloakbrowser](https://tashan.sh/capability/pkg-cloakbrowser-mcp.html) | 47 | 231/wk | active |
 | 40 | [Camofox Browser](https://tashan.sh/capability/pkg-camofox-browser.html) | 46 | 298/wk | active |
 
-Showing the top 40 of 166. The full ranked shelf is at https://tashan.sh/task/browser-automation.html.
+Showing the top 40 of 168. The full ranked shelf is at https://tashan.sh/task/browser-automation.html.
 
 ## What these numbers are not
 

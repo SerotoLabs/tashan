@@ -12,15 +12,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) | 81 | 24k/wk | active |
-| 2 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 68 | 5k/wk | active |
+| 2 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 66 | 3k/wk | active |
 | 3 | [Huly](https://tashan.sh/capability/pkg-firfi-huly-mcp.html) | 51 | 387/wk | active |
 | 4 | [Vikunja Fastmcp](https://tashan.sh/capability/pkg-vikunja-fastmcp.html) | 46 | 306/wk | active |
-| 5 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 45 | 191 ★ | active |
+| 5 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 44 | 191 ★ | active |
 | 6 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 40 | 3 ★ | active |
 | 7 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 40 | 10 ★ | active |
 | 8 | [Dominion Flow](https://tashan.sh/capability/plugin-thierryn-fire-flow-dominion-flow.html) | 32 | 77 ★ | active |
 | 9 | [Astravue](https://tashan.sh/capability/plugin-astravueorg-astravue-mcp-server-astravue.html) | 32 | 12 ★ | abandoned |
-| 10 | [GitLab](https://tashan.sh/capability/pkg-zereight-mcp-gitlab.html) | 79 | 175k/wk | active |
+| 10 | [GitLab](https://tashan.sh/capability/pkg-zereight-mcp-gitlab.html) | 78 | 175k/wk | active |
 | 11 | [Mattpocock Skills](https://tashan.sh/capability/plugin-mattpocock-skills-mattpocock-skills.html) | 69 | 191k ★ | active |
 | 12 | [AI Devkit](https://tashan.sh/capability/plugin-codeaholicguy-ai-devkit-ai-devkit.html) | 59 | 2k ★ | active |
 | 13 | [Linear Claude Skill](https://tashan.sh/capability/plugin-wrsmith108-linear-claude-skill-linear-claude-skill.html) | 48 | 118 ★ | active |
@@ -32,8 +32,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Omnifocus MCP Enhanced](https://tashan.sh/capability/pkg-omnifocus-mcp-enhanced.html) | 41 | 94/wk | active |
 | 20 | [Game Of Cards](https://tashan.sh/capability/plugin-zauberzeug-game-of-cards-game-of-cards.html) | 39 | 6 ★ | active |
 | 21 | [Agent Estimate](https://tashan.sh/capability/plugin-haoranc-agent-estimate-agent-estimate.html) | 36 | 3 ★ | active |
-| 22 | [Coordinator Claude](https://tashan.sh/capability/plugin-oduffy-delphi-coordinator-claude-coordinator-claude.html) | 33 | 5 ★ | active |
-| 23 | [Next Task](https://tashan.sh/capability/plugin-agent-sh-next-task-next-task.html) | 33 | 4 ★ | active |
+| 22 | [Next Task](https://tashan.sh/capability/plugin-agent-sh-next-task-next-task.html) | 33 | 4 ★ | active |
+| 23 | [Coordinator Claude](https://tashan.sh/capability/plugin-oduffy-delphi-coordinator-claude-coordinator-claude.html) | 32 | 5 ★ | active |
 | 24 | [Prd Ce](https://tashan.sh/capability/plugin-mattgierhart-prd-driven-context-engineering-prd-ce.html) | 50 | 205 ★ | active |
 | 25 | [Asana](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-asana.html) | 46 | 2 marketplaces | — |
 | 26 | [GitHub · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-github.html) | 46 | 2 marketplaces | — |
@@ -41,18 +41,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 28 | [Linear · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-linear.html) | 46 | 2 marketplaces | — |
 | 29 | [Sq](https://tashan.sh/capability/plugin-derekstride-sq-sq.html) | 41 | 13 ★ | active |
 | 30 | [The H AI K U Method](https://tashan.sh/capability/plugin-gigsmart-haiku-method-the-h-ai-k-u-method.html) | 38 | 24 ★ | abandoned |
-| 31 | [Shipyard · Acendas](https://tashan.sh/capability/plugin-acendas-shipyard-shipyard.html) | 36 | 2 ★ | active |
-| 32 | [Belmont](https://tashan.sh/capability/plugin-blake-simpson-belmont-belmont.html) | 34 | 4 ★ | abandoned |
-| 33 | [Pm AI Partner Framework](https://tashan.sh/capability/plugin-ahmedkhaledmohamed-pm-ai-partner-framework-pm-ai-partner-framework.html) | 33 | 5 ★ | active |
-| 34 | [8 Habit AI Dev](https://tashan.sh/capability/plugin-pitimon-8-habit-ai-dev-8-habit-ai-dev.html) | 33 | 3 ★ | active |
-| 35 | [Atlassian · atlassian](https://tashan.sh/capability/plugin-atlassian-atlassian-mcp-server-atlassian.html) | 61 | 911 ★ | active |
-| 36 | [Shortcut](https://tashan.sh/capability/pkg-shortcut-mcp.html) | 60 | 15k/wk | active |
-| 37 | [Airtable · airtable](https://tashan.sh/capability/plugin-airtable-skills-airtable.html) | 49 | 38 ★ | active |
-| 38 | [Gsd Plugin](https://tashan.sh/capability/plugin-jnuyens-gsd-plugin-gsd-plugin.html) | 48 | 84 ★ | active |
-| 39 | [AI Team OS](https://tashan.sh/capability/plugin-cronusl-1141-ai-company-ai-team-os.html) | 46 | 326 ★ | active |
-| 40 | [Rk Skills](https://tashan.sh/capability/plugin-richkuo-rk-skills-rk-skills.html) | 46 | 43 ★ | active |
+| 31 | [Belmont](https://tashan.sh/capability/plugin-blake-simpson-belmont-belmont.html) | 34 | 4 ★ | abandoned |
+| 32 | [Pm AI Partner Framework](https://tashan.sh/capability/plugin-ahmedkhaledmohamed-pm-ai-partner-framework-pm-ai-partner-framework.html) | 33 | 5 ★ | active |
+| 33 | [8 Habit AI Dev](https://tashan.sh/capability/plugin-pitimon-8-habit-ai-dev-8-habit-ai-dev.html) | 32 | 3 ★ | active |
+| 34 | [Atlassian · atlassian](https://tashan.sh/capability/plugin-atlassian-atlassian-mcp-server-atlassian.html) | 61 | 911 ★ | active |
+| 35 | [Shortcut](https://tashan.sh/capability/pkg-shortcut-mcp.html) | 58 | 11k/wk | active |
+| 36 | [Airtable · airtable](https://tashan.sh/capability/plugin-airtable-skills-airtable.html) | 49 | 38 ★ | active |
+| 37 | [Gsd Plugin](https://tashan.sh/capability/plugin-jnuyens-gsd-plugin-gsd-plugin.html) | 48 | 84 ★ | active |
+| 38 | [AI Team OS](https://tashan.sh/capability/plugin-cronusl-1141-ai-company-ai-team-os.html) | 46 | 326 ★ | active |
+| 39 | [Rk Skills](https://tashan.sh/capability/plugin-richkuo-rk-skills-rk-skills.html) | 45 | 43 ★ | active |
+| 40 | [Supply Chain Skills](https://tashan.sh/capability/plugin-kishorkukreja-awesome-supply-chain-supply-chain-skills.html) | 44 | 51 ★ | stable |
 
-Showing the top 40 of 93. The full ranked shelf is at https://tashan.sh/task/project-management.html.
+Showing the top 40 of 91. The full ranked shelf is at https://tashan.sh/task/project-management.html.
 
 ## What these numbers are not
 

@@ -1,10 +1,10 @@
 # How many MCP servers charge agents per call?
 
 Canonical: https://tashan.sh/learn/mcp-servers-that-charge-agents
-Measured: 2026-12-12
+Measured: 2026-12-13
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** **264** of the **13,598** capabilities tashan tracks mention **x402** in their own npm description, and **307** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
+> **Quick answer.** **263** of the **13,602** capabilities tashan tracks mention **x402** in their own npm description, and **305** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
 
 ## Which ones, by adoption?
 

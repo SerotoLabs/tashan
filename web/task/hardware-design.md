@@ -16,12 +16,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Flexcompute](https://tashan.sh/capability/plugin-flexcompute-plugin-marketplace-flexcompute.html) | 37 | 5 ★ | active |
 | 4 | [Cwc Makers](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-cwc-makers.html) | 46 | 2 marketplaces | — |
 | 5 | [Easyeda MCP Pro](https://tashan.sh/capability/pkg-easyeda-mcp-pro.html) | 45 | 466/wk | active |
-| 6 | [Bringup](https://tashan.sh/capability/pkg-bringup-mcp.html) | 63 | 964/wk | active |
-| 7 | [Malaysia Payroll](https://tashan.sh/capability/pkg-malaysia-payroll-mcp.html) | 63 | 598/wk | active |
-| 8 | [Copperflow](https://tashan.sh/capability/pkg-copperflow.html) | 57 | 157/wk | active |
-| 9 | [pcb review audit Audit](https://tashan.sh/capability/pkg-mrfentmen-pcb-review-audit-mcp.html) | 51 | 98/wk | active |
-| 10 | [Embedcalc](https://tashan.sh/capability/pkg-embedcalc-mcp.html) | 41 | 208/wk | active |
-| 11 | [Rftools](https://tashan.sh/capability/pkg-rftools-mcp.html) | 37 | 151/wk | active |
+| 6 | [Consumer Electronics Research](https://tashan.sh/capability/pkg-openanysi-consumer-electronics-research-mcp.html) | 65 | 361/wk | active |
+| 7 | [Bringup](https://tashan.sh/capability/pkg-bringup-mcp.html) | 63 | 964/wk | active |
+| 8 | [Malaysia Payroll](https://tashan.sh/capability/pkg-malaysia-payroll-mcp.html) | 63 | 723/wk | active |
+| 9 | [Copperflow](https://tashan.sh/capability/pkg-copperflow.html) | 57 | 157/wk | active |
+| 10 | [pcb review audit Audit](https://tashan.sh/capability/pkg-mrfentmen-pcb-review-audit-mcp.html) | 50 | 98/wk | active |
+| 11 | [Embedcalc](https://tashan.sh/capability/pkg-embedcalc-mcp.html) | 41 | 208/wk | active |
+| 12 | [Rftools](https://tashan.sh/capability/pkg-rftools-mcp.html) | 37 | 151/wk | active |
 
 ## What these numbers are not
 

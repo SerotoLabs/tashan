@@ -1,7 +1,7 @@
 # How to compare MCP server upkeep and adoption
 
 Canonical: https://tashan.sh/learn/mcp-fuwuqi-tuijian
-Measured: 2026-12-12
+Measured: 2026-12-13
 Source: tashan (https://tashan.sh)
 
 > **Quick answer.** Start with the work you need to do. Compare the candidate servers’ recent releases, measured use and known advisories, then inspect the installation instructions for your host.
@@ -12,8 +12,8 @@ Source: tashan (https://tashan.sh)
 | --- | --- | --- | --- | --- |
 | 1 | filesystem | 98.0 | thin | 1.4M/wk |
 | 2 | @upstash/context7 | 98.0 | deep | 1.8M/wk |
-| 3 | memory | 97.0 | — | 212k/wk |
-| 4 | @supabase/mcp-server-supabase | 97.0 | solid | 139k/wk |
+| 3 | @supabase/mcp-server-supabase | 97.0 | solid | 139k/wk |
+| 4 | memory | 96.0 | — | 212k/wk |
 | 5 | sequential-thinking | 92.0 | — | 273k/wk |
 | 6 | everything | 92.0 | — | 329k/wk |
 | 7 | firecrawl | 91.0 | solid | 73k/wk |

@@ -18,10 +18,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Mnemopay](https://tashan.sh/capability/plugin-mnemopay-mnemopay-sdk-mnemopay.html) | 37 | 6 ★ | active |
 | 6 | [Paddle · paddlehq](https://tashan.sh/capability/plugin-paddlehq-paddle-agent-skills-paddle.html) | 37 | 3 ★ | active |
 | 7 | [Tres Finance Plugin](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-tres-finance-plugin.html) | 42 | 1 marketplaces | — |
-| 8 | [Q402](https://tashan.sh/capability/pkg-quackai-q402-mcp.html) | 67 | 719/wk | active |
+| 8 | [Q402](https://tashan.sh/capability/pkg-quackai-q402-mcp.html) | 66 | 719/wk | active |
 | 9 | [E Arveldaja](https://tashan.sh/capability/pkg-e-arveldaja-mcp.html) | 47 | 189/wk | active |
 | 10 | [Tebra](https://tashan.sh/capability/pkg-tebra-mcp-server.html) | 43 | 266/wk | active |
-| 11 | [Pdfops](https://tashan.sh/capability/pkg-pdfops-mcp.html) | 41 | 353/wk | active |
+| 11 | [Pdfops](https://tashan.sh/capability/pkg-pdfops-mcp.html) | 40 | 353/wk | active |
 | 12 | [X402 List](https://tashan.sh/capability/pkg-x402-list-mcp.html) | 40 | 227/wk | active |
 | 13 | [Bexio](https://tashan.sh/capability/pkg-promptpartner-bexio-mcp-server.html) | 38 | 161/wk | active |
 | 14 | [Gl Importer](https://tashan.sh/capability/pkg-cloudbusiness-gl-importer-mcp.html) | 37 | 71/wk | active |
@@ -39,20 +39,20 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [Japan Corporate Number & Invoice Check](https://tashan.sh/capability/pkg-sugukuru-mcp-houjin-bangou.html) | 63 | 440/wk | active |
 | 27 | [Plata wallet](https://tashan.sh/capability/pkg-plata-mcp.html) | 60 | 301/wk | active |
 | 28 | [SAGA C. (Romanian accounting)](https://tashan.sh/capability/pkg-saga-c-mcp.html) | 59 | 539/wk | active |
-| 29 | [Cigalpay](https://tashan.sh/capability/pkg-cigalpay-mcp.html) | 59 | 494/wk | active |
-| 30 | [bookkeeping guide Guide](https://tashan.sh/capability/pkg-mrfentmen-bookkeeping-guide-mcp.html) | 57 | 465/wk | active |
-| 31 | [bookkeeping audit Audit](https://tashan.sh/capability/pkg-mrfentmen-bookkeeping-audit-mcp.html) | 57 | 441/wk | active |
-| 32 | [bango-mcp](https://tashan.sh/capability/pkg-bango-mcp.html) | 57 | 374/wk | active |
-| 33 | [Askell](https://tashan.sh/capability/pkg-askell-mcp.html) | 57 | 185/wk | active |
-| 34 | [Request Network Invoices](https://tashan.sh/capability/pkg-req-invoice-mcp.html) | 56 | 433/wk | active |
-| 35 | [sevdesk (unofficial)](https://tashan.sh/capability/pkg-altipard-sevdesk-mcp.html) | 56 | 214/wk | active |
-| 36 | [Agent Wallet · keyban](https://tashan.sh/capability/pkg-keyban-agent-wallet-mcp.html) | 55 | 284/wk | active |
-| 37 | [Tex402](https://tashan.sh/capability/pkg-tex402-mcp.html) | 55 | 200/wk | active |
-| 38 | [Agentcash](https://tashan.sh/capability/pkg-agentcash.html) | 51 | 2k/wk | active |
-| 39 | [bookkeeping compare Compare](https://tashan.sh/capability/pkg-mrfentmen-bookkeeping-compare-mcp.html) | 50 | 86/wk | active |
-| 40 | [invoice chase guide Guide](https://tashan.sh/capability/pkg-mrfentmen-invoice-chase-guide-mcp.html) | 50 | 86/wk | active |
+| 29 | [bango-mcp](https://tashan.sh/capability/pkg-bango-mcp.html) | 57 | 374/wk | active |
+| 30 | [bookkeeping guide Guide](https://tashan.sh/capability/pkg-mrfentmen-bookkeeping-guide-mcp.html) | 56 | 465/wk | active |
+| 31 | [bookkeeping audit Audit](https://tashan.sh/capability/pkg-mrfentmen-bookkeeping-audit-mcp.html) | 56 | 441/wk | active |
+| 32 | [Request Network Invoices](https://tashan.sh/capability/pkg-req-invoice-mcp.html) | 56 | 433/wk | active |
+| 33 | [sevdesk (unofficial)](https://tashan.sh/capability/pkg-altipard-sevdesk-mcp.html) | 56 | 214/wk | active |
+| 34 | [Askell](https://tashan.sh/capability/pkg-askell-mcp.html) | 56 | 185/wk | active |
+| 35 | [Agent Wallet · keyban](https://tashan.sh/capability/pkg-keyban-agent-wallet-mcp.html) | 55 | 284/wk | active |
+| 36 | [Tex402](https://tashan.sh/capability/pkg-tex402-mcp.html) | 55 | 200/wk | active |
+| 37 | [Cigalpay](https://tashan.sh/capability/pkg-cigalpay-mcp.html) | 53 | 108/wk | active |
+| 38 | [Agentcash](https://tashan.sh/capability/pkg-agentcash.html) | 50 | 2k/wk | active |
+| 39 | [bookkeeping compare Compare](https://tashan.sh/capability/pkg-mrfentmen-bookkeeping-compare-mcp.html) | 49 | 86/wk | active |
+| 40 | [invoice chase guide Guide](https://tashan.sh/capability/pkg-mrfentmen-invoice-chase-guide-mcp.html) | 49 | 86/wk | active |
 
-Showing the top 40 of 78. The full ranked shelf is at https://tashan.sh/task/bookkeeping.html.
+Showing the top 40 of 79. The full ranked shelf is at https://tashan.sh/task/bookkeeping.html.
 
 ## What these numbers are not
 

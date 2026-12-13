@@ -26,8 +26,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 13 | [Nanostack](https://tashan.sh/capability/plugin-garagon-nanostack-nanostack.html) | 34 | 204 ★ | active |
 | 14 | [Dominion Flow](https://tashan.sh/capability/plugin-thierryn-fire-flow-dominion-flow.html) | 32 | 77 ★ | active |
 | 15 | [Zoom Plugin](https://tashan.sh/capability/plugin-zoom-zoom-plugin-zoom-plugin.html) | 32 | 5 ★ | active |
-| 16 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 80 | 71k/wk | active |
-| 17 | [GraphQL Enhanced](https://tashan.sh/capability/pkg-letoribo-mcp-graphql-enhanced.html) | 76 | 47k/wk | active |
+| 16 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 81 | 45k/wk | active |
+| 17 | [GraphQL Enhanced](https://tashan.sh/capability/pkg-letoribo-mcp-graphql-enhanced.html) | 79 | 62k/wk | active |
 | 18 | [Mdk](https://tashan.sh/capability/pkg-sap-mdk-mcp-server.html) | 74 | 7k/wk | active |
 | 19 | [Ponytail](https://tashan.sh/capability/plugin-dietrichgebert-ponytail-ponytail.html) | 70 | 90k ★ | active |
 | 20 | [Sfmc](https://tashan.sh/capability/pkg-mcp-server-sfmc.html) | 67 | 651/wk | active |
@@ -38,21 +38,21 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 25 | [Dart Flutter](https://tashan.sh/capability/plugin-flutter-agent-plugins-dart-flutter.html) | 61 | 3k ★ | active |
 | 26 | [Brooks Lint](https://tashan.sh/capability/plugin-hyhmrright-brooks-lint-brooks-lint.html) | 57 | 1k ★ | active |
 | 27 | [Unreal Engine Skills For Claude Code](https://tashan.sh/capability/plugin-epicgames-unreal-engine-skills-for-claude-code-plugin-unreal-engine-skills-for-claude-code.html) | 55 | 157 ★ | active |
-| 28 | [Godot Prompter](https://tashan.sh/capability/plugin-jame581-godotprompter-godot-prompter.html) | 55 | 485 ★ | active |
+| 28 | [Godot Prompter](https://tashan.sh/capability/plugin-jame581-godotprompter-godot-prompter.html) | 54 | 485 ★ | active |
 | 29 | [Apollo Skills](https://tashan.sh/capability/plugin-apollographql-skills-apollo-skills.html) | 53 | 100 ★ | active |
 | 30 | [Laravel API Tool Kit](https://tashan.sh/capability/plugin-ahmedesa-laravel-api-tool-kit-laravel-api-tool-kit.html) | 52 | 532 ★ | stable |
 | 31 | [Auth0 · auth0](https://tashan.sh/capability/plugin-auth0-agent-skills-auth0.html) | 51 | 40 ★ | active |
 | 32 | [Quarkus Agent](https://tashan.sh/capability/plugin-quarkusio-quarkus-agent-mcp-quarkus-agent.html) | 50 | 45 ★ | active |
-| 33 | [Workos](https://tashan.sh/capability/plugin-workos-skills-workos.html) | 50 | 43 ★ | active |
-| 34 | [Twilio Developer Kit](https://tashan.sh/capability/plugin-twilio-ai-twilio-developer-kit.html) | 49 | 26 ★ | active |
-| 35 | [Postman · postman-devrel](https://tashan.sh/capability/plugin-postman-devrel-postman-claude-code-plugin-postman.html) | 49 | 34 ★ | active |
+| 33 | [Twilio Developer Kit](https://tashan.sh/capability/plugin-twilio-ai-twilio-developer-kit.html) | 49 | 26 ★ | active |
+| 34 | [Postman · postman-devrel](https://tashan.sh/capability/plugin-postman-devrel-postman-claude-code-plugin-postman.html) | 49 | 34 ★ | active |
+| 35 | [Workos](https://tashan.sh/capability/plugin-workos-skills-workos.html) | 49 | 43 ★ | active |
 | 36 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 48 | 22 ★ | active |
 | 37 | [Mercadopago](https://tashan.sh/capability/plugin-mercadopago-mercadopago-claude-marketplace-mercadopago.html) | 48 | 24 ★ | active |
 | 38 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 48 | 167 ★ | active |
 | 39 | [Salesforce Metadata](https://tashan.sh/capability/pkg-salesforce-metadata-mcp.html) | 48 | 274/wk | active |
 | 40 | [Insforge · insforge](https://tashan.sh/capability/plugin-insforge-insforge-skills-insforge.html) | 47 | 33 ★ | active |
 
-Showing the top 40 of 282. The full ranked shelf is at https://tashan.sh/task/application-development.html.
+Showing the top 40 of 278. The full ranked shelf is at https://tashan.sh/task/application-development.html.
 
 ## What these numbers are not
 

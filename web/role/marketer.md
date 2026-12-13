@@ -35,9 +35,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Search Console · AminForou](https://tashan.sh/capability/plugin-aminforou-mcp-gsc-search-console-mcp.html) | 56 | 1k ★ | active |
 | 17 | [Sanity](https://tashan.sh/capability/plugin-sanity-io-agent-toolkit-sanity.html) | 55 | 168 ★ | active |
 | 18 | [Opendirectory](https://tashan.sh/capability/plugin-varnan-tech-opendirectory-opendirectory.html) | 52 | 558 ★ | active |
-| 19 | [Claude Blog](https://tashan.sh/capability/plugin-agricidaniel-claude-blog-claude-blog.html) | 51 | 1k ★ | active |
-| 20 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 51 | 137 ★ | active |
-| 21 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 48 | 18 ★ | active |
+| 19 | [Claude Blog](https://tashan.sh/capability/plugin-agricidaniel-claude-blog-claude-blog.html) | 50 | 1k ★ | active |
+| 20 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 50 | 137 ★ | active |
+| 21 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 47 | 18 ★ | active |
 | 22 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 46 | 256/wk | active |
 | 23 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 45 | 238 ★ | active |
 | 24 | [Eurostat · cyanheads](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 43 | 214/wk | active |
@@ -54,11 +54,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Socials](https://tashan.sh/capability/plugin-brainrot-creations-socials-claude-code-plugin-socials.html) | 30 | 22 ★ | active |
 | 36 | [Idiolect](https://tashan.sh/capability/plugin-nagisanzenin-idiolect-idiolect.html) | 30 | 19 ★ | active |
 | 37 | [Post Bridge](https://tashan.sh/capability/plugin-post-bridge-hq-agent-mode-post-bridge.html) | 30 | 13 ★ | active |
-| 38 | [Aventure](https://tashan.sh/capability/pkg-aventurevc-mcp-server.html) | 74 | 11k/wk | active |
+| 38 | [Aventure](https://tashan.sh/capability/pkg-aventurevc-mcp-server.html) | 74 | 10k/wk | active |
 | 39 | [Claude SEO](https://tashan.sh/capability/plugin-agricidaniel-claude-seo-claude-seo.html) | 69 | 12k ★ | active |
 | 40 | [WordPress](https://tashan.sh/capability/pkg-mcp-wordpress.html) | 50 | 396/wk | active |
 
-Showing the top 40 of 174. The full ranked shelf is at https://tashan.sh/role/marketer.html.
+Showing the top 40 of 173. The full ranked shelf is at https://tashan.sh/role/marketer.html.
 
 ## What these numbers are not
 

@@ -23,7 +23,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 33 | 27 ★ | active |
 | 11 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 86 | 2.1m/wk | active |
 | 12 | [Handler](https://tashan.sh/capability/pkg-mcp-handler.html) | 85 | 2m/wk | active |
-| 13 | [Use](https://tashan.sh/capability/pkg-mcp-use.html) | 85 | 64k/wk | active |
+| 13 | [Use · mcp-use](https://tashan.sh/capability/pkg-mcp-use.html) | 84 | 64k/wk | active |
 | 14 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 75 | 20k/wk | active |
 | 15 | [Keryx](https://tashan.sh/capability/pkg-keryx.html) | 71 | 4k/wk | active |
 | 16 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 69 | 62k ★ | active |
@@ -33,7 +33,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 20 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 58 | 426 ★ | active |
 | 21 | [Prjct CLI](https://tashan.sh/capability/pkg-prjct-cli.html) | 56 | 2k/wk | active |
 | 22 | [Create MCP Use App](https://tashan.sh/capability/pkg-create-mcp-use-app.html) | 55 | 132/wk | active |
-| 23 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 54 | 93 ★ | active |
+| 23 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 53 | 93 ★ | active |
 | 24 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 53 | 482 ★ | active |
 | 25 | [Claude Code Hermit](https://tashan.sh/capability/plugin-gtapps-claude-code-hermit-claude-code-hermit.html) | 50 | 68 ★ | active |
 | 26 | [Clawcode](https://tashan.sh/capability/plugin-crisandrews-clawcode-clawcode.html) | 47 | 61 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Claudelance Worker](https://tashan.sh/capability/plugin-yeheskieltame-claudelance-claudelance-worker.html) | 37 | 4 ★ | active |
 | 40 | [Tap · HUA-Labs](https://tashan.sh/capability/plugin-hua-labs-tap-tap.html) | 35 | 23 ★ | active |
 
-Showing the top 40 of 529. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
+Showing the top 40 of 528. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
 
 ## What these numbers are not
 

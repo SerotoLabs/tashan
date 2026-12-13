@@ -29,19 +29,19 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Gnosis](https://tashan.sh/capability/plugin-nicholasglazer-gnosis-mcp-gnosis-mcp.html) | 33 | 25 ★ | abandoned |
 | 17 | [Docs · transcend-io](https://tashan.sh/capability/pkg-transcend-io-mcp-server-docs.html) | 76 | 11k/wk | active |
 | 18 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 72 | 7k/wk | active |
-| 19 | [hypequery ClickHouse](https://tashan.sh/capability/pkg-hypequery-mcp.html) | 72 | 5k/wk | active |
+| 19 | [hypequery ClickHouse](https://tashan.sh/capability/pkg-hypequery-mcp.html) | 71 | 5k/wk | active |
 | 20 | [Openora](https://tashan.sh/capability/pkg-openora-mcp.html) | 53 | 7k/wk | active |
 | 21 | [Sap AI Core](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-ai-core.html) | 42 | 1 marketplaces | — |
 | 22 | [Spiceai Skills](https://tashan.sh/capability/plugin-spiceai-skills-spiceai-skills.html) | 33 | 3 ★ | active |
-| 23 | [Context Engine](https://tashan.sh/capability/plugin-context-engine-ai-context-engine-context-engine.html) | 52 | 402 ★ | active |
+| 23 | [Context Engine](https://tashan.sh/capability/plugin-context-engine-ai-context-engine-context-engine.html) | 51 | 402 ★ | active |
 | 24 | [Local RAG](https://tashan.sh/capability/pkg-mcp-local-rag.html) | 68 | 2k/wk | active |
 | 25 | [Socraticode](https://tashan.sh/capability/pkg-socraticode.html) | 66 | 2k/wk | active |
 | 26 | [Cocoindex Code](https://tashan.sh/capability/plugin-cocoindex-io-cocoindex-code-cocoindex-code.html) | 60 | 3k ★ | active |
 | 27 | [Novada](https://tashan.sh/capability/pkg-novada-mcp.html) | 46 | 347/wk | active |
-| 28 | [Enconvert](https://tashan.sh/capability/pkg-enconvert-mcp.html) | 46 | 212/wk | active |
+| 28 | [Enconvert](https://tashan.sh/capability/pkg-enconvert-mcp.html) | 45 | 212/wk | active |
 | 29 | [Grepmax](https://tashan.sh/capability/pkg-grepmax.html) | 45 | 104/wk | active |
 | 30 | [Clawmem](https://tashan.sh/capability/pkg-clawmem.html) | 44 | 144/wk | active |
-| 31 | [Freshvault](https://tashan.sh/capability/pkg-freshvault.html) | 42 | 258/wk | active |
+| 31 | [Freshvault](https://tashan.sh/capability/pkg-freshvault.html) | 41 | 258/wk | active |
 | 32 | [Ori Memory](https://tashan.sh/capability/pkg-ori-memory.html) | 41 | 154/wk | active |
 | 33 | [Basemind](https://tashan.sh/capability/pkg-basemind.html) | 41 | 42/wk | active |
 | 34 | [Infino AI](https://tashan.sh/capability/pkg-infino-ai-mcp-server.html) | 40 | 180/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Docdex](https://tashan.sh/capability/pkg-docdex.html) | 67 | 991/wk | active |
 | 40 | [Octocode](https://tashan.sh/capability/pkg-octocode-mcp.html) | 58 | 3k/wk | active |
 
-Showing the top 40 of 123. The full ranked shelf is at https://tashan.sh/task/retrieval-systems.html.
+Showing the top 40 of 124. The full ranked shelf is at https://tashan.sh/task/retrieval-systems.html.
 
 ## What these numbers are not
 

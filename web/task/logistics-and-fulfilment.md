@@ -26,33 +26,33 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 13 | [Supply Chain Guard](https://tashan.sh/capability/pkg-supply-chain-guard.html) | 64 | 2k/wk | active |
 | 14 | [Mapmira](https://tashan.sh/capability/pkg-mapmira-mcp.html) | 63 | 732/wk | active |
 | 15 | [Pkgxray](https://tashan.sh/capability/pkg-pkgxray.html) | 61 | 311/wk | active |
-| 16 | [Rugsnare](https://tashan.sh/capability/pkg-rugsnare.html) | 60 | 347/wk | active |
-| 17 | [Fairhaul Freight Bill Audit](https://tashan.sh/capability/pkg-fairhaul-freight-bill-audit.html) | 58 | 548/wk | active |
-| 18 | [Postnl](https://tashan.sh/capability/pkg-postnl-mcp.html) | 58 | 357/wk | active |
-| 19 | [Cashfloow](https://tashan.sh/capability/pkg-cashfloow.html) | 57 | 324/wk | active |
+| 16 | [QCRadar Shopping Agent Benchmarks & Link Parser](https://tashan.sh/capability/pkg-qcradar-mcp-server.html) | 60 | 534/wk | active |
+| 17 | [Rugsnare](https://tashan.sh/capability/pkg-rugsnare.html) | 59 | 347/wk | active |
+| 18 | [Fairhaul Freight Bill Audit](https://tashan.sh/capability/pkg-fairhaul-freight-bill-audit.html) | 58 | 548/wk | active |
+| 19 | [Postnl](https://tashan.sh/capability/pkg-postnl-mcp.html) | 57 | 357/wk | active |
 | 20 | [BuddyGeo Maps, Geocoding & AI Address Repair](https://tashan.sh/capability/pkg-buddygeo-mcp-server.html) | 57 | 266/wk | active |
 | 21 | [Warp Agent](https://tashan.sh/capability/pkg-warp-agent-mcp.html) | 56 | 336/wk | active |
-| 22 | [Security Guard](https://tashan.sh/capability/pkg-mcp-security-guard.html) | 51 | 104/wk | active |
-| 23 | [Savesavesavesave](https://tashan.sh/capability/pkg-savesavesavesave.html) | 50 | 500/wk | active |
-| 24 | [Fairhaul Freight Claims](https://tashan.sh/capability/pkg-fairhaul-freight-claims.html) | 50 | 98/wk | active |
-| 25 | [Fairhaul Freight Emissions](https://tashan.sh/capability/pkg-fairhaul-freight-emissions.html) | 50 | 96/wk | active |
-| 26 | [Fairhaul Parcel Refunds](https://tashan.sh/capability/pkg-fairhaul-parcel-refunds.html) | 50 | 94/wk | active |
-| 27 | [Fairhaul Air Freight Audit](https://tashan.sh/capability/pkg-fairhaul-air-freight-audit.html) | 50 | 93/wk | active |
-| 28 | [Fairhaul Load Tracking](https://tashan.sh/capability/pkg-fairhaul-load-tracking.html) | 50 | 93/wk | active |
-| 29 | [Fairshop 3pl Invoices](https://tashan.sh/capability/pkg-fairshop-3pl-invoices.html) | 50 | 93/wk | active |
-| 30 | [Fairhaul Carrier Scorecards](https://tashan.sh/capability/pkg-fairhaul-carrier-scorecards.html) | 50 | 92/wk | active |
-| 31 | [Fairhaul Ltl Reweighs](https://tashan.sh/capability/pkg-fairhaul-ltl-reweighs.html) | 50 | 92/wk | active |
-| 32 | [Fairhaul Freight Accruals](https://tashan.sh/capability/pkg-fairhaul-freight-accruals.html) | 49 | 89/wk | active |
-| 33 | [Fairhaul Fuel Surcharges](https://tashan.sh/capability/pkg-fairhaul-fuel-surcharges.html) | 49 | 89/wk | active |
-| 34 | [Fairhaul Carrier Vetting](https://tashan.sh/capability/pkg-fairhaul-carrier-vetting.html) | 49 | 87/wk | active |
-| 35 | [On va où ? Routing API](https://tashan.sh/capability/pkg-onvaou-itineraires-mcp.html) | 48 | 480/wk | active |
-| 36 | [Model Scanner](https://tashan.sh/capability/pkg-guardbee-mcp-model-scanner.html) | 48 | 473/wk | active |
-| 37 | [Attestd](https://tashan.sh/capability/pkg-attestd-mcp.html) | 47 | 216/wk | active |
-| 38 | [Stateset](https://tashan.sh/capability/pkg-stateset-cli.html) | 47 | 146/wk | active |
-| 39 | [Cloud Devops](https://tashan.sh/capability/pkg-cloud-devops-mcp-server.html) | 47 | 120/wk | active |
-| 40 | [Agentgate](https://tashan.sh/capability/pkg-zhiliangtech-agentgate.html) | 45 | 87/wk | active |
+| 22 | [Cashfloow](https://tashan.sh/capability/pkg-cashfloow.html) | 56 | 324/wk | active |
+| 23 | [Security Guard](https://tashan.sh/capability/pkg-mcp-security-guard.html) | 51 | 104/wk | active |
+| 24 | [Savesavesavesave](https://tashan.sh/capability/pkg-savesavesavesave.html) | 50 | 500/wk | active |
+| 25 | [Fairhaul Freight Claims](https://tashan.sh/capability/pkg-fairhaul-freight-claims.html) | 50 | 98/wk | active |
+| 26 | [Fairhaul Freight Emissions](https://tashan.sh/capability/pkg-fairhaul-freight-emissions.html) | 50 | 96/wk | active |
+| 27 | [Fairhaul Parcel Refunds](https://tashan.sh/capability/pkg-fairhaul-parcel-refunds.html) | 50 | 94/wk | active |
+| 28 | [Fairhaul Air Freight Audit](https://tashan.sh/capability/pkg-fairhaul-air-freight-audit.html) | 50 | 93/wk | active |
+| 29 | [Fairhaul Freight Allocation](https://tashan.sh/capability/pkg-fairhaul-freight-allocation.html) | 50 | 93/wk | active |
+| 30 | [Fairhaul Load Tracking](https://tashan.sh/capability/pkg-fairhaul-load-tracking.html) | 50 | 93/wk | active |
+| 31 | [Fairshop 3pl Invoices](https://tashan.sh/capability/pkg-fairshop-3pl-invoices.html) | 50 | 93/wk | active |
+| 32 | [Fairhaul Carrier Scorecards](https://tashan.sh/capability/pkg-fairhaul-carrier-scorecards.html) | 50 | 92/wk | active |
+| 33 | [Fairhaul Ltl Reweighs](https://tashan.sh/capability/pkg-fairhaul-ltl-reweighs.html) | 50 | 92/wk | active |
+| 34 | [Fairhaul Detention And Lumper](https://tashan.sh/capability/pkg-fairhaul-detention-and-lumper.html) | 49 | 89/wk | active |
+| 35 | [Fairhaul Dock Scheduling](https://tashan.sh/capability/pkg-fairhaul-dock-scheduling.html) | 49 | 89/wk | active |
+| 36 | [Fairhaul Freight Accruals](https://tashan.sh/capability/pkg-fairhaul-freight-accruals.html) | 49 | 89/wk | active |
+| 37 | [Fairhaul Fuel Surcharges](https://tashan.sh/capability/pkg-fairhaul-fuel-surcharges.html) | 49 | 89/wk | active |
+| 38 | [Fairhaul Carrier Vetting](https://tashan.sh/capability/pkg-fairhaul-carrier-vetting.html) | 49 | 87/wk | active |
+| 39 | [Fairhaul Container Demurrage](https://tashan.sh/capability/pkg-fairhaul-container-demurrage.html) | 49 | 87/wk | active |
+| 40 | [Model Scanner](https://tashan.sh/capability/pkg-guardbee-mcp-model-scanner.html) | 48 | 473/wk | active |
 
-Showing the top 40 of 56. The full ranked shelf is at https://tashan.sh/task/logistics-and-fulfilment.html.
+Showing the top 40 of 61. The full ranked shelf is at https://tashan.sh/task/logistics-and-fulfilment.html.
 
 ## What these numbers are not
 

@@ -13,21 +13,22 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Scf](https://tashan.sh/capability/pkg-mcp-server-scf.html) | 59 | 283/wk | active |
 | 2 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 50 | 326 ★ | active |
-| 3 | [Langguard Scope](https://tashan.sh/capability/plugin-langguard-ai-scope-mcp-langguard-scope-mcp.html) | 34 | 5 ★ | active |
+| 3 | [Langguard Scope](https://tashan.sh/capability/plugin-langguard-ai-scope-mcp-langguard-scope-mcp.html) | 33 | 5 ★ | active |
 | 4 | [Apiiro](https://tashan.sh/capability/plugin-apiiro-mcp-server-apiiro.html) | 34 | 3 ★ | active |
 | 5 | [Wooyun Legacy](https://tashan.sh/capability/plugin-tanweai-wooyun-legacy-wooyun-legacy.html) | not scored | 2k ★ | abandoned |
 | 6 | [Cybersecurity Skills](https://tashan.sh/capability/plugin-mukul975-anthropic-cybersecurity-skills-cybersecurity-skills.html) | 71 | 33k ★ | active |
 | 7 | [Ifixai](https://tashan.sh/capability/plugin-ifixai-ai-ifixai-ifixai.html) | 70 | 13k ★ | active |
 | 8 | [PR Risk Score (opendrs)](https://tashan.sh/capability/pkg-error-path-opendrs.html) | 60 | 379/wk | active |
 | 9 | [Risk Calculation](https://tashan.sh/capability/pkg-risk-calculation-mcp.html) | 59 | 432/wk | active |
-| 10 | [Grc](https://tashan.sh/capability/pkg-nozomtechs-grc-mcp.html) | 50 | 239/wk | active |
-| 11 | [Reins](https://tashan.sh/capability/pkg-r2rlabs-reins.html) | 45 | 105/wk | active |
-| 12 | [Chainward](https://tashan.sh/capability/pkg-chainward-mcp-server.html) | 44 | 196/wk | active |
-| 13 | [Deadchannel](https://tashan.sh/capability/pkg-deadchannel-mcp.html) | 42 | 353/wk | active |
-| 14 | [Crypto Signals](https://tashan.sh/capability/pkg-forgemeshlabs-crypto-signals-mcp.html) | 42 | 186/wk | active |
-| 15 | [Walletbureau](https://tashan.sh/capability/pkg-walletbureau-mcp.html) | 38 | 152/wk | active |
-| 16 | [Legal Doc Analyzer](https://tashan.sh/capability/pkg-legal-doc-analyzer.html) | 37 | 139/wk | active |
-| 17 | [Pairbook](https://tashan.sh/capability/pkg-pairbook-mcp.html) | not scored | 120/wk | abandoned |
+| 10 | [Coss](https://tashan.sh/capability/pkg-coss-mcp.html) | 55 | 131/wk | active |
+| 11 | [Grc](https://tashan.sh/capability/pkg-nozomtechs-grc-mcp.html) | 50 | 239/wk | active |
+| 12 | [Reins](https://tashan.sh/capability/pkg-r2rlabs-reins.html) | 45 | 105/wk | active |
+| 13 | [Chainward](https://tashan.sh/capability/pkg-chainward-mcp-server.html) | 44 | 196/wk | active |
+| 14 | [Deadchannel](https://tashan.sh/capability/pkg-deadchannel-mcp.html) | 42 | 353/wk | active |
+| 15 | [Crypto Signals](https://tashan.sh/capability/pkg-forgemeshlabs-crypto-signals-mcp.html) | 42 | 186/wk | active |
+| 16 | [Walletbureau](https://tashan.sh/capability/pkg-walletbureau-mcp.html) | 38 | 152/wk | active |
+| 17 | [Legal Doc Analyzer](https://tashan.sh/capability/pkg-legal-doc-analyzer.html) | 37 | 139/wk | active |
+| 18 | [Pairbook](https://tashan.sh/capability/pkg-pairbook-mcp.html) | not scored | 120/wk | abandoned |
 
 ## What these numbers are not
 
