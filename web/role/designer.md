@@ -24,11 +24,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Webmotion](https://tashan.sh/capability/plugin-superhq-ai-webmotion-webmotion.html) | 38 | 5 ★ | active |
 | 5 | [Sanzaru](https://tashan.sh/capability/plugin-tjc-lp-sanzaru-sanzaru.html) | 28 | 6 ★ | active |
 | 6 | [Shadcn UI](https://tashan.sh/capability/pkg-jpisnice-shadcn-ui-mcp-server.html) | 77 | 10k/wk | active |
-| 7 | [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) | 71 | 5k/wk | active |
-| 8 | [Touchdesigner](https://tashan.sh/capability/pkg-touchdesigner-mcp-server.html) | 71 | 4k/wk | active |
-| 9 | [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) | 70 | 51k ★ | active |
+| 7 | [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) | 70 | 51k ★ | active |
+| 8 | [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) | 70 | 5k/wk | active |
+| 9 | [Touchdesigner](https://tashan.sh/capability/pkg-touchdesigner-mcp-server.html) | 70 | 4k/wk | active |
 | 10 | [Frog](https://tashan.sh/capability/pkg-frog.html) | 69 | 50k/wk | active |
-| 11 | [Figma](https://tashan.sh/capability/plugin-figma-mcp-server-guide-figma.html) | 63 | 2k ★ | active |
+| 11 | [Figma](https://tashan.sh/capability/plugin-figma-mcp-server-guide-figma.html) | 62 | 2k ★ | active |
 | 12 | [Cookiy](https://tashan.sh/capability/plugin-cookiy-ai-user-research-skill-cookiy.html) | 56 | 1k ★ | active |
 | 13 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 50 | 137 ★ | active |
 | 14 | [Canva](https://tashan.sh/capability/plugin-canva-sdks-canva-skills-canva.html) | 48 | 53 ★ | active |
@@ -47,7 +47,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 27 | [The Design Library](https://tashan.sh/capability/plugin-zeta92-design-library-plugin-the-design-library.html) | 33 | 10 ★ | stable |
 | 28 | [Get Design Done](https://tashan.sh/capability/plugin-hegemonart-get-design-done-get-design-done.html) | 33 | 4 ★ | active |
 | 29 | [Buildable](https://tashan.sh/capability/plugin-suntay44-buildable-plugin-skills-buildable.html) | 32 | 52 ★ | active |
-| 30 | [Paper Desktop](https://tashan.sh/capability/plugin-paper-design-agent-plugins-paper-desktop.html) | 32 | 11 ★ | active |
+| 30 | [Paper Desktop](https://tashan.sh/capability/plugin-paper-design-agent-plugins-paper-desktop.html) | 32 | 11 ★ | abandoned |
 | 31 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 74 | 11k/wk | active |
 | 32 | [Next AI Drawio · DayuanJiang](https://tashan.sh/capability/plugin-dayuanjiang-next-ai-draw-io-next-ai-drawio.html) | 68 | 34k ★ | active |
 | 33 | [Adobe For Creativity](https://tashan.sh/capability/plugin-adobe-skills-adobe-for-creativity.html) | 56 | 150 ★ | active |
@@ -56,10 +56,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 36 | [Playground](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-playground.html) | 46 | 2 marketplaces | — |
 | 37 | [Css Development](https://tashan.sh/capability/plugin-2389-research-claude-plugins-css-development.html) | 42 | 1 marketplaces | — |
 | 38 | [Quickdesign](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-quickdesign.html) | 42 | 1 marketplaces | — |
-| 39 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 39 | 9 ★ | active |
-| 40 | [Mzizi](https://tashan.sh/capability/pkg-nyuchi-mzizi-mcp.html) | 38 | 43/wk | active |
+| 39 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 38 | 9 ★ | active |
+| 40 | [UI Theme Designer](https://tashan.sh/capability/plugin-sap-ui-theme-designer-plugins-for-coding-agents-ui-theme-designer.html) | 37 | 1 ★ | active |
 
-Showing the top 40 of 206. The full ranked shelf is at https://tashan.sh/role/designer.html.
+Showing the top 40 of 203. The full ranked shelf is at https://tashan.sh/role/designer.html.
 
 ## What these numbers are not
 

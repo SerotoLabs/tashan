@@ -13,10 +13,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Deepeval](https://tashan.sh/capability/plugin-confident-ai-deepeval-deepeval.html) | 69 | 17k ★ | active |
 | 2 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 49 | 23 ★ | active |
-| 3 | [Fiftyone](https://tashan.sh/capability/plugin-voxel51-fiftyone-skills-fiftyone.html) | 49 | 37 ★ | active |
-| 4 | [Mlflow](https://tashan.sh/capability/plugin-mlflow-skills-mlflow.html) | 49 | 61 ★ | active |
-| 5 | [Evalview](https://tashan.sh/capability/plugin-hidai25-eval-view-evalview.html) | 49 | 124 ★ | active |
-| 6 | [Probabl Skills](https://tashan.sh/capability/plugin-probabl-ai-skills-probabl-skills.html) | 46 | 74 ★ | active |
+| 3 | [Mlflow](https://tashan.sh/capability/plugin-mlflow-skills-mlflow.html) | 49 | 61 ★ | active |
+| 4 | [Evalview](https://tashan.sh/capability/plugin-hidai25-eval-view-evalview.html) | 49 | 124 ★ | active |
+| 5 | [Fiftyone](https://tashan.sh/capability/plugin-voxel51-fiftyone-skills-fiftyone.html) | 48 | 37 ★ | active |
+| 6 | [Probabl Skills](https://tashan.sh/capability/plugin-probabl-ai-skills-probabl-skills.html) | 45 | 74 ★ | active |
 | 7 | [Iris · iris-eval](https://tashan.sh/capability/plugin-iris-eval-mcp-server-iris.html) | 35 | 8 ★ | active |
 | 8 | [Nnsight](https://tashan.sh/capability/plugin-ndif-team-skills-nnsight.html) | 33 | 9 ★ | active |
 | 9 | [Autoresearch AI Plugin](https://tashan.sh/capability/plugin-proyecto26-autoresearch-ai-plugin-autoresearch-ai-plugin.html) | 30 | 12 ★ | active |
@@ -24,18 +24,19 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Promptfoo Evals](https://tashan.sh/capability/plugin-promptfoo-promptfoo-promptfoo-evals.html) | 68 | 24k ★ | active |
 | 12 | [Agent Eval Harness · redhat-global-engineering](https://tashan.sh/capability/plugin-redhat-global-engineering-ge-public-skills-agent-eval-harness.html) | 38 | 5 ★ | active |
 | 13 | [Setup · alirezarezvani](https://tashan.sh/capability/skill-alirezarezvani-setup.html) | not scored | 15 repos | active |
-| 14 | [Langfuse](https://tashan.sh/capability/plugin-langfuse-skills-langfuse.html) | 57 | 218 ★ | active |
-| 15 | [Nexus Agents · williamzujkowski](https://tashan.sh/capability/plugin-williamzujkowski-nexus-agents-nexus-agents.html) | 42 | 16 ★ | active |
-| 16 | [Auxiliar](https://tashan.sh/capability/pkg-auxiliar-mcp.html) | 44 | 158/wk | active |
-| 17 | [Openmerit](https://tashan.sh/capability/pkg-openmerit.html) | 71 | 1k/wk | active |
-| 18 | [model eval guide Guide](https://tashan.sh/capability/pkg-mrfentmen-model-eval-guide-mcp.html) | 56 | 442/wk | active |
-| 19 | [My Pi](https://tashan.sh/capability/pkg-my-pi.html) | 49 | 216/wk | active |
+| 14 | [Skill Creator · anthropics](https://tashan.sh/capability/skill-anthropics-skill-creator.html) | not scored | 5 repos | active |
+| 15 | [Langfuse](https://tashan.sh/capability/plugin-langfuse-skills-langfuse.html) | 57 | 218 ★ | active |
+| 16 | [Nexus Agents · williamzujkowski](https://tashan.sh/capability/plugin-williamzujkowski-nexus-agents-nexus-agents.html) | 42 | 16 ★ | active |
+| 17 | [Auxiliar](https://tashan.sh/capability/pkg-auxiliar-mcp.html) | 44 | 158/wk | active |
+| 18 | [Openmerit](https://tashan.sh/capability/pkg-openmerit.html) | 71 | 1k/wk | active |
+| 19 | [model eval guide Guide](https://tashan.sh/capability/pkg-mrfentmen-model-eval-guide-mcp.html) | 56 | 442/wk | active |
 | 20 | [player eval guide Guide](https://tashan.sh/capability/pkg-mrfentmen-player-eval-guide-mcp.html) | 49 | 87/wk | active |
-| 21 | [agent eval compare Compare](https://tashan.sh/capability/pkg-mrfentmen-agent-eval-compare-mcp.html) | 49 | 67/wk | active |
-| 22 | [Fde OS](https://tashan.sh/capability/plugin-wjlgatech-fde-os-fde-os.html) | 44 | 2 ★ | active |
-| 23 | [Mcpscope](https://tashan.sh/capability/pkg-mcpscope.html) | 40 | 300/wk | active |
-| 24 | [Evals · cyanheads](https://tashan.sh/capability/pkg-cyanheads-evals-mcp-server.html) | 40 | 224/wk | active |
-| 25 | [Plzebo](https://tashan.sh/capability/pkg-plzebo.html) | 39 | 326/wk | active |
+| 21 | [My Pi](https://tashan.sh/capability/pkg-my-pi.html) | 48 | 216/wk | active |
+| 22 | [agent eval compare Compare](https://tashan.sh/capability/pkg-mrfentmen-agent-eval-compare-mcp.html) | 48 | 67/wk | active |
+| 23 | [Fde OS](https://tashan.sh/capability/plugin-wjlgatech-fde-os-fde-os.html) | 44 | 2 ★ | active |
+| 24 | [Mcpscope](https://tashan.sh/capability/pkg-mcpscope.html) | 40 | 300/wk | active |
+| 25 | [Evals · cyanheads](https://tashan.sh/capability/pkg-cyanheads-evals-mcp-server.html) | 40 | 224/wk | active |
+| 26 | [Plzebo](https://tashan.sh/capability/pkg-plzebo.html) | 39 | 326/wk | active |
 
 ## What these numbers are not
 

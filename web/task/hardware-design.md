@@ -15,8 +15,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Cad](https://tashan.sh/capability/plugin-earthtojake-text-to-cad-cad.html) | 66 | 11k ★ | active |
 | 3 | [Flexcompute](https://tashan.sh/capability/plugin-flexcompute-plugin-marketplace-flexcompute.html) | 37 | 5 ★ | active |
 | 4 | [Cwc Makers](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-cwc-makers.html) | 46 | 2 marketplaces | — |
-| 5 | [Easyeda MCP Pro](https://tashan.sh/capability/pkg-easyeda-mcp-pro.html) | 45 | 466/wk | active |
-| 6 | [Consumer Electronics Research](https://tashan.sh/capability/pkg-openanysi-consumer-electronics-research-mcp.html) | 65 | 361/wk | active |
+| 5 | [Easyeda MCP Pro](https://tashan.sh/capability/pkg-easyeda-mcp-pro.html) | 70 | 2k/wk | active |
+| 6 | [Consumer Electronics Research](https://tashan.sh/capability/pkg-openanysi-consumer-electronics-research-mcp.html) | 64 | 361/wk | active |
 | 7 | [Bringup](https://tashan.sh/capability/pkg-bringup-mcp.html) | 63 | 964/wk | active |
 | 8 | [Malaysia Payroll](https://tashan.sh/capability/pkg-malaysia-payroll-mcp.html) | 63 | 723/wk | active |
 | 9 | [Copperflow](https://tashan.sh/capability/pkg-copperflow.html) | 57 | 157/wk | active |

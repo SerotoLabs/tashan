@@ -42,13 +42,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [Enzyme](https://tashan.sh/capability/plugin-jshph-enzyme-enzyme.html) | 38 | 51 ★ | active |
 | 22 | [Kindex](https://tashan.sh/capability/plugin-jmcentire-kindex-kindex.html) | 38 | 24 ★ | active |
 | 23 | [Loredocs](https://tashan.sh/capability/plugin-labyrinth-analytics-loredocs-loredocs.html) | 38 | 4 ★ | active |
-| 24 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 36 | 12 ★ | active |
-| 25 | [LLM Wiki Plugin](https://tashan.sh/capability/plugin-praneybehl-llm-wiki-plugin-llm-wiki-plugin.html) | 35 | 76 ★ | active |
+| 24 | [LLM Wiki Plugin](https://tashan.sh/capability/plugin-praneybehl-llm-wiki-plugin-llm-wiki-plugin.html) | 35 | 76 ★ | active |
+| 25 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 35 | 12 ★ | active |
 | 26 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 35 | 7 ★ | active |
-| 27 | [Agent Loops](https://tashan.sh/capability/plugin-gaasher-agent-loop-skills-agent-loops.html) | 35 | 143 ★ | active |
+| 27 | [Agent Loops](https://tashan.sh/capability/plugin-gaasher-agent-loop-skills-agent-loops.html) | 34 | 143 ★ | active |
 | 28 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 33 | 28 ★ | active |
 | 29 | [Arx](https://tashan.sh/capability/plugin-eric-tramel-arx-arx.html) | 28 | 7 ★ | active |
-| 30 | [Perplexity API Platform](https://tashan.sh/capability/pkg-perplexity-ai-mcp-server.html) | 85 | 263k/wk | active |
+| 30 | [Perplexity API Platform](https://tashan.sh/capability/pkg-perplexity-ai-mcp-server.html) | 84 | 263k/wk | active |
 | 31 | [Blockrun](https://tashan.sh/capability/pkg-blockrun-mcp.html) | 73 | 2k/wk | active |
 | 32 | [Clinicaltrialsgov](https://tashan.sh/capability/pkg-clinicaltrialsgov-mcp-server.html) | 71 | 4k/wk | active |
 | 33 | [Desktop Commander · wonderwhy-er](https://tashan.sh/capability/plugin-wonderwhy-er-desktopcommandermcp-desktop-commander.html) | 69 | 9k ★ | active |
@@ -56,11 +56,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Faf CLI](https://tashan.sh/capability/pkg-faf-cli.html) | 69 | 2k/wk | active |
 | 36 | [Exa · exa-labs](https://tashan.sh/capability/plugin-exa-labs-exa-mcp-server-exa.html) | 68 | 5k ★ | active |
 | 37 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 68 | 54k ★ | active |
-| 38 | [Notion · suekou](https://tashan.sh/capability/pkg-suekou-mcp-notion-server.html) | 64 | 2k/wk | active |
-| 39 | [Tavily · tavily-ai](https://tashan.sh/capability/plugin-tavily-ai-skills-tavily.html) | 56 | 433 ★ | stable |
-| 40 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
+| 38 | [Seekstone](https://tashan.sh/capability/pkg-seekstone.html) | 65 | 498/wk | active |
+| 39 | [Notion · suekou](https://tashan.sh/capability/pkg-suekou-mcp-notion-server.html) | 64 | 2k/wk | active |
+| 40 | [Tavily · tavily-ai](https://tashan.sh/capability/plugin-tavily-ai-skills-tavily.html) | 56 | 433 ★ | stable |
 
-Showing the top 40 of 482. The full ranked shelf is at https://tashan.sh/role/researcher.html.
+Showing the top 40 of 480. The full ranked shelf is at https://tashan.sh/role/researcher.html.
 
 ## What these numbers are not
 

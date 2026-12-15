@@ -17,7 +17,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Redditapis](https://tashan.sh/capability/pkg-redditapis-mcp.html) | 44 | 228/wk | active |
 | 5 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 42 | 32 ★ | active |
 | 6 | [Bluesky · cyanheads](https://tashan.sh/capability/pkg-cyanheads-bluesky-mcp-server.html) | 39 | 121/wk | active |
-| 7 | [Perplexity API Platform](https://tashan.sh/capability/pkg-perplexity-ai-mcp-server.html) | 85 | 263k/wk | active |
+| 7 | [Perplexity API Platform](https://tashan.sh/capability/pkg-perplexity-ai-mcp-server.html) | 84 | 263k/wk | active |
 | 8 | [Blockrun](https://tashan.sh/capability/pkg-blockrun-mcp.html) | 73 | 2k/wk | active |
 | 9 | [Exa · exa-labs](https://tashan.sh/capability/plugin-exa-labs-exa-mcp-server-exa.html) | 68 | 5k ★ | active |
 | 10 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 68 | 54k ★ | active |
@@ -44,15 +44,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 31 | [One Search](https://tashan.sh/capability/pkg-one-search-mcp.html) | 42 | 189/wk | active |
 | 32 | [Scavio](https://tashan.sh/capability/pkg-scavio-mcp-server.html) | 42 | 133/wk | active |
 | 33 | [Agent Search](https://tashan.sh/capability/pkg-agent-search-mcp.html) | 41 | 225/wk | active |
-| 34 | [SERPdive Web Search](https://tashan.sh/capability/pkg-serpdive-mcp.html) | 38 | 124/wk | active |
+| 34 | [SERPdive Web Search](https://tashan.sh/capability/pkg-serpdive-mcp.html) | 37 | 124/wk | active |
 | 35 | [Firecrawl](https://tashan.sh/capability/pkg-firecrawl-mcp.html) | 91 | 73k/wk | active |
 | 36 | [SearXNG Search](https://tashan.sh/capability/pkg-mcp-searxng.html) | 75 | 17k/wk | active |
 | 37 | [Tavily](https://tashan.sh/capability/pkg-tavily-mcp.html) | 73 | 23k/wk | active |
-| 38 | [Google Surf](https://tashan.sh/capability/pkg-google-surf-mcp.html) | 50 | 326/wk | active |
+| 38 | [Google Surf](https://tashan.sh/capability/pkg-google-surf-mcp.html) | 49 | 326/wk | active |
 | 39 | [Auxiliar](https://tashan.sh/capability/pkg-auxiliar-mcp.html) | 44 | 158/wk | active |
 | 40 | [Vaaya CLI](https://tashan.sh/capability/pkg-vaaya-cli.html) | 43 | 164/wk | active |
 
-Showing the top 40 of 70. The full ranked shelf is at https://tashan.sh/task/web-research.html.
+Showing the top 40 of 71. The full ranked shelf is at https://tashan.sh/task/web-research.html.
 
 ## What these numbers are not
 

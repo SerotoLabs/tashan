@@ -13,7 +13,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) | 81 | 24k/wk | active |
 | 2 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 66 | 3k/wk | active |
-| 3 | [Huly](https://tashan.sh/capability/pkg-firfi-huly-mcp.html) | 51 | 387/wk | active |
+| 3 | [Huly](https://tashan.sh/capability/pkg-firfi-huly-mcp.html) | 50 | 387/wk | active |
 | 4 | [Vikunja Fastmcp](https://tashan.sh/capability/pkg-vikunja-fastmcp.html) | 46 | 306/wk | active |
 | 5 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 44 | 191 ★ | active |
 | 6 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 40 | 3 ★ | active |
@@ -31,7 +31,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 18 | [Claude Ops](https://tashan.sh/capability/plugin-lifecycle-innovations-limited-claude-ops-claude-ops.html) | 43 | 20 ★ | active |
 | 19 | [Omnifocus MCP Enhanced](https://tashan.sh/capability/pkg-omnifocus-mcp-enhanced.html) | 41 | 94/wk | active |
 | 20 | [Game Of Cards](https://tashan.sh/capability/plugin-zauberzeug-game-of-cards-game-of-cards.html) | 39 | 6 ★ | active |
-| 21 | [Agent Estimate](https://tashan.sh/capability/plugin-haoranc-agent-estimate-agent-estimate.html) | 36 | 3 ★ | active |
+| 21 | [Agent Estimate](https://tashan.sh/capability/plugin-haoranc-agent-estimate-agent-estimate.html) | 35 | 3 ★ | active |
 | 22 | [Next Task](https://tashan.sh/capability/plugin-agent-sh-next-task-next-task.html) | 33 | 4 ★ | active |
 | 23 | [Coordinator Claude](https://tashan.sh/capability/plugin-oduffy-delphi-coordinator-claude-coordinator-claude.html) | 32 | 5 ★ | active |
 | 24 | [Prd Ce](https://tashan.sh/capability/plugin-mattgierhart-prd-driven-context-engineering-prd-ce.html) | 50 | 205 ★ | active |

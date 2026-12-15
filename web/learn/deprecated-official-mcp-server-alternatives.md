@@ -1,7 +1,7 @@
 # Alternatives to deprecated official MCP servers
 
 Canonical: https://tashan.sh/learn/deprecated-official-mcp-server-alternatives
-Measured: 2026-12-13
+Measured: 2026-12-15
 Source: tashan (https://tashan.sh)
 
 > **Quick answer.** npm currently marks **5** official reference packages (`@modelcontextprotocol/server-brave-search`, `@modelcontextprotocol/server-gdrive`, `@modelcontextprotocol/server-github`, `@modelcontextprotocol/server-postgres`, `@modelcontextprotocol/server-puppeteer`) as unsupported. Below are actively maintained replacements from tashan’s nightly index, ranked by public adoption, upkeep and clean advisory scans — never sponsorships.
@@ -11,8 +11,8 @@ Source: tashan (https://tashan.sh)
 | Workload | Top active servers (tashan score) |
 | --- | --- |
 | Database (replaces server-postgres / server-sqlite) | @supabase/mcp-server-supabase (97), @bytebase/dbhub (84), mongodb-mcp-server (84) |
-| Dev Tools & CI (replaces server-github / server-gitlab) | everything (92), @modelcontextprotocol/inspector (86), fiori-mcp-server (86) |
-| Web Search (replaces server-brave-search) | @perplexity-ai/mcp-server (85), exa-mcp-server (84), @brave/brave-search-mcp-server (81) |
+| Dev Tools & CI (replaces server-github / server-gitlab) | everything (92), fiori-mcp-server (86), handler (85) |
+| Web Search (replaces server-brave-search) | @perplexity-ai/mcp-server (84), exa-mcp-server (84), @brave/brave-search-mcp-server (81) |
 
 Every row above excludes deprecated, archived and OSV-malicious packages and updates nightly. See the full [deprecated list](https://tashan.sh/learn/official-mcp-servers-deprecated).
 

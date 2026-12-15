@@ -23,7 +23,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Code Index](https://tashan.sh/capability/pkg-regsorm-code-index-mcp.html) | 60 | 349/wk | active |
 | 11 | [AI Devkit](https://tashan.sh/capability/plugin-codeaholicguy-ai-devkit-ai-devkit.html) | 59 | 2k ★ | active |
 | 12 | [Brooks Lint](https://tashan.sh/capability/plugin-hyhmrright-brooks-lint-brooks-lint.html) | 57 | 1k ★ | active |
-| 13 | [Coderabbit](https://tashan.sh/capability/plugin-coderabbitai-skills-coderabbit.html) | 54 | 142 ★ | active |
+| 13 | [Coderabbit](https://tashan.sh/capability/plugin-coderabbitai-skills-coderabbit.html) | 53 | 142 ★ | active |
 | 14 | [Sonarqube](https://tashan.sh/capability/plugin-sonarsource-sonarqube-agent-plugins-sonarqube.html) | 52 | 98 ★ | active |
 | 15 | [Symforge](https://tashan.sh/capability/pkg-symforge.html) | 52 | 420/wk | active |
 | 16 | [Qodo](https://tashan.sh/capability/plugin-qodo-ai-qodo-skills-qodo.html) | 51 | 44 ★ | active |

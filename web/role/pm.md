@@ -14,7 +14,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 - **Market analysis** — [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) · tashan score 75
 - **Design critique** — [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) · tashan score 70
 - **User research** — [Frog](https://tashan.sh/capability/pkg-frog.html) · tashan score 69
-- **Conversion optimisation** — [Growthbook](https://tashan.sh/capability/pkg-growthbook-mcp.html) · tashan score 71
+- **Conversion optimisation** — [Growthbook](https://tashan.sh/capability/pkg-growthbook-mcp.html) · tashan score 70
 
 ## Ranked
 
@@ -22,10 +22,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) | 81 | 24k/wk | active |
 | 2 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 66 | 3k/wk | active |
-| 3 | [Huly](https://tashan.sh/capability/pkg-firfi-huly-mcp.html) | 51 | 387/wk | active |
+| 3 | [Huly](https://tashan.sh/capability/pkg-firfi-huly-mcp.html) | 50 | 387/wk | active |
 | 4 | [Vikunja Fastmcp](https://tashan.sh/capability/pkg-vikunja-fastmcp.html) | 46 | 306/wk | active |
 | 5 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 44 | 191 ★ | active |
-| 6 | [Kiwoom Securities](https://tashan.sh/capability/pkg-kiwoom-mcp-server.html) | 43 | 92/wk | active |
+| 6 | [Kiwoom Securities](https://tashan.sh/capability/pkg-kiwoom-mcp-server.html) | 42 | 92/wk | active |
 | 7 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 41 | 13 ★ | active |
 | 8 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 40 | 3 ★ | active |
 | 9 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 40 | 10 ★ | active |
@@ -37,12 +37,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Astravue](https://tashan.sh/capability/plugin-astravueorg-astravue-mcp-server-astravue.html) | 32 | 12 ★ | abandoned |
 | 16 | [GitLab](https://tashan.sh/capability/pkg-zereight-mcp-gitlab.html) | 78 | 175k/wk | active |
 | 17 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 75 | 2k/wk | active |
-| 18 | [Growthbook](https://tashan.sh/capability/pkg-growthbook-mcp.html) | 71 | 11k/wk | active |
-| 19 | [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) | 70 | 51k ★ | active |
+| 18 | [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) | 70 | 51k ★ | active |
+| 19 | [Growthbook](https://tashan.sh/capability/pkg-growthbook-mcp.html) | 70 | 11k/wk | active |
 | 20 | [Mattpocock Skills](https://tashan.sh/capability/plugin-mattpocock-skills-mattpocock-skills.html) | 69 | 191k ★ | active |
-| 21 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 69 | 1k/wk | active |
-| 22 | [Frog](https://tashan.sh/capability/pkg-frog.html) | 69 | 50k/wk | active |
-| 23 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 68 | 54k ★ | active |
+| 21 | [Frog](https://tashan.sh/capability/pkg-frog.html) | 69 | 50k/wk | active |
+| 22 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 68 | 54k ★ | active |
+| 23 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 68 | 1k/wk | active |
 | 24 | [AI Devkit](https://tashan.sh/capability/plugin-codeaholicguy-ai-devkit-ai-devkit.html) | 59 | 2k ★ | active |
 | 25 | [Scf](https://tashan.sh/capability/pkg-mcp-server-scf.html) | 59 | 283/wk | active |
 | 26 | [Cookiy](https://tashan.sh/capability/plugin-cookiy-ai-user-research-skill-cookiy.html) | 56 | 1k ★ | active |
@@ -61,7 +61,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [AI Adoption Playbook](https://tashan.sh/capability/plugin-adimango-ai-adoption-playbook-ai-adoption-playbook.html) | 43 | 20 ★ | active |
 | 40 | [Claude Ops](https://tashan.sh/capability/plugin-lifecycle-innovations-limited-claude-ops-claude-ops.html) | 43 | 20 ★ | active |
 
-Showing the top 40 of 206. The full ranked shelf is at https://tashan.sh/role/pm.html.
+Showing the top 40 of 210. The full ranked shelf is at https://tashan.sh/role/pm.html.
 
 ## What these numbers are not
 

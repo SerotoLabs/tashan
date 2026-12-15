@@ -15,7 +15,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Ios Simulator](https://tashan.sh/capability/pkg-ios-simulator-mcp.html) | 69 | 6k/wk | active |
 | 3 | [Adcp Client](https://tashan.sh/capability/plugin-adcontextprotocol-adcp-client-adcp-client.html) | 45 | 18 ★ | active |
 | 4 | [Local CI](https://tashan.sh/capability/plugin-mrpuls-local-ci-local-ci.html) | 34 | 3 ★ | abandoned |
-| 5 | [Playwright](https://tashan.sh/capability/pkg-playwright-mcp.html) | 84 | 9.1m/wk | active |
+| 5 | [Playwright](https://tashan.sh/capability/pkg-at-playwright-mcp.html) | 84 | 9.1m/wk | active |
 | 6 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 81 | 45k/wk | active |
 | 7 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 81 | 20k/wk | active |
 | 8 | [Postman](https://tashan.sh/capability/pkg-postman-postman-mcp-server.html) | 74 | 6k/wk | active |
@@ -29,30 +29,30 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Evalview](https://tashan.sh/capability/plugin-hidai25-eval-view-evalview.html) | 49 | 124 ★ | active |
 | 17 | [Subtext](https://tashan.sh/capability/plugin-fullstorydev-subtext-subtext.html) | 47 | 64 ★ | active |
 | 18 | [Harness Kit](https://tashan.sh/capability/plugin-romabeckman-harness-kit-harness-kit.html) | 46 | 25 ★ | active |
-| 19 | [Pdca Framework](https://tashan.sh/capability/plugin-kenjudy-pdca-framework-pdca-framework.html) | 45 | 41 ★ | active |
-| 20 | [Evanflow](https://tashan.sh/capability/plugin-evanklem-evanflow-evanflow.html) | 44 | 417 ★ | stable |
+| 19 | [Evanflow](https://tashan.sh/capability/plugin-evanklem-evanflow-evanflow.html) | 44 | 417 ★ | stable |
+| 20 | [Pdca Framework](https://tashan.sh/capability/plugin-kenjudy-pdca-framework-pdca-framework.html) | 44 | 41 ★ | active |
 | 21 | [Dx Aem](https://tashan.sh/capability/plugin-easingthemes-dx-aem-flow-dx-aem.html) | 41 | 6 ★ | active |
 | 22 | [Testing · kobiton](https://tashan.sh/capability/plugin-kobiton-automate-testing.html) | 41 | 12 ★ | active |
 | 23 | [AI Craftsman Superpowers](https://tashan.sh/capability/plugin-buldee-ai-craftsman-superpowers-ai-craftsman-superpowers.html) | 39 | 35 ★ | active |
 | 24 | [Groundwork](https://tashan.sh/capability/plugin-etr-groundwork-groundwork.html) | 39 | 41 ★ | active |
 | 25 | [Super Ralph](https://tashan.sh/capability/plugin-aezizhu-super-ralph-super-ralph.html) | 33 | 9 ★ | active |
-| 26 | [Three Pillars](https://tashan.sh/capability/plugin-curtisthe-three-pillars-plugin-three-pillars.html) | 33 | 4 ★ | active |
-| 27 | [Tailtest](https://tashan.sh/capability/plugin-avansaber-tailtest-tailtest.html) | 32 | 9 ★ | active |
+| 26 | [Tailtest](https://tashan.sh/capability/plugin-avansaber-tailtest-tailtest.html) | 32 | 9 ★ | active |
+| 27 | [Three Pillars](https://tashan.sh/capability/plugin-curtisthe-three-pillars-plugin-three-pillars.html) | 32 | 4 ★ | active |
 | 28 | [Axe](https://tashan.sh/capability/pkg-axe-mcp-server.html) | 76 | 33k/wk | active |
 | 29 | [Playwright Pro](https://tashan.sh/capability/plugin-alirezarezvani-claude-skills-playwright-pro.html) | 66 | 23k ★ | active |
-| 30 | [Fastpilot](https://tashan.sh/capability/pkg-fastpilot.html) | 65 | 698/wk | active |
+| 30 | [Fastpilot](https://tashan.sh/capability/pkg-fastpilot.html) | 64 | 698/wk | active |
 | 31 | [Aldc Spec Tdd Development Framework For Al](https://tashan.sh/capability/plugin-javiarmesto-aldc-al-development-collection-aldc-spec-tdd-development-framework-for-al.html) | 46 | 96 ★ | active |
 | 32 | [Scenario Testing](https://tashan.sh/capability/plugin-2389-research-claude-plugins-scenario-testing.html) | 42 | 1 marketplaces | — |
 | 33 | [Testdino](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-testdino.html) | 42 | 1 marketplaces | — |
-| 34 | [Super Claude For Sap](https://tashan.sh/capability/plugin-babamba2-superclaude-for-sap-super-claude-for-sap.html) | 40 | 46 ★ | active |
-| 35 | [42crunch API Security Testing](https://tashan.sh/capability/plugin-42crunch-ai-claude-plugins-42crunch-api-security-testing.html) | 38 | 1 ★ | active |
+| 34 | [Super Claude For Sap](https://tashan.sh/capability/plugin-babamba2-superclaude-for-sap-super-claude-for-sap.html) | 39 | 46 ★ | active |
+| 35 | [42crunch API Security Testing](https://tashan.sh/capability/plugin-42crunch-ai-claude-plugins-42crunch-api-security-testing.html) | 37 | 1 ★ | active |
 | 36 | [Localstack · localstack](https://tashan.sh/capability/plugin-localstack-skills-localstack.html) | 34 | 12 ★ | active |
 | 37 | [Ironflow](https://tashan.sh/capability/plugin-zhijiang-li1111-ironflow-ironflow.html) | 33 | 10 ★ | abandoned |
 | 38 | [Quick Question](https://tashan.sh/capability/plugin-tykisgod-quick-question-quick-question.html) | 29 | 10 ★ | active |
-| 39 | [Test Driven Development](https://tashan.sh/capability/skill-obra-test-driven-development.html) | not scored | 5 repos | active |
-| 40 | [Auto Mobile](https://tashan.sh/capability/pkg-kaeawc-auto-mobile.html) | 69 | 1k/wk | active |
+| 39 | [Verification Before Completion](https://tashan.sh/capability/skill-obra-verification-before-completion.html) | not scored | 7 repos | active |
+| 40 | [Test Driven Development](https://tashan.sh/capability/skill-obra-test-driven-development.html) | not scored | 5 repos | active |
 
-Showing the top 40 of 138. The full ranked shelf is at https://tashan.sh/task/test-automation.html.
+Showing the top 40 of 140. The full ranked shelf is at https://tashan.sh/task/test-automation.html.
 
 ## What these numbers are not
 

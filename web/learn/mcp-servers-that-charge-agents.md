@@ -1,10 +1,10 @@
 # How many MCP servers charge agents per call?
 
 Canonical: https://tashan.sh/learn/mcp-servers-that-charge-agents
-Measured: 2026-12-13
+Measured: 2026-12-15
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** **263** of the **13,602** capabilities tashan tracks mention **x402** in their own npm description, and **305** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
+> **Quick answer.** **259** of the **13,606** capabilities tashan tracks mention **x402** in their own npm description, and **300** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
 
 ## Which ones, by adoption?
 
@@ -23,8 +23,8 @@ Source: tashan (https://tashan.sh)
 | shinjuku-shielded | 1,562 | Private x402 payments on Solana: shield, pay, and unshield USDC under caps you set. | measured |
 | @paystage/mcp | 1,535 | x402 payment safety: judge a payment against your policy before signing. No keys, never si | measured |
 | latam-market-mcp | 1,300 | Real-time LATAM FX rates (ARS, BRL, MXN, CLP) & KYB credit risk checks via x402 on Base. | measured |
-| asrai-mcp | 1,230 | Crypto signals, screeners, TA, sentiment & AI insights for 5,000 coins. Pay per call via x | measured |
 | x402-domain-trust-mcp | 1,135 | Audit domain trust, DNS posture, and HTTP redirects (10 free calls/day, then x402 USDC). | measured |
+| aegis-swap-mcp | 1,074 | Zero-custody DeFi rug scanner, KKT split router, MEV shield & local calldata firewall via | measured |
 
 ## Why does the distinction between 'says' and 'does' matter here?
 

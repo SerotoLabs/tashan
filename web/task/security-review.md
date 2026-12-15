@@ -19,14 +19,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Sonarqube](https://tashan.sh/capability/plugin-sonarsource-sonarqube-agent-plugins-sonarqube.html) | 52 | 98 ★ | active |
 | 7 | [Qodo](https://tashan.sh/capability/plugin-qodo-ai-qodo-skills-qodo.html) | 51 | 44 ★ | active |
 | 8 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 50 | 326 ★ | active |
-| 9 | [AI Agent Firewall](https://tashan.sh/capability/pkg-fidacy-mcp.html) | 50 | 304/wk | active |
-| 10 | [Shieldcortex](https://tashan.sh/capability/pkg-shieldcortex.html) | 50 | 281/wk | active |
-| 11 | [Armorclaude](https://tashan.sh/capability/plugin-armoriq-armorclaude-armorclaude.html) | 49 | 44 ★ | active |
-| 12 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 48 | 22 ★ | active |
+| 9 | [AI Agent Firewall](https://tashan.sh/capability/pkg-fidacy-mcp.html) | 49 | 304/wk | active |
+| 10 | [Shieldcortex](https://tashan.sh/capability/pkg-shieldcortex.html) | 49 | 281/wk | active |
+| 11 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 48 | 22 ★ | active |
+| 12 | [Armorclaude](https://tashan.sh/capability/plugin-armoriq-armorclaude-armorclaude.html) | 48 | 44 ★ | active |
 | 13 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 44 | 21 ★ | active |
 | 14 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 44 | 27 ★ | active |
-| 15 | [Nist Nvd](https://tashan.sh/capability/pkg-cyanheads-nist-nvd-mcp-server.html) | 44 | 139/wk | active |
-| 16 | [Malchela](https://tashan.sh/capability/plugin-dwmetz-malchela-malchela.html) | 43 | 114 ★ | active |
+| 15 | [Malchela](https://tashan.sh/capability/plugin-dwmetz-malchela-malchela.html) | 43 | 114 ★ | active |
+| 16 | [Nist Nvd](https://tashan.sh/capability/pkg-cyanheads-nist-nvd-mcp-server.html) | 43 | 139/wk | active |
 | 17 | [Descope Skills](https://tashan.sh/capability/plugin-descope-skills-descope-skills.html) | 39 | 12 ★ | active |
 | 18 | [Onepassword Agent](https://tashan.sh/capability/pkg-onepassword-agent-mcp.html) | 37 | 90/wk | active |
 | 19 | [Usap Skills](https://tashan.sh/capability/plugin-jaskaranhundal-usap-skills-usap-skills.html) | 35 | 3 ★ | active |
@@ -44,13 +44,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 31 | [Fresh Eyes Review](https://tashan.sh/capability/plugin-2389-research-claude-plugins-fresh-eyes-review.html) | 42 | 1 marketplaces | — |
 | 32 | [Stackhawk Skills For Claude](https://tashan.sh/capability/plugin-stackhawk-claude-skills-stackhawk-skills-for-claude.html) | 41 | 12 ★ | active |
 | 33 | [Clawvet Guard](https://tashan.sh/capability/plugin-mohibshaikh-clawvet-clawvet-guard.html) | 41 | 11 ★ | active |
-| 34 | [42crunch API Security Testing](https://tashan.sh/capability/plugin-42crunch-ai-claude-plugins-42crunch-api-security-testing.html) | 38 | 1 ★ | active |
-| 35 | [Stackhawk Hawkscan](https://tashan.sh/capability/plugin-stackhawk-agent-skills-stackhawk-hawkscan.html) | 36 | 3 marketplaces | active |
-| 36 | [Stackhawk API](https://tashan.sh/capability/plugin-stackhawk-agent-skills-stackhawk-api.html) | 36 | 3 marketplaces | active |
-| 37 | [Gomboc AI Community](https://tashan.sh/capability/plugin-gomboc-ai-gomboc-community-skills-gomboc-ai-community.html) | 34 | 6 ★ | active |
-| 38 | [Codeguard Security](https://tashan.sh/capability/plugin-cosai-oasis-project-codeguard-codeguard-security.html) | 52 | 276 ★ | active |
-| 39 | [Aikido](https://tashan.sh/capability/plugin-aikidosec-aikido-claude-plugin-aikido.html) | 45 | 11 ★ | active |
-| 40 | [Semgrep](https://tashan.sh/capability/plugin-semgrep-mcp-marketplace-semgrep.html) | 44 | 10 ★ | active |
+| 34 | [42crunch API Security Testing](https://tashan.sh/capability/plugin-42crunch-ai-claude-plugins-42crunch-api-security-testing.html) | 37 | 1 ★ | active |
+| 35 | [Gomboc AI Community](https://tashan.sh/capability/plugin-gomboc-ai-gomboc-community-skills-gomboc-ai-community.html) | 34 | 6 ★ | active |
+| 36 | [Codeguard Security](https://tashan.sh/capability/plugin-cosai-oasis-project-codeguard-codeguard-security.html) | 52 | 276 ★ | active |
+| 37 | [Aikido](https://tashan.sh/capability/plugin-aikidosec-aikido-claude-plugin-aikido.html) | 45 | 11 ★ | active |
+| 38 | [Semgrep](https://tashan.sh/capability/plugin-semgrep-mcp-marketplace-semgrep.html) | 44 | 10 ★ | active |
+| 39 | [Openzeppelin Skills](https://tashan.sh/capability/plugin-openzeppelin-openzeppelin-skills-openzeppelin-skills.html) | 43 | 202 ★ | active |
+| 40 | [Apiiro](https://tashan.sh/capability/plugin-apiiro-mcp-server-apiiro.html) | 34 | 3 ★ | active |
 
 Showing the top 40 of 123. The full ranked shelf is at https://tashan.sh/task/security-review.html.
 

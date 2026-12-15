@@ -1,12 +1,12 @@
 {
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
-  "full": 1122,
+  "full": 1121,
   "grade": 3817,
-  "n": 155675,
-  "scan": 11609,
-  "score": 93120,
-  "task": 6118
+  "n": 157132,
+  "scan": 11687,
+  "score": 93705,
+  "task": 6153
  },
  "axes": [
   {
@@ -151,6 +151,15 @@
    "name": "mcporter"
   },
   {
+   "downloads": 339913,
+   "id": "pkg:@tanstack/ai-mcp",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "@tanstack/ai-mcp"
+  },
+  {
    "downloads": 328553,
    "id": "pkg:@modelcontextprotocol/server-everything",
    "kind": "npm",
@@ -205,15 +214,6 @@
     "grade"
    ],
    "name": "@modelcontextprotocol/conformance"
-  },
-  {
-   "downloads": 249284,
-   "id": "pkg:@tanstack/ai-mcp",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@tanstack/ai-mcp"
   },
   {
    "downloads": 230845,
@@ -359,6 +359,16 @@
    "name": "nx-mcp"
   },
   {
+   "downloads": 100667,
+   "id": "pkg:@capgo/cli",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "cli"
+  },
+  {
    "downloads": 98829,
    "id": "pkg:@aikidosec/mcp",
    "kind": "npm",
@@ -405,16 +415,6 @@
     "task"
    ],
    "name": "@softeria/ms-365-mcp-server"
-  },
-  {
-   "downloads": 90469,
-   "id": "pkg:@eslint/mcp",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@eslint/mcp"
   }
  ],
  "tiers": {
@@ -424,15 +424,15 @@
    "n": 100,
    "scan": 100,
    "score": 97,
-   "task": 69
+   "task": 68
   },
   "top1000": {
    "full": 191,
-   "grade": 239,
+   "grade": 240,
    "n": 1000,
    "scan": 1000,
-   "score": 970,
-   "task": 492
+   "score": 969,
+   "task": 491
   }
  }
 }

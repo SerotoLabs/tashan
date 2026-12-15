@@ -11,16 +11,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Bengo Toolkit](https://tashan.sh/capability/plugin-llamadrive-bengo-toolkit-bengo-toolkit.html) | 40 | 4 ★ | active |
+| 1 | [Bengo Toolkit](https://tashan.sh/capability/plugin-llamadrive-bengo-toolkit-bengo-toolkit.html) | 39 | 4 ★ | active |
 | 2 | [Legalrabbit Docx](https://tashan.sh/capability/plugin-legalrabbit-ai-legalrabbit-docx-claude-plugin-legalrabbit-docx.html) | 38 | 46 ★ | active |
 | 3 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 44 | 37 ★ | active |
 | 4 | [Bettercallclaude](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-bettercallclaude.html) | 47 | 33 ★ | active |
 | 5 | [Bettercallclaude Italia](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-italia-bettercallclaude-italia.html) | 39 | 41 ★ | active |
 | 6 | [Luaward](https://tashan.sh/capability/pkg-luaward-mcp.html) | 63 | 742/wk | active |
-| 7 | [FinePrint AI Legal Risk & Contract Audit](https://tashan.sh/capability/pkg-ritualdev-lab-fineprint.html) | 63 | 579/wk | active |
-| 8 | [Proposals](https://tashan.sh/capability/pkg-temporevenue-mcp.html) | 61 | 395/wk | active |
+| 7 | [FinePrint AI Legal Risk & Contract Audit](https://tashan.sh/capability/pkg-ritualdev-lab-fineprint.html) | 62 | 579/wk | active |
+| 8 | [Proposals](https://tashan.sh/capability/pkg-temporevenue-mcp.html) | 60 | 395/wk | active |
 | 9 | [Contracko](https://tashan.sh/capability/pkg-contracko-mcp.html) | 57 | 327/wk | active |
-| 10 | [Licers: software license keys](https://tashan.sh/capability/pkg-licers-mcp.html) | 51 | 106/wk | active |
+| 10 | [Licers: software license keys](https://tashan.sh/capability/pkg-licers-mcp.html) | 50 | 106/wk | active |
 | 11 | [Legal Doc Analyzer](https://tashan.sh/capability/pkg-legal-doc-analyzer.html) | 37 | 139/wk | active |
 | 12 | [Contract Diff](https://tashan.sh/capability/pkg-contract-diff-mcp.html) | 44 | 278/wk | active |
 

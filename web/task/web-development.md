@@ -13,13 +13,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Vuetify](https://tashan.sh/capability/pkg-vuetify-mcp.html) | 73 | 6k/wk | active |
 | 2 | [Tray API](https://tashan.sh/capability/plugin-tray-tecnologia-tray-api-claude-plugin-tray-api.html) | 40 | 13 ★ | active |
-| 3 | [Filestack Claude Plugin](https://tashan.sh/capability/plugin-filestack-filestack-claude-plugin-filestack-claude-plugin.html) | 33 | 3 ★ | active |
+| 3 | [Filestack Claude Plugin](https://tashan.sh/capability/plugin-filestack-filestack-claude-plugin-filestack-claude-plugin.html) | 32 | 3 ★ | active |
 | 4 | [Pepitahq](https://tashan.sh/capability/pkg-pepitahq-mcp.html) | not scored | 110/wk | abandoned |
 | 5 | [Next DevTools](https://tashan.sh/capability/pkg-next-devtools-mcp.html) | 78 | 245k/wk | active |
 | 6 | [Shadcn UI](https://tashan.sh/capability/pkg-jpisnice-shadcn-ui-mcp-server.html) | 77 | 10k/wk | active |
 | 7 | [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) | 70 | 51k ★ | active |
-| 8 | [Figma](https://tashan.sh/capability/plugin-figma-mcp-server-guide-figma.html) | 63 | 2k ★ | active |
-| 9 | [Modern Web Guidance](https://tashan.sh/capability/plugin-googlechrome-modern-web-guidance-modern-web-guidance.html) | 63 | 2k ★ | active |
+| 8 | [Modern Web Guidance](https://tashan.sh/capability/plugin-googlechrome-modern-web-guidance-modern-web-guidance.html) | 63 | 2k ★ | active |
+| 9 | [Figma](https://tashan.sh/capability/plugin-figma-mcp-server-guide-figma.html) | 62 | 2k ★ | active |
 | 10 | [Base44](https://tashan.sh/capability/plugin-base44-skills-base44.html) | 56 | 86 ★ | active |
 | 11 | [Auth0 · auth0](https://tashan.sh/capability/plugin-auth0-agent-skills-auth0.html) | 51 | 40 ★ | active |
 | 12 | [Wix](https://tashan.sh/capability/plugin-wix-skills-wix.html) | 49 | 23 ★ | active |
@@ -36,7 +36,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [Anglesite](https://tashan.sh/capability/plugin-anglesite-anglesite-skills-anglesite.html) | 33 | 4 ★ | active |
 | 24 | [Buildable](https://tashan.sh/capability/plugin-suntay44-buildable-plugin-skills-buildable.html) | 32 | 52 ★ | active |
 | 25 | [Brilliant Directories · brilliantdirectories](https://tashan.sh/capability/plugin-brilliantdirectories-brilliant-directories-mcp-brilliant-directories.html) | 32 | 17 ★ | active |
-| 26 | [Primevue](https://tashan.sh/capability/pkg-primevue-mcp.html) | 73 | 4k/wk | active |
+| 26 | [Primevue](https://tashan.sh/capability/pkg-primevue-mcp.html) | 72 | 3k/wk | active |
 | 27 | [Respira WordPress](https://tashan.sh/capability/pkg-respira-wordpress-mcp-server.html) | 70 | 3k/wk | active |
 | 28 | [Daisyui Blueprint](https://tashan.sh/capability/pkg-daisyui-blueprint.html) | 62 | 3k/wk | active |
 | 29 | [Shopify AI Toolkit](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-ai-toolkit.html) | 59 | 476 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Sap Sac Custom Widget](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-sac-custom-widget.html) | 42 | 1 marketplaces | — |
 | 40 | [Sapui5](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sapui5.html) | 42 | 1 marketplaces | — |
 
-Showing the top 40 of 121. The full ranked shelf is at https://tashan.sh/task/web-development.html.
+Showing the top 40 of 117. The full ranked shelf is at https://tashan.sh/task/web-development.html.
 
 ## What these numbers are not
 

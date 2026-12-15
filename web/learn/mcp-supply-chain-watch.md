@@ -1,20 +1,20 @@
 # MCP supply-chain watch: provenance & scripts
 
 Canonical: https://tashan.sh/learn/mcp-supply-chain-watch
-Measured: 2026-12-13
+Measured: 2026-12-15
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** Across **7,564** security-scanned MCP packages in tashan’s nightly index, **4,716 (62.3%)** publish without npm CI build provenance, **377 (5.0%)** execute a lifecycle script during `npm install`, and **633** reach remote content. Every count below is derived nightly from public npm and OSV metadata.
+> **Quick answer.** Across **7,595** security-scanned MCP packages in tashan’s nightly index, **4,731 (62.3%)** publish without npm CI build provenance, **377 (5.0%)** execute a lifecycle script during `npm install`, and **631** reach remote content. Every count below is derived nightly from public npm and OSV metadata.
 
 ## What does the latest nightly scan show?
 
 | Signal | Packages | Share |
 | --- | --- | --- |
-| Security-scanned npm packages | 7,564 | of 13,602 |
-| No CI build provenance (dist.attestations) | 4,716 | 62.3% |
-| Published with CI build provenance | 2,848 | 37.7% |
+| Security-scanned npm packages | 7,595 | of 13,606 |
+| No CI build provenance (dist.attestations) | 4,731 | 62.3% |
+| Published with CI build provenance | 2,864 | 37.7% |
 | Run an install-time script (postinstall / preinstall) | 377 | 5.0% |
-| Fetch or serve remote content | 633 | 8.4% |
+| Fetch or serve remote content | 631 | 8.3% |
 | Known OSV advisories at latest release | 0 | latest |
 
 An install script or missing attestation is not proof of malice. It marks where code runs automatically or lacks a verifiable link to source.
@@ -34,9 +34,9 @@ Running `npx -y
 | @claude-flow/cli | 116,688 | node ./scripts/postinstall.cjs | dossier |
 | agentdb | 101,605 | node scripts/postinstall.cjs \|\| true | dossier |
 | agentic-flow | 92,963 | node scripts/postinstall.js \|\| true | dossier |
+| @hasna/todos | 64,808 | node postinstall.js | dossier |
 | cline | 64,766 | node ./postinstall.mjs \|\| true | dossier |
 | agnix | 62,260 | node install.js | dossier |
-| @hasna/todos | 57,200 | node postinstall.js | dossier |
 | @tacticlaunch/mcp-linear | 49,544 | node -e "try { require('fs').chmodSync('./dist/index.... | dossier |
 | instar | 43,512 | node scripts/fix-better-sqlite3.cjs | dossier |
 | @drawio/mcp | 29,117 | node src/postinstall.js | dossier |
@@ -51,11 +51,11 @@ tashan extracts declared capability reach from package metadata and tool schemas
 
 | Surface | Packages | Share |
 | --- | --- | --- |
-| credentials | 512 | 6.8% |
-| network | 464 | 6.1% |
-| database | 284 | 3.8% |
+| credentials | 509 | 6.7% |
+| network | 462 | 6.1% |
+| database | 285 | 3.8% |
 | browser | 202 | 2.7% |
-| filesystem | 186 | 2.5% |
+| filesystem | 186 | 2.4% |
 | shell | 74 | 1.0% |
 | cloud | 44 | 0.6% |
 

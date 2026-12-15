@@ -18,9 +18,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Remote Job Research](https://tashan.sh/capability/pkg-openanysi-remote-job-research-mcp.html) | 68 | 783/wk | active |
 | 6 | [Showoffer](https://tashan.sh/capability/pkg-showoffer.html) | 65 | 1k/wk | active |
 | 7 | [Himalayas Remote Jobs](https://tashan.sh/capability/pkg-himalayas-mcp.html) | 58 | 335/wk | active |
-| 8 | [Tex402](https://tashan.sh/capability/pkg-tex402-mcp.html) | 55 | 200/wk | active |
-| 9 | [Remote Jobs](https://tashan.sh/capability/pkg-at-jobicy-mcp.html) | 55 | 154/wk | active |
-| 10 | [Indeed](https://tashan.sh/capability/pkg-hasdata-indeed-mcp.html) | 53 | 155/wk | active |
+| 8 | [Tex402](https://tashan.sh/capability/pkg-tex402-mcp.html) | 54 | 200/wk | active |
+| 9 | [Remote Jobs](https://tashan.sh/capability/pkg-at-jobicy-mcp.html) | 54 | 154/wk | active |
+| 10 | [Indeed](https://tashan.sh/capability/pkg-hasdata-indeed-mcp.html) | 52 | 155/wk | active |
 | 11 | [resume screen compare Compare](https://tashan.sh/capability/pkg-mrfentmen-resume-screen-compare-mcp.html) | 50 | 100/wk | active |
 | 12 | [resume screen audit Audit](https://tashan.sh/capability/pkg-mrfentmen-resume-screen-audit-mcp.html) | 49 | 90/wk | active |
 | 13 | [resume screen guide Guide](https://tashan.sh/capability/pkg-mrfentmen-resume-screen-guide-mcp.html) | 49 | 73/wk | active |
