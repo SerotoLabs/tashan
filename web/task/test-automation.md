@@ -14,14 +14,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [MCP Appium - Mobile Development and Automation Server](https://tashan.sh/capability/pkg-appium-mcp.html) | 82 | 21k/wk | active |
 | 2 | [Ios Simulator](https://tashan.sh/capability/pkg-ios-simulator-mcp.html) | 69 | 6k/wk | active |
 | 3 | [Adcp Client](https://tashan.sh/capability/plugin-adcontextprotocol-adcp-client-adcp-client.html) | 45 | 18 ★ | active |
-| 4 | [Local CI](https://tashan.sh/capability/plugin-mrpuls-local-ci-local-ci.html) | 34 | 3 ★ | abandoned |
-| 5 | [Playwright](https://tashan.sh/capability/pkg-at-playwright-mcp.html) | 84 | 9.1m/wk | active |
+| 4 | [Local CI](https://tashan.sh/capability/plugin-mrpuls-local-ci-local-ci.html) | 33 | 3 ★ | abandoned |
+| 5 | [Playwright](https://tashan.sh/capability/pkg-at-playwright-mcp.html) | 86 | 13.1m/wk | active |
 | 6 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 81 | 45k/wk | active |
-| 7 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 81 | 20k/wk | active |
+| 7 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 80 | 20k/wk | active |
 | 8 | [Postman](https://tashan.sh/capability/pkg-postman-postman-mcp-server.html) | 74 | 6k/wk | active |
 | 9 | [Superpowers](https://tashan.sh/capability/plugin-obra-superpowers-superpowers.html) | 72 | 269k ★ | active |
 | 10 | [Mattpocock Skills](https://tashan.sh/capability/plugin-mattpocock-skills-mattpocock-skills.html) | 69 | 191k ★ | active |
-| 11 | [AI Devkit](https://tashan.sh/capability/plugin-codeaholicguy-ai-devkit-ai-devkit.html) | 59 | 2k ★ | active |
+| 11 | [AI Devkit](https://tashan.sh/capability/plugin-codeaholicguy-ai-devkit-ai-devkit.html) | 58 | 2k ★ | active |
 | 12 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 53 | 93 ★ | active |
 | 13 | [Qodo](https://tashan.sh/capability/plugin-qodo-ai-qodo-skills-qodo.html) | 51 | 44 ★ | active |
 | 14 | [Mergify](https://tashan.sh/capability/plugin-mergifyio-mergify-cli-mergify.html) | 49 | 28 ★ | active |
@@ -49,10 +49,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 36 | [Localstack · localstack](https://tashan.sh/capability/plugin-localstack-skills-localstack.html) | 34 | 12 ★ | active |
 | 37 | [Ironflow](https://tashan.sh/capability/plugin-zhijiang-li1111-ironflow-ironflow.html) | 33 | 10 ★ | abandoned |
 | 38 | [Quick Question](https://tashan.sh/capability/plugin-tykisgod-quick-question-quick-question.html) | 29 | 10 ★ | active |
-| 39 | [Verification Before Completion](https://tashan.sh/capability/skill-obra-verification-before-completion.html) | not scored | 7 repos | active |
-| 40 | [Test Driven Development](https://tashan.sh/capability/skill-obra-test-driven-development.html) | not scored | 5 repos | active |
+| 39 | [Test Driven Development](https://tashan.sh/capability/skill-obra-test-driven-development.html) | not scored | 5 repos | active |
+| 40 | [Verification Before Completion](https://tashan.sh/capability/skill-obra-verification-before-completion.html) | not scored | 5 repos | active |
 
-Showing the top 40 of 140. The full ranked shelf is at https://tashan.sh/task/test-automation.html.
+Showing the top 40 of 141. The full ranked shelf is at https://tashan.sh/task/test-automation.html.
 
 ## What these numbers are not
 

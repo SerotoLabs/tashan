@@ -12,8 +12,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Langfuse Observability](https://tashan.sh/capability/plugin-langfuse-claude-observability-plugin-langfuse-observability.html) | 46 | 15 ★ | active |
-| 2 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 81 | 20k/wk | active |
-| 3 | [Dynatrace Managed](https://tashan.sh/capability/pkg-dynatrace-oss-dynatrace-managed-mcp-server.html) | 69 | 876/wk | active |
+| 2 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 80 | 20k/wk | active |
+| 3 | [Dynatrace Managed](https://tashan.sh/capability/pkg-dynatrace-oss-dynatrace-managed-mcp-server.html) | 68 | 876/wk | active |
 | 4 | [Sentry CLI](https://tashan.sh/capability/plugin-getsentry-cli-sentry-cli.html) | 53 | 101 ★ | active |
 | 5 | [Posthog](https://tashan.sh/capability/plugin-posthog-ai-plugin-posthog.html) | 51 | 64 ★ | active |
 | 6 | [Mlflow](https://tashan.sh/capability/plugin-mlflow-skills-mlflow.html) | 49 | 61 ★ | active |
@@ -24,7 +24,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Iris · iris-eval](https://tashan.sh/capability/plugin-iris-eval-mcp-server-iris.html) | 35 | 8 ★ | active |
 | 12 | [Loki](https://tashan.sh/capability/plugin-lexfrei-mcp-loki-loki.html) | 32 | 3 ★ | active |
 | 13 | [Neat](https://tashan.sh/capability/pkg-neat-is-mcp.html) | 55 | 159/wk | active |
-| 14 | [Datadog](https://tashan.sh/capability/pkg-winor30-mcp-server-datadog.html) | 52 | 33k/wk | active |
+| 14 | [Datadog](https://tashan.sh/capability/pkg-winor30-mcp-server-datadog.html) | 51 | 33k/wk | active |
 | 15 | [Grafana Assistant](https://tashan.sh/capability/plugin-grafana-ai-marketplace-grafana-assistant.html) | 50 | 4 marketplaces | — |
 | 16 | [Grafana · grafana](https://tashan.sh/capability/plugin-grafana-ai-marketplace-grafana-mcp.html) | 48 | 3 marketplaces | — |
 | 17 | [Monte Carlo Agent Toolkit](https://tashan.sh/capability/plugin-monte-carlo-data-mc-agent-toolkit-monte-carlo-agent-toolkit.html) | 48 | 90 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Statuser](https://tashan.sh/capability/pkg-statuser-mcp.html) | 48 | 168/wk | active |
 | 40 | [Coinmetrics](https://tashan.sh/capability/pkg-coinmetrics-mcp.html) | 47 | 302/wk | active |
 
-Showing the top 40 of 54. The full ranked shelf is at https://tashan.sh/task/observability.html.
+Showing the top 40 of 53. The full ranked shelf is at https://tashan.sh/task/observability.html.
 
 ## What these numbers are not
 

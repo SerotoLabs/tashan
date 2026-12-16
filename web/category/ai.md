@@ -11,13 +11,13 @@ Ranked by the tashan score
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Sequential Thinking](https://tashan.sh/capability/pkg-modelcontextprotocol-server-sequential-thinking.html) | 92 | 273k/wk | active |
+| 1 | [Sequential Thinking](https://tashan.sh/capability/pkg-modelcontextprotocol-server-sequential-thinking.html) | 91 | 273k/wk | active |
 | 2 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 85 | 2.1m/wk | active |
 | 3 | [Cline](https://tashan.sh/capability/pkg-cline.html) | 83 | 65k/wk | active |
 | 4 | [Neurolink](https://tashan.sh/capability/pkg-juspay-neurolink.html) | 80 | 14k/wk | active |
 | 5 | [Vanguard Frontier Agentic](https://tashan.sh/capability/pkg-raishin-vanguard-frontier-agentic.html) | 79 | 307k/wk | active |
 | 6 | [Claude Mem](https://tashan.sh/capability/pkg-claude-mem.html) | 79 | 180k/wk | active |
-| 7 | [Claude Flow](https://tashan.sh/capability/pkg-claude-flow-cli.html) | 78 | 117k/wk | active |
+| 7 | [Claude Flow](https://tashan.sh/capability/pkg-claude-flow-cli.html) | 77 | 117k/wk | active |
 | 8 | [Ruflo](https://tashan.sh/capability/pkg-ruflo.html) | 77 | 55k/wk | active |
 | 9 | [Agentic Flow](https://tashan.sh/capability/pkg-agentic-flow.html) | 76 | 93k/wk | active |
 | 10 | [Instar](https://tashan.sh/capability/pkg-instar.html) | 76 | 44k/wk | active |
@@ -35,24 +35,24 @@ Ranked by the tashan score
 | 22 | [Ecc](https://tashan.sh/capability/plugin-affaan-m-ecc-ecc.html) | 72 | 261k ★ | active |
 | 23 | [Mlflow Tracing](https://tashan.sh/capability/plugin-mlflow-mlflow-mlflow-tracing.html) | 72 | 28k ★ | active |
 | 24 | [Diffusers](https://tashan.sh/capability/plugin-huggingface-diffusers-diffusers.html) | 72 | 35k ★ | active |
-| 25 | [Skills](https://tashan.sh/capability/pkg-acedatacloud-skills.html) | 72 | 5k/wk | active |
-| 26 | [Agent Nuvira](https://tashan.sh/capability/pkg-agent-nuvira.html) | 72 | 4k/wk | active |
-| 27 | [Agent Memory](https://tashan.sh/capability/pkg-presidio-dev-agent-memory.html) | 72 | 2k/wk | active |
-| 28 | [Prompts Chat](https://tashan.sh/capability/plugin-f-prompts-chat-prompts-chat.html) | 71 | 171k ★ | active |
-| 29 | [Skypilot](https://tashan.sh/capability/plugin-skypilot-org-skypilot-skypilot.html) | 71 | 11k ★ | active |
-| 30 | [Wenlan](https://tashan.sh/capability/plugin-7xuanlu-wenlan-wenlan.html) | 71 | 502 ★ | active |
+| 25 | [Agent Nuvira](https://tashan.sh/capability/pkg-agent-nuvira.html) | 72 | 4k/wk | active |
+| 26 | [Agent Memory](https://tashan.sh/capability/pkg-presidio-dev-agent-memory.html) | 72 | 2k/wk | active |
+| 27 | [Prompts Chat](https://tashan.sh/capability/plugin-f-prompts-chat-prompts-chat.html) | 71 | 171k ★ | active |
+| 28 | [Skypilot](https://tashan.sh/capability/plugin-skypilot-org-skypilot-skypilot.html) | 71 | 11k ★ | active |
+| 29 | [Wenlan](https://tashan.sh/capability/plugin-7xuanlu-wenlan-wenlan.html) | 71 | 502 ★ | active |
+| 30 | [Skills](https://tashan.sh/capability/pkg-acedatacloud-skills.html) | 71 | 5k/wk | active |
 | 31 | [Codeman](https://tashan.sh/capability/pkg-aicodeman.html) | 71 | 5k/wk | active |
 | 32 | [Hippo Memory](https://tashan.sh/capability/pkg-hippo-memory.html) | 71 | 4k/wk | active |
 | 33 | [Flair](https://tashan.sh/capability/pkg-tpsdev-ai-flair-mcp.html) | 71 | 4k/wk | active |
 | 34 | [Inference Gateway](https://tashan.sh/capability/pkg-inference-gateway-cli.html) | 71 | 3k/wk | active |
-| 35 | [Lousy Agents](https://tashan.sh/capability/pkg-lousy-agents-mcp.html) | 71 | 3k/wk | active |
-| 36 | [Image](https://tashan.sh/capability/pkg-mcp-image.html) | 71 | 3k/wk | active |
-| 37 | [Bentoml Deploy](https://tashan.sh/capability/plugin-bentoml-bentoml-bentoml-deploy.html) | 70 | 9k ★ | active |
-| 38 | [Haiku RAG](https://tashan.sh/capability/plugin-ggozad-haiku-rag-haiku-rag.html) | 70 | 606 ★ | active |
-| 39 | [Agent Network](https://tashan.sh/capability/pkg-sleep2agi-agent-network.html) | 70 | 7k/wk | active |
-| 40 | [Grix Connector](https://tashan.sh/capability/pkg-grix-connector.html) | 70 | 4k/wk | active |
+| 35 | [Babylon.js Flow Graph](https://tashan.sh/capability/pkg-babylonjs-flow-graph-mcp-server.html) | 71 | 887/wk | active |
+| 36 | [Bentoml Deploy](https://tashan.sh/capability/plugin-bentoml-bentoml-bentoml-deploy.html) | 70 | 9k ★ | active |
+| 37 | [Haiku RAG](https://tashan.sh/capability/plugin-ggozad-haiku-rag-haiku-rag.html) | 70 | 606 ★ | active |
+| 38 | [Agent Network](https://tashan.sh/capability/pkg-sleep2agi-agent-network.html) | 70 | 7k/wk | active |
+| 39 | [Grix Connector](https://tashan.sh/capability/pkg-grix-connector.html) | 70 | 4k/wk | active |
+| 40 | [Exe OS](https://tashan.sh/capability/pkg-askexenow-exe-os.html) | 70 | 4k/wk | active |
 
-Showing the top 40 of 603. The full ranked shelf is at https://tashan.sh/category/ai.html.
+Showing the top 40 of 599. The full ranked shelf is at https://tashan.sh/category/ai.html.
 
 ## What these numbers are not
 

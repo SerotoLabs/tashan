@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) | 89 | 3.3m/wk | active |
-| 2 | [React Native AI DevTools](https://tashan.sh/capability/pkg-react-native-ai-devtools.html) | 73 | 8k/wk | active |
+| 2 | [React Native AI DevTools](https://tashan.sh/capability/pkg-react-native-ai-devtools.html) | 73 | 7k/wk | active |
 | 3 | [Execbro](https://tashan.sh/capability/pkg-execbro.html) | 70 | 2k/wk | active |
 | 4 | [Noosphere](https://tashan.sh/capability/plugin-jinning6-noosphere-noosphere.html) | 45 | 18 ★ | active |
 | 5 | [Superpowers](https://tashan.sh/capability/plugin-obra-superpowers-superpowers.html) | 72 | 269k ★ | active |
@@ -26,19 +26,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 13 | [Flow Studio Power Automate](https://tashan.sh/capability/plugin-ninihen1-power-automate-mcp-skills-flow-studio-power-automate.html) | 32 | 26 ★ | abandoned |
 | 14 | [Testdino](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-testdino.html) | 42 | 1 marketplaces | — |
 | 15 | [Super Claude For Sap](https://tashan.sh/capability/plugin-babamba2-superclaude-for-sap-super-claude-for-sap.html) | 39 | 46 ★ | active |
-| 16 | [Systematic Debugging](https://tashan.sh/capability/skill-obra-systematic-debugging.html) | not scored | 7 repos | active |
-| 17 | [Amd Skills](https://tashan.sh/capability/plugin-amd-skills-amd-skills.html) | 53 | 165 ★ | active |
-| 18 | [Lightrun](https://tashan.sh/capability/plugin-lightrun-platform-lightrun-ai-lightrun.html) | 44 | 27 ★ | active |
-| 19 | [Inspector · mcp-use](https://tashan.sh/capability/pkg-mcp-use-inspector.html) | 85 | 66k/wk | active |
-| 20 | [Mcpjam](https://tashan.sh/capability/pkg-mcpjam-cli.html) | 77 | 20k/wk | active |
-| 21 | [Tondavo](https://tashan.sh/capability/pkg-tondavo.html) | 67 | 1k/wk | active |
-| 22 | [G9browseragent](https://tashan.sh/capability/pkg-g9browseragent.html) | 58 | 377/wk | active |
-| 23 | [Source Map Debugger](https://tashan.sh/capability/pkg-srcmap-mcp.html) | 56 | 328/wk | active |
-| 24 | [Metro](https://tashan.sh/capability/pkg-metro-mcp.html) | 49 | 338/wk | active |
-| 25 | [Dev Error Explainers](https://tashan.sh/capability/pkg-dev-error-explainers.html) | 47 | 385/wk | active |
-| 26 | [Zotero Dev](https://tashan.sh/capability/pkg-introfini-mcp-server-zotero-dev.html) | 44 | 300/wk | active |
-| 27 | [Service Mesh Debug](https://tashan.sh/capability/plugin-smykla-skalski-sai-service-mesh-debug.html) | 42 | 1 marketplaces | — |
-| 28 | [Cdp Tools](https://tashan.sh/capability/pkg-cdp-tools-mcp.html) | not scored | 188/wk | abandoned |
+| 16 | [Amd Skills](https://tashan.sh/capability/plugin-amd-skills-amd-skills.html) | 53 | 165 ★ | active |
+| 17 | [Lightrun](https://tashan.sh/capability/plugin-lightrun-platform-lightrun-ai-lightrun.html) | 44 | 27 ★ | active |
+| 18 | [Inspector · mcp-use](https://tashan.sh/capability/pkg-mcp-use-inspector.html) | 84 | 66k/wk | active |
+| 19 | [Mcpjam](https://tashan.sh/capability/pkg-mcpjam-cli.html) | 77 | 20k/wk | active |
+| 20 | [Tondavo](https://tashan.sh/capability/pkg-tondavo.html) | 66 | 1k/wk | active |
+| 21 | [G9browseragent](https://tashan.sh/capability/pkg-g9browseragent.html) | 58 | 377/wk | active |
+| 22 | [Source Map Debugger](https://tashan.sh/capability/pkg-srcmap-mcp.html) | 55 | 328/wk | active |
+| 23 | [Metro](https://tashan.sh/capability/pkg-metro-mcp.html) | 49 | 338/wk | active |
+| 24 | [Dev Error Explainers](https://tashan.sh/capability/pkg-dev-error-explainers.html) | 46 | 385/wk | active |
+| 25 | [Zotero Dev](https://tashan.sh/capability/pkg-introfini-mcp-server-zotero-dev.html) | 44 | 300/wk | active |
+| 26 | [Service Mesh Debug](https://tashan.sh/capability/plugin-smykla-skalski-sai-service-mesh-debug.html) | 42 | 1 marketplaces | — |
+| 27 | [Cdp Tools](https://tashan.sh/capability/pkg-cdp-tools-mcp.html) | not scored | 188/wk | abandoned |
 
 ## What these numbers are not
 

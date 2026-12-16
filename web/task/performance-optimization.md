@@ -17,10 +17,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Webperf Snippets](https://tashan.sh/capability/pkg-webperf-snippets.html) | 64 | 719/wk | active |
 | 5 | [Javaperf](https://tashan.sh/capability/pkg-javaperf.html) | 54 | 120/wk | active |
 | 6 | [Lighthouse · danielsogl](https://tashan.sh/capability/pkg-danielsogl-lighthouse-mcp.html) | 52 | 2k/wk | active |
-| 7 | [Jprofiler](https://tashan.sh/capability/pkg-ej-technologies-jprofiler-mcp.html) | 49 | 234/wk | active |
-| 8 | [Prodcheck · FarzamHabibi](https://tashan.sh/capability/pkg-prodcheck.html) | 48 | 282/wk | active |
-| 9 | [Perfonext Profiler](https://tashan.sh/capability/pkg-perfonext-profiler-mcp.html) | 48 | 275/wk | active |
-| 10 | [Perfonext Build](https://tashan.sh/capability/pkg-perfonext-build-mcp.html) | 48 | 257/wk | active |
+| 7 | [Prodcheck · FarzamHabibi](https://tashan.sh/capability/pkg-prodcheck.html) | 48 | 282/wk | active |
+| 8 | [Jprofiler](https://tashan.sh/capability/pkg-ej-technologies-jprofiler-mcp.html) | 48 | 234/wk | active |
+| 9 | [Perfonext Profiler](https://tashan.sh/capability/pkg-perfonext-profiler-mcp.html) | 47 | 275/wk | active |
+| 10 | [Perfonext Build](https://tashan.sh/capability/pkg-perfonext-build-mcp.html) | 47 | 257/wk | active |
 | 11 | [latency bench guide Guide](https://tashan.sh/capability/pkg-mrfentmen-latency-bench-guide-mcp.html) | 47 | 52/wk | active |
 | 12 | [Bundlephobia](https://tashan.sh/capability/pkg-mrfentmen-bundlephobia-mcp.html) | 44 | 274/wk | active |
 | 13 | [Artifact Gauge](https://tashan.sh/capability/pkg-artifact-gauge-mcp.html) | 44 | 256/wk | active |
@@ -28,8 +28,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [React · kingstinct](https://tashan.sh/capability/plugin-kingstinct-github-react.html) | 42 | 1 marketplaces | — |
 | 16 | [Pkgdiet](https://tashan.sh/capability/pkg-pkgdiet.html) | 40 | 83/wk | active |
 | 17 | [Memorylens](https://tashan.sh/capability/pkg-memorylens-mcp.html) | 39 | 90/wk | active |
-| 18 | [Resume Optimizer](https://tashan.sh/capability/pkg-resume-optimizer.html) | 38 | 153/wk | active |
-| 19 | [Auditor · sitelint](https://tashan.sh/capability/pkg-sitelint-auditor-mcp.html) | 37 | 48/wk | active |
+| 18 | [Resume Optimizer](https://tashan.sh/capability/pkg-resume-optimizer.html) | 37 | 153/wk | active |
 
 ## What these numbers are not
 

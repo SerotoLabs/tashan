@@ -24,18 +24,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Promptfoo Evals](https://tashan.sh/capability/plugin-promptfoo-promptfoo-promptfoo-evals.html) | 68 | 24k ★ | active |
 | 12 | [Agent Eval Harness · redhat-global-engineering](https://tashan.sh/capability/plugin-redhat-global-engineering-ge-public-skills-agent-eval-harness.html) | 38 | 5 ★ | active |
 | 13 | [Setup · alirezarezvani](https://tashan.sh/capability/skill-alirezarezvani-setup.html) | not scored | 15 repos | active |
-| 14 | [Skill Creator · anthropics](https://tashan.sh/capability/skill-anthropics-skill-creator.html) | not scored | 5 repos | active |
-| 15 | [Langfuse](https://tashan.sh/capability/plugin-langfuse-skills-langfuse.html) | 57 | 218 ★ | active |
-| 16 | [Nexus Agents · williamzujkowski](https://tashan.sh/capability/plugin-williamzujkowski-nexus-agents-nexus-agents.html) | 42 | 16 ★ | active |
-| 17 | [Auxiliar](https://tashan.sh/capability/pkg-auxiliar-mcp.html) | 44 | 158/wk | active |
-| 18 | [Openmerit](https://tashan.sh/capability/pkg-openmerit.html) | 71 | 1k/wk | active |
-| 19 | [model eval guide Guide](https://tashan.sh/capability/pkg-mrfentmen-model-eval-guide-mcp.html) | 56 | 442/wk | active |
-| 20 | [player eval guide Guide](https://tashan.sh/capability/pkg-mrfentmen-player-eval-guide-mcp.html) | 49 | 87/wk | active |
-| 21 | [My Pi](https://tashan.sh/capability/pkg-my-pi.html) | 48 | 216/wk | active |
-| 22 | [agent eval compare Compare](https://tashan.sh/capability/pkg-mrfentmen-agent-eval-compare-mcp.html) | 48 | 67/wk | active |
+| 14 | [Langfuse](https://tashan.sh/capability/plugin-langfuse-skills-langfuse.html) | 57 | 218 ★ | active |
+| 15 | [Nexus Agents · williamzujkowski](https://tashan.sh/capability/plugin-williamzujkowski-nexus-agents-nexus-agents.html) | 42 | 16 ★ | active |
+| 16 | [Auxiliar](https://tashan.sh/capability/pkg-auxiliar-mcp.html) | 44 | 158/wk | active |
+| 17 | [Openmerit](https://tashan.sh/capability/pkg-openmerit.html) | 69 | 512/wk | active |
+| 18 | [model eval guide Guide](https://tashan.sh/capability/pkg-mrfentmen-model-eval-guide-mcp.html) | 56 | 442/wk | active |
+| 19 | [player eval guide Guide](https://tashan.sh/capability/pkg-mrfentmen-player-eval-guide-mcp.html) | 49 | 87/wk | active |
+| 20 | [My Pi](https://tashan.sh/capability/pkg-my-pi.html) | 48 | 216/wk | active |
+| 21 | [agent eval compare Compare](https://tashan.sh/capability/pkg-mrfentmen-agent-eval-compare-mcp.html) | 48 | 67/wk | active |
+| 22 | [agent eval guide Guide](https://tashan.sh/capability/pkg-mrfentmen-agent-eval-guide-mcp.html) | 47 | 60/wk | active |
 | 23 | [Fde OS](https://tashan.sh/capability/plugin-wjlgatech-fde-os-fde-os.html) | 44 | 2 ★ | active |
 | 24 | [Mcpscope](https://tashan.sh/capability/pkg-mcpscope.html) | 40 | 300/wk | active |
-| 25 | [Evals · cyanheads](https://tashan.sh/capability/pkg-cyanheads-evals-mcp-server.html) | 40 | 224/wk | active |
+| 25 | [Evals · cyanheads](https://tashan.sh/capability/pkg-cyanheads-evals-mcp-server.html) | 39 | 224/wk | active |
 | 26 | [Plzebo](https://tashan.sh/capability/pkg-plzebo.html) | 39 | 326/wk | active |
 
 ## What these numbers are not

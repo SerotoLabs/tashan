@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 74 | 11k/wk | active |
-| 2 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 50 | 363/wk | active |
+| 2 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 49 | 363/wk | active |
 | 3 | [Openstates](https://tashan.sh/capability/pkg-cyanheads-openstates-mcp-server.html) | 46 | 317/wk | active |
 | 4 | [Courtlistener · cyanheads](https://tashan.sh/capability/pkg-cyanheads-courtlistener-mcp-server.html) | 41 | 157/wk | active |
 | 5 | [Tax Law](https://tashan.sh/capability/pkg-tax-law-mcp.html) | 67 | 3k/wk | active |
@@ -22,7 +22,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [Akf](https://tashan.sh/capability/plugin-hmakt99-akf-akf.html) | 40 | 13 ★ | active |
 | 10 | [Bengo Toolkit](https://tashan.sh/capability/plugin-llamadrive-bengo-toolkit-bengo-toolkit.html) | 39 | 4 ★ | active |
 | 11 | [Ris Austria](https://tashan.sh/capability/pkg-cyanheads-ris-austria-mcp-server.html) | 38 | 82/wk | active |
-| 12 | [Legalrabbit Docx](https://tashan.sh/capability/plugin-legalrabbit-ai-legalrabbit-docx-claude-plugin-legalrabbit-docx.html) | 38 | 46 ★ | active |
+| 12 | [Legalrabbit Docx](https://tashan.sh/capability/plugin-legalrabbit-ai-legalrabbit-docx-claude-plugin-legalrabbit-docx.html) | 37 | 46 ★ | active |
 | 13 | [Fort](https://tashan.sh/capability/plugin-djadmin-fort-fort.html) | 34 | 73 ★ | active |
 | 14 | [Secure Sdlc Agents](https://tashan.sh/capability/plugin-kaademos-secure-sdlc-agents-secure-sdlc-agents.html) | 30 | 12 ★ | active |
 | 15 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 63 | 257k/wk | abandoned |
@@ -50,7 +50,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 37 | [Prowler](https://tashan.sh/capability/plugin-prowler-cloud-prowler-prowler.html) | 71 | 15k ★ | active |
 | 38 | [Agt Governance](https://tashan.sh/capability/plugin-microsoft-agent-governance-toolkit-agt-governance.html) | 70 | 6k ★ | active |
 | 39 | [Nuxt UI Scan](https://tashan.sh/capability/pkg-nuxt-ui-scan.html) | 68 | 2k/wk | active |
-| 40 | [Kikori](https://tashan.sh/capability/pkg-kikori.html) | 65 | 1k/wk | active |
+| 40 | [Kikori](https://tashan.sh/capability/pkg-kikori.html) | 64 | 1k/wk | active |
 
 Showing the top 40 of 194. The full ranked shelf is at https://tashan.sh/role/legal.html.
 

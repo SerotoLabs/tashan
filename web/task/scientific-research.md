@@ -16,7 +16,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Sciagent Skills](https://tashan.sh/capability/plugin-jaechang-hits-sciagent-skills-sciagent-skills.html) | 52 | 284 ★ | active |
 | 4 | [Gyoshu](https://tashan.sh/capability/plugin-yeachan-heo-my-jogyo-gyoshu.html) | 49 | 240 ★ | stable |
 | 5 | [Sciverse](https://tashan.sh/capability/plugin-opendatalab-sciverse-agent-tools-sciverse.html) | 49 | 78 ★ | active |
-| 6 | [Openephemeris](https://tashan.sh/capability/pkg-openephemeris-mcp-server.html) | 45 | 197/wk | active |
+| 6 | [Openephemeris](https://tashan.sh/capability/pkg-openephemeris-mcp-server.html) | 44 | 197/wk | active |
 | 7 | [Boltz](https://tashan.sh/capability/plugin-boltz-bio-boltz-api-skills-boltz.html) | 42 | 4 ★ | active |
 | 8 | [Flexcompute](https://tashan.sh/capability/plugin-flexcompute-plugin-marketplace-flexcompute.html) | 37 | 5 ★ | active |
 | 9 | [Research Co Pilot](https://tashan.sh/capability/plugin-marazii-research-co-pilot-research-co-pilot.html) | 34 | 5 ★ | abandoned |

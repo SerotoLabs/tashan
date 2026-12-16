@@ -37,16 +37,17 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 24 | [Knowledge Catalog](https://tashan.sh/capability/plugin-gemini-cli-extensions-knowledge-catalog-knowledge-catalog.html) | 47 | 25 ★ | active |
 | 25 | [Bigtable](https://tashan.sh/capability/plugin-googlecloudplatform-cloud-bigtable-ecosystem-bigtable.html) | 42 | 20 ★ | active |
 | 26 | [Versori Skills](https://tashan.sh/capability/plugin-versori-cli-versori-skills.html) | 41 | 12 ★ | active |
-| 27 | [Scylladb](https://tashan.sh/capability/plugin-scylladb-agent-skills-scylladb.html) | 39 | 6 ★ | active |
+| 27 | [Scylladb](https://tashan.sh/capability/plugin-scylladb-agent-skills-scylladb.html) | 38 | 6 ★ | active |
 | 28 | [Altimate Code](https://tashan.sh/capability/plugin-altimateai-altimate-claude-plugin-altimate-code.html) | 34 | 3 ★ | active |
 | 29 | [Agentia MCP Server by Copado](https://tashan.sh/capability/pkg-copado-agentia-cli.html) | 77 | 4k/wk | active |
-| 30 | [Launch Kit](https://tashan.sh/capability/pkg-launchsecure-launch-kit.html) | 69 | 2k/wk | active |
-| 31 | [Grape Kit](https://tashan.sh/capability/pkg-grape-dev-grape-kit.html) | 69 | 372/wk | active |
-| 32 | [Agent Tasks](https://tashan.sh/capability/pkg-agent-tasks.html) | 54 | 436/wk | active |
-| 33 | [String Utility Belt](https://tashan.sh/capability/pkg-string-utility-belt-mcp.html) | 52 | 138/wk | active |
-| 34 | [Cmf](https://tashan.sh/capability/plugin-hewlettpackard-cmf-cmf.html) | 50 | 36 ★ | active |
-| 35 | [Agentic Kdd](https://tashan.sh/capability/pkg-agentic-kdd.html) | 44 | 243/wk | active |
-| 36 | [Dpf It](https://tashan.sh/capability/pkg-dpf-it-mcp-server.html) | not scored | 93/wk | abandoned |
+| 30 | [Grape Kit](https://tashan.sh/capability/pkg-grape-dev-grape-kit.html) | 69 | 372/wk | active |
+| 31 | [Launch Kit](https://tashan.sh/capability/pkg-launchsecure-launch-kit.html) | 68 | 2k/wk | active |
+| 32 | [Visual Data Pipeline & DAG Workflow · WireDag](https://tashan.sh/capability/pkg-wiredag-mcp.html) | 65 | 1k/wk | active |
+| 33 | [Agent Tasks](https://tashan.sh/capability/pkg-agent-tasks.html) | 54 | 436/wk | active |
+| 34 | [String Utility Belt](https://tashan.sh/capability/pkg-string-utility-belt-mcp.html) | 52 | 138/wk | active |
+| 35 | [Cmf](https://tashan.sh/capability/plugin-hewlettpackard-cmf-cmf.html) | 50 | 36 ★ | active |
+| 36 | [Agentic Kdd](https://tashan.sh/capability/pkg-agentic-kdd.html) | 44 | 243/wk | active |
+| 37 | [Dpf It](https://tashan.sh/capability/pkg-dpf-it-mcp-server.html) | not scored | 93/wk | abandoned |
 
 ## What these numbers are not
 

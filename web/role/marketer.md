@@ -18,7 +18,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Humanize Korean](https://tashan.sh/capability/plugin-epoko77-ai-im-not-ai-humanize-korean.html) | 62 | 4k ★ | active |
-| 2 | [Save To Spotify](https://tashan.sh/capability/plugin-spotify-save-to-spotify-save-to-spotify.html) | 58 | 388 ★ | active |
+| 2 | [Save To Spotify](https://tashan.sh/capability/plugin-spotify-save-to-spotify-save-to-spotify.html) | 57 | 388 ★ | active |
 | 3 | [Website Auditor](https://tashan.sh/capability/pkg-website-auditor-mcp.html) | 46 | 180/wk | active |
 | 4 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 46 | 14 ★ | active |
 | 5 | [SEO Skills](https://tashan.sh/capability/plugin-seranking-seo-skills-seo-skills.html) | 45 | 100 ★ | active |
@@ -58,7 +58,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Claude SEO](https://tashan.sh/capability/plugin-agricidaniel-claude-seo-claude-seo.html) | 69 | 12k ★ | active |
 | 40 | [WordPress](https://tashan.sh/capability/pkg-mcp-wordpress.html) | 50 | 396/wk | active |
 
-Showing the top 40 of 176. The full ranked shelf is at https://tashan.sh/role/marketer.html.
+Showing the top 40 of 173. The full ranked shelf is at https://tashan.sh/role/marketer.html.
 
 ## What these numbers are not
 

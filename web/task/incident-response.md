@@ -13,11 +13,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Sentry CLI](https://tashan.sh/capability/plugin-getsentry-cli-sentry-cli.html) | 53 | 101 ★ | active |
 | 2 | [Graylog Log Search](https://tashan.sh/capability/plugin-pranavj17-mcp-server-graylog-graylog-log-search.html) | 36 | 6 ★ | active |
-| 3 | [Usap Skills](https://tashan.sh/capability/plugin-jaskaranhundal-usap-skills-usap-skills.html) | 35 | 3 ★ | active |
-| 4 | [Grafana · grafana](https://tashan.sh/capability/plugin-grafana-ai-marketplace-grafana-mcp.html) | 48 | 3 marketplaces | — |
-| 5 | [Monte Carlo Agent Toolkit](https://tashan.sh/capability/plugin-monte-carlo-data-mc-agent-toolkit-monte-carlo-agent-toolkit.html) | 48 | 90 ★ | active |
-| 6 | [Honeycomb · honeycombio](https://tashan.sh/capability/plugin-honeycombio-agent-skill-honeycomb.html) | 47 | 18 ★ | active |
-| 7 | [Debugbundle](https://tashan.sh/capability/pkg-debugbundle-mcp.html) | 41 | 190/wk | active |
+| 3 | [Grafana · grafana](https://tashan.sh/capability/plugin-grafana-ai-marketplace-grafana-mcp.html) | 48 | 3 marketplaces | — |
+| 4 | [Monte Carlo Agent Toolkit](https://tashan.sh/capability/plugin-monte-carlo-data-mc-agent-toolkit-monte-carlo-agent-toolkit.html) | 48 | 90 ★ | active |
+| 5 | [Honeycomb · honeycombio](https://tashan.sh/capability/plugin-honeycombio-agent-skill-honeycomb.html) | 47 | 18 ★ | active |
+| 6 | [Debugbundle](https://tashan.sh/capability/pkg-debugbundle-mcp.html) | 41 | 190/wk | active |
 
 ## What these numbers are not
 

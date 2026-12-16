@@ -51,17 +51,17 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 29 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 40 | 3 ★ | active |
 | 30 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 40 | 10 ★ | active |
 | 31 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 39 | 7 ★ | active |
-| 32 | [Bluesky · cyanheads](https://tashan.sh/capability/pkg-cyanheads-bluesky-mcp-server.html) | 39 | 121/wk | active |
-| 33 | [Fluf](https://tashan.sh/capability/pkg-fluf-mcp.html) | 39 | 154/wk | active |
-| 34 | [Enzyme](https://tashan.sh/capability/plugin-jshph-enzyme-enzyme.html) | 38 | 51 ★ | active |
-| 35 | [Kindex](https://tashan.sh/capability/plugin-jmcentire-kindex-kindex.html) | 38 | 24 ★ | active |
-| 36 | [Loredocs](https://tashan.sh/capability/plugin-labyrinth-analytics-loredocs-loredocs.html) | 38 | 4 ★ | active |
+| 32 | [Fluf](https://tashan.sh/capability/pkg-fluf-mcp.html) | 39 | 154/wk | active |
+| 33 | [Enzyme](https://tashan.sh/capability/plugin-jshph-enzyme-enzyme.html) | 38 | 51 ★ | active |
+| 34 | [Kindex](https://tashan.sh/capability/plugin-jmcentire-kindex-kindex.html) | 38 | 24 ★ | active |
+| 35 | [Bluesky · cyanheads](https://tashan.sh/capability/pkg-cyanheads-bluesky-mcp-server.html) | 38 | 121/wk | active |
+| 36 | [Loredocs](https://tashan.sh/capability/plugin-labyrinth-analytics-loredocs-loredocs.html) | 37 | 4 ★ | active |
 | 37 | [LLM Wiki Plugin](https://tashan.sh/capability/plugin-praneybehl-llm-wiki-plugin-llm-wiki-plugin.html) | 35 | 76 ★ | active |
 | 38 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 35 | 12 ★ | active |
-| 39 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 35 | 7 ★ | active |
-| 40 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 33 | 28 ★ | active |
+| 39 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 34 | 7 ★ | active |
+| 40 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 32 | 28 ★ | active |
 
-Showing the top 40 of 1,013. The full ranked shelf is at https://tashan.sh/role/ops.html.
+Showing the top 40 of 1,020. The full ranked shelf is at https://tashan.sh/role/ops.html.
 
 ## What these numbers are not
 

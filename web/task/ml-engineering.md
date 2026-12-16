@@ -19,7 +19,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [AI Hub Models](https://tashan.sh/capability/plugin-qualcomm-ai-hub-models-ai-hub-models.html) | 65 | 1k ★ | active |
 | 7 | [Opennodes](https://tashan.sh/capability/pkg-opennodes-cli.html) | 60 | 272/wk | active |
 | 8 | [Sparkrun](https://tashan.sh/capability/plugin-spark-arena-sparkrun-sparkrun.html) | 57 | 449 ★ | active |
-| 9 | [Tokcalc](https://tashan.sh/capability/pkg-tokcalc-mcp-server.html) | 50 | 107/wk | active |
+| 9 | [Tokcalc](https://tashan.sh/capability/pkg-tokcalc-mcp-server.html) | 49 | 107/wk | active |
 | 10 | [Gemini · houtini](https://tashan.sh/capability/pkg-houtini-gemini-mcp.html) | 47 | 368/wk | active |
 | 11 | [Drifts](https://tashan.sh/capability/pkg-mcp-drifts.html) | 47 | 290/wk | active |
 | 12 | [Gerbil](https://tashan.sh/capability/pkg-tryhamster-gerbil.html) | 46 | 100/wk | active |
@@ -27,8 +27,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 14 | [Inference](https://tashan.sh/capability/pkg-bsvkey-inference-mcp.html) | 44 | 173/wk | active |
 | 15 | [Neurarch](https://tashan.sh/capability/pkg-neurarch-mcp.html) | 43 | 94/wk | active |
 | 16 | [Ultralytics Platform](https://tashan.sh/capability/pkg-ultralytics-mcp.html) | 42 | 37/wk | active |
-| 17 | [Anycloud](https://tashan.sh/capability/plugin-anycloud-sh-anycloud-skills-anycloud.html) | 38 | 1 ★ | active |
-| 18 | [Overfit](https://tashan.sh/capability/plugin-devonbike-overfit-overfit.html) | 37 | 15 ★ | active |
+| 17 | [Anycloud](https://tashan.sh/capability/plugin-anycloud-sh-anycloud-skills-anycloud.html) | 37 | 1 ★ | active |
+| 18 | [Overfit](https://tashan.sh/capability/plugin-devonbike-overfit-overfit.html) | 36 | 15 ★ | active |
 
 ## What these numbers are not
 

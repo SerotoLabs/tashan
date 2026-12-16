@@ -12,7 +12,7 @@ Ranked by the tashan score
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Filesystem](https://tashan.sh/capability/pkg-modelcontextprotocol-server-filesystem.html) | 98 | 1.4m/wk | active |
-| 2 | [Memory](https://tashan.sh/capability/pkg-modelcontextprotocol-server-memory.html) | 96 | 212k/wk | active |
+| 2 | [Memory](https://tashan.sh/capability/pkg-modelcontextprotocol-server-memory.html) | 97 | 240k/wk | active |
 | 3 | [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) | 85 | 1.2m/wk | active |
 | 4 | [Preferences](https://tashan.sh/capability/pkg-transcend-io-mcp-server-preferences.html) | 82 | 34k/wk | active |
 | 5 | [Discourse](https://tashan.sh/capability/pkg-discourse-mcp.html) | 80 | 12k/wk | active |
@@ -22,11 +22,11 @@ Ranked by the tashan score
 | 9 | [Desktop Commander · wonderwhy-er](https://tashan.sh/capability/plugin-wonderwhy-er-desktopcommandermcp-desktop-commander.html) | 69 | 9k ★ | active |
 | 10 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 69 | 62k ★ | active |
 | 11 | [Flowdot AI](https://tashan.sh/capability/pkg-flowdot-ai-mcp-server.html) | 66 | 596/wk | active |
-| 12 | [Memory · cerefox](https://tashan.sh/capability/pkg-cerefox-memory.html) | 65 | 709/wk | active |
-| 13 | [Protondrive](https://tashan.sh/capability/pkg-nskylabs-protondrive-cli.html) | 64 | 1k/wk | active |
+| 12 | [Memory · cerefox](https://tashan.sh/capability/pkg-cerefox-memory.html) | 64 | 709/wk | active |
+| 13 | [Protondrive](https://tashan.sh/capability/pkg-nskylabs-protondrive-cli.html) | 63 | 1k/wk | active |
 | 14 | [Brains](https://tashan.sh/capability/pkg-brains-mcp.html) | 63 | 775/wk | active |
 | 15 | [Ares Commander](https://tashan.sh/capability/pkg-graebert-ares-mcp.html) | 62 | 793/wk | active |
-| 16 | [BukDesk cloud helper](https://tashan.sh/capability/pkg-bukdesk-cloud-mcp.html) | 59 | 552/wk | active |
+| 16 | [BukDesk cloud helper](https://tashan.sh/capability/pkg-bukdesk-cloud-mcp.html) | 62 | 406/wk | active |
 | 17 | [llc setup guide Guide](https://tashan.sh/capability/pkg-mrfentmen-llc-setup-guide-mcp.html) | 56 | 417/wk | active |
 | 18 | [Lowdown Proxy](https://tashan.sh/capability/pkg-lowdown-proxy.html) | 55 | 164/wk | active |
 | 19 | [Remember · Digital-Process-Tools](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 54 | 143 ★ | active |

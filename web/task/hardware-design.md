@@ -18,10 +18,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Easyeda MCP Pro](https://tashan.sh/capability/pkg-easyeda-mcp-pro.html) | 70 | 2k/wk | active |
 | 6 | [Consumer Electronics Research](https://tashan.sh/capability/pkg-openanysi-consumer-electronics-research-mcp.html) | 64 | 361/wk | active |
 | 7 | [Bringup](https://tashan.sh/capability/pkg-bringup-mcp.html) | 63 | 964/wk | active |
-| 8 | [Malaysia Payroll](https://tashan.sh/capability/pkg-malaysia-payroll-mcp.html) | 63 | 723/wk | active |
-| 9 | [Copperflow](https://tashan.sh/capability/pkg-copperflow.html) | 57 | 157/wk | active |
+| 8 | [Malaysia Payroll](https://tashan.sh/capability/pkg-malaysia-payroll-mcp.html) | 62 | 723/wk | active |
+| 9 | [Copperflow](https://tashan.sh/capability/pkg-copperflow.html) | 56 | 157/wk | active |
 | 10 | [pcb review audit Audit](https://tashan.sh/capability/pkg-mrfentmen-pcb-review-audit-mcp.html) | 50 | 98/wk | active |
-| 11 | [Embedcalc](https://tashan.sh/capability/pkg-embedcalc-mcp.html) | 41 | 208/wk | active |
+| 11 | [Embedcalc](https://tashan.sh/capability/pkg-embedcalc-mcp.html) | 40 | 208/wk | active |
 | 12 | [Rftools](https://tashan.sh/capability/pkg-rftools-mcp.html) | 37 | 151/wk | active |
 
 ## What these numbers are not

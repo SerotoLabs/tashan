@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 50 | 363/wk | active |
+| 1 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 49 | 363/wk | active |
 | 2 | [Vulcan](https://tashan.sh/capability/plugin-ellipsis-labs-vulcan-cli-vulcan.html) | 42 | 18 ★ | active |
 | 3 | [Tax Law](https://tashan.sh/capability/pkg-tax-law-mcp.html) | 67 | 3k/wk | active |
 | 4 | [Revolut X](https://tashan.sh/capability/plugin-revolut-engineering-revolut-x-api-revolut-x.html) | 47 | 49 ★ | active |
@@ -39,20 +39,20 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [Savvly](https://tashan.sh/capability/pkg-savvly-mcp-server.html) | 59 | 339/wk | active |
 | 27 | [Actual](https://tashan.sh/capability/pkg-actual-mcp-server.html) | 70 | 2k/wk | active |
 | 28 | [Nsauditor AI](https://tashan.sh/capability/pkg-nsauditor-ai.html) | 69 | 1k/wk | active |
-| 29 | [Q402](https://tashan.sh/capability/pkg-quackai-q402-mcp.html) | 66 | 719/wk | active |
+| 29 | [Q402](https://tashan.sh/capability/pkg-quackai-q402-mcp.html) | 65 | 719/wk | active |
 | 30 | [Lunchmoney](https://tashan.sh/capability/pkg-akutishevsky-lunchmoney-mcp.html) | 57 | 378/wk | active |
 | 31 | [Yahoo Finance](https://tashan.sh/capability/pkg-yahoo-finance-mcp-server.html) | 41 | 262/wk | active |
 | 32 | [GIA — Governed Intelligence Architecture](https://tashan.sh/capability/pkg-gia-mcp-server.html) | 39 | 95/wk | active |
 | 33 | [Chron](https://tashan.sh/capability/pkg-chron-mcp.html) | 48 | 242/wk | active |
-| 34 | [E Arveldaja](https://tashan.sh/capability/pkg-e-arveldaja-mcp.html) | 47 | 189/wk | active |
-| 35 | [Tebra](https://tashan.sh/capability/pkg-tebra-mcp-server.html) | 43 | 266/wk | active |
-| 36 | [Zola](https://tashan.sh/capability/pkg-zola-mcp.html) | 43 | 142/wk | active |
-| 37 | [Bastion](https://tashan.sh/capability/pkg-mcp-bastion.html) | 42 | 328/wk | active |
-| 38 | [Nexus Agents](https://tashan.sh/capability/pkg-nexus-agents.html) | 42 | 194/wk | active |
-| 39 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 42 | 302/wk | active |
+| 34 | [E Arveldaja](https://tashan.sh/capability/pkg-e-arveldaja-mcp.html) | 46 | 189/wk | active |
+| 35 | [Bastion](https://tashan.sh/capability/pkg-mcp-bastion.html) | 42 | 328/wk | active |
+| 36 | [Nexus Agents](https://tashan.sh/capability/pkg-nexus-agents.html) | 42 | 194/wk | active |
+| 37 | [Tebra](https://tashan.sh/capability/pkg-tebra-mcp-server.html) | 42 | 266/wk | active |
+| 38 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 42 | 302/wk | active |
+| 39 | [Zola](https://tashan.sh/capability/pkg-zola-mcp.html) | 42 | 142/wk | active |
 | 40 | [Trustcard](https://tashan.sh/capability/pkg-mcp-trustcard.html) | 40 | 177/wk | active |
 
-Showing the top 40 of 257. The full ranked shelf is at https://tashan.sh/role/finance.html.
+Showing the top 40 of 259. The full ranked shelf is at https://tashan.sh/role/finance.html.
 
 ## What these numbers are not
 

@@ -32,25 +32,25 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Actual](https://tashan.sh/capability/pkg-actual-mcp-server.html) | 70 | 2k/wk | active |
 | 20 | [Lunchmoney](https://tashan.sh/capability/pkg-akutishevsky-lunchmoney-mcp.html) | 57 | 378/wk | active |
 | 21 | [Yahoo Finance](https://tashan.sh/capability/pkg-yahoo-finance-mcp-server.html) | 41 | 262/wk | active |
-| 22 | [Zola](https://tashan.sh/capability/pkg-zola-mcp.html) | 43 | 142/wk | active |
-| 23 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 42 | 302/wk | active |
+| 22 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 42 | 302/wk | active |
+| 23 | [Zola](https://tashan.sh/capability/pkg-zola-mcp.html) | 42 | 142/wk | active |
 | 24 | [Crypto Price](https://tashan.sh/capability/pkg-mcp-crypto-price.html) | 40 | 205/wk | active |
 | 25 | [Next Finance](https://tashan.sh/capability/pkg-next-finance-mcp.html) | 70 | 2k/wk | active |
 | 26 | [Actual Budget](https://tashan.sh/capability/pkg-ellamaxine-actual-budget-mcp.html) | 62 | 793/wk | active |
-| 27 | [Travel Ball Budget Planner](https://tashan.sh/capability/pkg-mrfentmen-travel-ball-budget-mcp.html) | 54 | 309/wk | active |
-| 28 | [Agents · Joel-hub-dotcom](https://tashan.sh/capability/pkg-xpenvo-mcp.html) | 53 | 100/wk | active |
-| 29 | [Eodhd API](https://tashan.sh/capability/plugin-eodhistoricaldata-eodhd-claude-skills-eodhd-api.html) | 49 | 39 ★ | active |
-| 30 | [Wedding Budget Split Planner](https://tashan.sh/capability/pkg-mrfentmen-wedding-budget-split-mcp.html) | 49 | 96/wk | active |
-| 31 | [SatGate – Economic Firewall for AI Agents](https://tashan.sh/capability/pkg-satgate-mcp-bridge.html) | 48 | 401/wk | active |
-| 32 | [Ledgr](https://tashan.sh/capability/plugin-kentaniguchi-r-ledgr-ledgr.html) | 47 | 14 ★ | active |
-| 33 | [Datasinking](https://tashan.sh/capability/pkg-datasinking-mcp.html) | 47 | 67/wk | active |
-| 34 | [Rail](https://tashan.sh/capability/pkg-rail-mcp.html) | 46 | 331/wk | active |
-| 35 | [Fdic Banks](https://tashan.sh/capability/pkg-cyanheads-fdic-banks-mcp-server.html) | 46 | 317/wk | active |
+| 27 | [Zortix](https://tashan.sh/capability/pkg-zortix-mcp.html) | 57 | 317/wk | active |
+| 28 | [Travel Ball Budget Planner](https://tashan.sh/capability/pkg-mrfentmen-travel-ball-budget-mcp.html) | 54 | 309/wk | active |
+| 29 | [Agents · Joel-hub-dotcom](https://tashan.sh/capability/pkg-xpenvo-mcp.html) | 53 | 100/wk | active |
+| 30 | [Eodhd API](https://tashan.sh/capability/plugin-eodhistoricaldata-eodhd-claude-skills-eodhd-api.html) | 49 | 39 ★ | active |
+| 31 | [Wedding Budget Split Planner](https://tashan.sh/capability/pkg-mrfentmen-wedding-budget-split-mcp.html) | 49 | 96/wk | active |
+| 32 | [SatGate – Economic Firewall for AI Agents](https://tashan.sh/capability/pkg-satgate-mcp-bridge.html) | 48 | 401/wk | active |
+| 33 | [Ledgr](https://tashan.sh/capability/plugin-kentaniguchi-r-ledgr-ledgr.html) | 47 | 14 ★ | active |
+| 34 | [Datasinking](https://tashan.sh/capability/pkg-datasinking-mcp.html) | 47 | 67/wk | active |
+| 35 | [Rail](https://tashan.sh/capability/pkg-rail-mcp.html) | 46 | 331/wk | active |
 | 36 | [Ephemeris Time-Series Forecasting](https://tashan.sh/capability/pkg-ephemeris-mcp.html) | 46 | 262/wk | active |
-| 37 | [Fireflyiii](https://tashan.sh/capability/pkg-daften-fireflyiii-mcp.html) | 45 | 301/wk | active |
-| 38 | [Actual Budget · henfrydls](https://tashan.sh/capability/pkg-actual-budget-mcp.html) | 45 | 100/wk | active |
+| 37 | [Fdic Banks](https://tashan.sh/capability/pkg-cyanheads-fdic-banks-mcp-server.html) | 45 | 317/wk | active |
+| 38 | [Fireflyiii](https://tashan.sh/capability/pkg-daften-fireflyiii-mcp.html) | 45 | 301/wk | active |
 | 39 | [Sanction](https://tashan.sh/capability/pkg-sanction-mcp.html) | 44 | 209/wk | active |
-| 40 | [Agentpay](https://tashan.sh/capability/pkg-agentpay-gateway.html) | 42 | 171/wk | active |
+| 40 | [Actual Budget · henfrydls](https://tashan.sh/capability/pkg-actual-budget-mcp.html) | 44 | 100/wk | active |
 
 Showing the top 40 of 47. The full ranked shelf is at https://tashan.sh/task/financial-modeling.html.
 

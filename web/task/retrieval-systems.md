@@ -15,16 +15,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 39 | 7 ★ | active |
 | 3 | [Writ](https://tashan.sh/capability/plugin-infinri-writ-writ.html) | 37 | 163 ★ | active |
 | 4 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 35 | 12 ★ | active |
-| 5 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 33 | 28 ★ | active |
+| 5 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 32 | 28 ★ | active |
 | 6 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
-| 7 | [Pinecone](https://tashan.sh/capability/plugin-pinecone-io-pinecone-claude-code-plugin-pinecone.html) | 51 | 68 ★ | active |
-| 8 | [Opentrace Oss](https://tashan.sh/capability/plugin-opentrace-opentrace-opentrace-oss.html) | 47 | 104 ★ | active |
-| 9 | [Airweave MCP Search](https://tashan.sh/capability/pkg-airweave-mcp-search.html) | 47 | 707/wk | abandoned |
+| 7 | [Pinecone](https://tashan.sh/capability/plugin-pinecone-io-pinecone-claude-code-plugin-pinecone.html) | 50 | 68 ★ | active |
+| 8 | [Airweave MCP Search](https://tashan.sh/capability/pkg-airweave-mcp-search.html) | 49 | 1k/wk | abandoned |
+| 9 | [Opentrace Oss](https://tashan.sh/capability/plugin-opentrace-opentrace-opentrace-oss.html) | 47 | 104 ★ | active |
 | 10 | [Pixeltable](https://tashan.sh/capability/plugin-pixeltable-pixeltable-skill-pixeltable.html) | 41 | 5 ★ | active |
-| 11 | [Retrieve The Forgotten Memory](https://tashan.sh/capability/plugin-roomi-fields-rtfm-retrieve-the-forgotten-memory.html) | 38 | 20 ★ | active |
-| 12 | [Twelvelabs](https://tashan.sh/capability/plugin-twelvelabs-io-twelve-labs-claude-code-plugin-twelvelabs.html) | 37 | 20 ★ | abandoned |
+| 11 | [Retrieve The Forgotten Memory](https://tashan.sh/capability/plugin-roomi-fields-rtfm-retrieve-the-forgotten-memory.html) | 37 | 20 ★ | active |
+| 12 | [Twelvelabs](https://tashan.sh/capability/plugin-twelvelabs-io-twelve-labs-claude-code-plugin-twelvelabs.html) | 36 | 20 ★ | abandoned |
 | 13 | [Zilliz](https://tashan.sh/capability/plugin-zilliztech-zilliz-plugin-zilliz.html) | 36 | 3 ★ | abandoned |
-| 14 | [Mako AI](https://tashan.sh/capability/plugin-drhalto-agentmako-mako-ai.html) | 35 | 51 ★ | active |
+| 14 | [Mako AI](https://tashan.sh/capability/plugin-drhalto-agentmako-mako-ai.html) | 34 | 51 ★ | active |
 | 15 | [Gnosis](https://tashan.sh/capability/plugin-nicholasglazer-gnosis-mcp-gnosis-mcp.html) | 33 | 25 ★ | abandoned |
 | 16 | [Docs · transcend-io](https://tashan.sh/capability/pkg-transcend-io-mcp-server-docs.html) | 76 | 11k/wk | active |
 | 17 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 71 | 7k/wk | active |
@@ -39,7 +39,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [Novada](https://tashan.sh/capability/pkg-novada-mcp.html) | 46 | 347/wk | active |
 | 27 | [Enconvert](https://tashan.sh/capability/pkg-enconvert-mcp.html) | 45 | 212/wk | active |
 | 28 | [Grepmax](https://tashan.sh/capability/pkg-grepmax.html) | 45 | 104/wk | active |
-| 29 | [Clawmem](https://tashan.sh/capability/pkg-clawmem.html) | 44 | 144/wk | active |
+| 29 | [Clawmem](https://tashan.sh/capability/pkg-clawmem.html) | 43 | 144/wk | active |
 | 30 | [Freshvault](https://tashan.sh/capability/pkg-freshvault.html) | 41 | 258/wk | active |
 | 31 | [Basemind](https://tashan.sh/capability/pkg-basemind.html) | 41 | 42/wk | active |
 | 32 | [Infino AI](https://tashan.sh/capability/pkg-infino-ai-mcp-server.html) | 40 | 180/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Octocode](https://tashan.sh/capability/pkg-octocode-mcp.html) | 57 | 3k/wk | active |
 | 40 | [Google Surf](https://tashan.sh/capability/pkg-google-surf-mcp.html) | 49 | 326/wk | active |
 
-Showing the top 40 of 123. The full ranked shelf is at https://tashan.sh/task/retrieval-systems.html.
+Showing the top 40 of 124. The full ranked shelf is at https://tashan.sh/task/retrieval-systems.html.
 
 ## What these numbers are not
 

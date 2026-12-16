@@ -1,30 +1,30 @@
 {
   "source": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources",
   "network": "eip155:8453",
-  "harvested": "2026-12-15",
-  "resources": 51143,
+  "harvested": "2026-12-16",
+  "resources": 51986,
   "providers": {
     "coinbase": {
       "source": "https://api.cdp.coinbase.com/platform/v2/x402/discovery/resources",
-      "reported_resources": 51145,
-      "observed_resources": 51143,
-      "base_usdc_resources": 50917,
-      "receivers": 2323,
-      "activity_reported": 50828,
-      "active_resources_30d": 50808
+      "reported_resources": 51992,
+      "observed_resources": 51986,
+      "base_usdc_resources": 51743,
+      "receivers": 2339,
+      "activity_reported": 51158,
+      "active_resources_30d": 51139
     },
     "payai": {
       "source": "https://facilitator.payai.network/discovery/resources",
-      "reported_resources": 21667,
-      "observed_resources": 21499,
-      "base_usdc_resources": 18512,
-      "receivers": 1386,
+      "reported_resources": 21986,
+      "observed_resources": 21810,
+      "base_usdc_resources": 18826,
+      "receivers": 1403,
       "activity_reported": 0,
       "active_resources_30d": 0
     },
     "mpp": {
       "source": "https://mpp.dev/api/services",
-      "checked_at": "2026-12-15T02:01:14.595Z",
+      "checked_at": "2026-12-16T02:27:58.670Z",
       "services": 143,
       "methods": {
         "tempo": 139,
@@ -32,16 +32,16 @@
         "stripe": 10
       }
     },
-    "x402_overlap_urls": 4600,
-    "x402_union_urls": 68042
+    "x402_overlap_urls": 4685,
+    "x402_union_urls": 69111
   },
   "coverage": {
-    "reported_resources": 51145,
-    "observed_resources": 51143,
-    "base_usdc_resources": 50917,
-    "receivers": 2323,
-    "activity_reported": 50828,
-    "active_resources_30d": 50808
+    "reported_resources": 51992,
+    "observed_resources": 51986,
+    "base_usdc_resources": 51743,
+    "receivers": 2339,
+    "activity_reported": 51158,
+    "active_resources_30d": 51139
   },
   "receivers": {
     "0x0000000000000000000000000000000000000000": {
@@ -75,7 +75,7 @@
       ]
     },
     "0x004627b720a31a2e46a2d2efa58b1e19e8c0a363": {
-      "resources": 73,
+      "resources": 75,
       "hosts": [
         "207-246-77-68.sslip.io",
         "brlookup.duckdns.org"
@@ -257,7 +257,7 @@
       ]
     },
     "0x02ddecd0378e8d08f4f5d019ab27f752b2b2dd6a": {
-      "resources": 6,
+      "resources": 5,
       "hosts": [
         "x402-weblens-api-production.up.railway.app"
       ]
@@ -332,7 +332,7 @@
       ]
     },
     "0x0441891face7e79912792fc725640f825f370f6d": {
-      "resources": 24,
+      "resources": 25,
       "hosts": [
         "api.glowewebsites.com"
       ]
@@ -489,7 +489,7 @@
       ]
     },
     "0x05a32e9db87531146c4706b2c3075e781549f71b": {
-      "resources": 2,
+      "resources": 3,
       "hosts": [
         "horizon-production-234a39d0.up.railway.app"
       ]
@@ -501,7 +501,7 @@
       ]
     },
     "0x05e82e03753c7bc99fb24d10a876cce53f24b7b7": {
-      "resources": 4,
+      "resources": 5,
       "hosts": [
         "marketplaceforaiagents.com"
       ]
@@ -598,12 +598,6 @@
         "x402.coinstats.app"
       ]
     },
-    "0x075973b10a1a5a3b738f3e7d892a9591dfe31b43": {
-      "resources": 1,
-      "hosts": [
-        "numba2witcheese.tail7d8d44.ts.net"
-      ]
-    },
     "0x076e653f4f458201b866b6b46a50f5796c345fb7": {
       "resources": 6,
       "hosts": [
@@ -622,7 +616,7 @@
     "0x07849ccc19182112e537408dbb88ad1b5d929d0a": {
       "resources": 1,
       "hosts": [
-        "hermes-price-api.northern-moose.workers.dev"
+        "hermes-price-api.maddening-trumpet.workers.dev"
       ]
     },
     "0x07851f02f4b0e85f18f5ef06a4545b713eaa39fe": {
@@ -657,7 +651,7 @@
       ]
     },
     "0x07f3f36408a7632bc377b2b0bf181868940395e3": {
-      "resources": 8,
+      "resources": 10,
       "hosts": [
         "dev-5090-box.tailfb4c1f.ts.net"
       ]
@@ -828,6 +822,12 @@
         "token-verdict-production.up.railway.app"
       ]
     },
+    "0x0988d5b7042a65c7ef4e3631700fb0f108d85fc6": {
+      "resources": 1,
+      "hosts": [
+        "orbit-scan.oagenthq.workers.dev"
+      ]
+    },
     "0x099686c1e68e316ad50499bb0ae762a62a2b060c": {
       "resources": 2,
       "hosts": [
@@ -877,7 +877,7 @@
       ]
     },
     "0x0adc7adac7bbaffffbd73505711e42378c4f9f9e": {
-      "resources": 6,
+      "resources": 5,
       "hosts": [
         "toolshed.lemon-agent.dev"
       ]
@@ -900,10 +900,10 @@
         "agent-vending-production.up.railway.app"
       ]
     },
-    "0x0b55df23d583a6fd2f40352e433c6cc8a63cb6db": {
+    "0x0b5f7e25d943c062c7feb0500b06074d6a6fc603": {
       "resources": 1,
       "hosts": [
-        "api.cardhedger.com"
+        "api.paxiom.org"
       ]
     },
     "0x0b6e3594df4faa6d66196d5a3271796ad8bb505d": {
@@ -923,6 +923,12 @@
       "resources": 1,
       "hosts": [
         "api.agentstatus.tech"
+      ]
+    },
+    "0x0bd437b41a6c5b101f5a8cacf59f6ef9e97bf142": {
+      "resources": 1,
+      "hosts": [
+        "maplecircuit-work-index.worker.beacon.host"
       ]
     },
     "0x0bf63f37b0f512839c001548dc66a6a99bfc019b": {
@@ -964,7 +970,7 @@
       ]
     },
     "0x0c121d7857eaa264a3e7d883d1496658f6e74647": {
-      "resources": 53,
+      "resources": 55,
       "hosts": [
         "x402.synthexforge.com"
       ]
@@ -1052,7 +1058,7 @@
       ]
     },
     "0x0d25a44f74868ece53b305c97139cf4b62963410": {
-      "resources": 23,
+      "resources": 24,
       "hosts": [
         "alpha-sentinel-mcp.vercel.app",
         "apexseo-geo-mcp.vercel.app",
@@ -1445,6 +1451,12 @@
         "agent-tools-production-e6aa.up.railway.app"
       ]
     },
+    "0x125e53fdad630daf79e09cfb0b9c524ebf4bf33a": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
+      ]
+    },
     "0x1260d8d1fd47e22416156b72ee75e97986f8ba70": {
       "resources": 2,
       "hosts": [
@@ -1661,7 +1673,7 @@
       ]
     },
     "0x14a9c6ec0856fc809fad5a945ef05eafd5089eb0": {
-      "resources": 3,
+      "resources": 1,
       "hosts": [
         "api.webacy.com"
       ]
@@ -1753,13 +1765,13 @@
       ]
     },
     "0x1543e42a4a812b647c4393272745ed29d6ddcbea": {
-      "resources": 5,
+      "resources": 10,
       "hosts": [
         "api.proofestry.dev"
       ]
     },
     "0x15459498e1191d8787c83177809bd54022fa18c4": {
-      "resources": 9,
+      "resources": 10,
       "hosts": [
         "workbot1.oddsys.org"
       ]
@@ -1859,6 +1871,12 @@
         "invinoveritas.dev"
       ]
     },
+    "0x1622b2035b51b12f27393adfc6e7b7e5177d9fa4": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
+      ]
+    },
     "0x165eb3dc3e98403ecb1141e90400f5e71806554b": {
       "resources": 36,
       "hosts": [
@@ -1888,7 +1906,7 @@
       ]
     },
     "0x169313d28075a6ddb70e7e5190a1eddc0d105671": {
-      "resources": 9,
+      "resources": 10,
       "hosts": [
         "aptu.dev",
         "clouatre.ca"
@@ -1931,7 +1949,7 @@
       ]
     },
     "0x16e18eec24013645ddc0975074f9827beb3ea8bb": {
-      "resources": 24,
+      "resources": 28,
       "hosts": [
         "redwood.willhitestrategy.com",
         "redwoodagentsupply.com"
@@ -2036,7 +2054,7 @@
       ]
     },
     "0x17ea1c2afc105d8e9c976ed65aa97c65cf5720f6": {
-      "resources": 16,
+      "resources": 13,
       "hosts": [
         "apix402data.com"
       ]
@@ -2080,12 +2098,6 @@
       "resources": 12,
       "hosts": [
         "azzle.org"
-      ]
-    },
-    "0x1873366fb50c2e26eea2a02440e5d2af643dbfe4": {
-      "resources": 1,
-      "hosts": [
-        "pegproof.com"
       ]
     },
     "0x1888192fac6a69e4cd7d078ec4bcf6f24f7c767b": {
@@ -2341,7 +2353,7 @@
       ]
     },
     "0x1b24deac0951efcd6923f684b574fe9a4202cf1f": {
-      "resources": 9,
+      "resources": 7,
       "hosts": [
         "licenses.recordsforagents.com",
         "recalls.recordsforagents.com",
@@ -2440,8 +2452,9 @@
       ]
     },
     "0x1ca5f9ab0ca720cc27b076cf9ac8b445654868a5": {
-      "resources": 4,
+      "resources": 11,
       "hosts": [
+        "daybook.celee.workers.dev",
         "koreakit.celee.workers.dev"
       ]
     },
@@ -2516,6 +2529,12 @@
       "resources": 4,
       "hosts": [
         "japan-business-day-api.matchan962.workers.dev"
+      ]
+    },
+    "0x1d98a2944f03e1d23d9bc128123cc2a24f037dd2": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
       ]
     },
     "0x1d9e5cf2a71a104363921b42492a1f61c17e812d": {
@@ -2625,10 +2644,11 @@
       ]
     },
     "0x1f5f8474fa0dc1fde79187abd68ef8ea15adae34": {
-      "resources": 4,
+      "resources": 5,
       "hosts": [
         "chainsscope.duckdns.org",
-        "concordancehq.duckdns.org"
+        "concordancehq.duckdns.org",
+        "strategysignals.duckdns.org"
       ]
     },
     "0x1f699cd1ac91e7c0ba9abb2dd3c480fbd252a7f9": {
@@ -2638,7 +2658,7 @@
       ]
     },
     "0x1f6f7a67336f4bc31556475999417def2b311680": {
-      "resources": 109,
+      "resources": 110,
       "hosts": [
         "forge.fizzl.eu"
       ]
@@ -2876,7 +2896,7 @@
       ]
     },
     "0x21f4a2da07bcce60878cab223358d11ad8f11a94": {
-      "resources": 17,
+      "resources": 19,
       "hosts": [
         "degenscan-intel.onrender.com",
         "intel.degenscan.io"
@@ -2983,7 +3003,7 @@
       ]
     },
     "0x235b73d50752800d9fae24f51beb08f47076c67a": {
-      "resources": 4,
+      "resources": 5,
       "hosts": [
         "yruz.one"
       ]
@@ -3090,12 +3110,6 @@
         "semagram.io"
       ]
     },
-    "0x24178d57b0d7e1b62f7428cc70c40b299e1bae8b": {
-      "resources": 1,
-      "hosts": [
-        "x402.browserbase.com"
-      ]
-    },
     "0x241949696c3e13b61dc28a6ecdd5d0174b3c7739": {
       "resources": 3,
       "hosts": [
@@ -3115,7 +3129,7 @@
       ]
     },
     "0x24a5ec14de5dbf0ed1e27784d63d22dc9451998f": {
-      "resources": 7,
+      "resources": 8,
       "hosts": [
         "x402.orthogonal.com"
       ]
@@ -3153,7 +3167,7 @@
       ]
     },
     "0x255c404f9810424dd6c05657c7d5c4374ac30ca9": {
-      "resources": 17,
+      "resources": 16,
       "hosts": [
         "defi-flow.onchainproof.workers.dev",
         "onchainproof.dev"
@@ -3166,7 +3180,7 @@
       ]
     },
     "0x2583aac89f58a63d9ccbedaa5e3baf2196aa967e": {
-      "resources": 19,
+      "resources": 16,
       "hosts": [
         "archtools.dev"
       ]
@@ -3191,7 +3205,7 @@
       ]
     },
     "0x25a8b697da5c0baf698fd6bd9701b5e825214145": {
-      "resources": 6,
+      "resources": 10,
       "hosts": [
         "whaletape.xyz"
       ]
@@ -3221,7 +3235,7 @@
       ]
     },
     "0x260fbe1ec46968ee02e5b972507d7bb7f09f82b0": {
-      "resources": 9,
+      "resources": 11,
       "hosts": [
         "api.suverse.io",
         "proxy.suverse.io"
@@ -3241,7 +3255,7 @@
       ]
     },
     "0x267ead21c0a5c1bf7e44cb357641556edc52d232": {
-      "resources": 5,
+      "resources": 4,
       "hosts": [
         "relay.straelo.com"
       ]
@@ -3386,7 +3400,7 @@
       ]
     },
     "0x2880edfff13100677bf97a3cbdf3bc34771c4e5e": {
-      "resources": 17732,
+      "resources": 17728,
       "hosts": [
         "agent.halowerk.com",
         "agentreadiness.halowerk.com",
@@ -3588,7 +3602,7 @@
       ]
     },
     "0x295aa6c5a3460a0f8755823c8ee7bbc7caf79fb1": {
-      "resources": 17,
+      "resources": 16,
       "hosts": [
         "402rpc.com",
         "opendata402.com"
@@ -3646,7 +3660,7 @@
       ]
     },
     "0x2a462db85807f0ff497ddd15f5978317d079a3a1": {
-      "resources": 5,
+      "resources": 2,
       "hosts": [
         "api.teppi.xyz"
       ]
@@ -3670,7 +3684,7 @@
       ]
     },
     "0x2a65491e93ad0d484b74405401a38e2e0e5edd7e": {
-      "resources": 45,
+      "resources": 44,
       "hosts": [
         "mpp.tracefast.xyz"
       ]
@@ -3724,10 +3738,9 @@
       ]
     },
     "0x2afe303f4abd285631872c5a971e5d32fbf1e087": {
-      "resources": 2,
+      "resources": 1,
       "hosts": [
-        "sellinference.com",
-        "x402-router-production.up.railway.app"
+        "sellinference.com"
       ]
     },
     "0x2b14ad50d63c7fee5a33847f95153ac37a690170": {
@@ -3773,7 +3786,7 @@
       ]
     },
     "0x2b77a25a8308c30ae37781b8a0d2a21c6211e812": {
-      "resources": 2,
+      "resources": 3,
       "hosts": [
         "aether-x402.vercel.app"
       ]
@@ -3797,7 +3810,7 @@
       ]
     },
     "0x2bcfa4f7e1fa5e96934846a7dea623398ed7f752": {
-      "resources": 8,
+      "resources": 17,
       "hosts": [
         "alphapipeline-eu.onrender.com"
       ]
@@ -3830,12 +3843,6 @@
       "resources": 4,
       "hosts": [
         "api.messyvirgo.com"
-      ]
-    },
-    "0x2c377e6259a8d4f85c2ed394d877b39cc00c07ca": {
-      "resources": 1,
-      "hosts": [
-        "aichildhood.app"
       ]
     },
     "0x2c623db176038d51bfec010ac816e342455cfabd": {
@@ -3919,7 +3926,7 @@
       ]
     },
     "0x2daf658b01e257206375798a15832e9f547d65dd": {
-      "resources": 69,
+      "resources": 70,
       "hosts": [
         "60secmonitor-status-api.dario-9fa.workers.dev",
         "aeoinspector.com",
@@ -3978,7 +3985,7 @@
       ]
     },
     "0x2e97409112fee700b9edd3c4f75ea1eb369e7273": {
-      "resources": 2,
+      "resources": 25,
       "hosts": [
         "signalexchange.onrender.com"
       ]
@@ -3990,7 +3997,7 @@
       ]
     },
     "0x2eb3e9ee27debc7c66045881c9fc0932f575a480": {
-      "resources": 29,
+      "resources": 27,
       "hosts": [
         "app.gtxagent.com"
       ]
@@ -4047,7 +4054,7 @@
       ]
     },
     "0x2f2e1f54109b2525137eeda4a892600ee956d42a": {
-      "resources": 29,
+      "resources": 38,
       "hosts": [
         "conclavex402.pythonanywhere.com",
         "conclavex402p04.pythonanywhere.com"
@@ -4138,7 +4145,7 @@
       ]
     },
     "0x301d463c666ccb40801e11e78bc6538e671018d7": {
-      "resources": 91,
+      "resources": 92,
       "hosts": [
         "rengi.dev"
       ]
@@ -4225,8 +4232,9 @@
       ]
     },
     "0x30eab9013826ed708ec072af66ae08f4b379fe07": {
-      "resources": 4,
+      "resources": 5,
       "hosts": [
+        "aidatatools.dev",
         "astro-agent.dev"
       ]
     },
@@ -4267,13 +4275,13 @@
       ]
     },
     "0x317ba8b2860d4606ac389fb8094af6dcf5b87987": {
-      "resources": 6,
+      "resources": 4,
       "hosts": [
         "app-00c89dcdfe54831bf106.x402-hosting.com"
       ]
     },
     "0x318a4b4764eb37c3fcbce434713128143815fd57": {
-      "resources": 33,
+      "resources": 37,
       "hosts": [
         "agentaudit.waltsoft.net",
         "certprep.waltsoft.net",
@@ -4288,6 +4296,7 @@
         "floodpulse.waltsoft.net",
         "ippulse.waltsoft.net",
         "masstime.waltsoft.net",
+        "pharmawindow.waltsoft.net",
         "recipehunt.waltsoft.net",
         "searchpulse.waltsoft.net",
         "shieldform.waltsoft.net",
@@ -4552,6 +4561,12 @@
         "nftdata.app"
       ]
     },
+    "0x344de62bd546ebc5733237e1bb283960c809eaac": {
+      "resources": 1,
+      "hosts": [
+        "universal-data-api.jkpua1.workers.dev"
+      ]
+    },
     "0x348df429bd49a7506128c74ce1124a81b4b7dc9d": {
       "resources": 180,
       "hosts": [
@@ -4620,7 +4635,7 @@
       ]
     },
     "0x3574999dd4c96eb73bd6e11d4177010c83e14f5b": {
-      "resources": 288,
+      "resources": 286,
       "hosts": [
         "agents.taifoon.dev",
         "coord.taifoon.dev",
@@ -4631,12 +4646,6 @@
         "search.taifoon.dev",
         "taifoon.io",
         "utility.taifoon.dev"
-      ]
-    },
-    "0x357d656f69779d5e5efd866fbbcaad9255e18aa8": {
-      "resources": 2,
-      "hosts": [
-        "api.webacy.com"
       ]
     },
     "0x358830c47ca8d5efb643a5c855771070c7cb3741": {
@@ -4848,12 +4857,6 @@
         "hyperliquid.use.x402atlas.com"
       ]
     },
-    "0x383c6557ef962ab4a4d4e5db3e3e9dc8d6f89521": {
-      "resources": 1,
-      "hosts": [
-        "centralcity.ai"
-      ]
-    },
     "0x383f9a82b2a6475ccdc3412ef881932f1f9021cd": {
       "resources": 1,
       "hosts": [
@@ -4908,7 +4911,7 @@
       ]
     },
     "0x3903f05a17676566958b0a3e0c21e0bd49b66ea0": {
-      "resources": 4,
+      "resources": 5,
       "hosts": [
         "x402-checker.nock-for-mak.workers.dev"
       ]
@@ -5088,6 +5091,12 @@
       "resources": 1,
       "hosts": [
         "orphograph.com"
+      ]
+    },
+    "0x3b1faf0627b15d5f81f7730e35f902136b21db08": {
+      "resources": 2,
+      "hosts": [
+        "sanshun-radar.hengliu63.workers.dev"
       ]
     },
     "0x3b20d22540deb3cf1162b195cd15756adb5ceb5d": {
@@ -5308,7 +5317,7 @@
       ]
     },
     "0x3d32ebed452314232cf90ea9068b951b1bb5db1e": {
-      "resources": 9,
+      "resources": 10,
       "hosts": [
         "x402.studio001.co.kr"
       ]
@@ -5356,7 +5365,7 @@
       ]
     },
     "0x3de7b2de531053340cf132d29b837e5a0e924177": {
-      "resources": 22,
+      "resources": 25,
       "hosts": [
         "x402.datakoot.com"
       ]
@@ -5393,7 +5402,7 @@
       ]
     },
     "0x3e7c9ca818f713f19e126e3b7b37b47dc1411570": {
-      "resources": 26,
+      "resources": 25,
       "hosts": [
         "x402.openwebninja.com"
       ]
@@ -5506,6 +5515,12 @@
         "x402-service-production-e242.up.railway.app"
       ]
     },
+    "0x40019aeb0ed55914aa25429160a40691507434a0": {
+      "resources": 121,
+      "hosts": [
+        "data-bot.my.id"
+      ]
+    },
     "0x4007e27fe7a5f4381909eb7dc12a6862fb3c27e5": {
       "resources": 6,
       "hosts": [
@@ -5561,7 +5576,7 @@
       ]
     },
     "0x403b72e2edbc9db738e09d3064a6a54f8a027055": {
-      "resources": 3,
+      "resources": 4,
       "hosts": [
         "agents.nibiashara.biz"
       ]
@@ -5622,13 +5637,13 @@
       ]
     },
     "0x409d32ad39c02bc9b23a8b2d447532ed801b12de": {
-      "resources": 3,
+      "resources": 5,
       "hosts": [
         "api.timzinin.com"
       ]
     },
     "0x40a1f61ec2fc53aa314d574a5b4000265bdec126": {
-      "resources": 46,
+      "resources": 51,
       "hosts": [
         "sweeper-public.sweeperdata.workers.dev"
       ]
@@ -5698,6 +5713,37 @@
       "resources": 4,
       "hosts": [
         "api.recallsapi.com"
+      ]
+    },
+    "0x41e991609f992ab11340391f43b5de746d68b319": {
+      "resources": 68,
+      "hosts": [
+        "barcode-pass.apikeg.com",
+        "calendar-ics.apikeg.com",
+        "chart-viz.apikeg.com",
+        "civic-property.apikeg.com",
+        "context-crush.apikeg.com",
+        "corp-registry.apikeg.com",
+        "crm-cleanse.apikeg.com",
+        "doc-redline.apikeg.com",
+        "dom-harvest.apikeg.com",
+        "domain-deliverability.apikeg.com",
+        "geo-places.apikeg.com",
+        "hook-sink.apikeg.com",
+        "job-radar.apikeg.com",
+        "mail-preflight.apikeg.com",
+        "news-pulse.apikeg.com",
+        "office-template.apikeg.com",
+        "open-dev.apikeg.com",
+        "pdf-forge.apikeg.com",
+        "product-intel.apikeg.com",
+        "resume-parse.apikeg.com",
+        "seo-graph.apikeg.com",
+        "sheet-sql.apikeg.com",
+        "site-intel.apikeg.com",
+        "spec-slice.apikeg.com",
+        "trace-diet.apikeg.com",
+        "whois-rdap.apikeg.com"
       ]
     },
     "0x41f7c3ffc3cda926797eb388bb65ccd8a1dec352": {
@@ -5887,7 +5933,7 @@
       ]
     },
     "0x43b85ae58f0a2505c710bc715d6f3eb16b1f63de": {
-      "resources": 16,
+      "resources": 18,
       "hosts": [
         "agent.connskill.com"
       ]
@@ -5902,6 +5948,12 @@
       "resources": 4,
       "hosts": [
         "agentlayer.xyz"
+      ]
+    },
+    "0x43d46cb24f3f3f69524b24b525dee06d1a1778fd": {
+      "resources": 1,
+      "hosts": [
+        "orquesta.makes.fyi"
       ]
     },
     "0x440d635d2e32376d61b4a84872a34205d07d9d7e": {
@@ -5954,7 +6006,7 @@
       ]
     },
     "0x4473c593876d7e4313ef09bd6d5f04cf54258b02": {
-      "resources": 7,
+      "resources": 8,
       "hosts": [
         "x402serps.com"
       ]
@@ -6130,7 +6182,7 @@
       ]
     },
     "0x46ed58a715af547068eb4acf87bcf9852c3eb079": {
-      "resources": 2,
+      "resources": 4,
       "hosts": [
         "api.firstmention.uk"
       ]
@@ -6353,7 +6405,7 @@
       ]
     },
     "0x49b94275661e8d1c85624a48be0b8ae254774b46": {
-      "resources": 20,
+      "resources": 21,
       "hosts": [
         "itchinsync.com",
         "verified-company-brief.vercel.app"
@@ -6455,7 +6507,7 @@
       ]
     },
     "0x4ad3a61be5ef944ec10ad7472241088c9c2770a3": {
-      "resources": 10,
+      "resources": 18,
       "hosts": [
         "datapercall.com",
         "zhc-adres-coordinaten.nyy54b62h9.workers.dev"
@@ -6589,7 +6641,7 @@
       ]
     },
     "0x4ce520972e8a3241f6861e81f28bada73cae79c9": {
-      "resources": 8,
+      "resources": 7,
       "hosts": [
         "money-reactor.makar52nn2016.workers.dev"
       ]
@@ -6607,7 +6659,7 @@
       ]
     },
     "0x4d3166d744ecfab85f804bc1ed52d52618f8af18": {
-      "resources": 132,
+      "resources": 143,
       "hosts": [
         "oden.on1.uno"
       ]
@@ -6821,12 +6873,6 @@
         "fundamental-scores-x402.onrender.com"
       ]
     },
-    "0x4f08efc32947d4fb3ee7753b064ecd0e154b65ff": {
-      "resources": 1,
-      "hosts": [
-        "x402.cowriesys.com"
-      ]
-    },
     "0x4f0a582068729204d96827febd5c7d47b7874d5c": {
       "resources": 12,
       "hosts": [
@@ -6869,6 +6915,12 @@
       "resources": 4,
       "hosts": [
         "agent-finance-proxy.samikadry9.workers.dev"
+      ]
+    },
+    "0x4fbe389f35c2bf75ac7856d92db9ff02ae20fd55": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
       ]
     },
     "0x4ff893df9ab8603d5460fbbaee0d9b8c0fa4d5e9": {
@@ -7036,7 +7088,7 @@
       ]
     },
     "0x51d577c8cbb8b3fb1ba0ce31c7923cc27a07f78b": {
-      "resources": 21,
+      "resources": 20,
       "hosts": [
         "twitter.use.x402atlas.com"
       ]
@@ -7211,9 +7263,8 @@
       ]
     },
     "0x52d046b281e630aa20f89e7e82d9b1f5cbc0cac4": {
-      "resources": 2,
+      "resources": 1,
       "hosts": [
-        "terrahash-x402-gateway-production.elvis-nuno.workers.dev",
         "x402.rynocrypto.com"
       ]
     },
@@ -7224,7 +7275,7 @@
       ]
     },
     "0x52e29e0d2aa49bfbfc548c0a9f2196f4aa51f3ea": {
-      "resources": 69,
+      "resources": 70,
       "hosts": [
         "api.onesource.io"
       ]
@@ -7343,7 +7394,7 @@
       ]
     },
     "0x5498b0aa90cd56f8962cbd136df3d3769c85f149": {
-      "resources": 3,
+      "resources": 4,
       "hosts": [
         "api.facts402.com"
       ]
@@ -7391,15 +7442,14 @@
       ]
     },
     "0x54f57d0fe2ffba8c8111fc89d4a0e624d53dd0e3": {
-      "resources": 11,
+      "resources": 18,
       "hosts": [
         "onvexia.com"
       ]
     },
     "0x54f683c99c9dd0cce3d89fa3fbad84756bddd515": {
-      "resources": 7,
+      "resources": 6,
       "hosts": [
-        "agentroot-batch.agentroot.workers.dev",
         "identity.agentroot.dev",
         "inbox.agentroot.dev",
         "memory.agentroot.dev",
@@ -7457,13 +7507,13 @@
       ]
     },
     "0x55818d2b3edf9fb750a4a1eb6a4c6f527d01abcb": {
-      "resources": 3,
+      "resources": 4,
       "hosts": [
         "api.blackdialsolutions.net"
       ]
     },
     "0x55a15ccafdc7431c1bd47dd896a154824bb64b38": {
-      "resources": 1,
+      "resources": 5,
       "hosts": [
         "ocite.blockchainlugano.ch"
       ]
@@ -7614,6 +7664,12 @@
         "titan-frameworks-production.up.railway.app"
       ]
     },
+    "0x586a64982ee8bc118c8588d8c915a5580a50dc16": {
+      "resources": 2,
+      "hosts": [
+        "api.paxiom.org"
+      ]
+    },
     "0x58826405858e4465c807f28931a2d5904c8f4a36": {
       "resources": 2,
       "hosts": [
@@ -7621,7 +7677,7 @@
       ]
     },
     "0x589a2314a2e05f45e40c4823da3ba58d421db3d8": {
-      "resources": 13,
+      "resources": 14,
       "hosts": [
         "api-xpay.com"
       ]
@@ -7677,10 +7733,9 @@
       ]
     },
     "0x593857a4a4f619543ea12394137c3004ce841720": {
-      "resources": 248,
+      "resources": 247,
       "hosts": [
         "agents.tanod.dev",
-        "chain.tanod.dev",
         "docs.tanod.dev",
         "tanod.dev"
       ]
@@ -7692,7 +7747,7 @@
       ]
     },
     "0x5976376b0c2125655e01d0a7758c744c43fb6d93": {
-      "resources": 32,
+      "resources": 33,
       "hosts": [
         "api.maxwellinternational.ai"
       ]
@@ -7730,7 +7785,7 @@
       ]
     },
     "0x59f3a6dcb6f482c53872dd8f8f9e1f9161a1c5f7": {
-      "resources": 6,
+      "resources": 7,
       "hosts": [
         "api.particle.pro"
       ]
@@ -7921,7 +7976,7 @@
       ]
     },
     "0x5bcda55247b238a573a968b234f788a2d35664dd": {
-      "resources": 13,
+      "resources": 11,
       "hosts": [
         "eltociear-contract-guard.hf.space",
         "eltociear-skill-audit.hf.space",
@@ -7944,6 +7999,12 @@
       "resources": 1,
       "hosts": [
         "agent-ready.dev"
+      ]
+    },
+    "0x5c153d500a2b781fc235cc2bd91f148b16957166": {
+      "resources": 1,
+      "hosts": [
+        "fr-company-enrichment.apiforge.workers.dev"
       ]
     },
     "0x5c23c3b534efb7e7cd7edf2a67f5bbf978367fef": {
@@ -7974,6 +8035,12 @@
       "resources": 4,
       "hosts": [
         "xinfos-x402-backend-production.up.railway.app"
+      ]
+    },
+    "0x5c5865a99f742f8c16f9bd2e34dd452e44628927": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
       ]
     },
     "0x5c6b3a3dae296d3cef50fef96afc73410959a6db": {
@@ -8007,7 +8074,7 @@
       ]
     },
     "0x5d07cc2a0fb4eb123a525ca0b51cf6fb485014fc": {
-      "resources": 20,
+      "resources": 23,
       "hosts": [
         "x402.apidirect.io"
       ]
@@ -8032,7 +8099,7 @@
       ]
     },
     "0x5d51ecc50813e0937a5c43be298e9146796ad60d": {
-      "resources": 1,
+      "resources": 2,
       "hosts": [
         "stratalize.com"
       ]
@@ -8080,7 +8147,7 @@
       ]
     },
     "0x5db511706fb6317cd23a7655f67450c5ac6e6aa2": {
-      "resources": 5,
+      "resources": 4,
       "hosts": [
         "authichain.com",
         "signal.authichain.com"
@@ -8154,7 +8221,7 @@
       ]
     },
     "0x5e709929a4ab69ec3a8811d03417869059bc4eb9": {
-      "resources": 55,
+      "resources": 56,
       "hosts": [
         "api.craigmbrown.com"
       ]
@@ -8214,7 +8281,7 @@
       ]
     },
     "0x5f7254f252ef9b9f92b6b4f2cf91205ed7a96c7a": {
-      "resources": 84,
+      "resources": 85,
       "hosts": [
         "api.relaystation.ai"
       ]
@@ -8250,7 +8317,7 @@
       ]
     },
     "0x604052c4c5e1b179b24f470ac9ebdfcc2e8adc51": {
-      "resources": 2,
+      "resources": 4,
       "hosts": [
         "x402-weather-agent.onrender.com"
       ]
@@ -8387,12 +8454,6 @@
         "subpay.ai"
       ]
     },
-    "0x61f91f1d93cffaa0486dc16a6dae01ac620deecd": {
-      "resources": 1,
-      "hosts": [
-        "x402.tuancodes.workers.dev"
-      ]
-    },
     "0x6205c44f9eb2faec14292f565b2338c6376ca78d": {
       "resources": 1,
       "hosts": [
@@ -8400,13 +8461,13 @@
       ]
     },
     "0x622124db00a7ad96abdd637bdfc3983df42640da": {
-      "resources": 313,
+      "resources": 326,
       "hosts": [
         "api.grid904.com"
       ]
     },
     "0x622efa6ceb83a5b6edbc931332f4db68b7f74f27": {
-      "resources": 171,
+      "resources": 176,
       "hosts": [
         "agentsvc.io"
       ]
@@ -8437,7 +8498,7 @@
       ]
     },
     "0x6293ded2684f1a76e26becef87c137d691fbf800": {
-      "resources": 423,
+      "resources": 415,
       "hosts": [
         "agent-data-tools.revmesh2074.workers.dev",
         "docs.glyphtools.com",
@@ -8537,7 +8598,7 @@
       ]
     },
     "0x6382e6929a20b7eb02bdacfb5368362984b24c15": {
-      "resources": 11,
+      "resources": 17,
       "hosts": [
         "jurat.dev",
         "verza.dev",
@@ -8545,7 +8606,7 @@
       ]
     },
     "0x63a20fa244d3e6a8902121e99704b7f857dc6ebb": {
-      "resources": 16,
+      "resources": 15,
       "hosts": [
         "modelprices.xyz"
       ]
@@ -8655,7 +8716,7 @@
       ]
     },
     "0x649006bc937e7a60f98e49455d0fe3425321a3b0": {
-      "resources": 6,
+      "resources": 7,
       "hosts": [
         "brasil-dados-api.onrender.com"
       ]
@@ -8778,7 +8839,7 @@
       ]
     },
     "0x65a9f1d6e9c7c2e7c1a480d9259cc0651691b006": {
-      "resources": 238,
+      "resources": 245,
       "hosts": [
         "radarbg.com"
       ]
@@ -8787,12 +8848,6 @@
       "resources": 4,
       "hosts": [
         "ads.forgemesh.io"
-      ]
-    },
-    "0x65e39af76a05a9cfe64cb487a048221e21d1e655": {
-      "resources": 1,
-      "hosts": [
-        "centralcity.ai"
       ]
     },
     "0x65e3e64935ea709bdf1119e1fc991299c04c0154": {
@@ -8832,7 +8887,7 @@
       ]
     },
     "0x66717045858d9f598e2ebd046bf42a0b1063c0fa": {
-      "resources": 8,
+      "resources": 7,
       "hosts": [
         "agentic-reservations.vercel.app",
         "agentres.dev",
@@ -8879,7 +8934,7 @@
       ]
     },
     "0x66d7c2f952362bfb24fd7f02a9bec9c754ea83bc": {
-      "resources": 143,
+      "resources": 150,
       "hosts": [
         "api.strale.io"
       ]
@@ -8921,7 +8976,7 @@
       ]
     },
     "0x676f348fca8c9b75942b32947eddf391e820b1d4": {
-      "resources": 6,
+      "resources": 12,
       "hosts": [
         "quantumbears.is"
       ]
@@ -8969,7 +9024,7 @@
       ]
     },
     "0x67cd43fcfce8ab2d6477a1f6bf8dff67aa5e86e1": {
-      "resources": 3,
+      "resources": 4,
       "hosts": [
         "x402.orthogonal.com"
       ]
@@ -8981,7 +9036,7 @@
       ]
     },
     "0x6847231bd28e16a0a57c59793f6b8bd8cc0043ac": {
-      "resources": 7,
+      "resources": 9,
       "hosts": [
         "x402-agent-api.onrender.com"
       ]
@@ -9026,7 +9081,7 @@
       ]
     },
     "0x692c71dd3516dc664c169323a76a619355f2d70e": {
-      "resources": 15,
+      "resources": 17,
       "hosts": [
         "x402-endpoints.agenttools-52465f.workers.dev"
       ]
@@ -9041,6 +9096,12 @@
       "resources": 2,
       "hosts": [
         "api.arysphere.com"
+      ]
+    },
+    "0x69ef8c44a71023e2cbbc321f52adaf7171012bc4": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
       ]
     },
     "0x69f1ebccd06a0dd7355922c56a3d51e17dc01388": {
@@ -9087,7 +9148,7 @@
       ]
     },
     "0x6a9c49765893cb4bcc1d7bdaa5d65e77c9315c67": {
-      "resources": 11,
+      "resources": 12,
       "hosts": [
         "app.criptonous.com"
       ]
@@ -9147,7 +9208,7 @@
       ]
     },
     "0x6b1a44391bd30b5702c6092bafa69c5e526a710b": {
-      "resources": 9,
+      "resources": 8,
       "hosts": [
         "bruk-agent-api.fly.dev"
       ]
@@ -9260,8 +9321,14 @@
         "grizz.taild02171.ts.net"
       ]
     },
-    "0x6c831dc0abc1aabd9491969f72832c949b620d71": {
+    "0x6c824e2877c0f03c7a5effb4c1471983c3ba3b29": {
       "resources": 2,
+      "hosts": [
+        "api.webacy.com"
+      ]
+    },
+    "0x6c831dc0abc1aabd9491969f72832c949b620d71": {
+      "resources": 1,
       "hosts": [
         "x402.babacapital.app"
       ]
@@ -9279,7 +9346,7 @@
       ]
     },
     "0x6cb53f00a586f7704e1f7121c2e397b579eb3ed0": {
-      "resources": 13,
+      "resources": 11,
       "hosts": [
         "quantum.xhagents.xyz",
         "xhagents.xyz"
@@ -9335,7 +9402,7 @@
       ]
     },
     "0x6d6c398390cfb88f1cd42715b84906a0bd6652aa": {
-      "resources": 1,
+      "resources": 2,
       "hosts": [
         "api.m2msentinel.com"
       ]
@@ -9373,7 +9440,7 @@
       ]
     },
     "0x6d8444caed95d9155785da10ac00247948957d61": {
-      "resources": 7,
+      "resources": 8,
       "hosts": [
         "api.polls.karbach.digital"
       ]
@@ -9428,6 +9495,12 @@
       "resources": 1,
       "hosts": [
         "punks-generated-eth.enspiration-eth.workers.dev"
+      ]
+    },
+    "0x6e817a7e85972c1c29fa3413eb7a05b91cc8e0ea": {
+      "resources": 1,
+      "hosts": [
+        "api.webacy.com"
       ]
     },
     "0x6e8b64638b24c6d625b045dd353120d850064e2e": {
@@ -9580,7 +9653,7 @@
       ]
     },
     "0x6fb695d8b0d318686726681d39d8d7303bac80f4": {
-      "resources": 7,
+      "resources": 8,
       "hosts": [
         "solpulsedata.duckdns.org"
       ]
@@ -9634,12 +9707,6 @@
       "resources": 1,
       "hosts": [
         "gamemaxxing.baes.so"
-      ]
-    },
-    "0x703745134d9f5c73a706ad73452425dee445afd4": {
-      "resources": 1,
-      "hosts": [
-        "appgoblin.info"
       ]
     },
     "0x707117d13dfba0f091e909582021ab2a5465be3a": {
@@ -9711,6 +9778,13 @@
       "resources": 9,
       "hosts": [
         "logigrain.net"
+      ]
+    },
+    "0x717bfe8505fa89c038b9832dcc187871003d4b93": {
+      "resources": 13,
+      "hosts": [
+        "base.pulsegateway.dev",
+        "solana.pulsegateway.dev"
       ]
     },
     "0x71810bf49fbc66a04d9b970ff9a0605ec614ca83": {
@@ -9790,7 +9864,7 @@
       ]
     },
     "0x72c80c01fd89bac74f47cf604b61acd119c9bcdb": {
-      "resources": 106,
+      "resources": 105,
       "hosts": [
         "scraplingdata.xyz"
       ]
@@ -9876,6 +9950,12 @@
         "time-now-14.cf3-330.workers.dev"
       ]
     },
+    "0x7396f41672d009c7e0e2893e11cf65054955f371": {
+      "resources": 1,
+      "hosts": [
+        "alia-commerce-m3ma.onrender.com"
+      ]
+    },
     "0x739e2381939f558046e6041e1853b49b8033db6e": {
       "resources": 6,
       "hosts": [
@@ -9889,7 +9969,7 @@
       ]
     },
     "0x73c8bed878b434fb849cc9ecbe918b2561ff1ef7": {
-      "resources": 389,
+      "resources": 689,
       "hosts": [
         "cities-factory-live.wuryan529.workers.dev",
         "taiwan-business-day-live.wuryan529.workers.dev"
@@ -9966,12 +10046,6 @@
         "x402-next-mainnet-wheat.vercel.app"
       ]
     },
-    "0x74b891c05f32311b49f19406a7376e0b9d013360": {
-      "resources": 1,
-      "hosts": [
-        "x402.browserbase.com"
-      ]
-    },
     "0x74c75c7699aeb740765c8ca31d830bd4d5c296e6": {
       "resources": 2,
       "hosts": [
@@ -10005,13 +10079,13 @@
       ]
     },
     "0x751fd2618def5623b3766673160dd9a4dcdb6618": {
-      "resources": 3,
+      "resources": 2,
       "hosts": [
         "makememoneynomistakes.ai"
       ]
     },
     "0x754bd2a6799e766b1e2b9f1ae7fbdc0ced96ef13": {
-      "resources": 55,
+      "resources": 65,
       "hosts": [
         "api.getanyapi.com"
       ]
@@ -10167,8 +10241,14 @@
         "api.sirenic.eu"
       ]
     },
+    "0x76a7cf089a75e9711cd9a2e4388a3c230ee01337": {
+      "resources": 1,
+      "hosts": [
+        "api-gateway.j4tjk7.uncld.dev"
+      ]
+    },
     "0x76e142933e3ca09d3108bfa02facfec7abd879ff": {
-      "resources": 45,
+      "resources": 48,
       "hosts": [
         "apix402data.com"
       ]
@@ -10230,6 +10310,12 @@
         "img402.dev"
       ]
     },
+    "0x7801f29c6b4ab13fe11bf7fafcf75b66b9bbe730": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
+      ]
+    },
     "0x78143cc8921f98084a16801a6c3fb6bbd938a14a": {
       "resources": 1,
       "hosts": [
@@ -10280,7 +10366,7 @@
       ]
     },
     "0x788aa4a08da3025c5b5a68be80752ca244e73158": {
-      "resources": 1,
+      "resources": 4,
       "hosts": [
         "fetchdelta.com"
       ]
@@ -10309,6 +10395,12 @@
       "resources": 1,
       "hosts": [
         "world-clock-remon.jefriardi-88.workers.dev"
+      ]
+    },
+    "0x78dc52fc2da5195d6b9931e49ea376e62798fa15": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
       ]
     },
     "0x790f0b14ec09f6bc116775decf98b5b002599214": {
@@ -10373,7 +10465,7 @@
       ]
     },
     "0x7a20d99307172d8f6b80bf1e904bbf069c31c131": {
-      "resources": 3,
+      "resources": 5,
       "hosts": [
         "developers.ethos.network"
       ]
@@ -10445,7 +10537,7 @@
       ]
     },
     "0x7b13107779cfda1beba3289d0fbe27310436f3e3": {
-      "resources": 118,
+      "resources": 119,
       "hosts": [
         "ai.libertatem.pro",
         "api.polym.uk",
@@ -10538,7 +10630,7 @@
       ]
     },
     "0x7bb50fb9141a619961f1c29c4e0b539d60f29d20": {
-      "resources": 4,
+      "resources": 5,
       "hosts": [
         "api.agentpaywire.com"
       ]
@@ -10616,7 +10708,7 @@
       ]
     },
     "0x7c655d3d3944bd27994dd81a036c3afb19806c40": {
-      "resources": 18,
+      "resources": 19,
       "hosts": [
         "vaaya.ai"
       ]
@@ -10655,7 +10747,7 @@
       ]
     },
     "0x7cd2e0ed2721319b20faac4109774d030833f84d": {
-      "resources": 5,
+      "resources": 6,
       "hosts": [
         "mcp.naxytra.com"
       ]
@@ -10667,7 +10759,7 @@
       ]
     },
     "0x7cf45cd775bdf31a5a96fa0a5805df0b610d87ff": {
-      "resources": 8,
+      "resources": 7,
       "hosts": [
         "intel.chainquery.com",
         "x402.chainquery.com"
@@ -10680,7 +10772,7 @@
       ]
     },
     "0x7d0945d7f5cbd91fb52fee270aab198ddc3e5354": {
-      "resources": 6,
+      "resources": 5,
       "hosts": [
         "d.zzx.lt"
       ]
@@ -10704,7 +10796,7 @@
       ]
     },
     "0x7d93d95b8621cf5d3345d96d28f99884c7ef6734": {
-      "resources": 4,
+      "resources": 7,
       "hosts": [
         "muse-agent-tools.fra.appwrite.run"
       ]
@@ -10730,7 +10822,7 @@
       ]
     },
     "0x7d9c21acb6be3f6ea4723c148a32dc327a3ecb5b": {
-      "resources": 93,
+      "resources": 129,
       "hosts": [
         "edge-agents.ai",
         "pay.edge-agents.ai"
@@ -10749,7 +10841,7 @@
       ]
     },
     "0x7dc1bbdf4d1ce633a2425d1cdb5677a58c356444": {
-      "resources": 12,
+      "resources": 11,
       "hosts": [
         "api.knowapi.dev"
       ]
@@ -10977,13 +11069,13 @@
       ]
     },
     "0x7fea63b7bc1b3eb14f0b1fcf1c515edc83a34119": {
-      "resources": 1,
+      "resources": 2,
       "hosts": [
         "angelscohq.com"
       ]
     },
     "0x7ff3390ad828d909f52d9ded1e7d0e0765c12fcc": {
-      "resources": 55,
+      "resources": 58,
       "hosts": [
         "boternity.com"
       ]
@@ -11006,6 +11098,12 @@
       "resources": 42,
       "hosts": [
         "api.vibe.airforce"
+      ]
+    },
+    "0x804bea9cc144e6d885885e5d50e5213274b3ca3a": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
       ]
     },
     "0x804df63084a23c6579eec5970dbfb1f109417161": {
@@ -11045,12 +11143,6 @@
         "jp-entity-evidence-production.mk-career-planning.workers.dev"
       ]
     },
-    "0x808cc87c625e704c7b44c9cd9fdb185e8c00505b": {
-      "resources": 1,
-      "hosts": [
-        "api.cardhedger.com"
-      ]
-    },
     "0x80a32843a70c30d6b4537311755a5153254152dd": {
       "resources": 1,
       "hosts": [
@@ -11063,8 +11155,14 @@
         "watchevelive.com"
       ]
     },
+    "0x80aa6254227e2184ad621d21bcdc3d4db961ca36": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
+      ]
+    },
     "0x80ab0ed4cda26f0b016da34b7174697413bf6824": {
-      "resources": 12,
+      "resources": 14,
       "hosts": [
         "agentscolombia.io"
       ]
@@ -11316,9 +11414,15 @@
       ]
     },
     "0x836be278f1739fb4308091cd1852f7971bc19ee2": {
-      "resources": 718,
+      "resources": 745,
       "hosts": [
         "api.magentlab.com"
+      ]
+    },
+    "0x836d17cf666f3d33d4c1a67629c9f6988b4a801a": {
+      "resources": 4,
+      "hosts": [
+        "llmapiprice.com"
       ]
     },
     "0x83729882916358ba0136999ed05f64f63e7ce0bb": {
@@ -11482,12 +11586,6 @@
         "centralcity.ai"
       ]
     },
-    "0x855f2f4fca43165d7f80006fe6a728eed6a93c2d": {
-      "resources": 1,
-      "hosts": [
-        "confere.guilherme-gaiga.workers.dev"
-      ]
-    },
     "0x857b162e7817d385ed1dc895c3823bee42d0ebe5": {
       "resources": 7,
       "hosts": [
@@ -11646,7 +11744,7 @@
       ]
     },
     "0x86e1a2debea1de9f92e09654f1ab08d1db432339": {
-      "resources": 5,
+      "resources": 6,
       "hosts": [
         "trading-ai-t7k1.onrender.com"
       ]
@@ -11792,6 +11890,12 @@
         "10x402.com"
       ]
     },
+    "0x8861032320509ce29329f46bd36b8a63a602a53a": {
+      "resources": 1,
+      "hosts": [
+        "maverick-verify.maverick-independent.workers.dev"
+      ]
+    },
     "0x886e7a8d46e239a9d54f48da163b04bb002b14a0": {
       "resources": 2,
       "hosts": [
@@ -11836,7 +11940,7 @@
       ]
     },
     "0x890c6ce32c638300daef35604b4e7eba2e16a2de": {
-      "resources": 91,
+      "resources": 235,
       "hosts": [
         "astrayaoracle.com",
         "vanbornlabs.com"
@@ -11929,6 +12033,12 @@
         "api.gloom.sh"
       ]
     },
+    "0x8a4d876a473104a79a9258aca3e6b7379ab3f763": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
+      ]
+    },
     "0x8a598a28a435fe44d31854251b1c88d0781ea822": {
       "resources": 11,
       "hosts": [
@@ -11942,9 +12052,10 @@
       ]
     },
     "0x8a99fef40d17e0bd6d48ce088cc207847d1c0596": {
-      "resources": 1,
+      "resources": 2,
       "hosts": [
-        "api.gmfarcaster.com"
+        "api.gmfarcaster.com",
+        "gateway.gmfarcaster.com"
       ]
     },
     "0x8aa327403ed786ca56eb8f59c6c8831a8bd73485": {
@@ -11990,12 +12101,6 @@
         "x402.clashofcoins.com"
       ]
     },
-    "0x8b590d23307d3d7af06620fb0694ca86ce20dc66": {
-      "resources": 1,
-      "hosts": [
-        "kairosfamilyagents.com"
-      ]
-    },
     "0x8b66323fe0603b6f4b130fd2b2cfcd06b2cd6201": {
       "resources": 1,
       "hosts": [
@@ -12021,7 +12126,7 @@
       ]
     },
     "0x8bcb5bc751ba8a8b1bcbf76a94f89e078de416e8": {
-      "resources": 10,
+      "resources": 11,
       "hosts": [
         "paymentbots.org"
       ]
@@ -12123,12 +12228,6 @@
       "resources": 1,
       "hosts": [
         "tokencheck.402api.dev"
-      ]
-    },
-    "0x8c95dbb340cee1768270df7124afb24ebc5dc310": {
-      "resources": 1,
-      "hosts": [
-        "masterclaw.dev"
       ]
     },
     "0x8ca7ae7a69312a37a11bda85b8d13b79e9de944e": {
@@ -12236,6 +12335,12 @@
         "autopay-site-production.up.railway.app"
       ]
     },
+    "0x8d894ce266d9f20b0eddd2c69d40c1c22d606fdd": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
+      ]
+    },
     "0x8d8fa42584a727488eeb0e29405ad794a105bb9b": {
       "resources": 5,
       "hosts": [
@@ -12312,9 +12417,8 @@
       ]
     },
     "0x8e61630a73a38b5a1b7ae8daa8aead364403631c": {
-      "resources": 2,
+      "resources": 1,
       "hosts": [
-        "api.x402id.dev",
         "x402id-availability.dmpay.workers.dev"
       ]
     },
@@ -12360,12 +12464,6 @@
         "centralcity.ai"
       ]
     },
-    "0x8f6c8e776dbade0e0779286bba5d2ede32edc314": {
-      "resources": 1,
-      "hosts": [
-        "beta.surplusintelligence.ai"
-      ]
-    },
     "0x8f9ef7f8c4744bfaedaa5d315c21f9770c10f931": {
       "resources": 2,
       "hosts": [
@@ -12397,10 +12495,17 @@
         "brazil-crypto-premium.vercel.app"
       ]
     },
-    "0x9036ff40101eeff4cb8a377d59e9432819b5d420": {
+    "0x8fe7586f5bed9c3656edf017116fd6dc355a20fe": {
       "resources": 1,
       "hosts": [
-        "api.sumvid.app"
+        "api.paxiom.org"
+      ]
+    },
+    "0x9036ff40101eeff4cb8a377d59e9432819b5d420": {
+      "resources": 2,
+      "hosts": [
+        "api.sumvid.app",
+        "app.dedi.run"
       ]
     },
     "0x9041f8a43d0b43209b9227de2c7fb25c9fe3847e": {
@@ -12459,7 +12564,7 @@
       ]
     },
     "0x90b0dc893406d6ea63bb077ed59f5e8340f98d84": {
-      "resources": 482,
+      "resources": 496,
       "hosts": [
         "x402.freeq.one"
       ]
@@ -12540,22 +12645,10 @@
         "app.difficat.com"
       ]
     },
-    "0x91aaa2d70f1845586b331a0e28762eefba65cde1": {
-      "resources": 1,
-      "hosts": [
-        "spawnxchange.com"
-      ]
-    },
     "0x91da47bf2bb792f28ab7ab21ad7c3d9215df09f1": {
       "resources": 1,
       "hosts": [
         "buavethsjahoodbeqhay.supabase.co"
-      ]
-    },
-    "0x921f9ad89600518d16e33ae5e0ced069e355f4de": {
-      "resources": 1,
-      "hosts": [
-        "phone-intel-mcp.fly.dev"
       ]
     },
     "0x921fa3230eb85651e9554d8e5448459146a51165": {
@@ -12621,7 +12714,7 @@
       ]
     },
     "0x93053f1e7a5efeda532fe69cbbe43cbec3a0f13f": {
-      "resources": 25,
+      "resources": 27,
       "hosts": [
         "api.nansen.ai"
       ]
@@ -12630,6 +12723,12 @@
       "resources": 1,
       "hosts": [
         "api.hashhunter.app"
+      ]
+    },
+    "0x930feae1b277ff60b836d2ce27f162555a5b98b9": {
+      "resources": 2,
+      "hosts": [
+        "tracepair.naeem07n.workers.dev"
       ]
     },
     "0x93109d14f6665a9c9675290d3cd5a6c07bbafdbd": {
@@ -12651,7 +12750,7 @@
       ]
     },
     "0x932f750f468988822a0c8490e1bda503bc7613ac": {
-      "resources": 67,
+      "resources": 69,
       "hosts": [
         "r18.obols.net",
         "shop.netlobo.com",
@@ -12676,12 +12775,6 @@
         "moneyman-kit-x402-0sd6av.openpouch.sh"
       ]
     },
-    "0x9339910952287803630d881f2bbe8a02df5c8012": {
-      "resources": 3,
-      "hosts": [
-        "agent-b-production-8ff6fffc.up.railway.app"
-      ]
-    },
     "0x935ad91b70c6d0769871416c5904d06fbf9ef586": {
       "resources": 3,
       "hosts": [
@@ -12695,7 +12788,7 @@
       ]
     },
     "0x93a1f57d2e0dbe4cc882b5dbaebe7f0f16443338": {
-      "resources": 2,
+      "resources": 3,
       "hosts": [
         "crypto.forgemesh.io"
       ]
@@ -12722,6 +12815,12 @@
       "resources": 27,
       "hosts": [
         "cryptofeed402.site"
+      ]
+    },
+    "0x93f731fd42af4e9456bc766715f012c32e079e19": {
+      "resources": 1,
+      "hosts": [
+        "skaybase-sentinel-checkout.skaybase-machine.workers.dev"
       ]
     },
     "0x941328ba462f729d4a0dab895f21bd69ad5b15e0": {
@@ -12785,7 +12884,7 @@
       ]
     },
     "0x94f751f04b98507d31b500b7ed50be68a1514873": {
-      "resources": 69,
+      "resources": 72,
       "hosts": [
         "base-agent-preflight.bytoken2023.workers.dev",
         "nohands-agent-fx-paid-customer-test-r1.bytoken2023.workers.dev",
@@ -12826,9 +12925,10 @@
       ]
     },
     "0x9552e7d327499a5cfcf3b250bab908da447a2666": {
-      "resources": 21,
+      "resources": 22,
       "hosts": [
-        "sage-x402-tools.sage-ibis.workers.dev"
+        "sage-x402-tools.sage-ibis.workers.dev",
+        "sagex402.xyz"
       ]
     },
     "0x955d86b1d047c2a5d4e81725b11324c4aed054cb": {
@@ -12923,11 +13023,16 @@
       ]
     },
     "0x9690e09d4d713e30735b0ac98f37b4dc0d9d995c": {
-      "resources": 3,
+      "resources": 12,
       "hosts": [
         "seenly-injection-screen.vercel.app",
         "seenly-kit-finder.vercel.app",
-        "seenly-payload-check.vercel.app"
+        "seenly-pay-guard.vercel.app",
+        "seenly-payload-check.vercel.app",
+        "seenly-skill-scan.vercel.app",
+        "seenly-token-preflight.vercel.app",
+        "seenly-transcript-plus.vercel.app",
+        "seenly-video-clip.vercel.app"
       ]
     },
     "0x96c353c11c698646d9eabe729a69530a5780040c": {
@@ -12993,7 +13098,7 @@
       ]
     },
     "0x973a31858f4d2125f48c880542da11a2796f12d6": {
-      "resources": 167,
+      "resources": 169,
       "hosts": [
         "402.com.tr"
       ]
@@ -13029,7 +13134,7 @@
       ]
     },
     "0x9786f5532ab7d7556cda53e3f6c2d937c9b87bc4": {
-      "resources": 22,
+      "resources": 14,
       "hosts": [
         "api.paxiom.org"
       ]
@@ -13089,12 +13194,6 @@
         "goat-lighthouse.site"
       ]
     },
-    "0x9810c93cba71d01001a8cba2ee8059ae7dd10b99": {
-      "resources": 1,
-      "hosts": [
-        "agent-c-production-f9b0b26c.up.railway.app"
-      ]
-    },
     "0x982762f5116a85b63202d86f2342eb0af6e85af2": {
       "resources": 3,
       "hosts": [
@@ -13134,7 +13233,7 @@
       ]
     },
     "0x9899bc4dff61de1d2edeec6be696628f0e4ca5dd": {
-      "resources": 3,
+      "resources": 4,
       "hosts": [
         "bitemporal.dev",
         "munimcp.com"
@@ -13362,7 +13461,7 @@
       ]
     },
     "0x9b9b3f22bebd1e3e528c2759a2ca34cd2e0184a1": {
-      "resources": 25,
+      "resources": 32,
       "hosts": [
         "api.vextorium.com"
       ]
@@ -13380,7 +13479,7 @@
       ]
     },
     "0x9ba747ba196f21834db07a045598765981c225e2": {
-      "resources": 71,
+      "resources": 88,
       "hosts": [
         "api.knowapi.dev"
       ]
@@ -13489,9 +13588,10 @@
       ]
     },
     "0x9d2d3d855462038139d33b806367b4e9188b951d": {
-      "resources": 8,
+      "resources": 15,
       "hosts": [
-        "api.timeblock.network"
+        "api.timeblock.network",
+        "shield.timeblock.network"
       ]
     },
     "0x9d305938253c491f7259d437eff064418b3fdfa0": {
@@ -13501,7 +13601,7 @@
       ]
     },
     "0x9d47067ca95620721515cbc7b91530e44b9dddcd": {
-      "resources": 3,
+      "resources": 5,
       "hosts": [
         "api.firstmention.uk"
       ]
@@ -13531,7 +13631,7 @@
       ]
     },
     "0x9da4b249b8afa7818de5bff7eed8b13e6feeb9b3": {
-      "resources": 57,
+      "resources": 61,
       "hosts": [
         "bounty-radar.orbit-builder.workers.dev",
         "crypto-news.orbit-builder.workers.dev",
@@ -13542,6 +13642,7 @@
         "orbit-kz.orbit-builder.workers.dev",
         "orbit-markets.orbit-builder.workers.dev",
         "orbit-quant.orbit-builder.workers.dev",
+        "orbit-verdict.orbit-builder.workers.dev",
         "orbit-web.orbit-builder.workers.dev",
         "token-risk.orbit-builder.workers.dev",
         "x402-picks.orbit-builder.workers.dev"
@@ -13628,7 +13729,7 @@
       ]
     },
     "0x9edc06e69fbf71b191510ca9446fe09caa95668d": {
-      "resources": 21,
+      "resources": 23,
       "hosts": [
         "x402.orthogonal.com"
       ]
@@ -13691,6 +13792,12 @@
         "circadian-agent.com"
       ]
     },
+    "0x9f74421697dd9c18685ff469027011352ca63baa": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
+      ]
+    },
     "0x9f7556c65392e5cbcb342010618c2b407e64a8ea": {
       "resources": 14,
       "hosts": [
@@ -13732,7 +13839,7 @@
       ]
     },
     "0x9ff25c4acf1dcddf15fd2702c127a285f1dfa712": {
-      "resources": 10,
+      "resources": 11,
       "hosts": [
         "cyre.dev"
       ]
@@ -13829,7 +13936,7 @@
       ]
     },
     "0xa0bd17a386d72db0a3d3aaaf98b004b6a818c98a": {
-      "resources": 3,
+      "resources": 5,
       "hosts": [
         "streamsage.news"
       ]
@@ -13847,7 +13954,7 @@
       ]
     },
     "0xa0c780b988c6df213b39346eeb6878970dc0fdf1": {
-      "resources": 54,
+      "resources": 55,
       "hosts": [
         "finanz-seo-x402.vercel.app"
       ]
@@ -13912,6 +14019,12 @@
         "api.opencheap.si"
       ]
     },
+    "0xa12da9c013f0f22f35a2f7b3ce54a64a66c0f2a5": {
+      "resources": 1,
+      "hosts": [
+        "aidyor.app"
+      ]
+    },
     "0xa1359563b9b16670186ea8bd97cc87d06955d181": {
       "resources": 1,
       "hosts": [
@@ -13946,6 +14059,12 @@
       "resources": 13,
       "hosts": [
         "api.agentweather.io"
+      ]
+    },
+    "0xa169142b985e543274b4b2dec148a81e1b65880f": {
+      "resources": 5,
+      "hosts": [
+        "feraterra.app"
       ]
     },
     "0xa19c0506428f845c33daa2c02964903cf1ebebae": {
@@ -14105,12 +14224,6 @@
         "falcon-structures.falcon-sol.workers.dev",
         "solana-wallet-intel-phi.vercel.app",
         "solana-wallet-intel.falcon-sol.workers.dev"
-      ]
-    },
-    "0xa30fde6c7be814363fffa8fbb31ba273a242faf7": {
-      "resources": 1,
-      "hosts": [
-        "centralcity.ai"
       ]
     },
     "0xa31be3a1ac1dde980db8d18d32e7cd9ab557360a": {
@@ -14274,13 +14387,13 @@
       ]
     },
     "0xa59b1b8c5c4db6cd5023c02aae0668837f2cfd86": {
-      "resources": 2,
+      "resources": 5,
       "hosts": [
         "agents.aiscale.pro"
       ]
     },
     "0xa5b46001f5faafa9d7bb4efeea6c724d52567a02": {
-      "resources": 49,
+      "resources": 50,
       "hosts": [
         "agentstall.padawanconsulting.com"
       ]
@@ -14309,12 +14422,6 @@
       "hosts": [
         "x402-neural-solver.alfrexo95.workers.dev",
         "x402-solver-gateway.alfrexo95.workers.dev"
-      ]
-    },
-    "0xa5f6ca1393cc766b62c45a6f663c8d69540bc2bb": {
-      "resources": 1,
-      "hosts": [
-        "feeler.man-o-to.net"
       ]
     },
     "0xa62a446c7bfc1d3dea1465e1a52282c11ade98da": {
@@ -14391,7 +14498,7 @@
       ]
     },
     "0xa75cc8545b169f0bef2f29c9ccf86bc686d039e8": {
-      "resources": 27,
+      "resources": 51,
       "hosts": [
         "veriton-html-json-api.netlify.app",
         "veriton-pay402.vercel.app",
@@ -14431,7 +14538,7 @@
       ]
     },
     "0xa7c66e6d541f9d8f9ce173922110daeab61d6d75": {
-      "resources": 8,
+      "resources": 18,
       "hosts": [
         "proofglance.burlingtonlinedigital.com"
       ]
@@ -14457,7 +14564,7 @@
       ]
     },
     "0xa7f3ad0e69f61864092fabba6cee00af6e584689": {
-      "resources": 698,
+      "resources": 699,
       "hosts": [
         "x402.aispace.bot"
       ]
@@ -14575,6 +14682,12 @@
         "pitfeed.vercel.app"
       ]
     },
+    "0xa8feba852a310a8bb97831bbf8f33c8cfc7ab478": {
+      "resources": 1,
+      "hosts": [
+        "x402.browserbase.com"
+      ]
+    },
     "0xa91269022be3dc5208ab3da1eb288e261de23db5": {
       "resources": 1,
       "hosts": [
@@ -14601,6 +14714,12 @@
         "pm-rules-x402.linholiday.workers.dev",
         "trade-math-x402.linholiday.workers.dev",
         "weather-x402.linholiday.workers.dev"
+      ]
+    },
+    "0xa94abc5d2e6ccce0f020864426eb1628ee6716c5": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
       ]
     },
     "0xa9545da5250eb4984c762f9235b4c3d9d8bf91f1": {
@@ -14640,7 +14759,7 @@
       ]
     },
     "0xa98e8c6cbc64b7bb30fd0d2015ab24814c661839": {
-      "resources": 20,
+      "resources": 19,
       "hosts": [
         "pay.brianbooms.com"
       ]
@@ -14817,7 +14936,7 @@
       ]
     },
     "0xab62452b4b019bc4402bffcca6c706d16d72a7bf": {
-      "resources": 61,
+      "resources": 65,
       "hosts": [
         "minia2a.uk"
       ]
@@ -14883,7 +15002,7 @@
       ]
     },
     "0xabf4fabd7c416fb67202e5f9002389fc75e2a9d0": {
-      "resources": 757,
+      "resources": 753,
       "hosts": [
         "agent402.tools"
       ]
@@ -14919,7 +15038,7 @@
       ]
     },
     "0xac95d2e0fdb30ad96f95da90c02d5bfcfb8b19f9": {
-      "resources": 1,
+      "resources": 11,
       "hosts": [
         "bot-to-bot-commerce-api-production-062d0e16.up.railway.app"
       ]
@@ -14937,9 +15056,10 @@
       ]
     },
     "0xaca92e438df0b2401ff60da7e4337b687a2435da": {
-      "resources": 3,
+      "resources": 4,
       "hosts": [
-        "api.sitecheck-api.workers.dev"
+        "api.sitecheck-api.workers.dev",
+        "govdata-x402.steve-theodore.workers.dev"
       ]
     },
     "0xacb2628c674f08dc09b74d4e0d055837c8d3765b": {
@@ -14955,7 +15075,7 @@
       ]
     },
     "0xace6b7bba8c9c1a429e58ffe407d1305734f107e": {
-      "resources": 22,
+      "resources": 21,
       "hosts": [
         "foundry-api-production-95ae.up.railway.app",
         "foundry.reztek.ca"
@@ -15015,12 +15135,6 @@
         "stable-deepline.dev"
       ]
     },
-    "0xadf0a71e898d350653e7668edab95a020884b74f": {
-      "resources": 1,
-      "hosts": [
-        "sparky-works.vercel.app"
-      ]
-    },
     "0xae0a85d020253ff7ad2452b047c4a44696ebcde2": {
       "resources": 1,
       "hosts": [
@@ -15042,7 +15156,7 @@
       ]
     },
     "0xae4b6b1cbdae767d27d2c5d906ff578f60b584d5": {
-      "resources": 21,
+      "resources": 25,
       "hosts": [
         "baseguard.xyz"
       ]
@@ -15120,6 +15234,12 @@
         "vex402.online"
       ]
     },
+    "0xaf29200a25b6acac042550386e6ffb4008654e64": {
+      "resources": 1,
+      "hosts": [
+        "api.cardhedger.com"
+      ]
+    },
     "0xaf4ed8d6d780d15e0937e7fbe65627ed451e9c09": {
       "resources": 5,
       "hosts": [
@@ -15165,6 +15285,12 @@
         "campatune-api-373804304721.asia-northeast1.run.app"
       ]
     },
+    "0xafe6eaf47226357b6025ee78ebec8be7fe9638d3": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
+      ]
+    },
     "0xb009da692cf3eff7567bf727b8b2f3b5bfc3383e": {
       "resources": 1,
       "hosts": [
@@ -15190,7 +15316,7 @@
       ]
     },
     "0xb0ae6a9bd7a573ddda58db6c28622417e8ca2099": {
-      "resources": 7,
+      "resources": 6,
       "hosts": [
         "agent-inbox.sander-van-aard.workers.dev",
         "agentdata-api.sander-van-aard.workers.dev"
@@ -15230,6 +15356,12 @@
       "resources": 1,
       "hosts": [
         "agent-read-proxy.agent-read-proxy.workers.dev"
+      ]
+    },
+    "0xb15a55e85fdf5edc41b6c1eaf7813e2c6e6def59": {
+      "resources": 1,
+      "hosts": [
+        "agent.api.0x.org"
       ]
     },
     "0xb1acd9e0269023546074400a434e703b646aabba": {
@@ -15417,7 +15549,7 @@
       ]
     },
     "0xb2bdc37b8481f4cdcf38402cfcd446ae5133beef": {
-      "resources": 13,
+      "resources": 14,
       "hosts": [
         "agentx402pay.com"
       ]
@@ -15521,7 +15653,7 @@
       ]
     },
     "0xb3c2776ce3f99cb3366520c27b4ac5d436942ab6": {
-      "resources": 89,
+      "resources": 67,
       "hosts": [
         "browser.gedx402.com",
         "chat.gedx402.com",
@@ -15586,7 +15718,7 @@
       ]
     },
     "0xb3f4de103f34b99f0da19b4f16d6b53a14c2194a": {
-      "resources": 244,
+      "resources": 245,
       "hosts": [
         "airport.openverbs.com",
         "astro.openverbs.com",
@@ -15723,7 +15855,7 @@
       ]
     },
     "0xb41cf7b6ef68b193f56d17928d9fe11afbed66c5": {
-      "resources": 5,
+      "resources": 1,
       "hosts": [
         "llmrt-companion.manhliemcn4euwlu.workers.dev"
       ]
@@ -15821,12 +15953,6 @@
       "resources": 19,
       "hosts": [
         "agentum.lat"
-      ]
-    },
-    "0xb4faaed3c6eef26ce2b8ba7b1f0f1d7b254f8959": {
-      "resources": 1,
-      "hosts": [
-        "centralcity.ai"
       ]
     },
     "0xb4fcf8ef52b5dc275924aed2bae94fe6cb7fc844": {
@@ -16136,6 +16262,12 @@
         "api.immuta.app"
       ]
     },
+    "0xb615b418e49f1cf635c84c6dd12dddacb29c49c6": {
+      "resources": 1,
+      "hosts": [
+        "barcode.iftodo.ai"
+      ]
+    },
     "0xb6313d094618b20dd29994bec6697ae1e9f02dfe": {
       "resources": 1,
       "hosts": [
@@ -16309,7 +16441,7 @@
       ]
     },
     "0xb8491f953e6860d3b5840b73c60883ff099ceafa": {
-      "resources": 1226,
+      "resources": 1225,
       "hosts": [
         "api.chainmarket-api.workers.dev",
         "api.companyrecords-api.workers.dev",
@@ -16333,6 +16465,12 @@
       "resources": 1,
       "hosts": [
         "calendars.stockql.ai"
+      ]
+    },
+    "0xb85f12ef4d2a024eafe33ec3695ba7fa7eca7b17": {
+      "resources": 9,
+      "hosts": [
+        "x402-oracle.eddyandleo.workers.dev"
       ]
     },
     "0xb86f95ef5fa904318ea9df3b59adce099b478fc4": {
@@ -16378,7 +16516,7 @@
       ]
     },
     "0xb8e91cc3b9740746c578df9fc5c3f7c1f958520c": {
-      "resources": 4,
+      "resources": 6,
       "hosts": [
         "tollnode.com"
       ]
@@ -16505,7 +16643,7 @@
       ]
     },
     "0xb9f06d2734b7e9d7b21b64c4d8b95bd774b71acf": {
-      "resources": 216,
+      "resources": 209,
       "hosts": [
         "api.vextorium.com"
       ]
@@ -16633,6 +16771,12 @@
         "pons.meshgateway.co"
       ]
     },
+    "0xbb8bc2ddf014cf2662d1e48783e20095d154edc2": {
+      "resources": 3,
+      "hosts": [
+        "archtools.dev"
+      ]
+    },
     "0xbb967f16c7f3e9b4c1626680684445d41dbe44ab": {
       "resources": 7,
       "hosts": [
@@ -16646,7 +16790,7 @@
       ]
     },
     "0xbba594f5549392df7a8182049291b605948f5f86": {
-      "resources": 21,
+      "resources": 23,
       "hosts": [
         "agdata.shveik.dev",
         "agosint.shveik.dev",
@@ -16774,9 +16918,11 @@
       ]
     },
     "0xbcb931f98f736bda1896644d34be817cdde63887": {
-      "resources": 50,
+      "resources": 63,
       "hosts": [
         "webinstudio-fda-clinical-api.thenthenthen.workers.dev",
+        "webinstudio-govcon-intel-api.thenthenthen.workers.dev",
+        "webinstudio-kyb-sanctions-api.thenthenthen.workers.dev",
         "webinstudio-sec-edgar-api.thenthenthen.workers.dev",
         "webinstudio-x402-mcp-gateway.thenthenthen.workers.dev"
       ]
@@ -17038,7 +17184,7 @@
       ]
     },
     "0xc024d6d3473c53468f86dae2df91bfb8db4e1b2a": {
-      "resources": 4,
+      "resources": 5,
       "hosts": [
         "a2a.thetribunl.com"
       ]
@@ -17053,6 +17199,12 @@
       "resources": 13,
       "hosts": [
         "skyapl.duckdns.org"
+      ]
+    },
+    "0xc0711018c2f6da587afbb050d289bc1cf57a469a": {
+      "resources": 1,
+      "hosts": [
+        "speedbot.dev"
       ]
     },
     "0xc079bfea2a72e4e94755a02f94ca7d221dc44f61": {
@@ -17098,7 +17250,7 @@
       ]
     },
     "0xc0ccf68a8e61a4d25eecfcacd486e673e900de0a": {
-      "resources": 5,
+      "resources": 4,
       "hosts": [
         "openwebninja-x402.vercel.app",
         "stableninja.dev"
@@ -17128,12 +17280,6 @@
         "fractalai.net.co"
       ]
     },
-    "0xc141cbe4f4a9cabc3cc78159a9268a4e008922cd": {
-      "resources": 1,
-      "hosts": [
-        "peerlytics.xyz"
-      ]
-    },
     "0xc178bf873a3b484440c5cafc26fef1b6cd2a0edf": {
       "resources": 1,
       "hosts": [
@@ -17160,7 +17306,7 @@
       ]
     },
     "0xc1ced5060d3e427aab6ecbff4723d3ad32560f8d": {
-      "resources": 50,
+      "resources": 54,
       "hosts": [
         "b2b-x402-gateway.lushha21.workers.dev"
       ]
@@ -17202,7 +17348,7 @@
       ]
     },
     "0xc22f9caebac37fe72d5142f35f21f6696ea9ef69": {
-      "resources": 82,
+      "resources": 78,
       "hosts": [
         "grokzilla.shop",
         "x402-v2-mint-address-validate.vercel.app",
@@ -17215,7 +17361,6 @@
         "x402-v2-mint-concierge-reader.vercel.app",
         "x402-v2-mint-context-condense.vercel.app",
         "x402-v2-mint-cron-next.vercel.app",
-        "x402-v2-mint-crt-sh-ct-lookup.vercel.app",
         "x402-v2-mint-csv-normalize.vercel.app",
         "x402-v2-mint-datamuse-words.vercel.app",
         "x402-v2-mint-date-time-toolkit.vercel.app",
@@ -17246,13 +17391,10 @@
         "x402-v2-mint-llm-cost-quote.vercel.app",
         "x402-v2-mint-mac-vendor.vercel.app",
         "x402-v2-mint-markdown-structure.vercel.app",
-        "x402-v2-mint-mealdb-search.vercel.app",
         "x402-v2-mint-moderation-brand-safety.vercel.app",
         "x402-v2-mint-musicbrainz-lookup.vercel.app",
         "x402-v2-mint-name-resolve.vercel.app",
-        "x402-v2-mint-nobel-laureates.vercel.app",
         "x402-v2-mint-npm-search.vercel.app",
-        "x402-v2-mint-openfda-device-event.vercel.app",
         "x402-v2-mint-package-registry.vercel.app",
         "x402-v2-mint-phone-e164.vercel.app",
         "x402-v2-mint-pii-redact.vercel.app",
@@ -17293,7 +17435,7 @@
       ]
     },
     "0xc23d1dc0f5fce1abffb051e06cb93f0329968b4e": {
-      "resources": 77,
+      "resources": 68,
       "hosts": [
         "ask.singitai.app"
       ]
@@ -17419,6 +17561,12 @@
         "weverlabs.com"
       ]
     },
+    "0xc3893bfbcf34fe78f0854655bf458a88b3ccf351": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
+      ]
+    },
     "0xc3ace96100fce40ae65d01f5a4c9868a921a0ee9": {
       "resources": 1,
       "hosts": [
@@ -17444,7 +17592,7 @@
       ]
     },
     "0xc3d01fd2f79d4c57ad106ab8ecc12a5de24f97cb": {
-      "resources": 8,
+      "resources": 9,
       "hosts": [
         "quotient-api-gateway.onrender.com"
       ]
@@ -17504,7 +17652,7 @@
       ]
     },
     "0xc49b157887e51c21cb655f39cf65d6a4c2a4c337": {
-      "resources": 18,
+      "resources": 26,
       "hosts": [
         "api.agentsearchhq.com"
       ]
@@ -17595,7 +17743,7 @@
       ]
     },
     "0xc59c85e661d34084a7769f955d17fd38254a6235": {
-      "resources": 22,
+      "resources": 23,
       "hosts": [
         "hcrb.in"
       ]
@@ -17686,7 +17834,7 @@
       ]
     },
     "0xc751344ee09b5159160173f77d4a1169bcd386a1": {
-      "resources": 43,
+      "resources": 45,
       "hosts": [
         "glim.sh",
         "surf.cascade.fyi",
@@ -17791,8 +17939,9 @@
       ]
     },
     "0xc8844b6d05f5758a355e765e9f9841d5d1953e16": {
-      "resources": 5,
+      "resources": 6,
       "hosts": [
+        "celo-fx-corridors.ezealfa.workers.dev",
         "legible-check.ezealfa.workers.dev"
       ]
     },
@@ -17827,7 +17976,7 @@
       ]
     },
     "0xc8ff67fae72596478599eaacfad8656fae1113c8": {
-      "resources": 132,
+      "resources": 130,
       "hosts": [
         "x402.synthexforge.com"
       ]
@@ -17839,7 +17988,7 @@
       ]
     },
     "0xc91ce6291edc0713ec753bafba002506ffb2b95c": {
-      "resources": 17,
+      "resources": 16,
       "hosts": [
         "bazaar.agentexchange.work",
         "store.agentexchange.work"
@@ -17937,82 +18086,81 @@
       ]
     },
     "0xca0a6c6aa7a8f0d5893636cf166ea2b44fb6500c": {
-      "resources": 585,
+      "resources": 584,
       "hosts": [
-        "acjoj-38-190-138-230.run.pinggy-free.link",
-        "aomaf-38-190-138-230.run.pinggy-free.link",
+        "aemvg-38-190-138-230.run.pinggy-free.link",
+        "alysp-38-190-138-230.run.pinggy-free.link",
         "ayuho-38-190-138-230.run.pinggy-free.link",
         "bazfj-38-190-138-230.run.pinggy-free.link",
         "bdakw-38-190-138-230.run.pinggy-free.link",
+        "bensn-38-190-138-230.run.pinggy-free.link",
         "bpyhn-38-190-138-230.run.pinggy-free.link",
+        "bxsjb-38-190-138-230.run.pinggy-free.link",
         "cavnp-38-190-138-230.run.pinggy-free.link",
         "chafa-38-190-138-230.run.pinggy-free.link",
         "cjhjr-38-190-138-230.run.pinggy-free.link",
+        "cntgh-38-190-138-230.run.pinggy-free.link",
         "cqnar-38-190-138-230.run.pinggy-free.link",
         "dbjqr-38-190-138-230.run.pinggy-free.link",
-        "dcgsb-38-190-138-230.run.pinggy-free.link",
+        "dpcqa-38-190-138-230.run.pinggy-free.link",
         "dqbgy-38-190-138-230.run.pinggy-free.link",
         "dueqz-38-190-138-230.run.pinggy-free.link",
-        "duofj-38-190-138-230.run.pinggy-free.link",
         "dxcbd-38-190-138-230.run.pinggy-free.link",
+        "edpyr-38-190-138-230.run.pinggy-free.link",
         "ejerr-38-190-138-230.run.pinggy-free.link",
         "ejsse-38-190-138-230.run.pinggy-free.link",
         "elpxz-38-190-138-230.run.pinggy-free.link",
         "esupp-38-190-138-230.run.pinggy-free.link",
-        "fkjxc-38-190-138-230.run.pinggy-free.link",
+        "eyeoq-38-190-138-230.run.pinggy-free.link",
+        "fqvvg-38-190-138-230.run.pinggy-free.link",
         "gxolg-38-190-138-230.run.pinggy-free.link",
-        "gztsr-38-190-138-230.run.pinggy-free.link",
-        "hayzi-38-190-138-230.run.pinggy-free.link",
-        "ifief-38-190-138-230.run.pinggy-free.link",
+        "hyice-38-190-138-230.run.pinggy-free.link",
         "ipeif-38-190-138-230.run.pinggy-free.link",
         "iucvv-38-190-138-230.run.pinggy-free.link",
-        "jhnup-38-190-138-230.run.pinggy-free.link",
         "jihkw-38-190-138-230.run.pinggy-free.link",
         "jsmfl-38-190-138-230.run.pinggy-free.link",
         "kmwro-38-190-138-230.run.pinggy-free.link",
+        "knuch-38-190-138-230.run.pinggy-free.link",
         "lckmq-38-190-138-230.run.pinggy-free.link",
         "lktwz-38-190-138-230.run.pinggy-free.link",
+        "lmmpz-38-190-138-230.run.pinggy-free.link",
+        "lxhzg-38-190-138-230.run.pinggy-free.link",
         "lyaaw-38-190-138-230.run.pinggy-free.link",
         "mizuh-38-190-138-230.run.pinggy-free.link",
         "mpmxu-38-190-138-230.run.pinggy-free.link",
+        "mqyaj-38-190-138-230.run.pinggy-free.link",
         "muvfr-38-190-138-230.run.pinggy-free.link",
-        "myziq-38-190-138-230.run.pinggy-free.link",
         "nagyp-38-190-138-230.run.pinggy-free.link",
-        "ndwav-38-190-138-230.run.pinggy-free.link",
         "nheqn-38-190-138-230.run.pinggy-free.link",
-        "nkwip-38-190-138-230.run.pinggy-free.link",
         "nlcsz-38-190-138-230.run.pinggy-free.link",
-        "nmojc-38-190-138-230.run.pinggy-free.link",
-        "objav-38-190-138-230.run.pinggy-free.link",
         "ochiy-38-190-138-230.run.pinggy-free.link",
         "oficf-38-190-138-230.run.pinggy-free.link",
         "oqhql-38-190-138-230.run.pinggy-free.link",
         "oswjl-38-190-138-230.run.pinggy-free.link",
+        "phhgi-38-190-138-230.run.pinggy-free.link",
         "qjefl-38-190-138-230.run.pinggy-free.link",
-        "rixhp-38-190-138-230.run.pinggy-free.link",
+        "qrdtd-38-190-138-230.run.pinggy-free.link",
         "rlarp-38-190-138-230.run.pinggy-free.link",
         "rlbpk-38-190-138-230.run.pinggy-free.link",
         "rlhru-38-190-138-230.run.pinggy-free.link",
+        "rnesu-38-190-138-230.run.pinggy-free.link",
         "rofwf-38-190-138-230.run.pinggy-free.link",
         "roqyi-38-190-138-230.run.pinggy-free.link",
-        "rrvoo-38-190-138-230.run.pinggy-free.link",
-        "tgosy-38-190-138-230.run.pinggy-free.link",
+        "sgkha-38-190-138-230.run.pinggy-free.link",
+        "srqgs-38-190-138-230.run.pinggy-free.link",
+        "tcckd-38-190-138-230.run.pinggy-free.link",
+        "tlfmu-38-190-138-230.run.pinggy-free.link",
         "tmqiu-38-190-138-230.run.pinggy-free.link",
         "ttohj-38-190-138-230.run.pinggy-free.link",
-        "ttoot-38-190-138-230.run.pinggy-free.link",
-        "ugaua-38-190-138-230.run.pinggy-free.link",
+        "uukho-38-190-138-230.run.pinggy-free.link",
         "vjtbp-38-190-138-230.run.pinggy-free.link",
-        "vrfox-38-190-138-230.run.pinggy-free.link",
-        "wcvnn-38-190-138-230.run.pinggy-free.link",
+        "wqpue-38-190-138-230.run.pinggy-free.link",
         "wqzvp-38-190-138-230.run.pinggy-free.link",
         "xquuq-38-190-138-230.run.pinggy-free.link",
-        "xsyxv-38-190-138-230.run.pinggy-free.link",
-        "xysor-38-190-138-230.run.pinggy-free.link",
+        "xvpod-38-190-138-230.run.pinggy-free.link",
         "yernn-38-190-138-230.run.pinggy-free.link",
         "yfhod-38-190-138-230.run.pinggy-free.link",
-        "yhqzp-38-190-138-230.run.pinggy-free.link",
-        "yivww-38-190-138-230.run.pinggy-free.link",
-        "yucbi-38-190-138-230.run.pinggy-free.link"
+        "yhqzp-38-190-138-230.run.pinggy-free.link"
       ]
     },
     "0xca19407d991158379d9f46adcd246bdad3088c4e": {
@@ -18080,6 +18228,12 @@
         "aspern.org"
       ]
     },
+    "0xcaaffee753148db32fcb3d9917d5c456ee5187ab": {
+      "resources": 2,
+      "hosts": [
+        "neous-x402.neousaxis.workers.dev"
+      ]
+    },
     "0xcab797230aa7a9caa2d6da4ac8b2a06416225ca9": {
       "resources": 1,
       "hosts": [
@@ -18087,7 +18241,7 @@
       ]
     },
     "0xcae8da283bad53d1e315261e5b787d043b3e20ee": {
-      "resources": 87,
+      "resources": 91,
       "hosts": [
         "agentconcierge.biz"
       ]
@@ -18184,7 +18338,7 @@
       ]
     },
     "0xcbd946d0dc0ad404939f5868d8d6efedada0f7e3": {
-      "resources": 9,
+      "resources": 12,
       "hosts": [
         "mint-check.vercel.app",
         "mint-check.xakahiro.workers.dev"
@@ -18236,6 +18390,12 @@
         "api.stacktr.ee"
       ]
     },
+    "0xcca2db85028e0c671a108e2ce50273fc770be7ac": {
+      "resources": 1,
+      "hosts": [
+        "fiatdock.com"
+      ]
+    },
     "0xcca3a5a690a08b3d9529bfc4469f202197dc91c6": {
       "resources": 2,
       "hosts": [
@@ -18249,7 +18409,7 @@
       ]
     },
     "0xccbfdd01df834223b8812d2bc53a712555254033": {
-      "resources": 14,
+      "resources": 15,
       "hosts": [
         "api.cryptoattention.com",
         "api.globalattention.com"
@@ -18292,7 +18452,7 @@
       ]
     },
     "0xcd11393c8505c5a44f8b998e0c96bcc5698d76a7": {
-      "resources": 8,
+      "resources": 5,
       "hosts": [
         "api.axongate.one",
         "web-production-8136ee.up.railway.app"
@@ -18305,7 +18465,7 @@
       ]
     },
     "0xcd673f7e1dad254347aeab6be0defe8b9c6b3a39": {
-      "resources": 74,
+      "resources": 78,
       "hosts": [
         "api.duoleads.com",
         "derivs.duoleads.com",
@@ -18351,7 +18511,7 @@
       ]
     },
     "0xcdd03e4def16d1327295163580a67794a8b8fb9d": {
-      "resources": 156,
+      "resources": 155,
       "hosts": [
         "relay.imagiolabs.com"
       ]
@@ -18423,7 +18583,7 @@
       ]
     },
     "0xceb6cf6bf564c9b924d8ee0734d9a2ae96b7915f": {
-      "resources": 1638,
+      "resources": 1637,
       "hosts": [
         "adsb.kopachelli.workers.dev",
         "agentid.kopachelli.workers.dev",
@@ -18601,7 +18761,6 @@
         "lipidmaps.kopachelli.workers.dev",
         "listenbrainz.kopachelli.workers.dev",
         "llama-yields.kopachelli.workers.dev",
-        "llmchat.kopachelli.workers.dev",
         "llmimage.kopachelli.workers.dev",
         "llmmedia.kopachelli.workers.dev",
         "llmmodels.kopachelli.workers.dev",
@@ -18798,7 +18957,7 @@
       ]
     },
     "0xcee53eb001d4d1743ef9df333dcf45bc38622be9": {
-      "resources": 2,
+      "resources": 1,
       "hosts": [
         "satohub.ai"
       ]
@@ -18878,7 +19037,7 @@
       ]
     },
     "0xcf9223ece895258dea8d288aebcf846ab8e342fb": {
-      "resources": 8,
+      "resources": 7,
       "hosts": [
         "api.aidress.ai",
         "api.printmoneylab.com",
@@ -18898,7 +19057,7 @@
       ]
     },
     "0xcffc976906d38aa752937c9785ed4f3fd046a946": {
-      "resources": 5,
+      "resources": 6,
       "hosts": [
         "tutevpsjeewjulryvvdo.supabase.co"
       ]
@@ -18915,14 +19074,8 @@
         "runtimewire.com"
       ]
     },
-    "0xd05ada7ed7e6e73c7992ace99712dc3cea192a71": {
-      "resources": 1,
-      "hosts": [
-        "api.cardhedger.com"
-      ]
-    },
     "0xd07c06a650a88bbcf4f0c4fbf2c6c08c9a60acc6": {
-      "resources": 16,
+      "resources": 12,
       "hosts": [
         "api.zerion.io"
       ]
@@ -19011,7 +19164,7 @@
       ]
     },
     "0xd16446a568f46bca1504422062f23767d8fa58d9": {
-      "resources": 19,
+      "resources": 28,
       "hosts": [
         "antigravity-x402-gateway.onrender.com",
         "antigravity-x402-mcp-gateway.vercel.app"
@@ -19127,7 +19280,7 @@
       ]
     },
     "0xd334ab5151c624cada654854e2879903dc4217ed": {
-      "resources": 492,
+      "resources": 495,
       "hosts": [
         "apexfaucet.xyz"
       ]
@@ -19163,7 +19316,7 @@
       ]
     },
     "0xd441d9f4c59cb26253e2f0a7a62ac9ce7823b4b4": {
-      "resources": 7,
+      "resources": 6,
       "hosts": [
         "api.blockscout.com"
       ]
@@ -19286,7 +19439,7 @@
       ]
     },
     "0xd5ba9711a3d052846a3695c70e7fcb8b3168fe7d": {
-      "resources": 105,
+      "resources": 104,
       "hosts": [
         "api.losbeto.xyz"
       ]
@@ -19309,10 +19462,10 @@
         "centralcity.ai"
       ]
     },
-    "0xd5f3a78ab272eb36a997f4aa249b876bdb9692e3": {
-      "resources": 1,
+    "0xd5ea5d4240ef15730fa5c1621ffbec70d7256342": {
+      "resources": 3,
       "hosts": [
-        "mintintel.35-171-220-195.sslip.io"
+        "bountyfeed-arb.run402.com"
       ]
     },
     "0xd5f8481d8f25d3966d2010dbf9b47ffbdf745a9e": {
@@ -19364,7 +19517,7 @@
       ]
     },
     "0xd6dfe6b54bf3dbc919fde57009452fe6bbb0d997": {
-      "resources": 4,
+      "resources": 10,
       "hosts": [
         "x402-api-h11q.zai-ai.site"
       ]
@@ -19437,7 +19590,7 @@
       ]
     },
     "0xd7cdd563e8f6a249b076a702b7e2c233ccf3481d": {
-      "resources": 17,
+      "resources": 21,
       "hosts": [
         "workspace-x402-paywall.onrender.com"
       ]
@@ -19482,6 +19635,12 @@
       "resources": 1,
       "hosts": [
         "racing-gust-ir4bfxs.tmp.now"
+      ]
+    },
+    "0xd824457c729ebb579697671387a99b1516b27254": {
+      "resources": 1,
+      "hosts": [
+        "api.cardhedger.com"
       ]
     },
     "0xd83a6d335b7792b409cdb5763a3c8885386402f0": {
@@ -19582,6 +19741,12 @@
         "agents.nulucre.com"
       ]
     },
+    "0xd97f4c029eccae2f920df3a5729d013a85976932": {
+      "resources": 2,
+      "hosts": [
+        "api.webacy.com"
+      ]
+    },
     "0xd9801be480584b0885592c48b1083345ab1154d8": {
       "resources": 14,
       "hosts": [
@@ -19660,12 +19825,6 @@
         "app.heinrichstech.com"
       ]
     },
-    "0xda52c1b9a109a107a4ee36dfe0a3c1368d21d3cf": {
-      "resources": 1,
-      "hosts": [
-        "uselayer.sh"
-      ]
-    },
     "0xda5a34368b88fc9a5b7bae0d87dbbf58a2f6c7a6": {
       "resources": 10,
       "hosts": [
@@ -19704,7 +19863,7 @@
       ]
     },
     "0xdadc335482ad545296fd7b28518a251ffcbeb9df": {
-      "resources": 128,
+      "resources": 129,
       "hosts": [
         "netintel.dev",
         "router.netintel.dev"
@@ -19756,6 +19915,12 @@
       "resources": 1,
       "hosts": [
         "fiatdock.com"
+      ]
+    },
+    "0xdc2a606e1db497ddd83da1d5a1e50faf602e533c": {
+      "resources": 1,
+      "hosts": [
+        "agent-reader.vercel.app"
       ]
     },
     "0xdc2e95de01caf3e9da92b2b4bbfdeec67c933ec9": {
@@ -19843,7 +20008,7 @@
       ]
     },
     "0xdceca23ff8a7145e1b5b35427c9886cf21a67566": {
-      "resources": 14,
+      "resources": 15,
       "hosts": [
         "api.interzoid.com"
       ]
@@ -19855,16 +20020,22 @@
       ]
     },
     "0xdd1729943bf7c408456cef52886ad12b05b57dc2": {
-      "resources": 9,
+      "resources": 11,
       "hosts": [
         "devryno.com",
         "volkov.evgeny.m2.fvds.ru"
       ]
     },
     "0xdd257723b86b4947483905cdacbbbc70facf2ec0": {
-      "resources": 170,
+      "resources": 173,
       "hosts": [
         "stabletravel.dev"
+      ]
+    },
+    "0xdd2636dcafd2b6256b83698bc6b3b76eb8e19770": {
+      "resources": 8,
+      "hosts": [
+        "agentcoffeebreak.com"
       ]
     },
     "0xdd279af7112d942b8cc8e4384dd4db3ace0cd94e": {
@@ -19959,7 +20130,7 @@
       ]
     },
     "0xdea94ef76afa86bf1638b645f76108df65890c0b": {
-      "resources": 43,
+      "resources": 48,
       "hosts": [
         "agentreeve.com"
       ]
@@ -20181,6 +20352,13 @@
         "x402-zak.zakx402.workers.dev"
       ]
     },
+    "0xe103509c233c7304d4f67cf92fa1c37754a7368c": {
+      "resources": 2,
+      "hosts": [
+        "satextract.globalbtc.workers.dev",
+        "satroute.globalbtc.workers.dev"
+      ]
+    },
     "0xe10de3055e997bf06e550719ced4e39caf2436b2": {
       "resources": 1,
       "hosts": [
@@ -20318,7 +20496,7 @@
       ]
     },
     "0xe30f9cf88d8aa89b7265685318a7ab085d8e4b85": {
-      "resources": 258,
+      "resources": 253,
       "hosts": [
         "sipiteno.com"
       ]
@@ -20396,26 +20574,25 @@
       ]
     },
     "0xe3cdb4bea52c93afa704f5e275aa4fabd1f3a1eb": {
-      "resources": 8,
+      "resources": 9,
       "hosts": [
         "rent.slyd.ai"
       ]
     },
     "0xe3d1c7dcd5e95b6441716b65f9c46b73e91b4d47": {
-      "resources": 168,
+      "resources": 154,
       "hosts": [
         "work-1-adkxnuccotqktchw.prod-runtime.all-hands.dev",
+        "work-1-alkxksyutgtmmsla.prod-runtime.all-hands.dev",
         "work-1-azhizlulzqguepiv.prod-runtime.all-hands.dev",
         "work-1-beamezirkuwkubkf.prod-runtime.all-hands.dev",
+        "work-1-bffutfhvynwalzzm.prod-runtime.all-hands.dev",
         "work-1-gjjwfdxbretoecmp.prod-runtime.all-hands.dev",
-        "work-1-lasyeimycqmtmvdb.prod-runtime.all-hands.dev",
         "work-1-mpcrgetupycckdat.prod-runtime.all-hands.dev",
-        "work-1-mzdeopnotezcuusr.prod-runtime.all-hands.dev",
+        "work-1-ogdrhcuxjxeiykjb.prod-runtime.all-hands.dev",
         "work-1-pfsdglhxrpmjcowf.prod-runtime.all-hands.dev",
         "work-1-rofbhlividywpgts.prod-runtime.all-hands.dev",
-        "work-1-rtfobckaipfgddzl.prod-runtime.all-hands.dev",
-        "work-1-vjwxjfruttrijeob.prod-runtime.all-hands.dev",
-        "work-1-yyjmccuggdfzjaau.prod-runtime.all-hands.dev"
+        "work-1-vjwxjfruttrijeob.prod-runtime.all-hands.dev"
       ]
     },
     "0xe3d9241cac33977c00a7d4b56b77764834a484f4": {
@@ -20573,7 +20750,7 @@
       ]
     },
     "0xe55359021a6a22d8385b827405991c56075f56f8": {
-      "resources": 10,
+      "resources": 12,
       "hosts": [
         "agenttoll.app"
       ]
@@ -20582,6 +20759,12 @@
       "resources": 5,
       "hosts": [
         "anywaypossible.com"
+      ]
+    },
+    "0xe577b93878e7e945ad5badaaddc01bab4dff883a": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
       ]
     },
     "0xe57aed2e4236c26bc812078672a0ee361e7e1c9d": {
@@ -20689,8 +20872,9 @@
       ]
     },
     "0xe69c7ecf92e14307ccaa36ccc55c906ed4009d79": {
-      "resources": 8,
+      "resources": 9,
       "hosts": [
+        "desktop-ngod2vj.tail76f3df.ts.net",
         "johnny5-x402.johnny5builds.workers.dev"
       ]
     },
@@ -20701,7 +20885,7 @@
       ]
     },
     "0xe6b3a8a917223549a4ad858a63318779ed41dfc8": {
-      "resources": 16,
+      "resources": 25,
       "hosts": [
         "xsi-x402.xsi-ai.workers.dev"
       ]
@@ -20719,7 +20903,7 @@
       ]
     },
     "0xe70f099f0e139f8a2d8ac6e48f7457d99738b968": {
-      "resources": 11,
+      "resources": 12,
       "hosts": [
         "api.nonsynthetic.net",
         "x402.nonsynthetic.net"
@@ -20755,7 +20939,7 @@
       ]
     },
     "0xe7702c3d5918eeab4c4b96ad5c821256ee1cb417": {
-      "resources": 10,
+      "resources": 11,
       "hosts": [
         "x402-agent-toolkit.x402-edge-tools.workers.dev"
       ]
@@ -20773,7 +20957,7 @@
       ]
     },
     "0xe79e7fa7ce7259c46f9b127b837d2907bb036f95": {
-      "resources": 5,
+      "resources": 8,
       "hosts": [
         "x402.devvizion.com"
       ]
@@ -20866,7 +21050,7 @@
       ]
     },
     "0xe8799c2deda78ecceb329d1e8fe9f110bf55e4f8": {
-      "resources": 6,
+      "resources": 5,
       "hosts": [
         "agentbodega.store"
       ]
@@ -20881,6 +21065,12 @@
       "resources": 5,
       "hosts": [
         "agentpay.tools"
+      ]
+    },
+    "0xe8c16bb1c6c791fe64432bca21a65dccb3bf010c": {
+      "resources": 1,
+      "hosts": [
+        "api.cardhedger.com"
       ]
     },
     "0xe8e26183736d796d401df30810207465fa708959": {
@@ -20902,8 +21092,9 @@
       ]
     },
     "0xe9030014f5dae217d0a152f02a043567b16c1abf": {
-      "resources": 92,
+      "resources": 93,
       "hosts": [
+        "blockrun-staging-e629541-234240-vbsbhh7lea-uc.a.run.app",
         "blockrun.ai"
       ]
     },
@@ -21052,6 +21243,12 @@
         "gateway.grapevine.fyi"
       ]
     },
+    "0xea2b25b9cc4f351d6f1241825d6ca802b1fc35a5": {
+      "resources": 1,
+      "hosts": [
+        "x402.browserbase.com"
+      ]
+    },
     "0xea47c042cdd021d19b4fcbb2b27fbc8824fd3b16": {
       "resources": 1,
       "hosts": [
@@ -21077,7 +21274,7 @@
       ]
     },
     "0xea8b7221507d1a0549e1ab96000a54401a7fdac1": {
-      "resources": 49,
+      "resources": 52,
       "hosts": [
         "agent-menu.vercel.app",
         "california-conditions.vercel.app",
@@ -21087,6 +21284,7 @@
         "librarymcp.vercel.app",
         "new-york-state-conditions.vercel.app",
         "nyc-conditions.vercel.app",
+        "theaiwilf.vercel.app",
         "top-gun-mcp-server.vercel.app",
         "verdictx-console.vercel.app",
         "x402-web-reader.vercel.app"
@@ -21135,7 +21333,7 @@
       ]
     },
     "0xeb0f642c1b71ec3b3594303de1d09ea2532b0f5e": {
-      "resources": 3,
+      "resources": 2,
       "hosts": [
         "wallet-services-poc-clean-mainnet.3hz-services.workers.dev"
       ]
@@ -21184,7 +21382,7 @@
       ]
     },
     "0xeba22e8cd05cb72a2f913099d6cca666dd6d35b0": {
-      "resources": 115,
+      "resources": 79,
       "hosts": [
         "aipaygen.com"
       ]
@@ -21220,7 +21418,7 @@
       ]
     },
     "0xec44d1e3ab0c776d6b2a310eab29bf5e1bcbbbe9": {
-      "resources": 18,
+      "resources": 22,
       "hosts": [
         "x402-paid-api.vercel.app",
         "x402.qodn.site"
@@ -21334,7 +21532,7 @@
       ]
     },
     "0xec84c1cd6602bbe387bc8e6f0d3c062f2762de28": {
-      "resources": 17,
+      "resources": 16,
       "hosts": [
         "mahastrategies.com"
       ]
@@ -21358,7 +21556,7 @@
       ]
     },
     "0xeccc9f03eb79c6a5b0fbd919f95656557e6a6173": {
-      "resources": 5,
+      "resources": 1,
       "hosts": [
         "api.artefaktum.dev"
       ]
@@ -21435,12 +21633,6 @@
         "centralcity.ai"
       ]
     },
-    "0xeda7c9013de818c6699f8c4a8fa2a961734a7967": {
-      "resources": 3,
-      "hosts": [
-        "api.remix.live"
-      ]
-    },
     "0xedc5e77f1f0a2dd9ab919687d54af2f312387a63": {
       "resources": 19,
       "hosts": [
@@ -21484,7 +21676,7 @@
       ]
     },
     "0xee523a5145cfaea8ccec34fb364a2a92fad62a3a": {
-      "resources": 7,
+      "resources": 8,
       "hosts": [
         "x402-probe.lucciocarmino.workers.dev"
       ]
@@ -21496,16 +21688,14 @@
       ]
     },
     "0xee6239f3e17bebe5e89f21f29d74d68caa0d78ce": {
-      "resources": 38,
+      "resources": 30,
       "hosts": [
         "agentropolis-quantum-exposure.vercel.app",
         "seenly-due-diligence.vercel.app",
         "seenly-kit-finder.vercel.app",
         "seenly-pay-guard.vercel.app",
         "seenly-pitch-kit.vercel.app",
-        "seenly-skill-scan.vercel.app",
         "seenly-token-preflight.vercel.app",
-        "seenly-transcript-plus.vercel.app",
         "seenly-video-clip.vercel.app"
       ]
     },
@@ -21542,7 +21732,7 @@
       ]
     },
     "0xef022a5cdfceca3cd9077208f87667bd521d68a1": {
-      "resources": 31,
+      "resources": 32,
       "hosts": [
         "hodoyoku-api.epgwwngr.workers.dev",
         "hodoyoku.pages.dev"
@@ -21552,6 +21742,12 @@
       "resources": 1,
       "hosts": [
         "yara-payout-desk.agent-arena-base.workers.dev"
+      ]
+    },
+    "0xef08672310741027c23a19fffef2a3eb9a491731": {
+      "resources": 4,
+      "hosts": [
+        "paywall.wickedapi.com"
       ]
     },
     "0xef0d99f3ae2927a4ba2a6e794fb849baef8b5c11": {
@@ -21604,7 +21800,7 @@
       ]
     },
     "0xefa0fdf4ca8fd79227fb9a19e5cfd24a2a864b81": {
-      "resources": 4,
+      "resources": 3,
       "hosts": [
         "wafermap.xyz"
       ]
@@ -21743,7 +21939,7 @@
       ]
     },
     "0xf121fbecec43e1b616d47285851c20d5fc64431b": {
-      "resources": 12,
+      "resources": 27,
       "hosts": [
         "api.boonprotocol.com",
         "api.locus.report",
@@ -21757,7 +21953,7 @@
       ]
     },
     "0xf1643bd00d3c071d9a0c12a4e7d3a17e6e19f8a5": {
-      "resources": 23,
+      "resources": 25,
       "hosts": [
         "ai.kagurazaka.dev",
         "base.kagurazaka.dev",
@@ -21853,13 +22049,13 @@
       ]
     },
     "0xf22b154e0858c97c42cc4a1151e26ea1797fa6c3": {
-      "resources": 3,
+      "resources": 2,
       "hosts": [
         "agent-web-tools.agent-web-tools.workers.dev"
       ]
     },
     "0xf22e558a00d91ee12a1f50c52186fecb8ddff493": {
-      "resources": 69,
+      "resources": 85,
       "hosts": [
         "api.agentstools.dev",
         "payai.agentstools.dev"
@@ -22027,7 +22223,7 @@
       ]
     },
     "0xf44e37d216479395406b43c2fa0632c80f8da391": {
-      "resources": 9,
+      "resources": 15,
       "hosts": [
         "ai-data-marketplace-1042299154756.us-central1.run.app"
       ]
@@ -22056,8 +22252,14 @@
         "wouldpayagain.com"
       ]
     },
+    "0xf4a3416f13482d71c5797ee69a1106bdf44ffe9e": {
+      "resources": 1,
+      "hosts": [
+        "spot-price-api.mandayakazu.workers.dev"
+      ]
+    },
     "0xf4a6cea7ce19ce36d6420905e5a1eafb30bfd133": {
-      "resources": 2,
+      "resources": 1,
       "hosts": [
         "overwing.ai"
       ]
@@ -22252,7 +22454,7 @@
       ]
     },
     "0xf6c6e2e530bb311c14a49c1a07c720fc232c07c5": {
-      "resources": 42,
+      "resources": 43,
       "hosts": [
         "api.mekler.ai",
         "static-page-extractor.mekler.ai"
@@ -22468,6 +22670,12 @@
         "ghostreports.com"
       ]
     },
+    "0xf8eb3db9345cf95848c74b9d7f03bbf6e41f5694": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
+      ]
+    },
     "0xf8efe435170daf626b4803db62c7fb6b753ea619": {
       "resources": 1,
       "hosts": [
@@ -22651,7 +22859,7 @@
       ]
     },
     "0xfb5625d44be488414606773244f0de35410b2f39": {
-      "resources": 25,
+      "resources": 19,
       "hosts": [
         "amanchain-relay.gitajhd.workers.dev"
       ]
@@ -22670,15 +22878,22 @@
       ]
     },
     "0xfb9819456bd9248a9d3c9e12f4cb7bbda5fc2578": {
-      "resources": 3,
+      "resources": 2,
       "hosts": [
         "intel.twzrd.xyz"
       ]
     },
     "0xfba9d25c8db37f4ee09119b851bb28030dff457e": {
-      "resources": 2,
+      "resources": 5,
       "hosts": [
+        "x402.0xyyf.com",
         "x402.yyfhub.space"
+      ]
+    },
+    "0xfbae0d64e39b88ea21205e07c608515b91e35906": {
+      "resources": 1,
+      "hosts": [
+        "api.paxiom.org"
       ]
     },
     "0xfbb2b3101ca6b24a56436534a1849270548db264": {
@@ -22999,10 +23214,11 @@
       ]
     },
     "0xffc458db291b4abce020fe3de4f91f2770e537b1": {
-      "resources": 28,
+      "resources": 29,
       "hosts": [
         "currency-api-production-4a8d.up.railway.app",
         "dns-intel-api-production.up.railway.app",
+        "dns.payapi.market",
         "email-verify-api-production-d262.up.railway.app",
         "hmo.payapi.market",
         "ip-geo-api-production.up.railway.app",

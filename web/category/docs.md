@@ -29,13 +29,13 @@ Ranked by the tashan score
 | 16 | [Humanizer](https://tashan.sh/capability/plugin-blader-humanizer-humanizer.html) | 71 | 49k ★ | active |
 | 17 | [Spec](https://tashan.sh/capability/plugin-modelcontextprotocol-modelcontextprotocol-mcp-spec.html) | 71 | 9k ★ | active |
 | 18 | [Claude Obsidian](https://tashan.sh/capability/plugin-agricidaniel-claude-obsidian-claude-obsidian.html) | 71 | 15k ★ | active |
-| 19 | [Humanizer Ru](https://tashan.sh/capability/plugin-ilyautov-humanizer-ru-humanizer-ru.html) | 71 | 606 ★ | active |
-| 20 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 71 | 6k/wk | active |
-| 21 | [Pubmed](https://tashan.sh/capability/pkg-cyanheads-pubmed-mcp-server.html) | 71 | 4k/wk | active |
-| 22 | [Clinicaltrialsgov](https://tashan.sh/capability/pkg-clinicaltrialsgov-mcp-server.html) | 71 | 4k/wk | active |
-| 23 | [FERS Structural Analysis](https://tashan.sh/capability/pkg-ferscloud-fers-mcp.html) | 71 | 3k/wk | active |
-| 24 | [Savvy Web](https://tashan.sh/capability/pkg-savvy-web-mcp.html) | 71 | 3k/wk | active |
-| 25 | [Webnovel Writer](https://tashan.sh/capability/plugin-lingfengqaq-webnovel-writer-webnovel-writer.html) | 70 | 7k ★ | active |
+| 19 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 71 | 6k/wk | active |
+| 20 | [Pubmed](https://tashan.sh/capability/pkg-cyanheads-pubmed-mcp-server.html) | 71 | 4k/wk | active |
+| 21 | [Clinicaltrialsgov](https://tashan.sh/capability/pkg-clinicaltrialsgov-mcp-server.html) | 71 | 4k/wk | active |
+| 22 | [FERS Structural Analysis](https://tashan.sh/capability/pkg-ferscloud-fers-mcp.html) | 71 | 3k/wk | active |
+| 23 | [Savvy Web](https://tashan.sh/capability/pkg-savvy-web-mcp.html) | 71 | 3k/wk | active |
+| 24 | [Webnovel Writer](https://tashan.sh/capability/plugin-lingfengqaq-webnovel-writer-webnovel-writer.html) | 70 | 7k ★ | active |
+| 25 | [Humanizer Ru](https://tashan.sh/capability/plugin-ilyautov-humanizer-ru-humanizer-ru.html) | 70 | 606 ★ | active |
 | 26 | [Clipform](https://tashan.sh/capability/pkg-clipform-mcp-server.html) | 70 | 3k/wk | active |
 | 27 | [Openqodex](https://tashan.sh/capability/pkg-openqodex.html) | 70 | 2k/wk | active |
 | 28 | [Context7 · upstash](https://tashan.sh/capability/plugin-upstash-context7-context7.html) | 69 | 60k ★ | active |
@@ -49,10 +49,10 @@ Ranked by the tashan score
 | 36 | [Eur Lex](https://tashan.sh/capability/pkg-cyanheads-eur-lex-mcp-server.html) | 69 | 1k/wk | active |
 | 37 | [Dsh Novel Writer](https://tashan.sh/capability/pkg-dsh-novel-writer.html) | 69 | 1k/wk | active |
 | 38 | [Babylon.js Smart Filters Editor](https://tashan.sh/capability/pkg-babylonjs-smart-filters-mcp-server.html) | 69 | 553/wk | active |
-| 39 | [Pdfsift](https://tashan.sh/capability/pkg-vitorsilverio-pdfsift.html) | 68 | 2k/wk | active |
-| 40 | [Context](https://tashan.sh/capability/pkg-neuledge-context.html) | 68 | 1k/wk | active |
+| 39 | [Context](https://tashan.sh/capability/pkg-neuledge-context.html) | 68 | 1k/wk | active |
+| 40 | [Proofmarks](https://tashan.sh/capability/pkg-tortastudios-proofmarks.html) | 68 | 883/wk | active |
 
-Showing the top 40 of 492. The full ranked shelf is at https://tashan.sh/category/docs.html.
+Showing the top 40 of 490. The full ranked shelf is at https://tashan.sh/category/docs.html.
 
 ## What these numbers are not
 

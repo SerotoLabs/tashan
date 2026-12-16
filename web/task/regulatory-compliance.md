@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 74 | 11k/wk | active |
-| 2 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 50 | 363/wk | active |
+| 2 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 49 | 363/wk | active |
 | 3 | [Openstates](https://tashan.sh/capability/pkg-cyanheads-openstates-mcp-server.html) | 46 | 317/wk | active |
 | 4 | [Courtlistener · cyanheads](https://tashan.sh/capability/pkg-cyanheads-courtlistener-mcp-server.html) | 41 | 157/wk | active |
 | 5 | [Tax Law](https://tashan.sh/capability/pkg-tax-law-mcp.html) | 67 | 3k/wk | active |
@@ -38,7 +38,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 25 | [Company Gi](https://tashan.sh/capability/pkg-company-gi-mcp.html) | not scored | 55/wk | abandoned |
 | 26 | [Prowler](https://tashan.sh/capability/plugin-prowler-cloud-prowler-prowler.html) | 71 | 15k ★ | active |
 | 27 | [Agt Governance](https://tashan.sh/capability/plugin-microsoft-agent-governance-toolkit-agt-governance.html) | 70 | 6k ★ | active |
-| 28 | [Arkwarden](https://tashan.sh/capability/pkg-arkwarden-mcp.html) | 63 | 819/wk | active |
+| 28 | [Arkwarden](https://tashan.sh/capability/pkg-arkwarden-mcp.html) | 62 | 819/wk | active |
 | 29 | [Obscurify](https://tashan.sh/capability/pkg-obscurify-mcp.html) | 61 | 535/wk | active |
 | 30 | [Lintsure](https://tashan.sh/capability/pkg-lintsure-mcp.html) | 60 | 243/wk | active |
 | 31 | [Liebreich B2B Enrich & EU Compliance](https://tashan.sh/capability/pkg-liebreich-mcp-compliance.html) | 58 | 566/wk | active |

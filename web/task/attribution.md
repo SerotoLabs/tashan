@@ -16,7 +16,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Adspirer Ads Agent](https://tashan.sh/capability/plugin-amekala-adspirer-mcp-plugin-adspirer-ads-agent.html) | 33 | 3 ★ | active |
 | 4 | [Noibu](https://tashan.sh/capability/plugin-noibu-ai-plugin-noibu.html) | 40 | 5 ★ | active |
 | 5 | [Humansurvey](https://tashan.sh/capability/pkg-humansurvey-mcp.html) | 37 | 60/wk | active |
-| 6 | [Attrkit](https://tashan.sh/capability/pkg-attrkit-mcp.html) | 64 | 412/wk | active |
+| 6 | [Attrkit](https://tashan.sh/capability/pkg-attrkit-mcp.html) | 63 | 412/wk | active |
 
 ## What these numbers are not
 

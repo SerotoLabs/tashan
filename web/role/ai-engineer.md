@@ -32,13 +32,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 39 | 7 ★ | active |
 | 13 | [Writ](https://tashan.sh/capability/plugin-infinri-writ-writ.html) | 37 | 163 ★ | active |
 | 14 | [Mistral](https://tashan.sh/capability/plugin-swih-mistral-mcp-mistral-mcp.html) | 36 | 14 ★ | active |
-| 15 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 35 | 7 ★ | active |
-| 16 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 35 | 12 ★ | active |
+| 15 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 35 | 12 ★ | active |
+| 16 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 34 | 7 ★ | active |
 | 17 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 33 | 27 ★ | active |
-| 18 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 33 | 28 ★ | active |
+| 18 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 32 | 28 ★ | active |
 | 19 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 85 | 2.1m/wk | active |
 | 20 | [Handler](https://tashan.sh/capability/pkg-mcp-handler.html) | 85 | 2m/wk | active |
-| 21 | [Use · mcp-use](https://tashan.sh/capability/pkg-mcp-use.html) | 84 | 64k/wk | active |
+| 21 | [Use](https://tashan.sh/capability/pkg-mcp-use.html) | 84 | 64k/wk | active |
 | 22 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 74 | 20k/wk | active |
 | 23 | [Keryx](https://tashan.sh/capability/pkg-keryx.html) | 71 | 4k/wk | active |
 | 24 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 69 | 62k ★ | active |
@@ -49,17 +49,17 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 29 | [Parser](https://tashan.sh/capability/pkg-mcp-parser.html) | 62 | 2k/wk | active |
 | 30 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 58 | 426 ★ | active |
 | 31 | [Prjct CLI](https://tashan.sh/capability/pkg-prjct-cli.html) | 55 | 2k/wk | active |
-| 32 | [Create MCP Use App](https://tashan.sh/capability/pkg-create-mcp-use-app.html) | 55 | 132/wk | active |
+| 32 | [Create MCP Use App](https://tashan.sh/capability/pkg-create-mcp-use-app.html) | 54 | 132/wk | active |
 | 33 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
 | 34 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 53 | 93 ★ | active |
 | 35 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 53 | 482 ★ | active |
-| 36 | [Pinecone](https://tashan.sh/capability/plugin-pinecone-io-pinecone-claude-code-plugin-pinecone.html) | 51 | 68 ★ | active |
-| 37 | [Claude Code Hermit](https://tashan.sh/capability/plugin-gtapps-claude-code-hermit-claude-code-hermit.html) | 50 | 68 ★ | active |
-| 38 | [Token Saver](https://tashan.sh/capability/plugin-ppgranger-token-saver-token-saver.html) | 49 | 121 ★ | stable |
-| 39 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 49 | 23 ★ | active |
-| 40 | [Mlflow](https://tashan.sh/capability/plugin-mlflow-skills-mlflow.html) | 49 | 61 ★ | active |
+| 36 | [Claude Code Hermit](https://tashan.sh/capability/plugin-gtapps-claude-code-hermit-claude-code-hermit.html) | 50 | 68 ★ | active |
+| 37 | [Pinecone](https://tashan.sh/capability/plugin-pinecone-io-pinecone-claude-code-plugin-pinecone.html) | 50 | 68 ★ | active |
+| 38 | [Airweave MCP Search](https://tashan.sh/capability/pkg-airweave-mcp-search.html) | 49 | 1k/wk | abandoned |
+| 39 | [Token Saver](https://tashan.sh/capability/plugin-ppgranger-token-saver-token-saver.html) | 49 | 121 ★ | stable |
+| 40 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 49 | 23 ★ | active |
 
-Showing the top 40 of 758. The full ranked shelf is at https://tashan.sh/role/ai-engineer.html.
+Showing the top 40 of 756. The full ranked shelf is at https://tashan.sh/role/ai-engineer.html.
 
 ## What these numbers are not
 

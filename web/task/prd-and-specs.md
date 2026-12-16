@@ -13,7 +13,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 40 | 3 ★ | active |
 | 2 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 40 | 10 ★ | active |
-| 3 | [Specrails](https://tashan.sh/capability/plugin-fjpulidop-specrails-core-specrails.html) | 40 | 9 ★ | active |
+| 3 | [Specrails](https://tashan.sh/capability/plugin-fjpulidop-specrails-core-specrails.html) | 39 | 9 ★ | active |
 | 4 | [Adversarial Spec](https://tashan.sh/capability/plugin-zscole-adversarial-spec-adversarial-spec.html) | 52 | 554 ★ | stable |
 | 5 | [Gangsta](https://tashan.sh/capability/plugin-kucherenko-gangsta-gangsta.html) | 46 | 67 ★ | active |
 | 6 | [Don Cheli Sdd Framework](https://tashan.sh/capability/plugin-doncheli-don-cheli-sdd-don-cheli-sdd-framework.html) | 44 | 56 ★ | stable |
@@ -37,22 +37,22 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 24 | [Ferrox Core](https://tashan.sh/capability/plugin-ferroxlabs-ferrox-factory-ferrox-core.html) | 32 | 20 ★ | active |
 | 25 | [8 Habit AI Dev](https://tashan.sh/capability/plugin-pitimon-8-habit-ai-dev-8-habit-ai-dev.html) | 32 | 3 ★ | active |
 | 26 | [Mindpowers](https://tashan.sh/capability/plugin-rohitgehe05-mindpowers-mindpowers.html) | 29 | 3 ★ | active |
-| 27 | [Pm Skills](https://tashan.sh/capability/plugin-product-on-purpose-pm-skills-pm-skills.html) | 56 | 504 ★ | active |
-| 28 | [Spec Driven Development](https://tashan.sh/capability/plugin-gamefixxer-spec-driven-development-spec-driven-development.html) | 37 | 3 ★ | active |
-| 29 | [Spec First](https://tashan.sh/capability/plugin-bitcraft-apps-spec-first-spec-first.html) | 31 | 4 ★ | active |
-| 30 | [Aioproductoscom](https://tashan.sh/capability/pkg-aioproductoscom-mcp.html) | 43 | 215/wk | active |
-| 31 | [Lanhu](https://tashan.sh/capability/pkg-mcp-lanhu.html) | 40 | 243/wk | active |
-| 32 | [Ainative Prd](https://tashan.sh/capability/pkg-ainative-prd-mcp.html) | 39 | 229/wk | active |
-| 33 | [Studio](https://tashan.sh/capability/pkg-aioproductoscom-mcp-studio.html) | 37 | 170/wk | active |
-| 34 | [Cloud ALM by Didro](https://tashan.sh/capability/pkg-cloud-alm-mcp-server.html) | 64 | 702/wk | active |
-| 35 | [Lastro](https://tashan.sh/capability/pkg-nakyo-lastro.html) | 62 | 738/wk | active |
-| 36 | [Kibi](https://tashan.sh/capability/pkg-getkibi-mcp.html) | 59 | 636/wk | active |
-| 37 | [Spectorque](https://tashan.sh/capability/pkg-spectorque.html) | 54 | 322/wk | active |
-| 38 | [Compliance](https://tashan.sh/capability/pkg-yawlabs-mcp-compliance.html) | 50 | 369/wk | active |
-| 39 | [Cloud](https://tashan.sh/capability/pkg-unified-product-graph-cloud-server.html) | 49 | 293/wk | active |
-| 40 | [Unified Product Graph · @unified-product-graph](https://tashan.sh/capability/pkg-unified-product-graph-mcp-server.html) | 48 | 293/wk | active |
+| 27 | [Writing Plans](https://tashan.sh/capability/skill-obra-writing-plans.html) | not scored | 4 repos | active |
+| 28 | [Pm Skills](https://tashan.sh/capability/plugin-product-on-purpose-pm-skills-pm-skills.html) | 56 | 504 ★ | active |
+| 29 | [Spec Driven Development](https://tashan.sh/capability/plugin-gamefixxer-spec-driven-development-spec-driven-development.html) | 37 | 3 ★ | active |
+| 30 | [Spec First](https://tashan.sh/capability/plugin-bitcraft-apps-spec-first-spec-first.html) | 31 | 4 ★ | active |
+| 31 | [Aioproductoscom](https://tashan.sh/capability/pkg-aioproductoscom-mcp.html) | 43 | 215/wk | active |
+| 32 | [Lanhu](https://tashan.sh/capability/pkg-mcp-lanhu.html) | 40 | 243/wk | active |
+| 33 | [Ainative Prd](https://tashan.sh/capability/pkg-ainative-prd-mcp.html) | 39 | 229/wk | active |
+| 34 | [Studio](https://tashan.sh/capability/pkg-aioproductoscom-mcp-studio.html) | 37 | 170/wk | active |
+| 35 | [Cloud ALM by Didro](https://tashan.sh/capability/pkg-cloud-alm-mcp-server.html) | 64 | 702/wk | active |
+| 36 | [Lastro](https://tashan.sh/capability/pkg-nakyo-lastro.html) | 62 | 738/wk | active |
+| 37 | [Kibi](https://tashan.sh/capability/pkg-getkibi-mcp.html) | 59 | 636/wk | active |
+| 38 | [Spectorque](https://tashan.sh/capability/pkg-spectorque.html) | 54 | 322/wk | active |
+| 39 | [Compliance](https://tashan.sh/capability/pkg-yawlabs-mcp-compliance.html) | 50 | 369/wk | active |
+| 40 | [Cloud](https://tashan.sh/capability/pkg-unified-product-graph-cloud-server.html) | 49 | 293/wk | active |
 
-Showing the top 40 of 59. The full ranked shelf is at https://tashan.sh/task/prd-and-specs.html.
+Showing the top 40 of 60. The full ranked shelf is at https://tashan.sh/task/prd-and-specs.html.
 
 ## What these numbers are not
 

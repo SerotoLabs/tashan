@@ -1,12 +1,12 @@
 {
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
-  "full": 1121,
+  "full": 1122,
   "grade": 3817,
-  "n": 157132,
-  "scan": 11687,
-  "score": 93705,
-  "task": 6153
+  "n": 158939,
+  "scan": 11793,
+  "score": 94293,
+  "task": 6200
  },
  "axes": [
   {
@@ -284,6 +284,15 @@
    "name": "@kubb/mcp"
   },
   {
+   "downloads": 143500,
+   "id": "pkg:figma-developer-mcp",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "figma-developer-mcp"
+  },
+  {
    "downloads": 139846,
    "id": "pkg:@modelcontextprotocol/server-postgres",
    "kind": "npm",
@@ -303,15 +312,6 @@
    "name": "cargo"
   },
   {
-   "downloads": 137431,
-   "id": "pkg:figma-developer-mcp",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "figma-developer-mcp"
-  },
-  {
    "downloads": 133599,
    "id": "pkg:@azure/mcp-win32-x64",
    "kind": "npm",
@@ -329,6 +329,15 @@
     "grade"
    ],
    "name": "@shopify/dev-mcp"
+  },
+  {
+   "downloads": 118190,
+   "id": "pkg:context-mode",
+   "kind": "npm",
+   "missing": [
+    "task"
+   ],
+   "name": "context-mode"
   },
   {
    "downloads": 116688,
@@ -405,16 +414,6 @@
     "task"
    ],
    "name": "agentic-flow"
-  },
-  {
-   "downloads": 91648,
-   "id": "pkg:@softeria/ms-365-mcp-server",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@softeria/ms-365-mcp-server"
   }
  ],
  "tiers": {
@@ -427,12 +426,12 @@
    "task": 68
   },
   "top1000": {
-   "full": 191,
-   "grade": 240,
+   "full": 192,
+   "grade": 241,
    "n": 1000,
    "scan": 1000,
-   "score": 969,
-   "task": 491
+   "score": 970,
+   "task": 493
   }
  }
 }

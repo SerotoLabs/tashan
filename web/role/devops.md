@@ -10,7 +10,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 ## The short answer
 
 - **Infrastructure and deployment** — [Argocd](https://tashan.sh/capability/pkg-argocd-mcp.html) · tashan score 69
-- **Observability** — [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) · tashan score 81
+- **Observability** — [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) · tashan score 80
 
 ## Ranked
 
@@ -22,16 +22,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 50 | 41 ★ | active |
 | 5 | [Langfuse Observability](https://tashan.sh/capability/plugin-langfuse-claude-observability-plugin-langfuse-observability.html) | 46 | 15 ★ | active |
 | 6 | [Cockroachdb](https://tashan.sh/capability/plugin-cockroachdb-claude-plugin-cockroachdb.html) | 42 | 3 ★ | active |
-| 7 | [Local CI](https://tashan.sh/capability/plugin-mrpuls-local-ci-local-ci.html) | 34 | 3 ★ | abandoned |
-| 8 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 81 | 20k/wk | active |
+| 7 | [Local CI](https://tashan.sh/capability/plugin-mrpuls-local-ci-local-ci.html) | 33 | 3 ★ | abandoned |
+| 8 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 80 | 20k/wk | active |
 | 9 | [SSH — policy-gated remote access](https://tashan.sh/capability/pkg-ssh-mcp.html) | 75 | 18k/wk | active |
 | 10 | [Teamcity](https://tashan.sh/capability/pkg-daghis-teamcity-mcp.html) | 70 | 2k/wk | active |
-| 11 | [Dynatrace Managed](https://tashan.sh/capability/pkg-dynatrace-oss-dynatrace-managed-mcp-server.html) | 69 | 876/wk | active |
+| 11 | [Dynatrace Managed](https://tashan.sh/capability/pkg-dynatrace-oss-dynatrace-managed-mcp-server.html) | 68 | 876/wk | active |
 | 12 | [Expo](https://tashan.sh/capability/plugin-expo-skills-expo.html) | 66 | 2k ★ | active |
-| 13 | [Azure · microsoft](https://tashan.sh/capability/plugin-microsoft-azure-skills-azure.html) | 63 | 1k ★ | active |
+| 13 | [Azure · microsoft](https://tashan.sh/capability/plugin-microsoft-azure-skills-azure.html) | 62 | 1k ★ | active |
 | 14 | [Dokploy](https://tashan.sh/capability/pkg-dokploy-mcp.html) | 59 | 4k/wk | active |
-| 15 | [Base44](https://tashan.sh/capability/plugin-base44-skills-base44.html) | 56 | 86 ★ | active |
-| 16 | [Rustunnel](https://tashan.sh/capability/plugin-joaoh82-rustunnel-rustunnel.html) | 56 | 643 ★ | active |
+| 15 | [Rustunnel](https://tashan.sh/capability/plugin-joaoh82-rustunnel-rustunnel.html) | 56 | 643 ★ | active |
+| 16 | [Base44](https://tashan.sh/capability/plugin-base44-skills-base44.html) | 55 | 86 ★ | active |
 | 17 | [Teamcity CLI](https://tashan.sh/capability/plugin-jetbrains-teamcity-cli-teamcity-cli.html) | 53 | 119 ★ | active |
 | 18 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 53 | 482 ★ | active |
 | 19 | [Sentry CLI](https://tashan.sh/capability/plugin-getsentry-cli-sentry-cli.html) | 53 | 101 ★ | active |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Dataproc](https://tashan.sh/capability/plugin-gemini-cli-extensions-dataproc-dataproc.html) | 37 | 1 ★ | active |
 | 40 | [Zilliz](https://tashan.sh/capability/plugin-zilliztech-zilliz-plugin-zilliz.html) | 36 | 3 ★ | abandoned |
 
-Showing the top 40 of 288. The full ranked shelf is at https://tashan.sh/role/devops.html.
+Showing the top 40 of 286. The full ranked shelf is at https://tashan.sh/role/devops.html.
 
 ## What these numbers are not
 

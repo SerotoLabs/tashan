@@ -14,45 +14,45 @@ Ranked by the tashan score
 | 1 | [Assessment](https://tashan.sh/capability/pkg-transcend-io-mcp-server-assessment.html) | 82 | 34k/wk | active |
 | 2 | [AI Guard](https://tashan.sh/capability/pkg-eslint-plugin-ai-guard.html) | 79 | 29k/wk | active |
 | 3 | [Consent](https://tashan.sh/capability/pkg-transcend-io-mcp-server-consent.html) | 79 | 11k/wk | active |
-| 4 | [Runtime Cloud](https://tashan.sh/capability/pkg-withruntime.html) | 77 | 29k/wk | active |
-| 5 | [Kya OS](https://tashan.sh/capability/pkg-kya-os-mcp.html) | 77 | 12k/wk | active |
-| 6 | [PayStage Preflight](https://tashan.sh/capability/pkg-paystage-preflight.html) | 76 | 3k/wk | active |
-| 7 | [PayStage — x402 payment safety and spend policy](https://tashan.sh/capability/pkg-paystage-mcp.html) | 74 | 2k/wk | active |
-| 8 | [Iblai](https://tashan.sh/capability/pkg-iblai-mcp.html) | 74 | 1k/wk | active |
-| 9 | [Thumbgate](https://tashan.sh/capability/pkg-thumbgate.html) | 73 | 9k/wk | active |
-| 10 | [Accessibility Scanner](https://tashan.sh/capability/pkg-mcp-accessibility-scanner.html) | 73 | 6k/wk | active |
-| 11 | [Agent Hooks](https://tashan.sh/capability/pkg-pushary-agent-hooks.html) | 72 | 7k/wk | active |
-| 12 | [Proxy · node9](https://tashan.sh/capability/pkg-node9-proxy.html) | 72 | 6k/wk | active |
-| 13 | [Aaa Sentinel](https://tashan.sh/capability/pkg-aaa-sentinel-mcp-server.html) | 72 | 3k/wk | active |
-| 14 | [Cybersecurity Skills](https://tashan.sh/capability/plugin-mukul975-anthropic-cybersecurity-skills-cybersecurity-skills.html) | 71 | 33k ★ | active |
-| 15 | [Prowler](https://tashan.sh/capability/plugin-prowler-cloud-prowler-prowler.html) | 71 | 15k ★ | active |
-| 16 | [Foster](https://tashan.sh/capability/pkg-foster-oss.html) | 71 | 5k/wk | active |
-| 17 | [Nodata](https://tashan.sh/capability/pkg-nodatachat-mcp.html) | 71 | 4k/wk | active |
-| 18 | [Webmcp Local Relay](https://tashan.sh/capability/pkg-mcp-b-webmcp-local-relay.html) | 71 | 3k/wk | active |
-| 19 | [Chat Recall](https://tashan.sh/capability/pkg-chat-recall.html) | 71 | 3k/wk | active |
-| 20 | [Arc 1](https://tashan.sh/capability/pkg-arc-1.html) | 71 | 3k/wk | active |
-| 21 | [Node9 AI](https://tashan.sh/capability/pkg-node9-ai.html) | 71 | 3k/wk | active |
-| 22 | [Socketsecurity](https://tashan.sh/capability/pkg-socketsecurity-mcp.html) | 71 | 2k/wk | active |
-| 23 | [Openmerit](https://tashan.sh/capability/pkg-openmerit.html) | 71 | 1k/wk | active |
-| 24 | [Ifixai](https://tashan.sh/capability/plugin-ifixai-ai-ifixai-ifixai.html) | 70 | 13k ★ | active |
-| 25 | [Agt Governance](https://tashan.sh/capability/plugin-microsoft-agent-governance-toolkit-agt-governance.html) | 70 | 6k ★ | active |
-| 26 | [Openapi MCP Generator](https://tashan.sh/capability/pkg-openapi-mcp-generator.html) | 70 | 23k/wk | active |
-| 27 | [Saktum Check](https://tashan.sh/capability/pkg-saktum.html) | 70 | 3k/wk | active |
-| 28 | [Stet](https://tashan.sh/capability/pkg-stetdev-stet.html) | 70 | 3k/wk | active |
-| 29 | [Preflight](https://tashan.sh/capability/pkg-newrelic-preflight.html) | 70 | 2k/wk | active |
-| 30 | [Claude Bughunter](https://tashan.sh/capability/plugin-elementalsouls-claude-bughunter-claude-bughunter.html) | 69 | 5k ★ | active |
-| 31 | [Repo Forensics](https://tashan.sh/capability/plugin-alexgreensh-repo-forensics-repo-forensics.html) | 69 | 217 ★ | active |
-| 32 | [Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 69 | 10k/wk | active |
-| 33 | [Hestiacp](https://tashan.sh/capability/pkg-webxtekstudio-hestiacp-mcp.html) | 69 | 2k/wk | active |
-| 34 | [Blazar Polygon plugin](https://tashan.sh/capability/pkg-blazar-polygon-plugin.html) | 69 | 2k/wk | active |
-| 35 | [Dexmond MCP Server (34 Security, MCP Audit, Compliance, Malware & Edge Bridge Tools)](https://tashan.sh/capability/pkg-dexmond-mcp-server.html) | 69 | 2k/wk | active |
-| 36 | [Dont Leak](https://tashan.sh/capability/pkg-dont-leak-mcp.html) | 69 | 2k/wk | active |
-| 37 | [Verify402](https://tashan.sh/capability/pkg-verify402-mcp.html) | 69 | 2k/wk | active |
-| 38 | [Readfirst](https://tashan.sh/capability/pkg-readfirst.html) | 69 | 966/wk | active |
-| 39 | [Open Edge Network by Caelara Labs](https://tashan.sh/capability/pkg-caelaralabs-mcp.html) | 68 | 2k/wk | active |
-| 40 | [Machine Utility Foundry (Safe x402 Wallet & Trust Oracles)](https://tashan.sh/capability/pkg-foundry-x402.html) | 68 | 2k/wk | active |
+| 4 | [Kya OS](https://tashan.sh/capability/pkg-kya-os-mcp.html) | 77 | 12k/wk | active |
+| 5 | [PayStage Preflight](https://tashan.sh/capability/pkg-paystage-preflight.html) | 76 | 3k/wk | active |
+| 6 | [Nodata](https://tashan.sh/capability/pkg-nodatachat-mcp.html) | 74 | 7k/wk | active |
+| 7 | [Webmcp Local Relay](https://tashan.sh/capability/pkg-mcp-b-webmcp-local-relay.html) | 74 | 4k/wk | active |
+| 8 | [PayStage — x402 payment safety and spend policy](https://tashan.sh/capability/pkg-paystage-mcp.html) | 74 | 2k/wk | active |
+| 9 | [Iblai](https://tashan.sh/capability/pkg-iblai-mcp.html) | 74 | 1k/wk | active |
+| 10 | [Thumbgate](https://tashan.sh/capability/pkg-thumbgate.html) | 73 | 9k/wk | active |
+| 11 | [Accessibility Scanner](https://tashan.sh/capability/pkg-mcp-accessibility-scanner.html) | 73 | 6k/wk | active |
+| 12 | [Agent Hooks](https://tashan.sh/capability/pkg-pushary-agent-hooks.html) | 72 | 7k/wk | active |
+| 13 | [Proxy · node9](https://tashan.sh/capability/pkg-node9-proxy.html) | 72 | 6k/wk | active |
+| 14 | [Agent](https://tashan.sh/capability/pkg-nofly-agent.html) | 72 | 4k/wk | active |
+| 15 | [Cybersecurity Skills](https://tashan.sh/capability/plugin-mukul975-anthropic-cybersecurity-skills-cybersecurity-skills.html) | 71 | 33k ★ | active |
+| 16 | [Prowler](https://tashan.sh/capability/plugin-prowler-cloud-prowler-prowler.html) | 71 | 15k ★ | active |
+| 17 | [Chat Recall](https://tashan.sh/capability/pkg-chat-recall.html) | 71 | 3k/wk | active |
+| 18 | [Arc 1](https://tashan.sh/capability/pkg-arc-1.html) | 71 | 3k/wk | active |
+| 19 | [Aaa Sentinel](https://tashan.sh/capability/pkg-aaa-sentinel-mcp-server.html) | 71 | 3k/wk | active |
+| 20 | [Node9 AI](https://tashan.sh/capability/pkg-node9-ai.html) | 71 | 3k/wk | active |
+| 21 | [Socketsecurity](https://tashan.sh/capability/pkg-socketsecurity-mcp.html) | 71 | 2k/wk | active |
+| 22 | [Ifixai](https://tashan.sh/capability/plugin-ifixai-ai-ifixai-ifixai.html) | 70 | 13k ★ | active |
+| 23 | [Agt Governance](https://tashan.sh/capability/plugin-microsoft-agent-governance-toolkit-agt-governance.html) | 70 | 6k ★ | active |
+| 24 | [Openapi MCP Generator](https://tashan.sh/capability/pkg-openapi-mcp-generator.html) | 70 | 23k/wk | active |
+| 25 | [Saktum Check](https://tashan.sh/capability/pkg-saktum.html) | 70 | 3k/wk | active |
+| 26 | [Stet](https://tashan.sh/capability/pkg-stetdev-stet.html) | 70 | 3k/wk | active |
+| 27 | [Preflight](https://tashan.sh/capability/pkg-newrelic-preflight.html) | 70 | 2k/wk | active |
+| 28 | [Claude Bughunter](https://tashan.sh/capability/plugin-elementalsouls-claude-bughunter-claude-bughunter.html) | 69 | 5k ★ | active |
+| 29 | [Repo Forensics](https://tashan.sh/capability/plugin-alexgreensh-repo-forensics-repo-forensics.html) | 69 | 217 ★ | active |
+| 30 | [Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 69 | 10k/wk | active |
+| 31 | [Hestiacp](https://tashan.sh/capability/pkg-webxtekstudio-hestiacp-mcp.html) | 69 | 2k/wk | active |
+| 32 | [Dexmond MCP Server (34 Security, MCP Audit, Compliance, Malware & Edge Bridge Tools)](https://tashan.sh/capability/pkg-dexmond-mcp-server.html) | 69 | 2k/wk | active |
+| 33 | [Dont Leak](https://tashan.sh/capability/pkg-dont-leak-mcp.html) | 69 | 2k/wk | active |
+| 34 | [Openmerit](https://tashan.sh/capability/pkg-openmerit.html) | 69 | 512/wk | active |
+| 35 | [Open Edge Network by Caelara Labs](https://tashan.sh/capability/pkg-caelaralabs-mcp.html) | 68 | 2k/wk | active |
+| 36 | [Blazar Polygon plugin](https://tashan.sh/capability/pkg-blazar-polygon-plugin.html) | 68 | 2k/wk | active |
+| 37 | [Machine Utility Foundry (Safe x402 Wallet & Trust Oracles)](https://tashan.sh/capability/pkg-foundry-x402.html) | 68 | 2k/wk | active |
+| 38 | [Aigentrica](https://tashan.sh/capability/pkg-aigentrica-mcp.html) | 68 | 2k/wk | active |
+| 39 | [Exceptd Skills](https://tashan.sh/capability/pkg-blamejs-exceptd-skills.html) | 68 | 2k/wk | active |
+| 40 | [Verify402](https://tashan.sh/capability/pkg-verify402-mcp.html) | 68 | 2k/wk | active |
 
-Showing the top 40 of 1,040. The full ranked shelf is at https://tashan.sh/category/security.html.
+Showing the top 40 of 1,035. The full ranked shelf is at https://tashan.sh/category/security.html.
 
 ## What these numbers are not
 

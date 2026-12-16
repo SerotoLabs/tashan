@@ -23,17 +23,17 @@ Ranked by the tashan score
 | 10 | [Ffmpeg Skill](https://tashan.sh/capability/pkg-ffmpeg-skill.html) | 74 | 12k/wk | active |
 | 11 | [Photon AI](https://tashan.sh/capability/pkg-photon-ai-mcp.html) | 74 | 2k/wk | active |
 | 12 | [Emailmd](https://tashan.sh/capability/pkg-emailmd.html) | 73 | 27k/wk | active |
-| 13 | [Claude Code Session Manager](https://tashan.sh/capability/pkg-claude-code-session-manager.html) | 73 | 6k/wk | active |
-| 14 | [Brilliant Directories](https://tashan.sh/capability/pkg-brilliant-directories-mcp.html) | 72 | 8k/wk | active |
-| 15 | [Bitbucket](https://tashan.sh/capability/pkg-nexus2520-bitbucket-mcp-server.html) | 72 | 8k/wk | active |
-| 16 | [Brightspace](https://tashan.sh/capability/pkg-brightspace-mcp-server.html) | 72 | 6k/wk | active |
+| 13 | [Brilliant Directories](https://tashan.sh/capability/pkg-brilliant-directories-mcp.html) | 72 | 8k/wk | active |
+| 14 | [Bitbucket](https://tashan.sh/capability/pkg-nexus2520-bitbucket-mcp-server.html) | 72 | 8k/wk | active |
+| 15 | [Brightspace](https://tashan.sh/capability/pkg-brightspace-mcp-server.html) | 72 | 6k/wk | active |
+| 16 | [Claude Code Session Manager](https://tashan.sh/capability/pkg-claude-code-session-manager.html) | 72 | 6k/wk | active |
 | 17 | [Deja Vu](https://tashan.sh/capability/pkg-vshulcz-deja-vu.html) | 72 | 5k/wk | active |
-| 18 | [Toggl](https://tashan.sh/capability/pkg-togglhq-mcp.html) | 72 | 2k/wk | active |
-| 19 | [Local](https://tashan.sh/capability/pkg-local-mcp.html) | 71 | 4k/wk | active |
-| 20 | [Flowviant](https://tashan.sh/capability/pkg-flowviant.html) | 71 | 4k/wk | active |
-| 21 | [Caldav](https://tashan.sh/capability/pkg-caldav-mcp.html) | 71 | 3k/wk | active |
-| 22 | [Chatroost — unofficial Telegram](https://tashan.sh/capability/pkg-overpod-mcp-telegram.html) | 71 | 2k/wk | active |
-| 23 | [Zendesk](https://tashan.sh/capability/pkg-fruggr-zendesk-mcp-server.html) | 71 | 988/wk | active |
+| 18 | [Imap](https://tashan.sh/capability/pkg-imap-mcp.html) | 72 | 3k/wk | active |
+| 19 | [Toggl](https://tashan.sh/capability/pkg-togglhq-mcp.html) | 72 | 2k/wk | active |
+| 20 | [Local](https://tashan.sh/capability/pkg-local-mcp.html) | 71 | 4k/wk | active |
+| 21 | [Flowviant](https://tashan.sh/capability/pkg-flowviant.html) | 71 | 4k/wk | active |
+| 22 | [Caldav](https://tashan.sh/capability/pkg-caldav-mcp.html) | 71 | 3k/wk | active |
+| 23 | [Chatroost — unofficial Telegram](https://tashan.sh/capability/pkg-overpod-mcp-telegram.html) | 71 | 2k/wk | active |
 | 24 | [Qmd · tobi](https://tashan.sh/capability/plugin-tobi-qmd-qmd.html) | 70 | 29k ★ | active |
 | 25 | [M98 Fluent](https://tashan.sh/capability/plugin-m98-fluent-m98-fluent.html) | 70 | 489 ★ | active |
 | 26 | [Apple Notes · sweetrb](https://tashan.sh/capability/plugin-sweetrb-apple-notes-mcp-apple-notes.html) | 70 | 215 ★ | active |
@@ -43,16 +43,16 @@ Ranked by the tashan score
 | 30 | [Hevy](https://tashan.sh/capability/pkg-hevy-mcp.html) | 70 | 3k/wk | active |
 | 31 | [JobAppAgent](https://tashan.sh/capability/pkg-job-application-agent.html) | 70 | 3k/wk | active |
 | 32 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 70 | 2k/wk | active |
-| 33 | [Frog](https://tashan.sh/capability/pkg-frog.html) | 69 | 50k/wk | active |
-| 34 | [Jira](https://tashan.sh/capability/pkg-atlassian-dc-mcp-jira.html) | 69 | 6k/wk | active |
-| 35 | [WireCat linear](https://tashan.sh/capability/pkg-wirecat-linear-cli.html) | 69 | 3k/wk | active |
-| 36 | [WireCat ydisk](https://tashan.sh/capability/pkg-wirecat-yandex-disk-cli.html) | 69 | 2k/wk | active |
+| 33 | [Zendesk](https://tashan.sh/capability/pkg-fruggr-zendesk-mcp-server.html) | 70 | 988/wk | active |
+| 34 | [Frog](https://tashan.sh/capability/pkg-frog.html) | 69 | 50k/wk | active |
+| 35 | [Jira](https://tashan.sh/capability/pkg-atlassian-dc-mcp-jira.html) | 69 | 6k/wk | active |
+| 36 | [WireCat linear](https://tashan.sh/capability/pkg-wirecat-linear-cli.html) | 69 | 3k/wk | active |
 | 37 | [Sponge](https://tashan.sh/capability/pkg-hraness-sponge.html) | 69 | 2k/wk | active |
-| 38 | [Crowdfunding Project Research](https://tashan.sh/capability/pkg-openanysi-crowdfunding-project-research-mcp.html) | 69 | 1k/wk | active |
-| 39 | [YouTube Content Research](https://tashan.sh/capability/pkg-openanysi-youtube-content-research-mcp.html) | 69 | 1k/wk | active |
-| 40 | [Autopo](https://tashan.sh/capability/pkg-autopo-mcp.html) | 69 | 410/wk | active |
+| 38 | [WireCat ydisk](https://tashan.sh/capability/pkg-wirecat-yandex-disk-cli.html) | 69 | 2k/wk | active |
+| 39 | [Crowdfunding Project Research](https://tashan.sh/capability/pkg-openanysi-crowdfunding-project-research-mcp.html) | 69 | 1k/wk | active |
+| 40 | [YouTube Content Research](https://tashan.sh/capability/pkg-openanysi-youtube-content-research-mcp.html) | 69 | 1k/wk | active |
 
-Showing the top 40 of 637. The full ranked shelf is at https://tashan.sh/category/productivity.html.
+Showing the top 40 of 636. The full ranked shelf is at https://tashan.sh/category/productivity.html.
 
 ## What these numbers are not
 
