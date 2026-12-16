@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Ckan](https://tashan.sh/capability/pkg-aborruso-ckan-mcp-server.html) | 50 | 415/wk | active |
+| 1 | [Ckan](https://tashan.sh/capability/pkg-aborruso-ckan-mcp-server.html) | 72 | 3k/wk | active |
 | 2 | [Oe](https://tashan.sh/capability/pkg-openenthrium-oe-mcp.html) | 49 | 301/wk | active |
 | 3 | [Orchestra](https://tashan.sh/capability/plugin-orchestra-hq-orchestra-skills-orchestra.html) | 40 | 9 ★ | active |
 | 4 | [ClickHouse Best Practices](https://tashan.sh/capability/plugin-clickhouse-agent-skills-clickhouse-best-practices.html) | 59 | 498 ★ | active |

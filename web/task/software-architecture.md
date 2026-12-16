@@ -24,8 +24,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [AI Craftsman Superpowers](https://tashan.sh/capability/plugin-buldee-ai-craftsman-superpowers-ai-craftsman-superpowers.html) | 39 | 35 ★ | active |
 | 12 | [Groundwork](https://tashan.sh/capability/plugin-etr-groundwork-groundwork.html) | 39 | 41 ★ | active |
 | 13 | [Nova Thesis](https://tashan.sh/capability/plugin-jerry7991-nova-thesis-nova-thesis.html) | 39 | 12 ★ | stable |
-| 14 | [Adr Kit](https://tashan.sh/capability/plugin-rvdbreemen-adr-kit-adr-kit.html) | 38 | 4 ★ | active |
-| 15 | [Drift Detect](https://tashan.sh/capability/plugin-agent-sh-drift-detect-drift-detect.html) | 37 | 4 ★ | active |
+| 14 | [Drift Detect](https://tashan.sh/capability/plugin-agent-sh-drift-detect-drift-detect.html) | 37 | 4 ★ | active |
+| 15 | [Adr Kit](https://tashan.sh/capability/plugin-rvdbreemen-adr-kit-adr-kit.html) | 37 | 4 ★ | active |
 | 16 | [Archcore](https://tashan.sh/capability/plugin-archcore-ai-archcore-plugin-archcore.html) | 35 | 50 ★ | active |
 | 17 | [Three Pillars](https://tashan.sh/capability/plugin-curtisthe-three-pillars-plugin-three-pillars.html) | 32 | 4 ★ | active |
 | 18 | [Excalidrawer](https://tashan.sh/capability/plugin-guohaonan-shy-excalidrawer-excalidrawer.html) | 31 | 3 ★ | active |

@@ -23,7 +23,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Nnsight](https://tashan.sh/capability/plugin-ndif-team-skills-nnsight.html) | 33 | 9 ★ | active |
 | 11 | [Math Olympiad](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-math-olympiad.html) | 46 | 2 marketplaces | — |
 | 12 | [K Dense AI Scientific Agent Skills](https://tashan.sh/capability/plugin-k-dense-ai-scientific-agent-skills-k-dense-ai-scientific-agent-skills.html) | 71 | 45k ★ | active |
-| 13 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 61 | 501/wk | active |
+| 13 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 61 | 442/wk | active |
 | 14 | [Biodata](https://tashan.sh/capability/pkg-biodata-mcp.html) | 51 | 109/wk | active |
 | 15 | [science fair audit Audit](https://tashan.sh/capability/pkg-mrfentmen-science-fair-audit-mcp.html) | 49 | 84/wk | active |
 | 16 | [Scios Skill](https://tashan.sh/capability/pkg-scios-skill.html) | 43 | 243/wk | active |

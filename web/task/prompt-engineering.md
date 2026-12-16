@@ -37,14 +37,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 24 | [Clarifyprompt](https://tashan.sh/capability/pkg-clarifyprompt-mcp.html) | 38 | 81/wk | active |
 | 25 | [Tanuki Context](https://tashan.sh/capability/pkg-tanuki-context.html) | 38 | 60/wk | active |
 | 26 | [Kubernetes · containers](https://tashan.sh/capability/pkg-kubernetes-mcp-server.html) | 85 | 56k/wk | active |
-| 27 | [Lean Ctx Bin](https://tashan.sh/capability/pkg-lean-ctx-bin.html) | 52 | 473/wk | active |
+| 27 | [Lean Ctx Bin](https://tashan.sh/capability/pkg-lean-ctx-bin.html) | 72 | 4k/wk | active |
 | 28 | [Codesight](https://tashan.sh/capability/pkg-codesight.html) | 51 | 3k/wk | active |
-| 29 | [Framework](https://tashan.sh/capability/pkg-mcp-framework.html) | 50 | 67k/wk | abandoned |
+| 29 | [Framework](https://tashan.sh/capability/pkg-mcp-framework.html) | 49 | 65k/wk | abandoned |
 | 30 | [Caveman Shrink](https://tashan.sh/capability/pkg-caveman-shrink.html) | 48 | 1k/wk | active |
 | 31 | [Llmtrim](https://tashan.sh/capability/pkg-llmtrim-cli.html) | 48 | 225/wk | active |
 | 32 | [Madar](https://tashan.sh/capability/pkg-lubab-madar.html) | 44 | 233/wk | active |
 | 33 | [Cortex](https://tashan.sh/capability/pkg-danielblomma-cortex-mcp.html) | 42 | 153/wk | active |
-| 34 | [Odin · OutlineDriven](https://tashan.sh/capability/plugin-outlinedriven-odin-claude-plugin-odin.html) | 41 | 34 ★ | active |
+| 34 | [Odin · OutlineDriven](https://tashan.sh/capability/plugin-outlinedriven-odin-claude-plugin-odin.html) | 40 | 34 ★ | active |
 | 35 | [Daybrain](https://tashan.sh/capability/pkg-daybrain.html) | 40 | 274/wk | active |
 | 36 | [Stackguide](https://tashan.sh/capability/pkg-stackguide-mcp-server.html) | 40 | 104/wk | active |
 | 37 | [Nx](https://tashan.sh/capability/pkg-nx-mcp.html) | 83 | 106k/wk | active |

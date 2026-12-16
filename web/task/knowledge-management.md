@@ -21,8 +21,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 8 | [Noosphere](https://tashan.sh/capability/plugin-jinning6-noosphere-noosphere.html) | 45 | 18 ★ | active |
 | 9 | [Total Recall](https://tashan.sh/capability/plugin-strvmarv-total-recall-total-recall.html) | 42 | 11 ★ | active |
 | 10 | [Obsidian Visual Skills](https://tashan.sh/capability/plugin-axtonliu-axton-obsidian-visual-skills-obsidian-visual-skills.html) | 42 | 3k ★ | active |
-| 11 | [Notebooklm · PleasePrompto](https://tashan.sh/capability/pkg-notebooklm-mcp.html) | 40 | 4k/wk | abandoned |
-| 12 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 39 | 7 ★ | active |
+| 11 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 39 | 7 ★ | active |
+| 12 | [Notebooklm · PleasePrompto](https://tashan.sh/capability/pkg-notebooklm-mcp.html) | 39 | 3k/wk | abandoned |
 | 13 | [Enzyme](https://tashan.sh/capability/plugin-jshph-enzyme-enzyme.html) | 38 | 51 ★ | active |
 | 14 | [Kindex](https://tashan.sh/capability/plugin-jmcentire-kindex-kindex.html) | 38 | 24 ★ | active |
 | 15 | [Loredocs](https://tashan.sh/capability/plugin-labyrinth-analytics-loredocs-loredocs.html) | 37 | 4 ★ | active |
@@ -34,7 +34,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 69 | 62k ★ | active |
 | 22 | [Faf CLI](https://tashan.sh/capability/pkg-faf-cli.html) | 69 | 2k/wk | active |
 | 23 | [Seekstone](https://tashan.sh/capability/pkg-seekstone.html) | 65 | 498/wk | active |
-| 24 | [Notion · suekou](https://tashan.sh/capability/pkg-suekou-mcp-notion-server.html) | 64 | 2k/wk | active |
+| 24 | [Notion · suekou](https://tashan.sh/capability/pkg-suekou-mcp-notion-server.html) | 63 | 2k/wk | active |
 | 25 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
 | 26 | [Outline](https://tashan.sh/capability/plugin-vortiago-mcp-outline-mcp-outline.html) | 53 | 154 ★ | active |
 | 27 | [Slack · slackapi](https://tashan.sh/capability/plugin-slackapi-slack-mcp-plugin-slack.html) | 52 | 86 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Loreconvo](https://tashan.sh/capability/plugin-labyrinth-analytics-loreconvo-loreconvo.html) | 40 | 10 ★ | active |
 | 40 | [Origin](https://tashan.sh/capability/plugin-7xuanlu-origin-origin.html) | 40 | 47 ★ | active |
 
-Showing the top 40 of 320. The full ranked shelf is at https://tashan.sh/task/knowledge-management.html.
+Showing the top 40 of 314. The full ranked shelf is at https://tashan.sh/task/knowledge-management.html.
 
 ## What these numbers are not
 

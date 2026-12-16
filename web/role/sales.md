@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Livespace CRM](https://tashan.sh/capability/pkg-livespace-crm-mcp.html) | 39 | 313/wk | active |
 | 40 | [Fullstackgtm](https://tashan.sh/capability/pkg-fullstackgtm.html) | 39 | 99/wk | active |
 
-Showing the top 40 of 44. The full ranked shelf is at https://tashan.sh/role/sales.html.
+Showing the top 40 of 43. The full ranked shelf is at https://tashan.sh/role/sales.html.
 
 ## What these numbers are not
 

@@ -22,7 +22,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [Microsoft Teams API](https://tashan.sh/capability/pkg-teams-api.html) | 50 | 350/wk | active |
 | 10 | [Mailwarden](https://tashan.sh/capability/pkg-mailwarden.html) | 50 | 323/wk | active |
 | 11 | [Slack · jtalk22](https://tashan.sh/capability/pkg-jtalk22-slack-mcp.html) | 46 | 262/wk | active |
-| 12 | [Clize](https://tashan.sh/capability/pkg-clize-clize.html) | 46 | 174/wk | active |
+| 12 | [Clize](https://tashan.sh/capability/pkg-clize-clize.html) | 45 | 174/wk | active |
 | 13 | [Shipmail](https://tashan.sh/capability/pkg-shipmail-mcp.html) | 45 | 159/wk | active |
 | 14 | [Converse](https://tashan.sh/capability/pkg-converse-mcp-server.html) | 43 | 228/wk | active |
 | 15 | [Paydirt](https://tashan.sh/capability/pkg-paydirt-mcp.html) | 42 | 162/wk | active |

@@ -29,7 +29,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Docs · transcend-io](https://tashan.sh/capability/pkg-transcend-io-mcp-server-docs.html) | 76 | 11k/wk | active |
 | 17 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 71 | 7k/wk | active |
 | 18 | [hypequery ClickHouse](https://tashan.sh/capability/pkg-hypequery-mcp.html) | 71 | 5k/wk | active |
-| 19 | [Openora](https://tashan.sh/capability/pkg-openora-mcp.html) | 53 | 7k/wk | active |
+| 19 | [Openora](https://tashan.sh/capability/pkg-openora-mcp.html) | 51 | 5k/wk | active |
 | 20 | [Sap AI Core](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-ai-core.html) | 42 | 1 marketplaces | — |
 | 21 | [Spiceai Skills](https://tashan.sh/capability/plugin-spiceai-skills-spiceai-skills.html) | 33 | 3 ★ | active |
 | 22 | [Context Engine](https://tashan.sh/capability/plugin-context-engine-ai-context-engine-context-engine.html) | 51 | 402 ★ | active |

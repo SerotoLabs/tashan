@@ -24,7 +24,7 @@ Ranked by the tashan score
 | 11 | [Brain](https://tashan.sh/capability/pkg-rizom-brain.html) | 75 | 21k/wk | active |
 | 12 | [Mantine](https://tashan.sh/capability/pkg-mantine-mcp-server.html) | 74 | 17k/wk | active |
 | 13 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 74 | 11k/wk | active |
-| 14 | [Upstash](https://tashan.sh/capability/pkg-upstash-mcp-server.html) | 72 | 2k/wk | active |
+| 14 | [Upstash](https://tashan.sh/capability/pkg-upstash-mcp-server.html) | 73 | 1k/wk | active |
 | 15 | [Obsidian · StevenStavrakis](https://tashan.sh/capability/pkg-obsidian-mcp.html) | 71 | 4k/wk | active |
 | 16 | [Humanizer](https://tashan.sh/capability/plugin-blader-humanizer-humanizer.html) | 71 | 49k ★ | active |
 | 17 | [Spec](https://tashan.sh/capability/plugin-modelcontextprotocol-modelcontextprotocol-mcp-spec.html) | 71 | 9k ★ | active |
@@ -52,7 +52,7 @@ Ranked by the tashan score
 | 39 | [Context](https://tashan.sh/capability/pkg-neuledge-context.html) | 68 | 1k/wk | active |
 | 40 | [Proofmarks](https://tashan.sh/capability/pkg-tortastudios-proofmarks.html) | 68 | 883/wk | active |
 
-Showing the top 40 of 490. The full ranked shelf is at https://tashan.sh/category/docs.html.
+Showing the top 40 of 491. The full ranked shelf is at https://tashan.sh/category/docs.html.
 
 ## What these numbers are not
 

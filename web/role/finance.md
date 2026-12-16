@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Zola](https://tashan.sh/capability/pkg-zola-mcp.html) | 42 | 142/wk | active |
 | 40 | [Trustcard](https://tashan.sh/capability/pkg-mcp-trustcard.html) | 40 | 177/wk | active |
 
-Showing the top 40 of 259. The full ranked shelf is at https://tashan.sh/role/finance.html.
+Showing the top 40 of 262. The full ranked shelf is at https://tashan.sh/role/finance.html.
 
 ## What these numbers are not
 

@@ -11,9 +11,9 @@ Ranked by the tashan score
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Assessment](https://tashan.sh/capability/pkg-transcend-io-mcp-server-assessment.html) | 82 | 34k/wk | active |
-| 2 | [AI Guard](https://tashan.sh/capability/pkg-eslint-plugin-ai-guard.html) | 79 | 29k/wk | active |
-| 3 | [Consent](https://tashan.sh/capability/pkg-transcend-io-mcp-server-consent.html) | 79 | 11k/wk | active |
+| 1 | [Consent](https://tashan.sh/capability/pkg-transcend-io-mcp-server-consent.html) | 83 | 29k/wk | active |
+| 2 | [Assessment](https://tashan.sh/capability/pkg-transcend-io-mcp-server-assessment.html) | 82 | 34k/wk | active |
+| 3 | [AI Guard](https://tashan.sh/capability/pkg-eslint-plugin-ai-guard.html) | 79 | 29k/wk | active |
 | 4 | [Kya OS](https://tashan.sh/capability/pkg-kya-os-mcp.html) | 77 | 12k/wk | active |
 | 5 | [PayStage Preflight](https://tashan.sh/capability/pkg-paystage-preflight.html) | 76 | 3k/wk | active |
 | 6 | [Nodata](https://tashan.sh/capability/pkg-nodatachat-mcp.html) | 74 | 7k/wk | active |
@@ -38,21 +38,21 @@ Ranked by the tashan score
 | 25 | [Saktum Check](https://tashan.sh/capability/pkg-saktum.html) | 70 | 3k/wk | active |
 | 26 | [Stet](https://tashan.sh/capability/pkg-stetdev-stet.html) | 70 | 3k/wk | active |
 | 27 | [Preflight](https://tashan.sh/capability/pkg-newrelic-preflight.html) | 70 | 2k/wk | active |
-| 28 | [Claude Bughunter](https://tashan.sh/capability/plugin-elementalsouls-claude-bughunter-claude-bughunter.html) | 69 | 5k ★ | active |
-| 29 | [Repo Forensics](https://tashan.sh/capability/plugin-alexgreensh-repo-forensics-repo-forensics.html) | 69 | 217 ★ | active |
-| 30 | [Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 69 | 10k/wk | active |
-| 31 | [Hestiacp](https://tashan.sh/capability/pkg-webxtekstudio-hestiacp-mcp.html) | 69 | 2k/wk | active |
-| 32 | [Dexmond MCP Server (34 Security, MCP Audit, Compliance, Malware & Edge Bridge Tools)](https://tashan.sh/capability/pkg-dexmond-mcp-server.html) | 69 | 2k/wk | active |
-| 33 | [Dont Leak](https://tashan.sh/capability/pkg-dont-leak-mcp.html) | 69 | 2k/wk | active |
-| 34 | [Openmerit](https://tashan.sh/capability/pkg-openmerit.html) | 69 | 512/wk | active |
-| 35 | [Open Edge Network by Caelara Labs](https://tashan.sh/capability/pkg-caelaralabs-mcp.html) | 68 | 2k/wk | active |
+| 28 | [Cedulon](https://tashan.sh/capability/pkg-cedulon-mcp-server.html) | 70 | 2k/wk | active |
+| 29 | [Claude Bughunter](https://tashan.sh/capability/plugin-elementalsouls-claude-bughunter-claude-bughunter.html) | 69 | 5k ★ | active |
+| 30 | [Repo Forensics](https://tashan.sh/capability/plugin-alexgreensh-repo-forensics-repo-forensics.html) | 69 | 217 ★ | active |
+| 31 | [Self-Hosted Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 69 | 10k/wk | active |
+| 32 | [Hestiacp](https://tashan.sh/capability/pkg-webxtekstudio-hestiacp-mcp.html) | 69 | 2k/wk | active |
+| 33 | [Dexmond MCP Server (34 Security, MCP Audit, Compliance, Malware & Edge Bridge Tools)](https://tashan.sh/capability/pkg-dexmond-mcp-server.html) | 69 | 2k/wk | active |
+| 34 | [Dont Leak](https://tashan.sh/capability/pkg-dont-leak-mcp.html) | 69 | 2k/wk | active |
+| 35 | [Secret Scanner](https://tashan.sh/capability/pkg-guardbee-mcp-secret-scanner.html) | 69 | 963/wk | active |
 | 36 | [Blazar Polygon plugin](https://tashan.sh/capability/pkg-blazar-polygon-plugin.html) | 68 | 2k/wk | active |
 | 37 | [Machine Utility Foundry (Safe x402 Wallet & Trust Oracles)](https://tashan.sh/capability/pkg-foundry-x402.html) | 68 | 2k/wk | active |
 | 38 | [Aigentrica](https://tashan.sh/capability/pkg-aigentrica-mcp.html) | 68 | 2k/wk | active |
 | 39 | [Exceptd Skills](https://tashan.sh/capability/pkg-blamejs-exceptd-skills.html) | 68 | 2k/wk | active |
 | 40 | [Verify402](https://tashan.sh/capability/pkg-verify402-mcp.html) | 68 | 2k/wk | active |
 
-Showing the top 40 of 1,035. The full ranked shelf is at https://tashan.sh/category/security.html.
+Showing the top 40 of 1,033. The full ranked shelf is at https://tashan.sh/category/security.html.
 
 ## What these numbers are not
 

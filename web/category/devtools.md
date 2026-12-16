@@ -52,7 +52,7 @@ Ranked by the tashan score
 | 39 | [Aidevops](https://tashan.sh/capability/pkg-aidevops.html) | 76 | 23k/wk | active |
 | 40 | [0xmonaco](https://tashan.sh/capability/pkg-0xmonaco-mcp-server.html) | 76 | 4k/wk | active |
 
-Showing the top 40 of 1,864. The full ranked shelf is at https://tashan.sh/category/devtools.html.
+Showing the top 40 of 1,861. The full ranked shelf is at https://tashan.sh/category/devtools.html.
 
 ## What these numbers are not
 

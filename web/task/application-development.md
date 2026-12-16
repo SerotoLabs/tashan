@@ -41,7 +41,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 28 | [Godot Prompter](https://tashan.sh/capability/plugin-jame581-godotprompter-godot-prompter.html) | 54 | 485 ★ | active |
 | 29 | [Apollo Skills](https://tashan.sh/capability/plugin-apollographql-skills-apollo-skills.html) | 53 | 100 ★ | active |
 | 30 | [Laravel API Tool Kit](https://tashan.sh/capability/plugin-ahmedesa-laravel-api-tool-kit-laravel-api-tool-kit.html) | 52 | 532 ★ | stable |
-| 31 | [Auth0 · auth0](https://tashan.sh/capability/plugin-auth0-agent-skills-auth0.html) | 51 | 40 ★ | active |
+| 31 | [Auth0](https://tashan.sh/capability/plugin-auth0-agent-skills-auth0.html) | 51 | 40 ★ | active |
 | 32 | [Quarkus Agent](https://tashan.sh/capability/plugin-quarkusio-quarkus-agent-mcp-quarkus-agent.html) | 50 | 45 ★ | active |
 | 33 | [Twilio Developer Kit](https://tashan.sh/capability/plugin-twilio-ai-twilio-developer-kit.html) | 49 | 26 ★ | active |
 | 34 | [Postman · postman-devrel](https://tashan.sh/capability/plugin-postman-devrel-postman-claude-code-plugin-postman.html) | 49 | 34 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Insforge · insforge](https://tashan.sh/capability/plugin-insforge-insforge-skills-insforge.html) | 47 | 33 ★ | active |
 | 40 | [Salesforce Metadata](https://tashan.sh/capability/pkg-salesforce-metadata-mcp.html) | 47 | 274/wk | active |
 
-Showing the top 40 of 273. The full ranked shelf is at https://tashan.sh/task/application-development.html.
+Showing the top 40 of 272. The full ranked shelf is at https://tashan.sh/task/application-development.html.
 
 ## What these numbers are not
 

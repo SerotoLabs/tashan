@@ -29,7 +29,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Tinyfish](https://tashan.sh/capability/plugin-tinyfish-io-tinyfish-web-agent-integrations-tinyfish.html) | 44 | 14 ★ | active |
 | 17 | [Firecrawl Workflows](https://tashan.sh/capability/plugin-firecrawl-firecrawl-workflows-firecrawl-workflows.html) | 39 | 101 ★ | active |
 | 18 | [Browser Act](https://tashan.sh/capability/plugin-browser-act-claude-code-browser-act-browser-act.html) | 36 | 21 ★ | active |
-| 19 | [Wigolo](https://tashan.sh/capability/pkg-wigolo.html) | 69 | 3k/wk | active |
+| 19 | [Wigolo](https://tashan.sh/capability/pkg-wigolo.html) | 70 | 2k/wk | active |
 | 20 | [4A](https://tashan.sh/capability/pkg-fouradata-mcp.html) | 48 | 255/wk | active |
 | 21 | [Novada](https://tashan.sh/capability/pkg-novada-mcp.html) | 46 | 347/wk | active |
 | 22 | [Crawlforge](https://tashan.sh/capability/pkg-crawlforge-mcp-server.html) | 45 | 285/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Scrapeunblocker](https://tashan.sh/capability/pkg-scrapeunblocker-mcp.html) | 39 | 205/wk | active |
 | 40 | [Taskfleet](https://tashan.sh/capability/pkg-taskfleet-mcp.html) | 38 | 280/wk | active |
 
-Showing the top 40 of 89. The full ranked shelf is at https://tashan.sh/task/web-scraping.html.
+Showing the top 40 of 90. The full ranked shelf is at https://tashan.sh/task/web-scraping.html.
 
 ## What these numbers are not
 

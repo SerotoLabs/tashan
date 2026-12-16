@@ -52,14 +52,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 30 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 47 | 18 ★ | active |
 | 31 | [Jira · mulhamna](https://tashan.sh/capability/plugin-mulhamna-jira-commands-jira.html) | 46 | 46 ★ | active |
 | 32 | [Session Orchestrator](https://tashan.sh/capability/plugin-kanevry-session-orchestrator-session-orchestrator.html) | 46 | 48 ★ | active |
-| 33 | [Gangsta](https://tashan.sh/capability/plugin-kucherenko-gangsta-gangsta.html) | 46 | 67 ★ | active |
-| 34 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 46 | 256/wk | active |
+| 33 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 46 | 256/wk | active |
+| 34 | [Gangsta](https://tashan.sh/capability/plugin-kucherenko-gangsta-gangsta.html) | 45 | 67 ★ | active |
 | 35 | [Don Cheli Sdd Framework](https://tashan.sh/capability/plugin-doncheli-don-cheli-sdd-don-cheli-sdd-framework.html) | 44 | 56 ★ | stable |
 | 36 | [Draft](https://tashan.sh/capability/plugin-mayurpise-draft-draft.html) | 44 | 39 ★ | active |
 | 37 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 44 | 28 ★ | active |
-| 38 | [AI Adoption Playbook](https://tashan.sh/capability/plugin-adimango-ai-adoption-playbook-ai-adoption-playbook.html) | 43 | 20 ★ | active |
-| 39 | [Karma](https://tashan.sh/capability/plugin-show-karma-skills-karma.html) | 43 | 27 ★ | active |
-| 40 | [Eurostat](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 43 | 214/wk | active |
+| 38 | [Karma](https://tashan.sh/capability/plugin-show-karma-skills-karma.html) | 43 | 27 ★ | active |
+| 39 | [Eurostat](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 43 | 214/wk | active |
+| 40 | [Naksha Studio](https://tashan.sh/capability/plugin-adityaraj0421-naksha-studio-naksha-studio.html) | 43 | 302 ★ | active |
 
 Showing the top 40 of 212. The full ranked shelf is at https://tashan.sh/role/pm.html.
 

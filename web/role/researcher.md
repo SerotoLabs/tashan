@@ -35,8 +35,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 14 | [Obsidian Visual Skills](https://tashan.sh/capability/plugin-axtonliu-axton-obsidian-visual-skills-obsidian-visual-skills.html) | 42 | 3k ★ | active |
 | 15 | [Openweb](https://tashan.sh/capability/plugin-openweb-org-openweb-openweb.html) | 42 | 35 ★ | active |
 | 16 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 42 | 32 ★ | active |
-| 17 | [Notebooklm · PleasePrompto](https://tashan.sh/capability/pkg-notebooklm-mcp.html) | 40 | 4k/wk | abandoned |
-| 18 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 39 | 7 ★ | active |
+| 17 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 39 | 7 ★ | active |
+| 18 | [Notebooklm · PleasePrompto](https://tashan.sh/capability/pkg-notebooklm-mcp.html) | 39 | 3k/wk | abandoned |
 | 19 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 39 | 6 ★ | active |
 | 20 | [Enzyme](https://tashan.sh/capability/plugin-jshph-enzyme-enzyme.html) | 38 | 51 ★ | active |
 | 21 | [Kindex](https://tashan.sh/capability/plugin-jmcentire-kindex-kindex.html) | 38 | 24 ★ | active |
@@ -57,10 +57,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 36 | [Exa · exa-labs](https://tashan.sh/capability/plugin-exa-labs-exa-mcp-server-exa.html) | 68 | 5k ★ | active |
 | 37 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 68 | 54k ★ | active |
 | 38 | [Seekstone](https://tashan.sh/capability/pkg-seekstone.html) | 65 | 498/wk | active |
-| 39 | [Notion · suekou](https://tashan.sh/capability/pkg-suekou-mcp-notion-server.html) | 64 | 2k/wk | active |
+| 39 | [Notion · suekou](https://tashan.sh/capability/pkg-suekou-mcp-notion-server.html) | 63 | 2k/wk | active |
 | 40 | [Tavily · tavily-ai](https://tashan.sh/capability/plugin-tavily-ai-skills-tavily.html) | 56 | 433 ★ | stable |
 
-Showing the top 40 of 481. The full ranked shelf is at https://tashan.sh/role/researcher.html.
+Showing the top 40 of 474. The full ranked shelf is at https://tashan.sh/role/researcher.html.
 
 ## What these numbers are not
 

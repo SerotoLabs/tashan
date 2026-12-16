@@ -47,10 +47,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 25 | [Obsidian Visual Skills](https://tashan.sh/capability/plugin-axtonliu-axton-obsidian-visual-skills-obsidian-visual-skills.html) | 42 | 3k ★ | active |
 | 26 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 42 | 32 ★ | active |
 | 27 | [Imessage · linq-team](https://tashan.sh/capability/plugin-linq-team-claude-code-imessage-channel-imessage.html) | 42 | 24 ★ | active |
-| 28 | [Notebooklm · PleasePrompto](https://tashan.sh/capability/pkg-notebooklm-mcp.html) | 40 | 4k/wk | abandoned |
-| 29 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 40 | 3 ★ | active |
-| 30 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 40 | 10 ★ | active |
-| 31 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 39 | 7 ★ | active |
+| 28 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 40 | 3 ★ | active |
+| 29 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 40 | 10 ★ | active |
+| 30 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 39 | 7 ★ | active |
+| 31 | [Notebooklm · PleasePrompto](https://tashan.sh/capability/pkg-notebooklm-mcp.html) | 39 | 3k/wk | abandoned |
 | 32 | [Fluf](https://tashan.sh/capability/pkg-fluf-mcp.html) | 39 | 154/wk | active |
 | 33 | [Enzyme](https://tashan.sh/capability/plugin-jshph-enzyme-enzyme.html) | 38 | 51 ★ | active |
 | 34 | [Kindex](https://tashan.sh/capability/plugin-jmcentire-kindex-kindex.html) | 38 | 24 ★ | active |
@@ -61,7 +61,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 34 | 7 ★ | active |
 | 40 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 32 | 28 ★ | active |
 
-Showing the top 40 of 1,020. The full ranked shelf is at https://tashan.sh/role/ops.html.
+Showing the top 40 of 1,003. The full ranked shelf is at https://tashan.sh/role/ops.html.
 
 ## What these numbers are not
 

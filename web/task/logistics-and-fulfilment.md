@@ -37,20 +37,20 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 24 | [Warp Agent](https://tashan.sh/capability/pkg-warp-agent-mcp.html) | 56 | 336/wk | active |
 | 25 | [Cashfloow](https://tashan.sh/capability/pkg-cashfloow.html) | 56 | 324/wk | active |
 | 26 | [Security Guard](https://tashan.sh/capability/pkg-mcp-security-guard.html) | 51 | 104/wk | active |
-| 27 | [Savesavesavesave](https://tashan.sh/capability/pkg-savesavesavesave.html) | 49 | 500/wk | active |
-| 28 | [Fairhaul Freight Claims](https://tashan.sh/capability/pkg-fairhaul-freight-claims.html) | 49 | 98/wk | active |
-| 29 | [Fairhaul Freight Emissions](https://tashan.sh/capability/pkg-fairhaul-freight-emissions.html) | 49 | 96/wk | active |
-| 30 | [Fairhaul Parcel Refunds](https://tashan.sh/capability/pkg-fairhaul-parcel-refunds.html) | 49 | 94/wk | active |
-| 31 | [Fairhaul Air Freight Audit](https://tashan.sh/capability/pkg-fairhaul-air-freight-audit.html) | 49 | 93/wk | active |
-| 32 | [Fairhaul Freight Allocation](https://tashan.sh/capability/pkg-fairhaul-freight-allocation.html) | 49 | 93/wk | active |
-| 33 | [Fairhaul Load Tracking](https://tashan.sh/capability/pkg-fairhaul-load-tracking.html) | 49 | 93/wk | active |
-| 34 | [Fairshop 3pl Invoices](https://tashan.sh/capability/pkg-fairshop-3pl-invoices.html) | 49 | 93/wk | active |
-| 35 | [Fairhaul Carrier Scorecards](https://tashan.sh/capability/pkg-fairhaul-carrier-scorecards.html) | 49 | 92/wk | active |
-| 36 | [Fairhaul Ltl Reweighs](https://tashan.sh/capability/pkg-fairhaul-ltl-reweighs.html) | 49 | 92/wk | active |
-| 37 | [Fairhaul Detention And Lumper](https://tashan.sh/capability/pkg-fairhaul-detention-and-lumper.html) | 49 | 89/wk | active |
-| 38 | [Fairhaul Dock Scheduling](https://tashan.sh/capability/pkg-fairhaul-dock-scheduling.html) | 49 | 89/wk | active |
-| 39 | [Fairhaul Freight Accruals](https://tashan.sh/capability/pkg-fairhaul-freight-accruals.html) | 49 | 89/wk | active |
-| 40 | [Fairhaul Fuel Surcharges](https://tashan.sh/capability/pkg-fairhaul-fuel-surcharges.html) | 49 | 89/wk | active |
+| 27 | [Fairhaul Freight Claims](https://tashan.sh/capability/pkg-fairhaul-freight-claims.html) | 49 | 98/wk | active |
+| 28 | [Fairhaul Freight Emissions](https://tashan.sh/capability/pkg-fairhaul-freight-emissions.html) | 49 | 96/wk | active |
+| 29 | [Fairhaul Parcel Refunds](https://tashan.sh/capability/pkg-fairhaul-parcel-refunds.html) | 49 | 94/wk | active |
+| 30 | [Fairhaul Air Freight Audit](https://tashan.sh/capability/pkg-fairhaul-air-freight-audit.html) | 49 | 93/wk | active |
+| 31 | [Fairhaul Freight Allocation](https://tashan.sh/capability/pkg-fairhaul-freight-allocation.html) | 49 | 93/wk | active |
+| 32 | [Fairhaul Load Tracking](https://tashan.sh/capability/pkg-fairhaul-load-tracking.html) | 49 | 93/wk | active |
+| 33 | [Fairshop 3pl Invoices](https://tashan.sh/capability/pkg-fairshop-3pl-invoices.html) | 49 | 93/wk | active |
+| 34 | [Fairhaul Carrier Scorecards](https://tashan.sh/capability/pkg-fairhaul-carrier-scorecards.html) | 49 | 92/wk | active |
+| 35 | [Fairhaul Ltl Reweighs](https://tashan.sh/capability/pkg-fairhaul-ltl-reweighs.html) | 49 | 92/wk | active |
+| 36 | [Fairhaul Detention And Lumper](https://tashan.sh/capability/pkg-fairhaul-detention-and-lumper.html) | 49 | 89/wk | active |
+| 37 | [Fairhaul Dock Scheduling](https://tashan.sh/capability/pkg-fairhaul-dock-scheduling.html) | 49 | 89/wk | active |
+| 38 | [Fairhaul Freight Accruals](https://tashan.sh/capability/pkg-fairhaul-freight-accruals.html) | 49 | 89/wk | active |
+| 39 | [Fairhaul Fuel Surcharges](https://tashan.sh/capability/pkg-fairhaul-fuel-surcharges.html) | 49 | 89/wk | active |
+| 40 | [Fairhaul Carrier Vetting](https://tashan.sh/capability/pkg-fairhaul-carrier-vetting.html) | 49 | 87/wk | active |
 
 Showing the top 40 of 64. The full ranked shelf is at https://tashan.sh/task/logistics-and-fulfilment.html.
 

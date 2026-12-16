@@ -35,7 +35,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 22 | [Css Development](https://tashan.sh/capability/plugin-2389-research-claude-plugins-css-development.html) | 42 | 1 marketplaces | — |
 | 23 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 38 | 9 ★ | active |
 | 24 | [UI Theme Designer](https://tashan.sh/capability/plugin-sap-ui-theme-designer-plugins-for-coding-agents-ui-theme-designer.html) | 37 | 1 ★ | active |
-| 25 | [Frontend Design · anthropics](https://tashan.sh/capability/skill-anthropics-frontend-design.html) | not scored | 5 repos | active |
+| 25 | [Frontend Design · anthropics](https://tashan.sh/capability/skill-anthropics-frontend-design.html) | not scored | 7 repos | active |
 | 26 | [Magicpath](https://tashan.sh/capability/plugin-magicpathai-agent-skills-magicpath.html) | 47 | 84 ★ | active |
 | 27 | [Figma Console](https://tashan.sh/capability/pkg-figma-console-mcp.html) | 88 | 77k/wk | active |
 | 28 | [Accessibility Scanner](https://tashan.sh/capability/pkg-mcp-accessibility-scanner.html) | 73 | 6k/wk | active |
@@ -50,9 +50,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 37 | [Figma Relai](https://tashan.sh/capability/pkg-figma-relai.html) | 42 | 113/wk | active |
 | 38 | [Accessibility Scanner · Bishop81](https://tashan.sh/capability/pkg-accessibility-scanner-mcp.html) | 39 | 204/wk | active |
 | 39 | [Figma MCP Rust](https://tashan.sh/capability/pkg-alvinindra-figma-mcp-rust.html) | 39 | 99/wk | active |
-| 40 | [A11y Check](https://tashan.sh/capability/pkg-a11ychk-mcp.html) | 37 | 93/wk | active |
+| 40 | [Branding](https://tashan.sh/capability/pkg-forgespace-branding-mcp.html) | not scored | 159/wk | abandoned |
 
-Showing the top 40 of 98. The full ranked shelf is at https://tashan.sh/task/visual-design.html.
+Showing the top 40 of 97. The full ranked shelf is at https://tashan.sh/task/visual-design.html.
 
 ## What these numbers are not
 

@@ -11,22 +11,22 @@ Ranked by the tashan score
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Sequential Thinking](https://tashan.sh/capability/pkg-modelcontextprotocol-server-sequential-thinking.html) | 91 | 273k/wk | active |
+| 1 | [Sequential Thinking](https://tashan.sh/capability/pkg-modelcontextprotocol-server-sequential-thinking.html) | 94 | 177k/wk | active |
 | 2 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 85 | 2.1m/wk | active |
 | 3 | [Cline](https://tashan.sh/capability/pkg-cline.html) | 83 | 65k/wk | active |
 | 4 | [Neurolink](https://tashan.sh/capability/pkg-juspay-neurolink.html) | 80 | 14k/wk | active |
 | 5 | [Vanguard Frontier Agentic](https://tashan.sh/capability/pkg-raishin-vanguard-frontier-agentic.html) | 79 | 307k/wk | active |
 | 6 | [Claude Mem](https://tashan.sh/capability/pkg-claude-mem.html) | 79 | 180k/wk | active |
-| 7 | [Claude Flow](https://tashan.sh/capability/pkg-claude-flow-cli.html) | 77 | 117k/wk | active |
-| 8 | [Ruflo](https://tashan.sh/capability/pkg-ruflo.html) | 77 | 55k/wk | active |
-| 9 | [Agentic Flow](https://tashan.sh/capability/pkg-agentic-flow.html) | 76 | 93k/wk | active |
-| 10 | [Instar](https://tashan.sh/capability/pkg-instar.html) | 76 | 44k/wk | active |
-| 11 | [Mcpvault](https://tashan.sh/capability/pkg-bitbonsai-mcpvault.html) | 76 | 37k/wk | active |
-| 12 | [Xopc](https://tashan.sh/capability/pkg-xopcai-xopc.html) | 75 | 15k/wk | active |
-| 13 | [Claude Flow · ruvnet](https://tashan.sh/capability/pkg-claude-flow.html) | 75 | 13k/wk | active |
-| 14 | [Z AI](https://tashan.sh/capability/pkg-z-ai-mcp-server.html) | 75 | 9k/wk | active |
-| 15 | [Agents CLI](https://tashan.sh/capability/pkg-phnx-labs-agents-cli.html) | 75 | 7k/wk | active |
-| 16 | [Clawdi](https://tashan.sh/capability/pkg-clawdi.html) | 75 | 2k/wk | active |
+| 7 | [Clawdi](https://tashan.sh/capability/pkg-clawdi.html) | 78 | 5k/wk | active |
+| 8 | [Claude Flow](https://tashan.sh/capability/pkg-claude-flow-cli.html) | 77 | 117k/wk | active |
+| 9 | [Ruflo](https://tashan.sh/capability/pkg-ruflo.html) | 77 | 55k/wk | active |
+| 10 | [Agentic Flow](https://tashan.sh/capability/pkg-agentic-flow.html) | 76 | 93k/wk | active |
+| 11 | [Instar](https://tashan.sh/capability/pkg-instar.html) | 76 | 44k/wk | active |
+| 12 | [Mcpvault](https://tashan.sh/capability/pkg-bitbonsai-mcpvault.html) | 76 | 37k/wk | active |
+| 13 | [Xopc](https://tashan.sh/capability/pkg-xopcai-xopc.html) | 75 | 15k/wk | active |
+| 14 | [Claude Flow · ruvnet](https://tashan.sh/capability/pkg-claude-flow.html) | 75 | 13k/wk | active |
+| 15 | [Z AI](https://tashan.sh/capability/pkg-z-ai-mcp-server.html) | 75 | 9k/wk | active |
+| 16 | [Agents CLI](https://tashan.sh/capability/pkg-phnx-labs-agents-cli.html) | 75 | 7k/wk | active |
 | 17 | [CLI Core](https://tashan.sh/capability/pkg-claude-flow-cli-core.html) | 74 | 52k/wk | active |
 | 18 | [Takt](https://tashan.sh/capability/pkg-takt.html) | 74 | 11k/wk | active |
 | 19 | [Agentmemory · rohitg00](https://tashan.sh/capability/plugin-rohitg00-agentmemory-agentmemory.html) | 73 | 29k ★ | active |
@@ -43,16 +43,16 @@ Ranked by the tashan score
 | 30 | [Skills](https://tashan.sh/capability/pkg-acedatacloud-skills.html) | 71 | 5k/wk | active |
 | 31 | [Codeman](https://tashan.sh/capability/pkg-aicodeman.html) | 71 | 5k/wk | active |
 | 32 | [Hippo Memory](https://tashan.sh/capability/pkg-hippo-memory.html) | 71 | 4k/wk | active |
-| 33 | [Flair](https://tashan.sh/capability/pkg-tpsdev-ai-flair-mcp.html) | 71 | 4k/wk | active |
-| 34 | [Inference Gateway](https://tashan.sh/capability/pkg-inference-gateway-cli.html) | 71 | 3k/wk | active |
-| 35 | [Babylon.js Flow Graph](https://tashan.sh/capability/pkg-babylonjs-flow-graph-mcp-server.html) | 71 | 887/wk | active |
-| 36 | [Bentoml Deploy](https://tashan.sh/capability/plugin-bentoml-bentoml-bentoml-deploy.html) | 70 | 9k ★ | active |
-| 37 | [Haiku RAG](https://tashan.sh/capability/plugin-ggozad-haiku-rag-haiku-rag.html) | 70 | 606 ★ | active |
-| 38 | [Agent Network](https://tashan.sh/capability/pkg-sleep2agi-agent-network.html) | 70 | 7k/wk | active |
-| 39 | [Grix Connector](https://tashan.sh/capability/pkg-grix-connector.html) | 70 | 4k/wk | active |
-| 40 | [Exe OS](https://tashan.sh/capability/pkg-askexenow-exe-os.html) | 70 | 4k/wk | active |
+| 33 | [Inference Gateway](https://tashan.sh/capability/pkg-inference-gateway-cli.html) | 71 | 3k/wk | active |
+| 34 | [Babylon.js Flow Graph](https://tashan.sh/capability/pkg-babylonjs-flow-graph-mcp-server.html) | 71 | 887/wk | active |
+| 35 | [Bentoml Deploy](https://tashan.sh/capability/plugin-bentoml-bentoml-bentoml-deploy.html) | 70 | 9k ★ | active |
+| 36 | [Haiku RAG](https://tashan.sh/capability/plugin-ggozad-haiku-rag-haiku-rag.html) | 70 | 606 ★ | active |
+| 37 | [Agent Network](https://tashan.sh/capability/pkg-sleep2agi-agent-network.html) | 70 | 7k/wk | active |
+| 38 | [Grix Connector](https://tashan.sh/capability/pkg-grix-connector.html) | 70 | 4k/wk | active |
+| 39 | [Exe OS](https://tashan.sh/capability/pkg-askexenow-exe-os.html) | 70 | 4k/wk | active |
+| 40 | [Lousy Agents](https://tashan.sh/capability/pkg-lousy-agents-mcp.html) | 70 | 3k/wk | active |
 
-Showing the top 40 of 599. The full ranked shelf is at https://tashan.sh/category/ai.html.
+Showing the top 40 of 596. The full ranked shelf is at https://tashan.sh/category/ai.html.
 
 ## What these numbers are not
 

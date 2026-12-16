@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Notebooklm · PleasePrompto](https://tashan.sh/capability/pkg-notebooklm-mcp.html) | 40 | 4k/wk | abandoned |
+| 1 | [Notebooklm · PleasePrompto](https://tashan.sh/capability/pkg-notebooklm-mcp.html) | 39 | 3k/wk | abandoned |
 | 2 | [Arx](https://tashan.sh/capability/plugin-eric-tramel-arx-arx.html) | 28 | 7 ★ | active |
 | 3 | [Clinicaltrialsgov](https://tashan.sh/capability/pkg-clinicaltrialsgov-mcp-server.html) | 71 | 4k/wk | active |
 | 4 | [Exa · exa-labs](https://tashan.sh/capability/plugin-exa-labs-exa-mcp-server-exa.html) | 68 | 5k ★ | active |
@@ -24,7 +24,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Bettercallclaude Italia](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-italia-bettercallclaude-italia.html) | 39 | 41 ★ | active |
 | 12 | [Pubcrawl](https://tashan.sh/capability/pkg-pharmatools-pubcrawl.html) | 40 | 334/wk | active |
 | 13 | [Academic Paper Research](https://tashan.sh/capability/pkg-openanysi-academic-paper-research-mcp.html) | 64 | 383/wk | active |
-| 14 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 61 | 501/wk | active |
+| 14 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 61 | 442/wk | active |
 | 15 | [Europepmc](https://tashan.sh/capability/pkg-europepmc-mcp.html) | 44 | 251/wk | active |
 | 16 | [Imbad0202 Academic Research Skills](https://tashan.sh/capability/plugin-imbad0202-academic-research-skills-imbad0202-academic-research-skills.html) | 43 | 1 marketplaces | active |
 | 17 | [Pubmed · mrfentmen](https://tashan.sh/capability/pkg-mrfentmen-pubmed-mcp.html) | 43 | 146/wk | active |

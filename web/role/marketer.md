@@ -9,7 +9,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 ## The short answer
 
-- **SEO** — [Claude SEO](https://tashan.sh/capability/plugin-agricidaniel-claude-seo-claude-seo.html) · tashan score 69
+- **SEO** — [WordPress](https://tashan.sh/capability/pkg-mcp-wordpress.html) · tashan score 71
 - **Market analysis** — [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) · tashan score 75
 - **Conversion optimisation** — [Growthbook](https://tashan.sh/capability/pkg-growthbook-mcp.html) · tashan score 70
 
@@ -17,7 +17,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Humanize Korean](https://tashan.sh/capability/plugin-epoko77-ai-im-not-ai-humanize-korean.html) | 62 | 4k ★ | active |
+| 1 | [Humanize Korean](https://tashan.sh/capability/plugin-epoko77-ai-im-not-ai-humanize-korean.html) | 61 | 4k ★ | active |
 | 2 | [Save To Spotify](https://tashan.sh/capability/plugin-spotify-save-to-spotify-save-to-spotify.html) | 57 | 388 ★ | active |
 | 3 | [Website Auditor](https://tashan.sh/capability/pkg-website-auditor-mcp.html) | 46 | 180/wk | active |
 | 4 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 46 | 14 ★ | active |
@@ -50,15 +50,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 31 | [Deepmiro](https://tashan.sh/capability/plugin-kakarot-dev-deepmiro-deepmiro.html) | 34 | 7 ★ | abandoned |
 | 32 | [Everyday Causal Skills](https://tashan.sh/capability/plugin-robsontigre-everyday-causal-skills-everyday-causal-skills.html) | 34 | 59 ★ | active |
 | 33 | [Adspirer Ads Agent](https://tashan.sh/capability/plugin-amekala-adspirer-mcp-plugin-adspirer-ads-agent.html) | 33 | 3 ★ | active |
-| 34 | [Product Org OS](https://tashan.sh/capability/plugin-yohayetsion-product-org-os-product-org-os.html) | 32 | 4 ★ | active |
+| 34 | [Product Org OS](https://tashan.sh/capability/plugin-yohayetsion-product-org-os-product-org-os.html) | 31 | 4 ★ | active |
 | 35 | [Socials](https://tashan.sh/capability/plugin-brainrot-creations-socials-claude-code-plugin-socials.html) | 30 | 22 ★ | active |
 | 36 | [Idiolect](https://tashan.sh/capability/plugin-nagisanzenin-idiolect-idiolect.html) | 30 | 19 ★ | active |
 | 37 | [Post Bridge](https://tashan.sh/capability/plugin-post-bridge-hq-agent-mode-post-bridge.html) | 30 | 13 ★ | active |
 | 38 | [Aventure](https://tashan.sh/capability/pkg-aventurevc-mcp-server.html) | 74 | 10k/wk | active |
-| 39 | [Claude SEO](https://tashan.sh/capability/plugin-agricidaniel-claude-seo-claude-seo.html) | 69 | 12k ★ | active |
-| 40 | [WordPress](https://tashan.sh/capability/pkg-mcp-wordpress.html) | 50 | 396/wk | active |
+| 39 | [WordPress](https://tashan.sh/capability/pkg-mcp-wordpress.html) | 71 | 3k/wk | active |
+| 40 | [Claude SEO](https://tashan.sh/capability/plugin-agricidaniel-claude-seo-claude-seo.html) | 69 | 12k ★ | active |
 
-Showing the top 40 of 173. The full ranked shelf is at https://tashan.sh/role/marketer.html.
+Showing the top 40 of 171. The full ranked shelf is at https://tashan.sh/role/marketer.html.
 
 ## What these numbers are not
 

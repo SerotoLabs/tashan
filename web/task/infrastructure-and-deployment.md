@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Argocd](https://tashan.sh/capability/pkg-argocd-mcp.html) | 69 | 15k/wk | active |
-| 2 | [Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 69 | 10k/wk | active |
+| 2 | [Self-Hosted Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 69 | 10k/wk | active |
 | 3 | [Vercel · vercel](https://tashan.sh/capability/plugin-vercel-vercel-plugin-vercel.html) | 57 | 246 ★ | active |
 | 4 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 50 | 41 ★ | active |
 | 5 | [Cockroachdb](https://tashan.sh/capability/plugin-cockroachdb-claude-plugin-cockroachdb.html) | 42 | 3 ★ | active |
@@ -22,8 +22,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [Expo](https://tashan.sh/capability/plugin-expo-skills-expo.html) | 66 | 2k ★ | active |
 | 10 | [Azure · microsoft](https://tashan.sh/capability/plugin-microsoft-azure-skills-azure.html) | 62 | 1k ★ | active |
 | 11 | [Dokploy](https://tashan.sh/capability/pkg-dokploy-mcp.html) | 59 | 4k/wk | active |
-| 12 | [Rustunnel](https://tashan.sh/capability/plugin-joaoh82-rustunnel-rustunnel.html) | 56 | 643 ★ | active |
-| 13 | [Base44](https://tashan.sh/capability/plugin-base44-skills-base44.html) | 55 | 86 ★ | active |
+| 12 | [Base44](https://tashan.sh/capability/plugin-base44-skills-base44.html) | 55 | 86 ★ | active |
+| 13 | [Rustunnel](https://tashan.sh/capability/plugin-joaoh82-rustunnel-rustunnel.html) | 55 | 643 ★ | active |
 | 14 | [Teamcity CLI](https://tashan.sh/capability/plugin-jetbrains-teamcity-cli-teamcity-cli.html) | 53 | 119 ★ | active |
 | 15 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 53 | 482 ★ | active |
 | 16 | [Neon](https://tashan.sh/capability/plugin-neondatabase-agent-skills-neon.html) | 52 | 81 ★ | active |
@@ -47,12 +47,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 34 | [Dotsecenv](https://tashan.sh/capability/plugin-dotsecenv-dotsecenv-dotsecenv.html) | 33 | 5 ★ | active |
 | 35 | [Anglesite](https://tashan.sh/capability/plugin-anglesite-anglesite-skills-anglesite.html) | 33 | 4 ★ | active |
 | 36 | [Cpln](https://tashan.sh/capability/plugin-controlplane-com-ai-plugin-cpln.html) | 29 | 10 ★ | active |
-| 37 | [Cloudbase](https://tashan.sh/capability/pkg-cloudbase-cloudbase-mcp.html) | 84 | 18k/wk | active |
-| 38 | [Azure](https://tashan.sh/capability/pkg-azure-mcp.html) | 84 | 167k/wk | active |
+| 37 | [Azure](https://tashan.sh/capability/pkg-azure-mcp.html) | 86 | 226k/wk | active |
+| 38 | [Cloudbase](https://tashan.sh/capability/pkg-cloudbase-cloudbase-mcp.html) | 84 | 18k/wk | active |
 | 39 | [Ohmyhost](https://tashan.sh/capability/pkg-amerged-ohmyhost-mcp.html) | 70 | 3k/wk | active |
 | 40 | [Otakit](https://tashan.sh/capability/pkg-otakit-cli.html) | 65 | 3k/wk | active |
 
-Showing the top 40 of 217. The full ranked shelf is at https://tashan.sh/task/infrastructure-and-deployment.html.
+Showing the top 40 of 216. The full ranked shelf is at https://tashan.sh/task/infrastructure-and-deployment.html.
 
 ## What these numbers are not
 

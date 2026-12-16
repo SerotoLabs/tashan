@@ -61,7 +61,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Archy](https://tashan.sh/capability/plugin-hslee16-archy-archy.html) | 39 | 6 ★ | active |
 | 40 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 39 | 6 ★ | active |
 
-Showing the top 40 of 1,080. The full ranked shelf is at https://tashan.sh/role/engineer.html.
+Showing the top 40 of 1,071. The full ranked shelf is at https://tashan.sh/role/engineer.html.
 
 ## What these numbers are not
 

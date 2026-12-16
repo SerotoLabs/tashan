@@ -59,7 +59,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 38 | 9 ★ | active |
 | 40 | [UI Theme Designer](https://tashan.sh/capability/plugin-sap-ui-theme-designer-plugins-for-coding-agents-ui-theme-designer.html) | 37 | 1 ★ | active |
 
-Showing the top 40 of 202. The full ranked shelf is at https://tashan.sh/role/designer.html.
+Showing the top 40 of 203. The full ranked shelf is at https://tashan.sh/role/designer.html.
 
 ## What these numbers are not
 

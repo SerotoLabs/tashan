@@ -16,13 +16,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Xing Jobs Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-xing-jobs-scraper.html) | 63 | 1k/wk | active |
 | 4 | [Hn Who Is Hiring Jobs](https://tashan.sh/capability/pkg-mambalabsdev-mcp-hn-who-is-hiring-jobs.html) | 63 | 1k/wk | active |
 | 5 | [Employed by Guaq AI](https://tashan.sh/capability/pkg-employed-mcp.html) | 61 | 501/wk | active |
-| 6 | [Sanctions List Screening](https://tashan.sh/capability/pkg-mambalabsdev-mcp-sanctions-list-screening.html) | 61 | 346/wk | active |
-| 7 | [Remote Job Boards Feed](https://tashan.sh/capability/pkg-mambalabsdev-mcp-remote-job-boards-feed.html) | 58 | 440/wk | active |
-| 8 | [Cutshort Jobs Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-cutshort-jobs-scraper.html) | 58 | 394/wk | active |
+| 6 | [Cutshort Jobs Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-cutshort-jobs-scraper.html) | 61 | 379/wk | active |
+| 7 | [Sanctions List Screening](https://tashan.sh/capability/pkg-mambalabsdev-mcp-sanctions-list-screening.html) | 61 | 346/wk | active |
+| 8 | [Remote Job Boards Feed](https://tashan.sh/capability/pkg-mambalabsdev-mcp-remote-job-boards-feed.html) | 58 | 440/wk | active |
 | 9 | [Unified B2B ATS Jobs Scraper & MCP (Greenhouse, Workday, Lever, Ashby) | RevClamp TalentPulse](https://tashan.sh/capability/pkg-revclamp-unified-ats-jobs-mcp.html) | 58 | 196/wk | active |
 | 10 | [Interview Star Prep Tracker](https://tashan.sh/capability/pkg-mrfentmen-interview-star-prep-mcp.html) | 55 | 377/wk | active |
 | 11 | [Payperscreen](https://tashan.sh/capability/pkg-payperscreen-mcp.html) | 54 | 153/wk | active |
-| 12 | [ArcBounty](https://tashan.sh/capability/pkg-arcbounty-mcp.html) | 51 | 400/wk | active |
+| 12 | [ArcBounty](https://tashan.sh/capability/pkg-arcbounty-mcp.html) | 52 | 282/wk | active |
 | 13 | [Jd Intel](https://tashan.sh/capability/pkg-jd-intel-mcp.html) | 48 | 120/wk | active |
 | 14 | [Glassdoor](https://tashan.sh/capability/pkg-hasdata-glassdoor-mcp.html) | 48 | 109/wk | active |
 | 15 | [interview loop guide Guide](https://tashan.sh/capability/pkg-mrfentmen-interview-loop-guide-mcp.html) | 48 | 76/wk | active |

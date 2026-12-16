@@ -20,8 +20,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Claude Education Skills Library](https://tashan.sh/capability/plugin-garethmanning-claude-education-skills-claude-education-skills-library.html) | 46 | 471 ★ | active |
 | 8 | [Learn API](https://tashan.sh/capability/pkg-foreverlearning-learn-mcp.html) | 67 | 1k/wk | active |
 | 9 | [Anton](https://tashan.sh/capability/pkg-udondan-anton.html) | 61 | 341/wk | active |
-| 10 | [Hluaguo Learn Faster Kit](https://tashan.sh/capability/plugin-hluaguo-learn-faster-kit-hluaguo-learn-faster-kit.html) | 55 | 411 ★ | active |
-| 11 | [Hexacore Agent](https://tashan.sh/capability/pkg-hexacore-agent.html) | 55 | 204/wk | active |
+| 10 | [Hexacore Agent](https://tashan.sh/capability/pkg-hexacore-agent.html) | 55 | 204/wk | active |
+| 11 | [Hluaguo Learn Faster Kit](https://tashan.sh/capability/plugin-hluaguo-learn-faster-kit-hluaguo-learn-faster-kit.html) | 54 | 411 ★ | active |
 | 12 | [onboarding plan guide Guide](https://tashan.sh/capability/pkg-mrfentmen-onboarding-plan-guide-mcp.html) | 50 | 97/wk | active |
 | 13 | [onboarding plan audit Audit](https://tashan.sh/capability/pkg-mrfentmen-onboarding-plan-audit-mcp.html) | 48 | 74/wk | active |
 | 14 | [Sage](https://tashan.sh/capability/plugin-0-bscode-sage-sage.html) | 44 | 3 ★ | active |

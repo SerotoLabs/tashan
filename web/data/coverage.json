@@ -3,10 +3,10 @@
  "all": {
   "full": 1122,
   "grade": 3817,
-  "n": 158939,
-  "scan": 11793,
-  "score": 94293,
-  "task": 6200
+  "n": 159839,
+  "scan": 11906,
+  "score": 94892,
+  "task": 6232
  },
  "axes": [
   {
@@ -31,10 +31,10 @@
   }
  ],
  "headline": {
-  "graded_pct": 24,
+  "graded_pct": 25,
   "scanned_pct": 100,
   "scored_pct": 97,
-  "tasked_pct": 49,
+  "tasked_pct": 50,
   "tier": "top1000"
  },
  "queue": [
@@ -188,15 +188,6 @@
    "name": "@azure-devops/mcp"
   },
   {
-   "downloads": 273208,
-   "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
-   "kind": "npm",
-   "missing": [
-    "task"
-   ],
-   "name": "@modelcontextprotocol/server-sequential-thinking"
-  },
-  {
    "downloads": 264285,
    "id": "pkg:@swmansion/argent",
    "kind": "npm",
@@ -224,6 +215,15 @@
     "task"
    ],
    "name": "@pandacss/mcp"
+  },
+  {
+   "downloads": 225785,
+   "id": "pkg:@azure/mcp",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "azure"
   },
   {
    "downloads": 208965,
@@ -255,6 +255,15 @@
    "name": "@modelcontextprotocol/server-slack"
   },
   {
+   "downloads": 176795,
+   "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
+   "kind": "npm",
+   "missing": [
+    "task"
+   ],
+   "name": "@modelcontextprotocol/server-sequential-thinking"
+  },
+  {
    "downloads": 173273,
    "id": "pkg:agentation-mcp",
    "kind": "npm",
@@ -263,15 +272,6 @@
     "task"
    ],
    "name": "agentation-mcp"
-  },
-  {
-   "downloads": 166604,
-   "id": "pkg:@azure/mcp",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "azure"
   },
   {
    "downloads": 155078,
@@ -418,20 +418,20 @@
  ],
  "tiers": {
   "top100": {
-   "full": 39,
-   "grade": 43,
+   "full": 38,
+   "grade": 42,
    "n": 100,
    "scan": 100,
    "score": 97,
    "task": 68
   },
   "top1000": {
-   "full": 192,
-   "grade": 241,
+   "full": 196,
+   "grade": 247,
    "n": 1000,
    "scan": 1000,
-   "score": 970,
-   "task": 493
+   "score": 969,
+   "task": 496
   }
  }
 }

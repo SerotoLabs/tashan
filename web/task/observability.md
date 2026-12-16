@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Statuser](https://tashan.sh/capability/pkg-statuser-mcp.html) | 48 | 168/wk | active |
 | 40 | [Coinmetrics](https://tashan.sh/capability/pkg-coinmetrics-mcp.html) | 47 | 302/wk | active |
 
-Showing the top 40 of 53. The full ranked shelf is at https://tashan.sh/task/observability.html.
+Showing the top 40 of 52. The full ranked shelf is at https://tashan.sh/task/observability.html.
 
 ## What these numbers are not
 

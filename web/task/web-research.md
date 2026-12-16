@@ -39,7 +39,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [Brave Search · modelcontextprotocol](https://tashan.sh/capability/pkg-modelcontextprotocol-server-brave-search.html) | not scored | 24k/wk | abandoned |
 | 27 | [Brave Search Skills](https://tashan.sh/capability/plugin-brave-brave-search-skills-brave-search-skills.html) | 48 | 161 ★ | active |
 | 28 | [Tinyfish](https://tashan.sh/capability/plugin-tinyfish-io-tinyfish-web-agent-integrations-tinyfish.html) | 44 | 14 ★ | active |
-| 29 | [Wigolo](https://tashan.sh/capability/pkg-wigolo.html) | 69 | 3k/wk | active |
+| 29 | [Wigolo](https://tashan.sh/capability/pkg-wigolo.html) | 70 | 2k/wk | active |
 | 30 | [Novada](https://tashan.sh/capability/pkg-novada-mcp.html) | 46 | 347/wk | active |
 | 31 | [Scavio](https://tashan.sh/capability/pkg-scavio-mcp-server.html) | 42 | 133/wk | active |
 | 32 | [Agent Search](https://tashan.sh/capability/pkg-agent-search-mcp.html) | 41 | 225/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Auxiliar](https://tashan.sh/capability/pkg-auxiliar-mcp.html) | 44 | 158/wk | active |
 | 40 | [Vaaya CLI](https://tashan.sh/capability/pkg-vaaya-cli.html) | 43 | 164/wk | active |
 
-Showing the top 40 of 71. The full ranked shelf is at https://tashan.sh/task/web-research.html.
+Showing the top 40 of 70. The full ranked shelf is at https://tashan.sh/task/web-research.html.
 
 ## What these numbers are not
 

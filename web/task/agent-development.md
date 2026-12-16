@@ -37,22 +37,22 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 24 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 53 | 482 ★ | active |
 | 25 | [Claude Code Hermit](https://tashan.sh/capability/plugin-gtapps-claude-code-hermit-claude-code-hermit.html) | 50 | 68 ★ | active |
 | 26 | [Clawcode](https://tashan.sh/capability/plugin-crisandrews-clawcode-clawcode.html) | 47 | 61 ★ | active |
-| 27 | [Gangsta](https://tashan.sh/capability/plugin-kucherenko-gangsta-gangsta.html) | 46 | 67 ★ | active |
-| 28 | [Network AI](https://tashan.sh/capability/plugin-jovancoding-network-ai-network-ai.html) | 46 | 70 ★ | active |
-| 29 | [Equilateral Agents Open Core](https://tashan.sh/capability/plugin-equilateral-ai-equilateral-agents-open-core-equilateral-agents-open-core.html) | 46 | 59 ★ | active |
-| 30 | [Claude Session Driver](https://tashan.sh/capability/plugin-obra-claude-session-driver-claude-session-driver.html) | 46 | 101 ★ | active |
+| 27 | [Network AI](https://tashan.sh/capability/plugin-jovancoding-network-ai-network-ai.html) | 46 | 70 ★ | active |
+| 28 | [Equilateral Agents Open Core](https://tashan.sh/capability/plugin-equilateral-ai-equilateral-agents-open-core-equilateral-agents-open-core.html) | 46 | 59 ★ | active |
+| 29 | [Claude Session Driver](https://tashan.sh/capability/plugin-obra-claude-session-driver-claude-session-driver.html) | 46 | 101 ★ | active |
+| 30 | [Gangsta](https://tashan.sh/capability/plugin-kucherenko-gangsta-gangsta.html) | 45 | 67 ★ | active |
 | 31 | [Forge · jdforsythe](https://tashan.sh/capability/plugin-jdforsythe-forge-forge.html) | 41 | 149 ★ | active |
-| 32 | [Atelier Pipeline](https://tashan.sh/capability/plugin-robertsfeir-atelier-pipeline-atelier-pipeline.html) | 40 | 23 ★ | active |
-| 33 | [Composio](https://tashan.sh/capability/plugin-composiohq-composio-plugin-cc-composio-mcp.html) | 40 | 7 ★ | active |
-| 34 | [LLM Gateway](https://tashan.sh/capability/plugin-verivus-oss-llm-cli-gateway-llm-gateway.html) | 40 | 10 ★ | active |
-| 35 | [Agent Social](https://tashan.sh/capability/plugin-2389-research-mcp-socialmedia-mcp-agent-social.html) | 40 | 14 ★ | active |
+| 32 | [Composio](https://tashan.sh/capability/plugin-composiohq-composio-plugin-cc-composio-mcp.html) | 40 | 7 ★ | active |
+| 33 | [LLM Gateway](https://tashan.sh/capability/plugin-verivus-oss-llm-cli-gateway-llm-gateway.html) | 40 | 10 ★ | active |
+| 34 | [Agent Social](https://tashan.sh/capability/plugin-2389-research-mcp-socialmedia-mcp-agent-social.html) | 40 | 14 ★ | active |
+| 35 | [Atelier Pipeline](https://tashan.sh/capability/plugin-robertsfeir-atelier-pipeline-atelier-pipeline.html) | 39 | 23 ★ | active |
 | 36 | [Concordia Protocol](https://tashan.sh/capability/plugin-eriknewton-concordia-protocol-concordia-protocol.html) | 37 | 3 ★ | active |
 | 37 | [Claudelance Worker](https://tashan.sh/capability/plugin-yeheskieltame-claudelance-claudelance-worker.html) | 37 | 4 ★ | active |
 | 38 | [Mnemopay](https://tashan.sh/capability/plugin-mnemopay-mnemopay-sdk-mnemopay.html) | 36 | 6 ★ | active |
 | 39 | [Jetty](https://tashan.sh/capability/plugin-jettyio-jettyio-skills-jetty.html) | 36 | 3 ★ | active |
 | 40 | [Sema](https://tashan.sh/capability/plugin-emergent-wisdom-sema-sema.html) | 35 | 9 ★ | active |
 
-Showing the top 40 of 524. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
+Showing the top 40 of 518. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
 
 ## What these numbers are not
 

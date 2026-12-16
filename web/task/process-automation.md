@@ -16,7 +16,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 43 | 381 ★ | active |
 | 4 | [Imessage · linq-team](https://tashan.sh/capability/plugin-linq-team-claude-code-imessage-channel-imessage.html) | 42 | 24 ★ | active |
 | 5 | [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) | 85 | 1.2m/wk | active |
-| 6 | [N8n](https://tashan.sh/capability/pkg-n8n-mcp.html) | 76 | 54k/wk | active |
+| 6 | [N8n](https://tashan.sh/capability/pkg-n8n-mcp.html) | 77 | 40k/wk | active |
 | 7 | [Bunqueue](https://tashan.sh/capability/pkg-bunqueue.html) | 73 | 7k/wk | active |
 | 8 | [Open Computer Use](https://tashan.sh/capability/pkg-open-computer-use.html) | 72 | 8k/wk | active |
 | 9 | [Nvidia Skills](https://tashan.sh/capability/plugin-nvidia-skills-nvidia-skills.html) | 65 | 3k ★ | active |

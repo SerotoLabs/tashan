@@ -48,9 +48,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Rebase](https://tashan.sh/capability/pkg-rebasepro-mcp.html) | 65 | 745/wk | active |
 | 36 | [Neosql](https://tashan.sh/capability/pkg-neosql-mcp.html) | 64 | 595/wk | active |
 | 37 | [Querymoat](https://tashan.sh/capability/pkg-querymoat-mcp.html) | 63 | 944/wk | active |
-| 38 | [Sashido](https://tashan.sh/capability/pkg-sashido-mcp-server.html) | 63 | 226/wk | active |
-| 39 | [Querith](https://tashan.sh/capability/pkg-querith.html) | 62 | 790/wk | active |
-| 40 | [Stoolap](https://tashan.sh/capability/pkg-stoolap-mcp.html) | 61 | 415/wk | active |
+| 38 | [Pivulo](https://tashan.sh/capability/pkg-pivulo.html) | 63 | 563/wk | active |
+| 39 | [Sashido](https://tashan.sh/capability/pkg-sashido-mcp-server.html) | 63 | 226/wk | active |
+| 40 | [Querith](https://tashan.sh/capability/pkg-querith.html) | 62 | 790/wk | active |
 
 Showing the top 40 of 85. The full ranked shelf is at https://tashan.sh/task/database-access.html.
 

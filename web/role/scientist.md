@@ -33,7 +33,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 20 | [Sap Hana Ml](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-hana-ml.html) | 42 | 1 marketplaces | — |
 | 21 | [Supply Chain Skills](https://tashan.sh/capability/plugin-kishorkukreja-awesome-supply-chain-supply-chain-skills.html) | 44 | 51 ★ | stable |
 | 22 | [K Dense AI Scientific Agent Skills](https://tashan.sh/capability/plugin-k-dense-ai-scientific-agent-skills-k-dense-ai-scientific-agent-skills.html) | 71 | 45k ★ | active |
-| 23 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 61 | 501/wk | active |
+| 23 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 61 | 442/wk | active |
 | 24 | [Biodata](https://tashan.sh/capability/pkg-biodata-mcp.html) | 51 | 109/wk | active |
 | 25 | [science fair audit Audit](https://tashan.sh/capability/pkg-mrfentmen-science-fair-audit-mcp.html) | 49 | 84/wk | active |
 | 26 | [Scios Skill](https://tashan.sh/capability/pkg-scios-skill.html) | 43 | 243/wk | active |

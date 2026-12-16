@@ -16,8 +16,8 @@ Ranked by tashan's tashan score — computed from npm downloads, release cadence
 | 2 | memory | 97.0 | — | 240k/wk |
 | 3 | @supabase/mcp-server-supabase | 97.0 | solid | 139k/wk |
 | 4 | @upstash/context7 | 97.0 | deep | 1.8M/wk |
-| 5 | everything | 92.0 | — | 329k/wk |
-| 6 | sequential-thinking | 91.0 | — | 273k/wk |
+| 5 | sequential-thinking | 94.0 | — | 177k/wk |
+| 6 | everything | 92.0 | — | 329k/wk |
 | 7 | firecrawl | 91.0 | solid | 73k/wk |
 | 8 | chrome-devtools | 89.0 | deep | 3.3M/wk |
 | 9 | hostinger-api | 89.0 | deep | 214k/wk |

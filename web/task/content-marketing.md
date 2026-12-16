@@ -32,9 +32,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Socialclaw](https://tashan.sh/capability/pkg-socialclaw.html) | 42 | 242/wk | active |
 | 20 | [Rolli](https://tashan.sh/capability/pkg-rolli-mcp.html) | 38 | 148/wk | abandoned |
 | 21 | [Socialcrawl](https://tashan.sh/capability/pkg-socialcrawl-mcp.html) | 37 | 133/wk | active |
-| 22 | [Posteverywhere](https://tashan.sh/capability/pkg-posteverywhere-mcp.html) | 37 | 98/wk | active |
-| 23 | [Makers Page](https://tashan.sh/capability/pkg-makers-page-mcp.html) | not scored | 0/wk | abandoned |
-| 24 | [Marketing Skills](https://tashan.sh/capability/plugin-coreyhaines31-marketingskills-marketing-skills.html) | 71 | 51k ★ | active |
+| 22 | [Makers Page](https://tashan.sh/capability/pkg-makers-page-mcp.html) | not scored | 0/wk | abandoned |
+| 23 | [Marketing Skills](https://tashan.sh/capability/plugin-coreyhaines31-marketingskills-marketing-skills.html) | 71 | 51k ★ | active |
+| 24 | [Feima Design](https://tashan.sh/capability/pkg-feimacode-open-design-agent-kit-mcp.html) | 71 | 3k/wk | active |
 | 25 | [Apinoa](https://tashan.sh/capability/pkg-apinoa-mcp.html) | 68 | 2k/wk | active |
 | 26 | [Bundlesocial](https://tashan.sh/capability/pkg-bundlesocial-mcp.html) | 68 | 1k/wk | active |
 | 27 | [Fetch · kazuph](https://tashan.sh/capability/pkg-kazuph-mcp-fetch.html) | 66 | 1k/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Persuasion Taxonomy](https://tashan.sh/capability/pkg-coppica-persuasion-mcp.html) | 46 | 282/wk | active |
 | 40 | [Planvortex](https://tashan.sh/capability/pkg-planvortex-mcp.html) | 45 | 157/wk | active |
 
-Showing the top 40 of 56. The full ranked shelf is at https://tashan.sh/task/content-marketing.html.
+Showing the top 40 of 55. The full ranked shelf is at https://tashan.sh/task/content-marketing.html.
 
 ## What these numbers are not
 

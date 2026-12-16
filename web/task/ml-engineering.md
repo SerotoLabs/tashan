@@ -18,7 +18,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Gate402](https://tashan.sh/capability/pkg-gate402-mcp.html) | 41 | 234/wk | active |
 | 6 | [AI Hub Models](https://tashan.sh/capability/plugin-qualcomm-ai-hub-models-ai-hub-models.html) | 65 | 1k ★ | active |
 | 7 | [Opennodes](https://tashan.sh/capability/pkg-opennodes-cli.html) | 60 | 272/wk | active |
-| 8 | [Sparkrun](https://tashan.sh/capability/plugin-spark-arena-sparkrun-sparkrun.html) | 57 | 449 ★ | active |
+| 8 | [Sparkrun](https://tashan.sh/capability/plugin-spark-arena-sparkrun-sparkrun.html) | 56 | 449 ★ | active |
 | 9 | [Tokcalc](https://tashan.sh/capability/pkg-tokcalc-mcp-server.html) | 49 | 107/wk | active |
 | 10 | [Gemini · houtini](https://tashan.sh/capability/pkg-houtini-gemini-mcp.html) | 47 | 368/wk | active |
 | 11 | [Drifts](https://tashan.sh/capability/pkg-mcp-drifts.html) | 47 | 290/wk | active |

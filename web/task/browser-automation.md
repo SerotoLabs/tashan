@@ -18,7 +18,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Chrome DevTools Axi](https://tashan.sh/capability/pkg-chrome-devtools-axi.html) | 69 | 8k/wk | active |
 | 6 | [Browser Harness](https://tashan.sh/capability/plugin-browser-use-browser-harness-browser-harness.html) | 67 | 16k ★ | active |
 | 7 | [Subtext](https://tashan.sh/capability/plugin-fullstorydev-subtext-subtext.html) | 47 | 64 ★ | active |
-| 8 | [Tap](https://tashan.sh/capability/pkg-taprun-cli.html) | 44 | 282/wk | active |
+| 8 | [Tap · @taprun](https://tashan.sh/capability/pkg-taprun-cli.html) | 44 | 282/wk | active |
 | 9 | [Browser Use](https://tashan.sh/capability/plugin-browser-use-plugins-browser-use.html) | 37 | 7 ★ | active |
 | 10 | [Jobpilot](https://tashan.sh/capability/plugin-suxrobgm-jobpilot-jobpilot.html) | 34 | 38 ★ | active |
 | 11 | [Realbrowser](https://tashan.sh/capability/plugin-darkamenosa-realbrowser-realbrowser.html) | 32 | 57 ★ | active |
@@ -46,13 +46,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 33 | [Camoufox · RobithYusuf](https://tashan.sh/capability/pkg-mcp-camoufox.html) | 42 | 83/wk | active |
 | 34 | [Playwright · executeautomation](https://tashan.sh/capability/pkg-executeautomation-playwright-mcp-server.html) | 71 | 13k/wk | stable |
 | 35 | [Stock SDK](https://tashan.sh/capability/pkg-stock-sdk.html) | 70 | 3k/wk | active |
-| 36 | [Vibium](https://tashan.sh/capability/pkg-vibium.html) | 64 | 1k/wk | active |
+| 36 | [Vibium](https://tashan.sh/capability/pkg-vibium.html) | 66 | 2k/wk | active |
 | 37 | [Cloakbrowser](https://tashan.sh/capability/pkg-cloakbrowser-mcp.html) | 47 | 231/wk | active |
 | 38 | [Camofox Browser](https://tashan.sh/capability/pkg-camofox-browser.html) | 46 | 298/wk | active |
 | 39 | [Mcpbrowser](https://tashan.sh/capability/pkg-mcpbrowser.html) | 46 | 297/wk | active |
 | 40 | [Cbrowser](https://tashan.sh/capability/pkg-cbrowser.html) | 46 | 265/wk | active |
 
-Showing the top 40 of 168. The full ranked shelf is at https://tashan.sh/task/browser-automation.html.
+Showing the top 40 of 163. The full ranked shelf is at https://tashan.sh/task/browser-automation.html.
 
 ## What these numbers are not
 

@@ -52,7 +52,7 @@ Ranked by the tashan score
 | 39 | [Eurostar Fare Research](https://tashan.sh/capability/pkg-openanysi-eurostar-fare-research-mcp.html) | 65 | 409/wk | active |
 | 40 | [Weibo Topic Research](https://tashan.sh/capability/pkg-openanysi-weibo-topic-research-mcp.html) | 65 | 409/wk | active |
 
-Showing the top 40 of 408. The full ranked shelf is at https://tashan.sh/category/search.html.
+Showing the top 40 of 414. The full ranked shelf is at https://tashan.sh/category/search.html.
 
 ## What these numbers are not
 

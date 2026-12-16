@@ -30,20 +30,20 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Xing Jobs Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-xing-jobs-scraper.html) | 63 | 1k/wk | active |
 | 18 | [Hn Who Is Hiring Jobs](https://tashan.sh/capability/pkg-mambalabsdev-mcp-hn-who-is-hiring-jobs.html) | 63 | 1k/wk | active |
 | 19 | [Employed by Guaq AI](https://tashan.sh/capability/pkg-employed-mcp.html) | 61 | 501/wk | active |
-| 20 | [Sanctions List Screening](https://tashan.sh/capability/pkg-mambalabsdev-mcp-sanctions-list-screening.html) | 61 | 346/wk | active |
-| 21 | [Anton](https://tashan.sh/capability/pkg-udondan-anton.html) | 61 | 341/wk | active |
-| 22 | [Remote Job Boards Feed](https://tashan.sh/capability/pkg-mambalabsdev-mcp-remote-job-boards-feed.html) | 58 | 440/wk | active |
-| 23 | [Cutshort Jobs Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-cutshort-jobs-scraper.html) | 58 | 394/wk | active |
+| 20 | [Cutshort Jobs Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-cutshort-jobs-scraper.html) | 61 | 379/wk | active |
+| 21 | [Sanctions List Screening](https://tashan.sh/capability/pkg-mambalabsdev-mcp-sanctions-list-screening.html) | 61 | 346/wk | active |
+| 22 | [Anton](https://tashan.sh/capability/pkg-udondan-anton.html) | 61 | 341/wk | active |
+| 23 | [Remote Job Boards Feed](https://tashan.sh/capability/pkg-mambalabsdev-mcp-remote-job-boards-feed.html) | 58 | 440/wk | active |
 | 24 | [Unified B2B ATS Jobs Scraper & MCP (Greenhouse, Workday, Lever, Ashby) | RevClamp TalentPulse](https://tashan.sh/capability/pkg-revclamp-unified-ats-jobs-mcp.html) | 58 | 196/wk | active |
 | 25 | [Himalayas Remote Jobs](https://tashan.sh/capability/pkg-himalayas-mcp.html) | 58 | 335/wk | active |
 | 26 | [Interview Star Prep Tracker](https://tashan.sh/capability/pkg-mrfentmen-interview-star-prep-mcp.html) | 55 | 377/wk | active |
-| 27 | [Hluaguo Learn Faster Kit](https://tashan.sh/capability/plugin-hluaguo-learn-faster-kit-hluaguo-learn-faster-kit.html) | 55 | 411 ★ | active |
-| 28 | [Hexacore Agent](https://tashan.sh/capability/pkg-hexacore-agent.html) | 55 | 204/wk | active |
-| 29 | [Payperscreen](https://tashan.sh/capability/pkg-payperscreen-mcp.html) | 54 | 153/wk | active |
-| 30 | [Tex402](https://tashan.sh/capability/pkg-tex402-mcp.html) | 54 | 200/wk | active |
-| 31 | [Remote Jobs](https://tashan.sh/capability/pkg-at-jobicy-mcp.html) | 54 | 154/wk | active |
-| 32 | [Indeed](https://tashan.sh/capability/pkg-hasdata-indeed-mcp.html) | 52 | 155/wk | active |
-| 33 | [ArcBounty](https://tashan.sh/capability/pkg-arcbounty-mcp.html) | 51 | 400/wk | active |
+| 27 | [Hexacore Agent](https://tashan.sh/capability/pkg-hexacore-agent.html) | 55 | 204/wk | active |
+| 28 | [Payperscreen](https://tashan.sh/capability/pkg-payperscreen-mcp.html) | 54 | 153/wk | active |
+| 29 | [Tex402](https://tashan.sh/capability/pkg-tex402-mcp.html) | 54 | 200/wk | active |
+| 30 | [Remote Jobs](https://tashan.sh/capability/pkg-at-jobicy-mcp.html) | 54 | 154/wk | active |
+| 31 | [Hluaguo Learn Faster Kit](https://tashan.sh/capability/plugin-hluaguo-learn-faster-kit-hluaguo-learn-faster-kit.html) | 54 | 411 ★ | active |
+| 32 | [ArcBounty](https://tashan.sh/capability/pkg-arcbounty-mcp.html) | 52 | 282/wk | active |
+| 33 | [Indeed](https://tashan.sh/capability/pkg-hasdata-indeed-mcp.html) | 52 | 155/wk | active |
 | 34 | [resume screen compare Compare](https://tashan.sh/capability/pkg-mrfentmen-resume-screen-compare-mcp.html) | 50 | 100/wk | active |
 | 35 | [onboarding plan guide Guide](https://tashan.sh/capability/pkg-mrfentmen-onboarding-plan-guide-mcp.html) | 50 | 97/wk | active |
 | 36 | [resume screen audit Audit](https://tashan.sh/capability/pkg-mrfentmen-resume-screen-audit-mcp.html) | 49 | 90/wk | active |

@@ -14,14 +14,14 @@ Ranked by the tashan score
 | 1 | [Supabase](https://tashan.sh/capability/pkg-supabase-mcp-server-supabase.html) | 97 | 139k/wk | active |
 | 2 | [Dbhub](https://tashan.sh/capability/pkg-bytebase-dbhub.html) | 84 | 343k/wk | active |
 | 3 | [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server.html) | 84 | 256k/wk | active |
-| 4 | [Pi Mnemopi](https://tashan.sh/capability/pkg-oh-my-pi-pi-mnemopi.html) | 79 | 418k/wk | active |
-| 5 | [Runtime Cloud](https://tashan.sh/capability/pkg-withruntime.html) | 77 | 29k/wk | active |
-| 6 | [Runpod](https://tashan.sh/capability/pkg-runpod-mcp-server.html) | 76 | 5k/wk | active |
-| 7 | [Add](https://tashan.sh/capability/pkg-add-mcp.html) | 75 | 634k/wk | active |
-| 8 | [Dynoxide](https://tashan.sh/capability/pkg-dynoxide.html) | 75 | 28k/wk | active |
-| 9 | [Cloud Run](https://tashan.sh/capability/pkg-google-cloud-cloud-run-mcp.html) | 75 | 18k/wk | active |
-| 10 | [Mbcli](https://tashan.sh/capability/pkg-mightybot-mbcli.html) | 74 | 6k/wk | active |
-| 11 | [Agent Swarm](https://tashan.sh/capability/pkg-desplega-ai-agent-swarm.html) | 74 | 5k/wk | active |
+| 4 | [Agent Swarm](https://tashan.sh/capability/pkg-desplega-ai-agent-swarm.html) | 80 | 24k/wk | active |
+| 5 | [Pi Mnemopi](https://tashan.sh/capability/pkg-oh-my-pi-pi-mnemopi.html) | 79 | 418k/wk | active |
+| 6 | [Runtime Cloud](https://tashan.sh/capability/pkg-withruntime.html) | 77 | 29k/wk | active |
+| 7 | [Runpod](https://tashan.sh/capability/pkg-runpod-mcp-server.html) | 76 | 5k/wk | active |
+| 8 | [Add](https://tashan.sh/capability/pkg-add-mcp.html) | 75 | 634k/wk | active |
+| 9 | [Dynoxide](https://tashan.sh/capability/pkg-dynoxide.html) | 75 | 28k/wk | active |
+| 10 | [Cloud Run](https://tashan.sh/capability/pkg-google-cloud-cloud-run-mcp.html) | 75 | 18k/wk | active |
+| 11 | [Mbcli](https://tashan.sh/capability/pkg-mightybot-mbcli.html) | 74 | 6k/wk | active |
 | 12 | [Connect](https://tashan.sh/capability/pkg-quidli-connect-mcp.html) | 74 | 3k/wk | active |
 | 13 | [Dataverse](https://tashan.sh/capability/pkg-microsoft-dataverse.html) | 73 | 4k/wk | active |
 | 14 | [Dbx App](https://tashan.sh/capability/pkg-dbx-app-mcp-server.html) | 72 | 8k/wk | active |
@@ -52,7 +52,7 @@ Ranked by the tashan score
 | 39 | [Nuthatch](https://tashan.sh/capability/pkg-nuthatch-indexer.html) | 65 | 1k/wk | active |
 | 40 | [Cloud Fs](https://tashan.sh/capability/pkg-nogoo9-mcp-server-cloud-fs.html) | 65 | 783/wk | active |
 
-Showing the top 40 of 379. The full ranked shelf is at https://tashan.sh/category/database.html.
+Showing the top 40 of 383. The full ranked shelf is at https://tashan.sh/category/database.html.
 
 ## What these numbers are not
 
