@@ -28,15 +28,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Visa](https://tashan.sh/capability/pkg-visa-cli.html) | 73 | 3k/wk | active |
 | 16 | [Agent Wallet](https://tashan.sh/capability/pkg-keyban-cli.html) | 71 | 680/wk | active |
 | 17 | [Accord](https://tashan.sh/capability/pkg-getaccord-mcp.html) | 69 | 2k/wk | active |
-| 18 | [1c Odata](https://tashan.sh/capability/pkg-1c-odata-mcp.html) | 69 | 1k/wk | active |
-| 19 | [Paydlux](https://tashan.sh/capability/pkg-paydlux-agent.html) | 69 | 1k/wk | active |
-| 20 | [Nirium](https://tashan.sh/capability/pkg-nirium-mcp.html) | 69 | 837/wk | active |
-| 21 | [Reseeko verification](https://tashan.sh/capability/pkg-reseeko-mcp.html) | 67 | 1k/wk | active |
-| 22 | [Earmark](https://tashan.sh/capability/pkg-earmark-chat-mcp.html) | 65 | 1k/wk | active |
-| 23 | [Duplicate Invoice & Expense Report · InvoSift](https://tashan.sh/capability/pkg-invoice-duplicate-expense-report-invosift-mcp.html) | 64 | 816/wk | active |
-| 24 | [Paymos](https://tashan.sh/capability/pkg-paymos-mcp.html) | 64 | 754/wk | active |
-| 25 | [Gloam](https://tashan.sh/capability/pkg-gloamtrade-mcp.html) | 64 | 672/wk | active |
-| 26 | [Stables](https://tashan.sh/capability/pkg-stables-mcp-server.html) | 64 | 501/wk | active |
+| 18 | [Gloam](https://tashan.sh/capability/pkg-gloamtrade-mcp.html) | 69 | 1k/wk | active |
+| 19 | [1c Odata](https://tashan.sh/capability/pkg-1c-odata-mcp.html) | 69 | 1k/wk | active |
+| 20 | [Paydlux](https://tashan.sh/capability/pkg-paydlux-agent.html) | 69 | 1k/wk | active |
+| 21 | [Nirium](https://tashan.sh/capability/pkg-nirium-mcp.html) | 69 | 463/wk | active |
+| 22 | [Reseeko verification](https://tashan.sh/capability/pkg-reseeko-mcp.html) | 67 | 1k/wk | active |
+| 23 | [Earmark](https://tashan.sh/capability/pkg-earmark-chat-mcp.html) | 65 | 1k/wk | active |
+| 24 | [Duplicate Invoice & Expense Report · InvoSift](https://tashan.sh/capability/pkg-invoice-duplicate-expense-report-invosift-mcp.html) | 63 | 816/wk | active |
+| 25 | [Paymos](https://tashan.sh/capability/pkg-paymos-mcp.html) | 63 | 754/wk | active |
+| 26 | [Stables](https://tashan.sh/capability/pkg-stables-mcp-server.html) | 63 | 501/wk | active |
 | 27 | [Heleket invoice archive](https://tashan.sh/capability/pkg-mcp-heleket-invoice-archive.html) | 62 | 670/wk | active |
 | 28 | [EdgeRail](https://tashan.sh/capability/pkg-edgerailmcp.html) | 62 | 669/wk | active |
 | 29 | [Japan Corporate Number & Invoice Check](https://tashan.sh/capability/pkg-sugukuru-mcp-houjin-bangou.html) | 62 | 440/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Cigalpay](https://tashan.sh/capability/pkg-cigalpay-mcp.html) | 52 | 108/wk | active |
 | 40 | [Agentcash](https://tashan.sh/capability/pkg-agentcash.html) | 50 | 2k/wk | active |
 
-Showing the top 40 of 82. The full ranked shelf is at https://tashan.sh/task/bookkeeping.html.
+Showing the top 40 of 80. The full ranked shelf is at https://tashan.sh/task/bookkeeping.html.
 
 ## What these numbers are not
 

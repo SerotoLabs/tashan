@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Anki](https://tashan.sh/capability/pkg-ankimcp-anki-mcp-server.html) | 79 | 2k/wk | active |
-| 2 | [Guide · OriNachum](https://tashan.sh/capability/plugin-orinachum-onboarding-claude-code-guide.html) | 45 | 117 ★ | active |
+| 2 | [Guide · OriNachum](https://tashan.sh/capability/plugin-orinachum-onboarding-claude-code-guide.html) | 47 | 117 ★ | stable |
 | 3 | [Campus CLI](https://tashan.sh/capability/pkg-campus-cli.html) | 39 | 50/wk | active |
 | 4 | [Claude English Buddy](https://tashan.sh/capability/plugin-xiaolai-claude-english-buddy-for-claude-claude-english-buddy.html) | 34 | 26 ★ | abandoned |
 | 5 | [Gogcli MCP Classroom](https://tashan.sh/capability/pkg-gogcli-mcp-classroom.html) | 48 | 226/wk | active |
@@ -25,8 +25,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [onboarding plan guide Guide](https://tashan.sh/capability/pkg-mrfentmen-onboarding-plan-guide-mcp.html) | 50 | 97/wk | active |
 | 13 | [onboarding plan audit Audit](https://tashan.sh/capability/pkg-mrfentmen-onboarding-plan-audit-mcp.html) | 48 | 74/wk | active |
 | 14 | [Sage](https://tashan.sh/capability/plugin-0-bscode-sage-sage.html) | 44 | 3 ★ | active |
-| 15 | [Coding Cs Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-coding-cs-bundle.html) | 43 | 1 marketplaces | active |
-| 16 | [Language Learning Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-language-learning-bundle.html) | 43 | 1 marketplaces | active |
+| 15 | [Coding Cs Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-coding-cs-bundle.html) | 42 | 1 marketplaces | active |
+| 16 | [Language Learning Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-language-learning-bundle.html) | 42 | 1 marketplaces | active |
 | 17 | [StudioMeyer Academy](https://tashan.sh/capability/pkg-mcp-academy.html) | 42 | 330/wk | active |
 | 18 | [Smarter Weather Developer Onboarding](https://tashan.sh/capability/pkg-smarterweather-mcp-onboarding.html) | 42 | 212/wk | active |
 | 19 | [Merekit](https://tashan.sh/capability/pkg-merekit-cli.html) | 42 | 81/wk | active |

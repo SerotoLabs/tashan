@@ -11,8 +11,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [AI Context](https://tashan.sh/capability/pkg-vibgrate-cli.html) | 69 | 1k/wk | active |
-| 2 | [Agent Nuvira](https://tashan.sh/capability/pkg-agent-nuvira.html) | 72 | 4k/wk | active |
+| 1 | [AI Context](https://tashan.sh/capability/pkg-vibgrate-cli.html) | 68 | 1k/wk | active |
+| 2 | [Agent Nuvira](https://tashan.sh/capability/pkg-agent-nuvira.html) | 71 | 4k/wk | active |
 | 3 | [Gyoshu](https://tashan.sh/capability/plugin-yeachan-heo-my-jogyo-gyoshu.html) | 49 | 240 ★ | stable |
 | 4 | [Tuning Engines - Governed AI Runtime](https://tashan.sh/capability/pkg-tuningengines-cli.html) | 44 | 241/wk | active |
 | 5 | [Gate402](https://tashan.sh/capability/pkg-gate402-mcp.html) | 41 | 234/wk | active |

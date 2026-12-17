@@ -27,11 +27,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 44 | 191 ★ | active |
 | 6 | [Kiwoom Securities](https://tashan.sh/capability/pkg-kiwoom-mcp-server.html) | 42 | 92/wk | active |
 | 7 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 41 | 13 ★ | active |
-| 8 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 40 | 3 ★ | active |
-| 9 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 40 | 10 ★ | active |
-| 10 | [Ideonomy](https://tashan.sh/capability/plugin-latentwill-ideonomy-skill-ideonomy.html) | 40 | 39 ★ | abandoned |
+| 8 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 40 | 10 ★ | active |
+| 9 | [Ideonomy](https://tashan.sh/capability/plugin-latentwill-ideonomy-skill-ideonomy.html) | 40 | 39 ★ | abandoned |
+| 10 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 39 | 3 ★ | active |
 | 11 | [Specrails](https://tashan.sh/capability/plugin-fjpulidop-specrails-core-specrails.html) | 39 | 9 ★ | active |
-| 12 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 39 | 6 ★ | active |
+| 12 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 38 | 6 ★ | active |
 | 13 | [Mangrovetrader](https://tashan.sh/capability/plugin-mangrovetechnologies-mangrove-trader-plugin-mangrovetrader.html) | 36 | 3 ★ | active |
 | 14 | [Dominion Flow](https://tashan.sh/capability/plugin-thierryn-fire-flow-dominion-flow.html) | 32 | 77 ★ | active |
 | 15 | [Astravue](https://tashan.sh/capability/plugin-astravueorg-astravue-mcp-server-astravue.html) | 32 | 12 ★ | abandoned |
@@ -61,7 +61,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Eurostat](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 43 | 214/wk | active |
 | 40 | [Naksha Studio](https://tashan.sh/capability/plugin-adityaraj0421-naksha-studio-naksha-studio.html) | 43 | 302 ★ | active |
 
-Showing the top 40 of 212. The full ranked shelf is at https://tashan.sh/role/pm.html.
+Showing the top 40 of 209. The full ranked shelf is at https://tashan.sh/role/pm.html.
 
 ## What these numbers are not
 

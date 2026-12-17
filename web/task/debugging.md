@@ -16,13 +16,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Execbro](https://tashan.sh/capability/pkg-execbro.html) | 70 | 2k/wk | active |
 | 4 | [Noosphere](https://tashan.sh/capability/plugin-jinning6-noosphere-noosphere.html) | 45 | 18 ★ | active |
 | 5 | [Superpowers](https://tashan.sh/capability/plugin-obra-superpowers-superpowers.html) | 72 | 269k ★ | active |
-| 6 | [Teamcity CLI](https://tashan.sh/capability/plugin-jetbrains-teamcity-cli-teamcity-cli.html) | 53 | 119 ★ | active |
+| 6 | [Teamcity CLI](https://tashan.sh/capability/plugin-jetbrains-teamcity-cli-teamcity-cli.html) | 52 | 119 ★ | active |
 | 7 | [Domscribe](https://tashan.sh/capability/plugin-patchorbit-domscribe-domscribe.html) | 47 | 179 ★ | active |
 | 8 | [Rn DevTools Hub](https://tashan.sh/capability/pkg-rn-devtools-hub.html) | 47 | 207/wk | active |
 | 9 | [Tricorder](https://tashan.sh/capability/plugin-tweag-tricorder-tricorder.html) | 45 | 38 ★ | active |
-| 10 | [Mirrord Agent Skills](https://tashan.sh/capability/plugin-metalbear-co-skills-mirrord-agent-skills.html) | 43 | 21 ★ | active |
-| 11 | [Meta VR](https://tashan.sh/capability/plugin-meta-quest-agentic-tools-meta-vr.html) | 34 | 156 ★ | active |
-| 12 | [Kernel Vuln Analyzer](https://tashan.sh/capability/plugin-winmin-kernel-vuln-analyzer-kernel-vuln-analyzer.html) | 33 | 39 ★ | active |
+| 10 | [Mirrord Agent Skills](https://tashan.sh/capability/plugin-metalbear-co-skills-mirrord-agent-skills.html) | 42 | 21 ★ | active |
+| 11 | [Meta VR](https://tashan.sh/capability/plugin-meta-quest-agentic-tools-meta-vr.html) | 33 | 156 ★ | active |
+| 12 | [Kernel Vuln Analyzer](https://tashan.sh/capability/plugin-winmin-kernel-vuln-analyzer-kernel-vuln-analyzer.html) | 32 | 39 ★ | active |
 | 13 | [Flow Studio Power Automate](https://tashan.sh/capability/plugin-ninihen1-power-automate-mcp-skills-flow-studio-power-automate.html) | 32 | 26 ★ | abandoned |
 | 14 | [Testdino](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-testdino.html) | 42 | 1 marketplaces | — |
 | 15 | [Super Claude For Sap](https://tashan.sh/capability/plugin-babamba2-superclaude-for-sap-super-claude-for-sap.html) | 39 | 46 ★ | active |
@@ -31,9 +31,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 18 | [Inspector · mcp-use](https://tashan.sh/capability/pkg-mcp-use-inspector.html) | 84 | 66k/wk | active |
 | 19 | [Mcpjam](https://tashan.sh/capability/pkg-mcpjam-cli.html) | 77 | 20k/wk | active |
 | 20 | [Tondavo](https://tashan.sh/capability/pkg-tondavo.html) | 66 | 1k/wk | active |
-| 21 | [G9browseragent](https://tashan.sh/capability/pkg-g9browseragent.html) | 58 | 377/wk | active |
+| 21 | [G9browseragent](https://tashan.sh/capability/pkg-g9browseragent.html) | 57 | 377/wk | active |
 | 22 | [Source Map Debugger](https://tashan.sh/capability/pkg-srcmap-mcp.html) | 55 | 328/wk | active |
-| 23 | [Metro](https://tashan.sh/capability/pkg-metro-mcp.html) | 49 | 338/wk | active |
+| 23 | [Metro](https://tashan.sh/capability/pkg-metro-mcp.html) | 48 | 338/wk | active |
 | 24 | [Dev Error Explainers](https://tashan.sh/capability/pkg-dev-error-explainers.html) | 46 | 385/wk | active |
 | 25 | [Zotero Dev](https://tashan.sh/capability/pkg-introfini-mcp-server-zotero-dev.html) | 44 | 300/wk | active |
 | 26 | [Service Mesh Debug](https://tashan.sh/capability/plugin-smykla-skalski-sai-service-mesh-debug.html) | 42 | 1 marketplaces | — |

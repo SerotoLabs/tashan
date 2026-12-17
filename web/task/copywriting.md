@@ -24,7 +24,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Velocms](https://tashan.sh/capability/pkg-velocms-mcp.html) | 41 | 67/wk | active |
 | 12 | [Overgrow](https://tashan.sh/capability/plugin-zhizdev-overgrow-overgrow.html) | 28 | 7 ★ | abandoned |
 | 13 | [Cmskite](https://tashan.sh/capability/pkg-cmskite-mcp.html) | not scored | 58/wk | abandoned |
-| 14 | [Misarblog](https://tashan.sh/capability/pkg-misarblog-mcp.html) | 47 | 161/wk | active |
+| 14 | [Misarblog](https://tashan.sh/capability/pkg-misarblog-mcp.html) | 46 | 161/wk | active |
 
 ## What these numbers are not
 

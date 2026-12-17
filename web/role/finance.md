@@ -17,8 +17,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Revolut X](https://tashan.sh/capability/plugin-revolut-engineering-revolut-x-api-revolut-x.html) | 47 | 49 ★ | active |
 | 5 | [Credyt](https://tashan.sh/capability/plugin-credyt-ai-skills-credyt.html) | 44 | 53 ★ | stable |
 | 6 | [Azure Cost Calculator](https://tashan.sh/capability/plugin-ahmadabdalla-azure-cost-calculator-azure-cost-calculator.html) | 42 | 17 ★ | active |
-| 7 | [Management Consulting](https://tashan.sh/capability/plugin-anotb-management-consulting-plugin-management-consulting.html) | 40 | 43 ★ | active |
-| 8 | [Pigment](https://tashan.sh/capability/plugin-gopigment-ai-plugins-pigment.html) | 39 | 12 ★ | active |
+| 7 | [Pigment](https://tashan.sh/capability/plugin-gopigment-ai-plugins-pigment.html) | 39 | 12 ★ | active |
+| 8 | [Management Consulting](https://tashan.sh/capability/plugin-anotb-management-consulting-plugin-management-consulting.html) | 39 | 43 ★ | active |
 | 9 | [Siigo Pyme](https://tashan.sh/capability/pkg-siigo-pyme-mcp.html) | 38 | 81/wk | active |
 | 10 | [Financial Planner](https://tashan.sh/capability/plugin-cjpatten-canadian-finance-planner-skill-financial-planner.html) | 38 | 43 ★ | active |
 | 11 | [Paddle · paddlehq](https://tashan.sh/capability/plugin-paddlehq-paddle-agent-skills-paddle.html) | 37 | 3 ★ | active |
@@ -29,7 +29,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Slice Global](https://tashan.sh/capability/plugin-global-slice-claude-plugin-slice-global.html) | 34 | 9 ★ | active |
 | 17 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 33 | 45 ★ | active |
 | 18 | [Daloopa](https://tashan.sh/capability/plugin-daloopa-plugin-daloopa.html) | 31 | 7 ★ | active |
-| 19 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 63 | 257k/wk | abandoned |
+| 19 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 62 | 257k/wk | abandoned |
 | 20 | [Tres Finance Plugin](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-tres-finance-plugin.html) | 42 | 1 marketplaces | — |
 | 21 | [Sap Sac Planning](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-sac-planning.html) | 42 | 1 marketplaces | — |
 | 22 | [Carta Cap Table](https://tashan.sh/capability/plugin-carta-plugins-carta-cap-table.html) | 38 | 4 marketplaces | active |
@@ -38,7 +38,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 25 | [Barker Stablecoin Skills](https://tashan.sh/capability/plugin-ybsbarker-barker-stablecoin-skills-barker-stablecoin-skills.html) | 37 | 3 ★ | active |
 | 26 | [Savvly](https://tashan.sh/capability/pkg-savvly-mcp-server.html) | 59 | 339/wk | active |
 | 27 | [Actual](https://tashan.sh/capability/pkg-actual-mcp-server.html) | 70 | 2k/wk | active |
-| 28 | [Nsauditor AI](https://tashan.sh/capability/pkg-nsauditor-ai.html) | 69 | 1k/wk | active |
+| 28 | [Nsauditor AI](https://tashan.sh/capability/pkg-nsauditor-ai.html) | 68 | 1k/wk | active |
 | 29 | [Q402](https://tashan.sh/capability/pkg-quackai-q402-mcp.html) | 65 | 719/wk | active |
 | 30 | [Lunchmoney](https://tashan.sh/capability/pkg-akutishevsky-lunchmoney-mcp.html) | 57 | 378/wk | active |
 | 31 | [Yahoo Finance](https://tashan.sh/capability/pkg-yahoo-finance-mcp-server.html) | 41 | 262/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Zola](https://tashan.sh/capability/pkg-zola-mcp.html) | 42 | 142/wk | active |
 | 40 | [Trustcard](https://tashan.sh/capability/pkg-mcp-trustcard.html) | 40 | 177/wk | active |
 
-Showing the top 40 of 262. The full ranked shelf is at https://tashan.sh/role/finance.html.
+Showing the top 40 of 258. The full ranked shelf is at https://tashan.sh/role/finance.html.
 
 ## What these numbers are not
 

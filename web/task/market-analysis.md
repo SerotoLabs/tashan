@@ -13,7 +13,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Kiwoom Securities](https://tashan.sh/capability/pkg-kiwoom-mcp-server.html) | 42 | 92/wk | active |
 | 2 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 41 | 13 ★ | active |
-| 3 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 39 | 6 ★ | active |
+| 3 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 38 | 6 ★ | active |
 | 4 | [Mangrovetrader](https://tashan.sh/capability/plugin-mangrovetechnologies-mangrove-trader-plugin-mangrovetrader.html) | 36 | 3 ★ | active |
 | 5 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 75 | 2k/wk | active |
 | 6 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 68 | 54k ★ | active |
@@ -21,8 +21,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 8 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 47 | 18 ★ | active |
 | 9 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 46 | 256/wk | active |
 | 10 | [Eurostat](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 43 | 214/wk | active |
-| 11 | [Sui Analytics](https://tashan.sh/capability/pkg-sui-analytics-mcp.html) | 42 | 220/wk | active |
-| 12 | [Llamaventures](https://tashan.sh/capability/pkg-llamaventures-cli.html) | 42 | 125/wk | active |
+| 11 | [Llamaventures](https://tashan.sh/capability/pkg-llamaventures-cli.html) | 42 | 125/wk | active |
+| 12 | [Sui Analytics](https://tashan.sh/capability/pkg-sui-analytics-mcp.html) | 41 | 220/wk | active |
 | 13 | [Alphacouncil Agent](https://tashan.sh/capability/pkg-alphacouncil-agent.html) | 39 | 94/wk | active |
 | 14 | [Parallax](https://tashan.sh/capability/plugin-bencharoenwong-parallax-workflows-parallax.html) | 37 | 3 ★ | active |
 | 15 | [Deepmiro](https://tashan.sh/capability/plugin-kakarot-dev-deepmiro-deepmiro.html) | 34 | 7 ★ | abandoned |

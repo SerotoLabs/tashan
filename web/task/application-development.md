@@ -12,29 +12,29 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [React Native AI DevTools](https://tashan.sh/capability/pkg-react-native-ai-devtools.html) | 73 | 7k/wk | active |
-| 2 | [Ios Simulator](https://tashan.sh/capability/pkg-ios-simulator-mcp.html) | 69 | 6k/wk | active |
+| 2 | [Ios Simulator](https://tashan.sh/capability/pkg-ios-simulator-mcp.html) | 69 | 5k/wk | active |
 | 3 | [Unicli](https://tashan.sh/capability/plugin-yucchiy-unicli-unicli.html) | 51 | 248 ★ | active |
 | 4 | [Growthbook · growthbook](https://tashan.sh/capability/plugin-growthbook-skills-growthbook.html) | 46 | 18 ★ | active |
 | 5 | [Scandit SDK](https://tashan.sh/capability/plugin-scandit-scandit-sdk-skills-scandit-sdk.html) | 42 | 15 ★ | active |
 | 6 | [Asc](https://tashan.sh/capability/pkg-pofky-asc-mcp.html) | 42 | 177/wk | active |
 | 7 | [Suiper](https://tashan.sh/capability/plugin-pivyme-suiperpower-suiper.html) | 41 | 12 ★ | active |
-| 8 | [Tray API](https://tashan.sh/capability/plugin-tray-tecnologia-tray-api-claude-plugin-tray-api.html) | 40 | 13 ★ | active |
-| 9 | [Specrails](https://tashan.sh/capability/plugin-fjpulidop-specrails-core-specrails.html) | 39 | 9 ★ | active |
-| 10 | [Summer](https://tashan.sh/capability/plugin-summerengine-summer-summer.html) | 39 | 32 ★ | active |
+| 8 | [Specrails](https://tashan.sh/capability/plugin-fjpulidop-specrails-core-specrails.html) | 39 | 9 ★ | active |
+| 9 | [Summer](https://tashan.sh/capability/plugin-summerengine-summer-summer.html) | 39 | 32 ★ | active |
+| 10 | [Tray API](https://tashan.sh/capability/plugin-tray-tecnologia-tray-api-claude-plugin-tray-api.html) | 39 | 13 ★ | active |
 | 11 | [Minecraft Java](https://tashan.sh/capability/plugin-chapmanjw-minecraft-java-fabric-claude-plugin-minecraft-java.html) | 38 | 5 ★ | active |
 | 12 | [Nanostack](https://tashan.sh/capability/plugin-garagon-nanostack-nanostack.html) | 36 | 204 ★ | stable |
 | 13 | [Claude Xcindex](https://tashan.sh/capability/plugin-drewalth-claude-xcindex-claude-xcindex.html) | 36 | 3 ★ | active |
 | 14 | [Dominion Flow](https://tashan.sh/capability/plugin-thierryn-fire-flow-dominion-flow.html) | 32 | 77 ★ | active |
 | 15 | [Zoom Plugin](https://tashan.sh/capability/plugin-zoom-zoom-plugin-zoom-plugin.html) | 32 | 5 ★ | active |
-| 16 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 81 | 45k/wk | active |
+| 16 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 80 | 45k/wk | active |
 | 17 | [GraphQL Enhanced](https://tashan.sh/capability/pkg-letoribo-mcp-graphql-enhanced.html) | 78 | 62k/wk | active |
 | 18 | [Mdk](https://tashan.sh/capability/pkg-sap-mdk-mcp-server.html) | 73 | 7k/wk | active |
 | 19 | [Ponytail](https://tashan.sh/capability/plugin-dietrichgebert-ponytail-ponytail.html) | 70 | 90k ★ | active |
-| 20 | [Expo](https://tashan.sh/capability/plugin-expo-skills-expo.html) | 66 | 2k ★ | active |
-| 21 | [Sfmc](https://tashan.sh/capability/pkg-mcp-server-sfmc.html) | 66 | 651/wk | active |
+| 20 | [Sfmc](https://tashan.sh/capability/pkg-mcp-server-sfmc.html) | 66 | 651/wk | active |
+| 21 | [Expo](https://tashan.sh/capability/plugin-expo-skills-expo.html) | 65 | 2k ★ | active |
 | 22 | [Swiftui Expert](https://tashan.sh/capability/plugin-avdlee-swiftui-agent-skill-swiftui-expert.html) | 63 | 3k ★ | active |
-| 23 | [XcodeBuildMCP](https://tashan.sh/capability/pkg-xcodebuildmcp.html) | 63 | 87k/wk | active |
-| 24 | [Dart Flutter](https://tashan.sh/capability/plugin-flutter-agent-plugins-dart-flutter.html) | 61 | 3k ★ | active |
+| 23 | [XcodeBuildMCP](https://tashan.sh/capability/pkg-xcodebuildmcp.html) | 62 | 87k/wk | active |
+| 24 | [Dart Flutter](https://tashan.sh/capability/plugin-flutter-agent-plugins-dart-flutter.html) | 60 | 3k ★ | active |
 | 25 | [Brooks Lint](https://tashan.sh/capability/plugin-hyhmrright-brooks-lint-brooks-lint.html) | 57 | 1k ★ | active |
 | 26 | [Yaver](https://tashan.sh/capability/pkg-yaver-cli.html) | 57 | 898/wk | active |
 | 27 | [Unreal Engine Skills For Claude Code](https://tashan.sh/capability/plugin-epicgames-unreal-engine-skills-for-claude-code-plugin-unreal-engine-skills-for-claude-code.html) | 54 | 157 ★ | active |
@@ -42,9 +42,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 29 | [Apollo Skills](https://tashan.sh/capability/plugin-apollographql-skills-apollo-skills.html) | 53 | 100 ★ | active |
 | 30 | [Laravel API Tool Kit](https://tashan.sh/capability/plugin-ahmedesa-laravel-api-tool-kit-laravel-api-tool-kit.html) | 52 | 532 ★ | stable |
 | 31 | [Auth0](https://tashan.sh/capability/plugin-auth0-agent-skills-auth0.html) | 51 | 40 ★ | active |
-| 32 | [Quarkus Agent](https://tashan.sh/capability/plugin-quarkusio-quarkus-agent-mcp-quarkus-agent.html) | 50 | 45 ★ | active |
-| 33 | [Twilio Developer Kit](https://tashan.sh/capability/plugin-twilio-ai-twilio-developer-kit.html) | 49 | 26 ★ | active |
-| 34 | [Postman · postman-devrel](https://tashan.sh/capability/plugin-postman-devrel-postman-claude-code-plugin-postman.html) | 49 | 34 ★ | active |
+| 32 | [Twilio Developer Kit](https://tashan.sh/capability/plugin-twilio-ai-twilio-developer-kit.html) | 49 | 26 ★ | active |
+| 33 | [Postman · postman-devrel](https://tashan.sh/capability/plugin-postman-devrel-postman-claude-code-plugin-postman.html) | 49 | 34 ★ | active |
+| 34 | [Quarkus Agent](https://tashan.sh/capability/plugin-quarkusio-quarkus-agent-mcp-quarkus-agent.html) | 49 | 45 ★ | active |
 | 35 | [Workos](https://tashan.sh/capability/plugin-workos-skills-workos.html) | 49 | 43 ★ | active |
 | 36 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 48 | 22 ★ | active |
 | 37 | [Mercadopago](https://tashan.sh/capability/plugin-mercadopago-mercadopago-claude-marketplace-mercadopago.html) | 48 | 24 ★ | active |

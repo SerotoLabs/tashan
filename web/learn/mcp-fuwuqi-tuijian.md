@@ -1,7 +1,7 @@
 # How to compare MCP server upkeep and adoption
 
 Canonical: https://tashan.sh/learn/mcp-fuwuqi-tuijian
-Measured: 2026-12-16
+Measured: 2026-12-17
 Source: tashan (https://tashan.sh)
 
 > **Quick answer.** Start with the work you need to do. Compare the candidate servers’ recent releases, measured use and known advisories, then inspect the installation instructions for your host.
@@ -19,7 +19,7 @@ Source: tashan (https://tashan.sh)
 | 7 | firecrawl | 91.0 | solid | 73k/wk |
 | 8 | chrome-devtools | 89.0 | deep | 3.3M/wk |
 | 9 | hostinger-api | 89.0 | deep | 214k/wk |
-| 10 | figma-console | 88.0 | deep | 77k/wk |
+| 10 | figma-console | 87.0 | deep | 39k/wk |
 | 11 | @notionhq/notion-mcp-server | 86.0 | deep | 279k/wk |
 | 12 | kubernetes | 86.0 | solid | 36k/wk |
 

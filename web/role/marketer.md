@@ -25,7 +25,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 43 | 381 ★ | active |
 | 7 | [Kiwoom Securities](https://tashan.sh/capability/pkg-kiwoom-mcp-server.html) | 42 | 92/wk | active |
 | 8 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 41 | 13 ★ | active |
-| 9 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 39 | 6 ★ | active |
+| 9 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 38 | 6 ★ | active |
 | 10 | [Mangrovetrader](https://tashan.sh/capability/plugin-mangrovetechnologies-mangrove-trader-plugin-mangrovetrader.html) | 36 | 3 ★ | active |
 | 11 | [Natural Japanese](https://tashan.sh/capability/plugin-coji-natural-japanese-natural-japanese.html) | 36 | 123 ★ | active |
 | 12 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 75 | 2k/wk | active |
@@ -41,8 +41,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 22 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 46 | 256/wk | active |
 | 23 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 45 | 238 ★ | active |
 | 24 | [Eurostat](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 43 | 214/wk | active |
-| 25 | [Sui Analytics](https://tashan.sh/capability/pkg-sui-analytics-mcp.html) | 42 | 220/wk | active |
-| 26 | [Llamaventures](https://tashan.sh/capability/pkg-llamaventures-cli.html) | 42 | 125/wk | active |
+| 25 | [Llamaventures](https://tashan.sh/capability/pkg-llamaventures-cli.html) | 42 | 125/wk | active |
+| 26 | [Sui Analytics](https://tashan.sh/capability/pkg-sui-analytics-mcp.html) | 41 | 220/wk | active |
 | 27 | [Akii SEO AI Search Optimizer](https://tashan.sh/capability/plugin-akii-technologies-ltd-akii-seo-ai-search-optimizer-akii-seo-ai-search-optimizer.html) | 39 | 73 ★ | stable |
 | 28 | [Alphacouncil Agent](https://tashan.sh/capability/pkg-alphacouncil-agent.html) | 39 | 94/wk | active |
 | 29 | [Parallax](https://tashan.sh/capability/plugin-bencharoenwong-parallax-workflows-parallax.html) | 37 | 3 ★ | active |
@@ -58,7 +58,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [WordPress](https://tashan.sh/capability/pkg-mcp-wordpress.html) | 71 | 3k/wk | active |
 | 40 | [Claude SEO](https://tashan.sh/capability/plugin-agricidaniel-claude-seo-claude-seo.html) | 69 | 12k ★ | active |
 
-Showing the top 40 of 171. The full ranked shelf is at https://tashan.sh/role/marketer.html.
+Showing the top 40 of 169. The full ranked shelf is at https://tashan.sh/role/marketer.html.
 
 ## What these numbers are not
 

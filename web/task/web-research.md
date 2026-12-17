@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 84 | 25k/wk | active |
+| 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 83 | 25k/wk | active |
 | 2 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 71 | 4k/wk | active |
 | 3 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-cli-firecrawl.html) | 55 | 542 ★ | active |
 | 4 | [Redditapis](https://tashan.sh/capability/pkg-redditapis-mcp.html) | 44 | 228/wk | active |
@@ -24,8 +24,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Tavily · tavily-ai](https://tashan.sh/capability/plugin-tavily-ai-skills-tavily.html) | 56 | 433 ★ | stable |
 | 12 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-firecrawl-claude-plugin-firecrawl.html) | 52 | 174 ★ | active |
 | 13 | [Nimble](https://tashan.sh/capability/plugin-nimbleway-agent-skills-nimble.html) | 51 | 50 ★ | active |
-| 14 | [Parallel](https://tashan.sh/capability/plugin-parallel-web-parallel-agent-skills-parallel.html) | 46 | 62 ★ | active |
-| 15 | [Search1api](https://tashan.sh/capability/pkg-search1api-mcp.html) | 46 | 241/wk | active |
+| 14 | [Search1api](https://tashan.sh/capability/pkg-search1api-mcp.html) | 46 | 241/wk | active |
+| 15 | [Parallel](https://tashan.sh/capability/plugin-parallel-web-parallel-agent-skills-parallel.html) | 45 | 62 ★ | active |
 | 16 | [Antigravity · MarcosNahuel](https://tashan.sh/capability/plugin-marcosnahuel-antigravity-plugin-cc-antigravity.html) | 42 | 21 ★ | active |
 | 17 | [Serpapi Claude Plugin](https://tashan.sh/capability/plugin-serpapi-serpapi-claude-plugin-serpapi-claude-plugin.html) | 41 | 13 ★ | active |
 | 18 | [Releases](https://tashan.sh/capability/plugin-buildinternet-releases-cli-releases.html) | 36 | 3 ★ | active |
@@ -40,17 +40,17 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 27 | [Brave Search Skills](https://tashan.sh/capability/plugin-brave-brave-search-skills-brave-search-skills.html) | 48 | 161 ★ | active |
 | 28 | [Tinyfish](https://tashan.sh/capability/plugin-tinyfish-io-tinyfish-web-agent-integrations-tinyfish.html) | 44 | 14 ★ | active |
 | 29 | [Wigolo](https://tashan.sh/capability/pkg-wigolo.html) | 70 | 2k/wk | active |
-| 30 | [Novada](https://tashan.sh/capability/pkg-novada-mcp.html) | 46 | 347/wk | active |
+| 30 | [Novada](https://tashan.sh/capability/pkg-novada-mcp.html) | 45 | 347/wk | active |
 | 31 | [Scavio](https://tashan.sh/capability/pkg-scavio-mcp-server.html) | 42 | 133/wk | active |
-| 32 | [Agent Search](https://tashan.sh/capability/pkg-agent-search-mcp.html) | 41 | 225/wk | active |
-| 33 | [One Search](https://tashan.sh/capability/pkg-one-search-mcp.html) | 41 | 189/wk | active |
-| 34 | [SERPdive Web Search](https://tashan.sh/capability/pkg-serpdive-mcp.html) | 37 | 124/wk | active |
-| 35 | [Firecrawl](https://tashan.sh/capability/pkg-firecrawl-mcp.html) | 91 | 73k/wk | active |
-| 36 | [SearXNG Search](https://tashan.sh/capability/pkg-mcp-searxng.html) | 75 | 17k/wk | active |
-| 37 | [Tavily](https://tashan.sh/capability/pkg-tavily-mcp.html) | 73 | 20k/wk | active |
-| 38 | [Google Surf](https://tashan.sh/capability/pkg-google-surf-mcp.html) | 49 | 326/wk | active |
-| 39 | [Auxiliar](https://tashan.sh/capability/pkg-auxiliar-mcp.html) | 44 | 158/wk | active |
-| 40 | [Vaaya CLI](https://tashan.sh/capability/pkg-vaaya-cli.html) | 43 | 164/wk | active |
+| 32 | [One Search](https://tashan.sh/capability/pkg-one-search-mcp.html) | 41 | 189/wk | active |
+| 33 | [Agent Search](https://tashan.sh/capability/pkg-agent-search-mcp.html) | 40 | 225/wk | active |
+| 34 | [Firecrawl](https://tashan.sh/capability/pkg-firecrawl-mcp.html) | 91 | 73k/wk | active |
+| 35 | [SearXNG Search](https://tashan.sh/capability/pkg-mcp-searxng.html) | 75 | 17k/wk | active |
+| 36 | [Tavily](https://tashan.sh/capability/pkg-tavily-mcp.html) | 73 | 20k/wk | active |
+| 37 | [Google Surf](https://tashan.sh/capability/pkg-google-surf-mcp.html) | 49 | 326/wk | active |
+| 38 | [Auxiliar](https://tashan.sh/capability/pkg-auxiliar-mcp.html) | 44 | 158/wk | active |
+| 39 | [Vaaya CLI](https://tashan.sh/capability/pkg-vaaya-cli.html) | 43 | 164/wk | active |
+| 40 | [Octen](https://tashan.sh/capability/pkg-octen-mcp.html) | 42 | 288/wk | active |
 
 Showing the top 40 of 70. The full ranked shelf is at https://tashan.sh/task/web-research.html.
 

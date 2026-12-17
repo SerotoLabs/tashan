@@ -16,8 +16,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Xing Jobs Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-xing-jobs-scraper.html) | 63 | 1k/wk | active |
 | 4 | [Hn Who Is Hiring Jobs](https://tashan.sh/capability/pkg-mambalabsdev-mcp-hn-who-is-hiring-jobs.html) | 63 | 1k/wk | active |
 | 5 | [Employed by Guaq AI](https://tashan.sh/capability/pkg-employed-mcp.html) | 61 | 501/wk | active |
-| 6 | [Cutshort Jobs Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-cutshort-jobs-scraper.html) | 61 | 379/wk | active |
-| 7 | [Sanctions List Screening](https://tashan.sh/capability/pkg-mambalabsdev-mcp-sanctions-list-screening.html) | 61 | 346/wk | active |
+| 6 | [Cutshort Jobs Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-cutshort-jobs-scraper.html) | 60 | 379/wk | active |
+| 7 | [Sanctions List Screening](https://tashan.sh/capability/pkg-mambalabsdev-mcp-sanctions-list-screening.html) | 60 | 346/wk | active |
 | 8 | [Remote Job Boards Feed](https://tashan.sh/capability/pkg-mambalabsdev-mcp-remote-job-boards-feed.html) | 58 | 440/wk | active |
 | 9 | [Unified B2B ATS Jobs Scraper & MCP (Greenhouse, Workday, Lever, Ashby) | RevClamp TalentPulse](https://tashan.sh/capability/pkg-revclamp-unified-ats-jobs-mcp.html) | 58 | 196/wk | active |
 | 10 | [Interview Star Prep Tracker](https://tashan.sh/capability/pkg-mrfentmen-interview-star-prep-mcp.html) | 55 | 377/wk | active |
@@ -27,8 +27,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 14 | [Glassdoor](https://tashan.sh/capability/pkg-hasdata-glassdoor-mcp.html) | 48 | 109/wk | active |
 | 15 | [interview loop guide Guide](https://tashan.sh/capability/pkg-mrfentmen-interview-loop-guide-mcp.html) | 48 | 76/wk | active |
 | 16 | [exit interview audit Audit](https://tashan.sh/capability/pkg-mrfentmen-exit-interview-audit-mcp.html) | 48 | 75/wk | active |
-| 17 | [MCP FactorialHR](https://tashan.sh/capability/pkg-t4dhg-mcp-factorial.html) | 46 | 158/wk | active |
-| 18 | [Hirelayer](https://tashan.sh/capability/pkg-hirelayer-mcp.html) | 46 | 67/wk | active |
+| 17 | [MCP FactorialHR](https://tashan.sh/capability/pkg-t4dhg-mcp-factorial.html) | 45 | 158/wk | active |
+| 18 | [Hirelayer](https://tashan.sh/capability/pkg-hirelayer-mcp.html) | 45 | 67/wk | active |
 | 19 | [Ashby](https://tashan.sh/capability/pkg-mcp-ashby.html) | 44 | 352/wk | active |
 | 20 | [Santifer Career Ops](https://tashan.sh/capability/plugin-santifer-career-ops-santifer-career-ops.html) | 43 | 1 marketplaces | active |
 | 21 | [Bothire](https://tashan.sh/capability/pkg-bothire-mcp.html) | 43 | 381/wk | active |
@@ -43,7 +43,6 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 30 | [Editing Pack](https://tashan.sh/capability/plugin-polar-bear-org-claude-skills-editing-pack.html) | 38 | 1 marketplaces | active |
 | 31 | [Design Thinking Pack](https://tashan.sh/capability/plugin-polar-bear-org-claude-skills-design-thinking-pack.html) | 38 | 1 marketplaces | active |
 | 32 | [cv.json — open CV data](https://tashan.sh/capability/pkg-cvjson-mcp.html) | 38 | 77/wk | active |
-| 33 | [Resume Optimizer](https://tashan.sh/capability/pkg-resume-optimizer.html) | 37 | 153/wk | active |
 
 ## What these numbers are not
 

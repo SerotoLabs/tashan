@@ -14,7 +14,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [MongoDB](https://tashan.sh/capability/pkg-mongodb-mcp-server.html) | 84 | 256k/wk | active |
 | 2 | [Supabase](https://tashan.sh/capability/pkg-supabase-mcp-server-supabase.html) | 97 | 139k/wk | active |
 | 3 | [Dbhub](https://tashan.sh/capability/pkg-bytebase-dbhub.html) | 84 | 343k/wk | active |
-| 4 | [Dbx App](https://tashan.sh/capability/pkg-dbx-app-mcp-server.html) | 72 | 8k/wk | active |
+| 4 | [Dbx App](https://tashan.sh/capability/pkg-dbx-app-mcp-server.html) | 75 | 11k/wk | active |
 | 5 | [NexQL Postgres](https://tashan.sh/capability/pkg-nexql-mcp.html) | 47 | 367/wk | active |
 | 6 | [Sap Hana CLI](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-hana-cli.html) | 42 | 1 marketplaces | — |
 | 7 | [Sap Sqlscript](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-sqlscript.html) | 42 | 1 marketplaces | — |
@@ -26,7 +26,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 13 | [Read Only Local Postgres](https://tashan.sh/capability/pkg-hovecapital-read-only-postgres-mcp-server.html) | 44 | 163/wk | active |
 | 14 | [Infino AI](https://tashan.sh/capability/pkg-infino-ai-mcp-server.html) | 40 | 180/wk | active |
 | 15 | [Run402](https://tashan.sh/capability/pkg-run402-mcp.html) | 72 | 6k/wk | active |
-| 16 | [Postgres](https://tashan.sh/capability/pkg-henkey-postgres-mcp-server.html) | 59 | 2k/wk | active |
+| 16 | [Postgres](https://tashan.sh/capability/pkg-henkey-postgres-mcp-server.html) | 58 | 2k/wk | active |
 | 17 | [SQLite](https://tashan.sh/capability/pkg-mcp-sqlite.html) | 54 | 758/wk | stable |
 | 18 | [Read Only Local MySQL](https://tashan.sh/capability/pkg-hovecapital-read-only-mysql-mcp-server.html) | 50 | 203/wk | active |
 | 19 | [Redash · seob717](https://tashan.sh/capability/pkg-redash-mcp.html) | 48 | 305/wk | active |
@@ -41,18 +41,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 28 | [Multi Dbs](https://tashan.sh/capability/pkg-multi-dbs-mcp.html) | 69 | 3k/wk | active |
 | 29 | [Pgboxdb](https://tashan.sh/capability/plugin-pgrundev-pgboxdb-pgboxdb.html) | 67 | 755 ★ | active |
 | 30 | [MySQL](https://tashan.sh/capability/pkg-berthojoris-mcp-mysql-server.html) | 67 | 1k/wk | active |
-| 31 | [Querydig](https://tashan.sh/capability/pkg-querydig.html) | 66 | 1k/wk | active |
-| 32 | [SqlWard SQL Lineage & Security Guardrail](https://tashan.sh/capability/pkg-szdatatalk-sqlward-mcp.html) | 65 | 1k/wk | active |
-| 33 | [Backwrite PostgreSQL 19](https://tashan.sh/capability/pkg-backwrite-mcp.html) | 65 | 1k/wk | active |
-| 34 | [Nuthatch](https://tashan.sh/capability/pkg-nuthatch-indexer.html) | 65 | 1k/wk | active |
-| 35 | [Rebase](https://tashan.sh/capability/pkg-rebasepro-mcp.html) | 65 | 745/wk | active |
-| 36 | [Neosql](https://tashan.sh/capability/pkg-neosql-mcp.html) | 64 | 595/wk | active |
-| 37 | [Querymoat](https://tashan.sh/capability/pkg-querymoat-mcp.html) | 63 | 944/wk | active |
+| 31 | [Viberaven](https://tashan.sh/capability/pkg-viberaven-mcp.html) | 67 | 831/wk | active |
+| 32 | [Querydig](https://tashan.sh/capability/pkg-querydig.html) | 66 | 1k/wk | active |
+| 33 | [SqlWard SQL Lineage & Security Guardrail](https://tashan.sh/capability/pkg-szdatatalk-sqlward-mcp.html) | 65 | 1k/wk | active |
+| 34 | [Backwrite PostgreSQL 19](https://tashan.sh/capability/pkg-backwrite-mcp.html) | 65 | 1k/wk | active |
+| 35 | [Nuthatch](https://tashan.sh/capability/pkg-nuthatch-indexer.html) | 65 | 1k/wk | active |
+| 36 | [Rebase](https://tashan.sh/capability/pkg-rebasepro-mcp.html) | 64 | 745/wk | active |
+| 37 | [Neosql](https://tashan.sh/capability/pkg-neosql-mcp.html) | 64 | 595/wk | active |
 | 38 | [Pivulo](https://tashan.sh/capability/pkg-pivulo.html) | 63 | 563/wk | active |
 | 39 | [Sashido](https://tashan.sh/capability/pkg-sashido-mcp-server.html) | 63 | 226/wk | active |
 | 40 | [Querith](https://tashan.sh/capability/pkg-querith.html) | 62 | 790/wk | active |
 
-Showing the top 40 of 85. The full ranked shelf is at https://tashan.sh/task/database-access.html.
+Showing the top 40 of 84. The full ranked shelf is at https://tashan.sh/task/database-access.html.
 
 ## What these numbers are not
 

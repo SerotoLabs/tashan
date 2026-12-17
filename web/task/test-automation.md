@@ -11,12 +11,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [MCP Appium - Mobile Development and Automation Server](https://tashan.sh/capability/pkg-appium-mcp.html) | 82 | 21k/wk | active |
-| 2 | [Ios Simulator](https://tashan.sh/capability/pkg-ios-simulator-mcp.html) | 69 | 6k/wk | active |
+| 1 | [MCP Appium - Mobile Development and Automation Server](https://tashan.sh/capability/pkg-appium-mcp.html) | 81 | 21k/wk | active |
+| 2 | [Ios Simulator](https://tashan.sh/capability/pkg-ios-simulator-mcp.html) | 69 | 5k/wk | active |
 | 3 | [Adcp Client](https://tashan.sh/capability/plugin-adcontextprotocol-adcp-client-adcp-client.html) | 45 | 18 ★ | active |
 | 4 | [Local CI](https://tashan.sh/capability/plugin-mrpuls-local-ci-local-ci.html) | 33 | 3 ★ | abandoned |
 | 5 | [Playwright](https://tashan.sh/capability/pkg-at-playwright-mcp.html) | 86 | 13.1m/wk | active |
-| 6 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 81 | 45k/wk | active |
+| 6 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 80 | 45k/wk | active |
 | 7 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 80 | 20k/wk | active |
 | 8 | [Postman](https://tashan.sh/capability/pkg-postman-postman-mcp-server.html) | 74 | 6k/wk | active |
 | 9 | [Superpowers](https://tashan.sh/capability/plugin-obra-superpowers-superpowers.html) | 72 | 269k ★ | active |
@@ -24,9 +24,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [AI Devkit](https://tashan.sh/capability/plugin-codeaholicguy-ai-devkit-ai-devkit.html) | 58 | 2k ★ | active |
 | 12 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 53 | 93 ★ | active |
 | 13 | [Qodo](https://tashan.sh/capability/plugin-qodo-ai-qodo-skills-qodo.html) | 51 | 44 ★ | active |
-| 14 | [Mergify](https://tashan.sh/capability/plugin-mergifyio-mergify-cli-mergify.html) | 49 | 28 ★ | active |
-| 15 | [Postman · postman-devrel](https://tashan.sh/capability/plugin-postman-devrel-postman-claude-code-plugin-postman.html) | 49 | 34 ★ | active |
-| 16 | [Evalview](https://tashan.sh/capability/plugin-hidai25-eval-view-evalview.html) | 49 | 124 ★ | active |
+| 14 | [Postman · postman-devrel](https://tashan.sh/capability/plugin-postman-devrel-postman-claude-code-plugin-postman.html) | 49 | 34 ★ | active |
+| 15 | [Evalview](https://tashan.sh/capability/plugin-hidai25-eval-view-evalview.html) | 49 | 124 ★ | active |
+| 16 | [Mergify](https://tashan.sh/capability/plugin-mergifyio-mergify-cli-mergify.html) | 48 | 28 ★ | active |
 | 17 | [Subtext](https://tashan.sh/capability/plugin-fullstorydev-subtext-subtext.html) | 47 | 64 ★ | active |
 | 18 | [Harness Kit](https://tashan.sh/capability/plugin-romabeckman-harness-kit-harness-kit.html) | 46 | 25 ★ | active |
 | 19 | [Evanflow](https://tashan.sh/capability/plugin-evanklem-evanflow-evanflow.html) | 44 | 417 ★ | stable |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Auto Mobile](https://tashan.sh/capability/pkg-kaeawc-auto-mobile.html) | 68 | 1k/wk | active |
 | 40 | [Tdd Guard](https://tashan.sh/capability/plugin-nizos-tdd-guard-tdd-guard.html) | 57 | 2k ★ | active |
 
-Showing the top 40 of 137. The full ranked shelf is at https://tashan.sh/task/test-automation.html.
+Showing the top 40 of 136. The full ranked shelf is at https://tashan.sh/task/test-automation.html.
 
 ## What these numbers are not
 

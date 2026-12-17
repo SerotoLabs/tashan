@@ -11,15 +11,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 84 | 25k/wk | active |
+| 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 83 | 25k/wk | active |
 | 2 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-cli-firecrawl.html) | 55 | 542 ★ | active |
 | 3 | [Openweb](https://tashan.sh/capability/plugin-openweb-org-openweb-openweb.html) | 42 | 35 ★ | active |
-| 4 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 39 | 6 ★ | active |
+| 4 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 38 | 6 ★ | active |
 | 5 | [Tavily · tavily-ai](https://tashan.sh/capability/plugin-tavily-ai-skills-tavily.html) | 56 | 433 ★ | stable |
 | 6 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-firecrawl-claude-plugin-firecrawl.html) | 52 | 174 ★ | active |
 | 7 | [Nimble](https://tashan.sh/capability/plugin-nimbleway-agent-skills-nimble.html) | 51 | 50 ★ | active |
 | 8 | [Zyte Web Data](https://tashan.sh/capability/plugin-zytedata-claude-skills-zyte-web-data.html) | 47 | 27 ★ | active |
-| 9 | [Parallel](https://tashan.sh/capability/plugin-parallel-web-parallel-agent-skills-parallel.html) | 46 | 62 ★ | active |
+| 9 | [Parallel](https://tashan.sh/capability/plugin-parallel-web-parallel-agent-skills-parallel.html) | 45 | 62 ★ | active |
 | 10 | [Serpapi Claude Plugin](https://tashan.sh/capability/plugin-serpapi-serpapi-claude-plugin-serpapi-claude-plugin.html) | 41 | 13 ★ | active |
 | 11 | [Browser Use](https://tashan.sh/capability/plugin-browser-use-plugins-browser-use.html) | 37 | 7 ★ | active |
 | 12 | [Brave Search](https://tashan.sh/capability/pkg-brave-brave-search-mcp-server.html) | 81 | 35k/wk | active |
@@ -31,13 +31,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 18 | [Browser Act](https://tashan.sh/capability/plugin-browser-act-claude-code-browser-act-browser-act.html) | 36 | 21 ★ | active |
 | 19 | [Wigolo](https://tashan.sh/capability/pkg-wigolo.html) | 70 | 2k/wk | active |
 | 20 | [4A](https://tashan.sh/capability/pkg-fouradata-mcp.html) | 48 | 255/wk | active |
-| 21 | [Novada](https://tashan.sh/capability/pkg-novada-mcp.html) | 46 | 347/wk | active |
-| 22 | [Crawlforge](https://tashan.sh/capability/pkg-crawlforge-mcp-server.html) | 45 | 285/wk | active |
-| 23 | [Enconvert](https://tashan.sh/capability/pkg-enconvert-mcp.html) | 45 | 212/wk | active |
+| 21 | [Novada](https://tashan.sh/capability/pkg-novada-mcp.html) | 45 | 347/wk | active |
+| 22 | [Enconvert](https://tashan.sh/capability/pkg-enconvert-mcp.html) | 45 | 212/wk | active |
+| 23 | [Crawlforge](https://tashan.sh/capability/pkg-crawlforge-mcp-server.html) | 44 | 285/wk | active |
 | 24 | [Crawlio Browser](https://tashan.sh/capability/pkg-crawlio-browser.html) | 44 | 234/wk | active |
 | 25 | [Scavio](https://tashan.sh/capability/pkg-scavio-mcp-server.html) | 42 | 133/wk | active |
-| 26 | [SEO Audit Console](https://tashan.sh/capability/pkg-houtini-seo-audit-console.html) | 41 | 355/wk | active |
-| 27 | [One Search](https://tashan.sh/capability/pkg-one-search-mcp.html) | 41 | 189/wk | active |
+| 26 | [One Search](https://tashan.sh/capability/pkg-one-search-mcp.html) | 41 | 189/wk | active |
+| 27 | [SEO Audit Console](https://tashan.sh/capability/pkg-houtini-seo-audit-console.html) | 40 | 355/wk | active |
 | 28 | [Scrapingdog](https://tashan.sh/capability/pkg-scrapingdog-mcp.html) | 38 | 294/wk | active |
 | 29 | [Fetch](https://tashan.sh/capability/pkg-mcp-fetch-server.html) | 76 | 22k/wk | active |
 | 30 | [Tavily](https://tashan.sh/capability/pkg-tavily-mcp.html) | 73 | 20k/wk | active |
@@ -47,12 +47,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 34 | [Search1api](https://tashan.sh/capability/pkg-search1api-mcp.html) | 46 | 241/wk | active |
 | 35 | [Auxiliar](https://tashan.sh/capability/pkg-auxiliar-mcp.html) | 44 | 158/wk | active |
 | 36 | [Vaaya CLI](https://tashan.sh/capability/pkg-vaaya-cli.html) | 43 | 164/wk | active |
-| 37 | [Gate402](https://tashan.sh/capability/pkg-gate402-mcp.html) | 41 | 234/wk | active |
-| 38 | [Ainative Browser](https://tashan.sh/capability/pkg-ainative-browser-mcp.html) | 39 | 219/wk | active |
-| 39 | [Scrapeunblocker](https://tashan.sh/capability/pkg-scrapeunblocker-mcp.html) | 39 | 205/wk | active |
-| 40 | [Taskfleet](https://tashan.sh/capability/pkg-taskfleet-mcp.html) | 38 | 280/wk | active |
+| 37 | [Octen](https://tashan.sh/capability/pkg-octen-mcp.html) | 42 | 288/wk | active |
+| 38 | [Gate402](https://tashan.sh/capability/pkg-gate402-mcp.html) | 41 | 234/wk | active |
+| 39 | [Ainative Browser](https://tashan.sh/capability/pkg-ainative-browser-mcp.html) | 39 | 219/wk | active |
+| 40 | [Scrapeunblocker](https://tashan.sh/capability/pkg-scrapeunblocker-mcp.html) | 39 | 205/wk | active |
 
-Showing the top 40 of 90. The full ranked shelf is at https://tashan.sh/task/web-scraping.html.
+Showing the top 40 of 92. The full ranked shelf is at https://tashan.sh/task/web-scraping.html.
 
 ## What these numbers are not
 

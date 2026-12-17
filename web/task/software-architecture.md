@@ -28,7 +28,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Adr Kit](https://tashan.sh/capability/plugin-rvdbreemen-adr-kit-adr-kit.html) | 37 | 4 ★ | active |
 | 16 | [Archcore](https://tashan.sh/capability/plugin-archcore-ai-archcore-plugin-archcore.html) | 35 | 50 ★ | active |
 | 17 | [Three Pillars](https://tashan.sh/capability/plugin-curtisthe-three-pillars-plugin-three-pillars.html) | 32 | 4 ★ | active |
-| 18 | [Excalidrawer](https://tashan.sh/capability/plugin-guohaonan-shy-excalidrawer-excalidrawer.html) | 31 | 3 ★ | active |
+| 18 | [Excalidrawer](https://tashan.sh/capability/plugin-guohaonan-shy-excalidrawer-excalidrawer.html) | 30 | 3 ★ | active |
 | 19 | [Kroki Diagrams](https://tashan.sh/capability/plugin-smoldrago-kroki-diagrams-kroki-diagrams.html) | 27 | 5 ★ | active |
 | 20 | [Fallow](https://tashan.sh/capability/pkg-fallow.html) | 78 | 2.9m/wk | active |
 | 21 | [Next AI Drawio · DayuanJiang](https://tashan.sh/capability/plugin-dayuanjiang-next-ai-draw-io-next-ai-drawio.html) | 67 | 34k ★ | active |
@@ -42,15 +42,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 29 | [Building Multiagent Systems](https://tashan.sh/capability/plugin-2389-research-claude-plugins-building-multiagent-systems.html) | 42 | 1 marketplaces | — |
 | 30 | [Sap Btp Best Practices](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-btp-best-practices.html) | 42 | 1 marketplaces | — |
 | 31 | [Sqlew](https://tashan.sh/capability/pkg-sqlew.html) | 38 | 47/wk | active |
-| 32 | [Diagrams So](https://tashan.sh/capability/pkg-diagrams-so-mcp.html) | 41 | 373/wk | active |
-| 33 | [Weavatrix Online](https://tashan.sh/capability/pkg-weavatrix-online.html) | 40 | 374/wk | active |
+| 32 | [Weavatrix Online](https://tashan.sh/capability/pkg-weavatrix-online.html) | 40 | 374/wk | active |
+| 33 | [Diagrams So](https://tashan.sh/capability/pkg-diagrams-so-mcp.html) | 40 | 373/wk | active |
 | 34 | [Repolens](https://tashan.sh/capability/pkg-chappibunny-repolens.html) | 66 | 859/wk | active |
 | 35 | [Radicaltools](https://tashan.sh/capability/pkg-radicaltools-mcp.html) | 66 | 392/wk | active |
 | 36 | [Guard](https://tashan.sh/capability/pkg-codapult-guard.html) | 65 | 720/wk | active |
-| 37 | [Archseed](https://tashan.sh/capability/pkg-archseed-cli.html) | 63 | 364/wk | active |
-| 38 | [Luw AI](https://tashan.sh/capability/pkg-luw-ai-mcp.html) | 62 | 507/wk | active |
+| 37 | [Luw AI](https://tashan.sh/capability/pkg-luw-ai-mcp.html) | 62 | 507/wk | active |
+| 38 | [Archseed](https://tashan.sh/capability/pkg-archseed-cli.html) | 62 | 364/wk | active |
 | 39 | [Redlinify](https://tashan.sh/capability/pkg-redlinify.html) | 61 | 822/wk | active |
-| 40 | [Lv24 Diagram](https://tashan.sh/capability/pkg-lv24-diagram.html) | 58 | 412/wk | active |
+| 40 | [Lv24 Diagram](https://tashan.sh/capability/pkg-lv24-diagram.html) | 52 | 119/wk | active |
 
 Showing the top 40 of 53. The full ranked shelf is at https://tashan.sh/task/software-architecture.html.
 

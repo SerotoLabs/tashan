@@ -25,7 +25,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Document Svg](https://tashan.sh/capability/plugin-ryusui-hiro-document-svg-document-svg.html) | 45 | 2 ★ | active |
 | 13 | [Shapeitup](https://tashan.sh/capability/pkg-shapeitup-mcp-server.html) | 42 | 99/wk | active |
 | 14 | [Onshape · altendky](https://tashan.sh/capability/pkg-onshape-mcp.html) | 41 | 307/wk | active |
-| 15 | [Zelpi](https://tashan.sh/capability/pkg-zelpi.html) | 41 | 138/wk | active |
+| 15 | [Zelpi](https://tashan.sh/capability/pkg-zelpi.html) | 40 | 138/wk | active |
 
 ## What these numbers are not
 

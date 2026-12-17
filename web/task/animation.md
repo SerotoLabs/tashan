@@ -19,7 +19,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Inference Sh](https://tashan.sh/capability/plugin-inference-sh-skills-inference-sh.html) | 41 | 660 ★ | active |
 | 7 | [Gpt Image 2 Prompts](https://tashan.sh/capability/plugin-youmind-openlab-gpt-image-2-prompts-search-gpt-image-2-prompts.html) | 34 | 6 ★ | active |
 | 8 | [Next AI Drawio · DayuanJiang](https://tashan.sh/capability/plugin-dayuanjiang-next-ai-draw-io-next-ai-drawio.html) | 67 | 34k ★ | active |
-| 9 | [Adobe For Creativity](https://tashan.sh/capability/plugin-adobe-skills-adobe-for-creativity.html) | 56 | 150 ★ | active |
+| 9 | [Adobe For Creativity](https://tashan.sh/capability/plugin-adobe-skills-adobe-for-creativity.html) | 55 | 150 ★ | active |
 | 10 | [Quickdesign](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-quickdesign.html) | 42 | 1 marketplaces | — |
 | 11 | [Animated Sketch Diagram](https://tashan.sh/capability/plugin-oldyade-animated-sketch-diagram-animated-sketch-diagram.html) | 29 | 11 ★ | active |
 | 12 | [Gemini](https://tashan.sh/capability/pkg-chrischall-gemini-mcp.html) | 59 | 464/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Wiro](https://tashan.sh/capability/pkg-wiro-ai-wiro-mcp.html) | 67 | 820/wk | active |
 | 40 | [Nudg](https://tashan.sh/capability/pkg-nudg-core.html) | 67 | 559/wk | active |
 
-Showing the top 40 of 95. The full ranked shelf is at https://tashan.sh/task/animation.html.
+Showing the top 40 of 96. The full ranked shelf is at https://tashan.sh/task/animation.html.
 
 ## What these numbers are not
 

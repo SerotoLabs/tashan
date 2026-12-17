@@ -11,8 +11,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 63 | 257k/wk | abandoned |
-| 2 | [Nsauditor AI](https://tashan.sh/capability/pkg-nsauditor-ai.html) | 69 | 1k/wk | active |
+| 1 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 62 | 257k/wk | abandoned |
+| 2 | [Nsauditor AI](https://tashan.sh/capability/pkg-nsauditor-ai.html) | 68 | 1k/wk | active |
 | 3 | [GIA — Governed Intelligence Architecture](https://tashan.sh/capability/pkg-gia-mcp-server.html) | 39 | 95/wk | active |
 | 4 | [Chron](https://tashan.sh/capability/pkg-chron-mcp.html) | 48 | 242/wk | active |
 | 5 | [Bastion](https://tashan.sh/capability/pkg-mcp-bastion.html) | 42 | 328/wk | active |
@@ -26,33 +26,33 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 13 | [Tastepro](https://tashan.sh/capability/pkg-tastepro.html) | 60 | 778/wk | active |
 | 14 | [Crosscheck](https://tashan.sh/capability/pkg-crosscheck-mcp.html) | 60 | 286/wk | active |
 | 15 | [MCP configuration audit](https://tashan.sh/capability/pkg-asterionsec-mcp-audit.html) | 58 | 636/wk | active |
-| 16 | [Roast My Design System](https://tashan.sh/capability/pkg-roast-my-design-system.html) | 58 | 330/wk | active |
-| 17 | [Audit Gap Auditor](https://tashan.sh/capability/pkg-guardbee-mcp-audit-gap-auditor.html) | 58 | 240/wk | active |
-| 18 | [audit trail audit Audit](https://tashan.sh/capability/pkg-mrfentmen-audit-trail-audit-mcp.html) | 57 | 479/wk | active |
-| 19 | [QuillShield](https://tashan.sh/capability/pkg-quillaudits-mcp.html) | 57 | 407/wk | active |
-| 20 | [sales tax audit Audit](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-audit-mcp.html) | 56 | 465/wk | active |
-| 21 | [vector index audit Audit](https://tashan.sh/capability/pkg-mrfentmen-vector-index-audit-mcp.html) | 56 | 458/wk | active |
-| 22 | [field trip audit Audit](https://tashan.sh/capability/pkg-mrfentmen-field-trip-audit-mcp.html) | 56 | 450/wk | active |
-| 23 | [salon booking audit Audit](https://tashan.sh/capability/pkg-mrfentmen-salon-booking-audit-mcp.html) | 56 | 450/wk | active |
-| 24 | [game film audit Audit](https://tashan.sh/capability/pkg-mrfentmen-game-film-audit-mcp.html) | 56 | 448/wk | active |
-| 25 | [parent comms audit Audit](https://tashan.sh/capability/pkg-mrfentmen-parent-comms-audit-mcp.html) | 56 | 443/wk | active |
-| 26 | [horse stable audit Audit](https://tashan.sh/capability/pkg-mrfentmen-horse-stable-audit-mcp.html) | 56 | 441/wk | active |
-| 27 | [payroll audit Audit](https://tashan.sh/capability/pkg-mrfentmen-payroll-audit-mcp.html) | 56 | 441/wk | active |
-| 28 | [Hospital Bag Pack Audit Audit](https://tashan.sh/capability/pkg-mrfentmen-hospital-bag-pack-audit-mcp.html) | 56 | 439/wk | active |
-| 29 | [livestock care audit Audit](https://tashan.sh/capability/pkg-mrfentmen-livestock-care-audit-mcp.html) | 56 | 431/wk | active |
-| 30 | [training track audit Audit](https://tashan.sh/capability/pkg-mrfentmen-training-track-audit-mcp.html) | 56 | 429/wk | active |
-| 31 | [Va Benefits Claim Audit Audit](https://tashan.sh/capability/pkg-mrfentmen-va-benefits-claim-audit-mcp.html) | 56 | 426/wk | active |
-| 32 | [id guard audit Audit](https://tashan.sh/capability/pkg-mrfentmen-id-guard-audit-mcp.html) | 56 | 426/wk | active |
-| 33 | [backflow test audit Audit](https://tashan.sh/capability/pkg-mrfentmen-backflow-test-audit-mcp.html) | 56 | 424/wk | active |
-| 34 | [rag check audit Audit](https://tashan.sh/capability/pkg-mrfentmen-rag-check-audit-mcp.html) | 56 | 414/wk | active |
-| 35 | [Claude Ads](https://tashan.sh/capability/plugin-agricidaniel-claude-ads-claude-ads.html) | 54 | 8k ★ | active |
-| 36 | [Lighthouse · danielsogl](https://tashan.sh/capability/pkg-danielsogl-lighthouse-mcp.html) | 52 | 2k/wk | active |
-| 37 | [Claude Code](https://tashan.sh/capability/pkg-ory-claude-code.html) | 52 | 83/wk | active |
-| 38 | [Security Guard](https://tashan.sh/capability/pkg-mcp-security-guard.html) | 51 | 104/wk | active |
-| 39 | [skin consult audit Audit](https://tashan.sh/capability/pkg-mrfentmen-skin-consult-audit-mcp.html) | 50 | 118/wk | active |
-| 40 | [time off audit Audit](https://tashan.sh/capability/pkg-mrfentmen-time-off-audit-mcp.html) | 50 | 103/wk | active |
+| 16 | [Audit Gap Auditor](https://tashan.sh/capability/pkg-guardbee-mcp-audit-gap-auditor.html) | 58 | 240/wk | active |
+| 17 | [audit trail audit Audit](https://tashan.sh/capability/pkg-mrfentmen-audit-trail-audit-mcp.html) | 57 | 479/wk | active |
+| 18 | [Roast My Design System](https://tashan.sh/capability/pkg-roast-my-design-system.html) | 57 | 330/wk | active |
+| 19 | [sales tax audit Audit](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-audit-mcp.html) | 56 | 465/wk | active |
+| 20 | [vector index audit Audit](https://tashan.sh/capability/pkg-mrfentmen-vector-index-audit-mcp.html) | 56 | 458/wk | active |
+| 21 | [salon booking audit Audit](https://tashan.sh/capability/pkg-mrfentmen-salon-booking-audit-mcp.html) | 56 | 450/wk | active |
+| 22 | [game film audit Audit](https://tashan.sh/capability/pkg-mrfentmen-game-film-audit-mcp.html) | 56 | 448/wk | active |
+| 23 | [payroll audit Audit](https://tashan.sh/capability/pkg-mrfentmen-payroll-audit-mcp.html) | 56 | 441/wk | active |
+| 24 | [training track audit Audit](https://tashan.sh/capability/pkg-mrfentmen-training-track-audit-mcp.html) | 56 | 429/wk | active |
+| 25 | [backflow test audit Audit](https://tashan.sh/capability/pkg-mrfentmen-backflow-test-audit-mcp.html) | 56 | 424/wk | active |
+| 26 | [QuillShield](https://tashan.sh/capability/pkg-quillaudits-mcp.html) | 56 | 407/wk | active |
+| 27 | [field trip audit Audit](https://tashan.sh/capability/pkg-mrfentmen-field-trip-audit-mcp.html) | 55 | 450/wk | active |
+| 28 | [parent comms audit Audit](https://tashan.sh/capability/pkg-mrfentmen-parent-comms-audit-mcp.html) | 55 | 443/wk | active |
+| 29 | [horse stable audit Audit](https://tashan.sh/capability/pkg-mrfentmen-horse-stable-audit-mcp.html) | 55 | 441/wk | active |
+| 30 | [livestock care audit Audit](https://tashan.sh/capability/pkg-mrfentmen-livestock-care-audit-mcp.html) | 55 | 431/wk | active |
+| 31 | [Va Benefits Claim Audit Audit](https://tashan.sh/capability/pkg-mrfentmen-va-benefits-claim-audit-mcp.html) | 55 | 426/wk | active |
+| 32 | [id guard audit Audit](https://tashan.sh/capability/pkg-mrfentmen-id-guard-audit-mcp.html) | 55 | 426/wk | active |
+| 33 | [Claude Ads](https://tashan.sh/capability/plugin-agricidaniel-claude-ads-claude-ads.html) | 54 | 8k ★ | active |
+| 34 | [Lighthouse · danielsogl](https://tashan.sh/capability/pkg-danielsogl-lighthouse-mcp.html) | 52 | 2k/wk | active |
+| 35 | [Claude Code](https://tashan.sh/capability/pkg-ory-claude-code.html) | 52 | 83/wk | active |
+| 36 | [Security Guard](https://tashan.sh/capability/pkg-mcp-security-guard.html) | 51 | 104/wk | active |
+| 37 | [skin consult audit Audit](https://tashan.sh/capability/pkg-mrfentmen-skin-consult-audit-mcp.html) | 50 | 118/wk | active |
+| 38 | [time off audit Audit](https://tashan.sh/capability/pkg-mrfentmen-time-off-audit-mcp.html) | 50 | 103/wk | active |
+| 39 | [invoicing audit Audit](https://tashan.sh/capability/pkg-mrfentmen-invoicing-audit-mcp.html) | 50 | 101/wk | active |
+| 40 | [storm drain audit Audit](https://tashan.sh/capability/pkg-mrfentmen-storm-drain-audit-mcp.html) | 50 | 100/wk | active |
 
-Showing the top 40 of 134. The full ranked shelf is at https://tashan.sh/task/audit.html.
+Showing the top 40 of 133. The full ranked shelf is at https://tashan.sh/task/audit.html.
 
 ## What these numbers are not
 

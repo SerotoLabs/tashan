@@ -27,9 +27,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 14 | [Coderabbit](https://tashan.sh/capability/plugin-coderabbitai-skills-coderabbit.html) | 53 | 142 ★ | active |
 | 15 | [Sonarqube](https://tashan.sh/capability/plugin-sonarsource-sonarqube-agent-plugins-sonarqube.html) | 52 | 98 ★ | active |
 | 16 | [Qodo](https://tashan.sh/capability/plugin-qodo-ai-qodo-skills-qodo.html) | 51 | 44 ★ | active |
-| 17 | [Mergify](https://tashan.sh/capability/plugin-mergifyio-mergify-cli-mergify.html) | 49 | 28 ★ | active |
-| 18 | [Codescene Codehealth](https://tashan.sh/capability/plugin-codescene-oss-codescene-mcp-server-codescene-codehealth.html) | 47 | 58 ★ | active |
-| 19 | [Tilth](https://tashan.sh/capability/pkg-tilth.html) | 47 | 280/wk | active |
+| 17 | [Mergify](https://tashan.sh/capability/plugin-mergifyio-mergify-cli-mergify.html) | 48 | 28 ★ | active |
+| 18 | [Tilth](https://tashan.sh/capability/pkg-tilth.html) | 47 | 280/wk | active |
+| 19 | [Codescene Codehealth](https://tashan.sh/capability/plugin-codescene-oss-codescene-mcp-server-codescene-codehealth.html) | 46 | 58 ★ | active |
 | 20 | [Delphi Dev](https://tashan.sh/capability/plugin-adrianosantostreina-delphi-dev-delphi-dev.html) | 45 | 71 ★ | active |
 | 21 | [Monocle](https://tashan.sh/capability/plugin-josephschmitt-monocle-monocle.html) | 45 | 70 ★ | stable |
 | 22 | [Fixmap](https://tashan.sh/capability/pkg-aryam-fixmap.html) | 43 | 177/wk | active |

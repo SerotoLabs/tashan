@@ -20,7 +20,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Subtext](https://tashan.sh/capability/plugin-fullstorydev-subtext-subtext.html) | 47 | 64 ★ | active |
 | 8 | [Tap · @taprun](https://tashan.sh/capability/pkg-taprun-cli.html) | 44 | 282/wk | active |
 | 9 | [Browser Use](https://tashan.sh/capability/plugin-browser-use-plugins-browser-use.html) | 37 | 7 ★ | active |
-| 10 | [Jobpilot](https://tashan.sh/capability/plugin-suxrobgm-jobpilot-jobpilot.html) | 34 | 38 ★ | active |
+| 10 | [Jobpilot](https://tashan.sh/capability/plugin-suxrobgm-jobpilot-jobpilot.html) | 33 | 38 ★ | active |
 | 11 | [Realbrowser](https://tashan.sh/capability/plugin-darkamenosa-realbrowser-realbrowser.html) | 32 | 57 ★ | active |
 | 12 | [Ever Browser](https://tashan.sh/capability/plugin-namuh-eng-everbrowser-ever-browser.html) | 31 | 6 ★ | active |
 | 13 | [Socials](https://tashan.sh/capability/plugin-brainrot-creations-socials-claude-code-plugin-socials.html) | 30 | 22 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Mcpbrowser](https://tashan.sh/capability/pkg-mcpbrowser.html) | 46 | 297/wk | active |
 | 40 | [Cbrowser](https://tashan.sh/capability/pkg-cbrowser.html) | 46 | 265/wk | active |
 
-Showing the top 40 of 163. The full ranked shelf is at https://tashan.sh/task/browser-automation.html.
+Showing the top 40 of 166. The full ranked shelf is at https://tashan.sh/task/browser-automation.html.
 
 ## What these numbers are not
 

@@ -1,12 +1,12 @@
 {
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
-  "full": 1122,
+  "full": 1123,
   "grade": 3817,
-  "n": 159839,
-  "scan": 11906,
-  "score": 94892,
-  "task": 6232
+  "n": 161190,
+  "scan": 12018,
+  "score": 95479,
+  "task": 6275
  },
  "axes": [
   {
@@ -142,7 +142,7 @@
    "name": "@oh-my-pi/pi-mnemopi"
   },
   {
-   "downloads": 416905,
+   "downloads": 379278,
    "id": "pkg:mcporter",
    "kind": "npm",
    "missing": [
@@ -207,6 +207,16 @@
    "name": "@modelcontextprotocol/conformance"
   },
   {
+   "downloads": 243328,
+   "id": "pkg:@sentry/mcp-server",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@sentry/mcp-server"
+  },
+  {
    "downloads": 230845,
    "id": "pkg:@pandacss/mcp",
    "kind": "npm",
@@ -226,16 +236,6 @@
    "name": "azure"
   },
   {
-   "downloads": 208965,
-   "id": "pkg:@sentry/mcp-server",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@sentry/mcp-server"
-  },
-  {
    "downloads": 194155,
    "id": "pkg:repomix",
    "kind": "npm",
@@ -245,7 +245,7 @@
    "name": "repomix"
   },
   {
-   "downloads": 182844,
+   "downloads": 185550,
    "id": "pkg:@modelcontextprotocol/server-slack",
    "kind": "npm",
    "missing": [
@@ -418,20 +418,20 @@
  ],
  "tiers": {
   "top100": {
-   "full": 38,
-   "grade": 42,
+   "full": 37,
+   "grade": 41,
    "n": 100,
    "scan": 100,
    "score": 97,
-   "task": 68
+   "task": 67
   },
   "top1000": {
-   "full": 196,
+   "full": 195,
    "grade": 247,
    "n": 1000,
    "scan": 1000,
-   "score": 969,
-   "task": 496
+   "score": 968,
+   "task": 498
   }
  }
 }

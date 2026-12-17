@@ -1,20 +1,20 @@
 # MCP supply-chain watch: provenance & scripts
 
 Canonical: https://tashan.sh/learn/mcp-supply-chain-watch
-Measured: 2026-12-16
+Measured: 2026-12-17
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** Across **7,593** security-scanned MCP packages in tashan’s nightly index, **4,722 (62.2%)** publish without npm CI build provenance, **372 (4.9%)** execute a lifecycle script during `npm install`, and **616** reach remote content. Every count below is derived nightly from public npm and OSV metadata.
+> **Quick answer.** Across **7,586** security-scanned MCP packages in tashan’s nightly index, **4,711 (62.1%)** publish without npm CI build provenance, **371 (4.9%)** execute a lifecycle script during `npm install`, and **610** reach remote content. Every count below is derived nightly from public npm and OSV metadata.
 
 ## What does the latest nightly scan show?
 
 | Signal | Packages | Share |
 | --- | --- | --- |
-| Security-scanned npm packages | 7,593 | of 13,618 |
-| No CI build provenance (dist.attestations) | 4,722 | 62.2% |
-| Published with CI build provenance | 2,871 | 37.8% |
-| Run an install-time script (postinstall / preinstall) | 372 | 4.9% |
-| Fetch or serve remote content | 616 | 8.1% |
+| Security-scanned npm packages | 7,586 | of 13,627 |
+| No CI build provenance (dist.attestations) | 4,711 | 62.1% |
+| Published with CI build provenance | 2,875 | 37.9% |
+| Run an install-time script (postinstall / preinstall) | 371 | 4.9% |
+| Fetch or serve remote content | 610 | 8.0% |
 | Known OSV advisories at latest release | 0 | latest |
 
 An install script or missing attestation is not proof of malice. It marks where code runs automatically or lacks a verifiable link to source.
@@ -40,8 +40,8 @@ Running `npx -y
 | @tacticlaunch/mcp-linear | 49,544 | node -e "try { require('fs').chmodSync('./dist/index.... | dossier |
 | instar | 43,512 | node scripts/fix-better-sqlite3.cjs | dossier |
 | @drawio/mcp | 29,117 | node src/postinstall.js | dossier |
+| cotal-ai | 24,885 | node scripts/pin-npm-node.cjs | dossier |
 | aidevops | 22,831 | node scripts/npm-postinstall.cjs \|\| true | dossier |
-| pm-claude-skills | 20,454 | node bin/postinstall.mjs | dossier |
 
 Many hooks are benign, such as setting executable bits or downloading platform binaries. Inspect the exact command in each dossier before approving it on a developer laptop.
 
@@ -51,13 +51,13 @@ tashan extracts declared capability reach from package metadata and tool schemas
 
 | Surface | Packages | Share |
 | --- | --- | --- |
-| credentials | 494 | 6.5% |
-| network | 449 | 5.9% |
+| credentials | 491 | 6.5% |
+| network | 443 | 5.8% |
 | database | 281 | 3.7% |
-| browser | 199 | 2.6% |
-| filesystem | 186 | 2.4% |
-| shell | 74 | 1.0% |
-| cloud | 45 | 0.6% |
+| browser | 198 | 2.6% |
+| filesystem | 185 | 2.4% |
+| shell | 75 | 1.0% |
+| cloud | 44 | 0.6% |
 
 ## How can I audit my config locally or in pull requests?
 

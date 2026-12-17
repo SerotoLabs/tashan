@@ -27,7 +27,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 14 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 61 | 442/wk | active |
 | 15 | [Europepmc](https://tashan.sh/capability/pkg-europepmc-mcp.html) | 44 | 251/wk | active |
 | 16 | [Imbad0202 Academic Research Skills](https://tashan.sh/capability/plugin-imbad0202-academic-research-skills-imbad0202-academic-research-skills.html) | 43 | 1 marketplaces | active |
-| 17 | [Pubmed · mrfentmen](https://tashan.sh/capability/pkg-mrfentmen-pubmed-mcp.html) | 43 | 146/wk | active |
+| 17 | [Pubmed · mrfentmen](https://tashan.sh/capability/pkg-mrfentmen-pubmed-mcp.html) | 42 | 146/wk | active |
 
 ## What these numbers are not
 

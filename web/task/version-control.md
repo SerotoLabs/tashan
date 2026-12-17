@@ -23,12 +23,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Kobo](https://tashan.sh/capability/pkg-loicngr-kobo.html) | 68 | 1k/wk | active |
 | 11 | [Sprint Review](https://tashan.sh/capability/pkg-guuskeunen-sprint-review.html) | 68 | 1k/wk | active |
 | 12 | [AI Refactor & Bugfix Guard · KeepFix](https://tashan.sh/capability/pkg-keepfix-mcp.html) | 65 | 1k/wk | active |
-| 13 | [Rebase](https://tashan.sh/capability/pkg-rebasepro-mcp.html) | 65 | 745/wk | active |
+| 13 | [Rebase](https://tashan.sh/capability/pkg-rebasepro-mcp.html) | 64 | 745/wk | active |
 | 14 | [Agent Supervisor](https://tashan.sh/capability/pkg-agent-supervisor-mcp.html) | 61 | 1k/wk | active |
 | 15 | [Bkt](https://tashan.sh/capability/plugin-avivsinai-bitbucket-cli-bkt.html) | 57 | 211 ★ | active |
 | 16 | [Guardgit](https://tashan.sh/capability/pkg-guardgit-mcp.html) | 52 | 115/wk | active |
-| 17 | [Avcs](https://tashan.sh/capability/pkg-izagood-avcs.html) | 50 | 389/wk | active |
-| 18 | [Komnet](https://tashan.sh/capability/pkg-komnet.html) | 50 | 347/wk | active |
+| 17 | [Komnet](https://tashan.sh/capability/pkg-komnet.html) | 50 | 347/wk | active |
+| 18 | [Avcs](https://tashan.sh/capability/pkg-izagood-avcs.html) | 49 | 389/wk | active |
 | 19 | [Gitwand](https://tashan.sh/capability/pkg-gitwand-mcp.html) | 49 | 214/wk | active |
 | 20 | [Git Reflog Archaeologist](https://tashan.sh/capability/pkg-git-reflog-archaeologist-mcp.html) | 45 | 267/wk | active |
 | 21 | [Git History](https://tashan.sh/capability/pkg-mcp-server-git-history.html) | 44 | 67/wk | active |

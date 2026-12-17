@@ -41,7 +41,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 28 | [Codesight](https://tashan.sh/capability/pkg-codesight.html) | 51 | 3k/wk | active |
 | 29 | [Framework](https://tashan.sh/capability/pkg-mcp-framework.html) | 49 | 65k/wk | abandoned |
 | 30 | [Caveman Shrink](https://tashan.sh/capability/pkg-caveman-shrink.html) | 48 | 1k/wk | active |
-| 31 | [Llmtrim](https://tashan.sh/capability/pkg-llmtrim-cli.html) | 48 | 225/wk | active |
+| 31 | [Llmtrim](https://tashan.sh/capability/pkg-llmtrim-cli.html) | 47 | 225/wk | active |
 | 32 | [Madar](https://tashan.sh/capability/pkg-lubab-madar.html) | 44 | 233/wk | active |
 | 33 | [Cortex](https://tashan.sh/capability/pkg-danielblomma-cortex-mcp.html) | 42 | 153/wk | active |
 | 34 | [Odin · OutlineDriven](https://tashan.sh/capability/plugin-outlinedriven-odin-claude-plugin-odin.html) | 40 | 34 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Prompts Chat](https://tashan.sh/capability/plugin-f-prompts-chat-prompts-chat.html) | 71 | 171k ★ | active |
 | 40 | [Gpt Image 2 Style Library](https://tashan.sh/capability/plugin-freestylefly-awesome-gpt-image-2-gpt-image-2-style-library.html) | 71 | 32k ★ | active |
 
-Showing the top 40 of 95. The full ranked shelf is at https://tashan.sh/task/prompt-engineering.html.
+Showing the top 40 of 94. The full ranked shelf is at https://tashan.sh/task/prompt-engineering.html.
 
 ## What these numbers are not
 

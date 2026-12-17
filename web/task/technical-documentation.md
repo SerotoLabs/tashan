@@ -13,19 +13,19 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 97 | 1.8m/wk | active |
 | 2 | [Codedna](https://tashan.sh/capability/plugin-larens94-codedna-codedna.html) | 48 | 143 ★ | active |
-| 3 | [Docusaurus Plugin](https://tashan.sh/capability/pkg-docusaurus-plugin-mcp-server.html) | 69 | 8k/wk | active |
+| 3 | [Docusaurus Plugin](https://tashan.sh/capability/pkg-docusaurus-plugin-mcp-server.html) | 69 | 9k/wk | active |
 | 4 | [Imqueue](https://tashan.sh/capability/pkg-imqueue-mcp.html) | 55 | 315/wk | active |
 | 5 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 48 | 167 ★ | active |
 | 6 | [Officecli](https://tashan.sh/capability/plugin-officecli-officecli-skills-officecli.html) | 45 | 72 ★ | stable |
-| 7 | [Vibe Replay](https://tashan.sh/capability/plugin-tuo-lei-vibe-replay-vibe-replay.html) | 44 | 33 ★ | active |
-| 8 | [Openhop](https://tashan.sh/capability/plugin-naorsabag-openhop-openhop.html) | 42 | 40 ★ | active |
+| 7 | [Vibe Replay](https://tashan.sh/capability/plugin-tuo-lei-vibe-replay-vibe-replay.html) | 43 | 33 ★ | active |
+| 8 | [Openhop](https://tashan.sh/capability/plugin-naorsabag-openhop-openhop.html) | 41 | 40 ★ | active |
 | 9 | [Sdd · applica-software-guru](https://tashan.sh/capability/plugin-applica-software-guru-sdd-sdd.html) | 40 | 11 ★ | active |
 | 10 | [Drift Detect](https://tashan.sh/capability/plugin-agent-sh-drift-detect-drift-detect.html) | 37 | 4 ★ | active |
 | 11 | [Adr Kit](https://tashan.sh/capability/plugin-rvdbreemen-adr-kit-adr-kit.html) | 37 | 4 ★ | active |
 | 12 | [Jamdesk](https://tashan.sh/capability/plugin-jamdesk-jamdesk-claude-plugin-jamdesk.html) | 36 | 3 ★ | active |
 | 13 | [Bleu](https://tashan.sh/capability/plugin-nirvaan05-bleu-plugin-bleu.html) | 34 | 3 ★ | active |
 | 14 | [Html Skills](https://tashan.sh/capability/plugin-f-labs-io-agent-html-skills-html-skills.html) | 32 | 40 ★ | active |
-| 15 | [Excalidrawer](https://tashan.sh/capability/plugin-guohaonan-shy-excalidrawer-excalidrawer.html) | 31 | 3 ★ | active |
+| 15 | [Excalidrawer](https://tashan.sh/capability/plugin-guohaonan-shy-excalidrawer-excalidrawer.html) | 30 | 3 ★ | active |
 | 16 | [Kroki Diagrams](https://tashan.sh/capability/plugin-smoldrago-kroki-diagrams-kroki-diagrams.html) | 27 | 5 ★ | active |
 | 17 | [Deepwiki](https://tashan.sh/capability/pkg-mcp-deepwiki.html) | not scored | 2k/wk | abandoned |
 | 18 | [Docs](https://tashan.sh/capability/pkg-mastra-mcp-docs-server.html) | 85 | 97k/wk | active |
@@ -50,7 +50,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 37 | [Casama](https://tashan.sh/capability/pkg-casama-mcp.html) | 59 | 550/wk | active |
 | 38 | [Choreo Labs Docs](https://tashan.sh/capability/pkg-choreo-labs-docs-mcp-server.html) | 59 | 347/wk | active |
 | 39 | [Anaydhawan Oss Launch](https://tashan.sh/capability/plugin-anaydhawan-oss-launch-anaydhawan-oss-launch.html) | 54 | 17 ★ | active |
-| 40 | [Matra](https://tashan.sh/capability/pkg-matrajs-mcp.html) | 48 | 355/wk | active |
+| 40 | [Matra](https://tashan.sh/capability/pkg-matrajs-mcp.html) | 47 | 355/wk | active |
 
 Showing the top 40 of 46. The full ranked shelf is at https://tashan.sh/task/technical-documentation.html.
 
