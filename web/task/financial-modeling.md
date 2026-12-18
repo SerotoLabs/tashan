@@ -24,9 +24,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 33 | 45 ★ | active |
 | 12 | [Daloopa](https://tashan.sh/capability/plugin-daloopa-plugin-daloopa.html) | 31 | 7 ★ | active |
 | 13 | [Sap Sac Planning](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-sac-planning.html) | 42 | 1 marketplaces | — |
-| 14 | [Carta Cap Table](https://tashan.sh/capability/plugin-carta-plugins-carta-cap-table.html) | 38 | 4 marketplaces | active |
-| 15 | [Carta Investors](https://tashan.sh/capability/plugin-carta-plugins-carta-investors.html) | 38 | 4 marketplaces | active |
-| 16 | [Bigdata Com](https://tashan.sh/capability/plugin-bigdata-com-bigdata-plugins-marketplace-bigdata-com.html) | 37 | 2 ★ | abandoned |
+| 14 | [Bigdata Com](https://tashan.sh/capability/plugin-bigdata-com-bigdata-plugins-marketplace-bigdata-com.html) | 37 | 2 ★ | abandoned |
+| 15 | [Carta Cap Table](https://tashan.sh/capability/plugin-carta-plugins-carta-cap-table.html) | 37 | 4 marketplaces | active |
+| 16 | [Carta Investors](https://tashan.sh/capability/plugin-carta-plugins-carta-investors.html) | 37 | 4 marketplaces | active |
 | 17 | [Barker Stablecoin Skills](https://tashan.sh/capability/plugin-ybsbarker-barker-stablecoin-skills-barker-stablecoin-skills.html) | 37 | 3 ★ | active |
 | 18 | [Savvly](https://tashan.sh/capability/pkg-savvly-mcp-server.html) | 59 | 339/wk | active |
 | 19 | [Actual](https://tashan.sh/capability/pkg-actual-mcp-server.html) | 70 | 2k/wk | active |
@@ -35,11 +35,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 22 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 42 | 302/wk | active |
 | 23 | [Zola](https://tashan.sh/capability/pkg-zola-mcp.html) | 42 | 142/wk | active |
 | 24 | [Crypto Price](https://tashan.sh/capability/pkg-mcp-crypto-price.html) | 40 | 205/wk | active |
-| 25 | [Next Finance](https://tashan.sh/capability/pkg-next-finance-mcp.html) | 70 | 2k/wk | active |
+| 25 | [Next Finance](https://tashan.sh/capability/pkg-next-finance-mcp.html) | 69 | 2k/wk | active |
 | 26 | [Actual Budget](https://tashan.sh/capability/pkg-ellamaxine-actual-budget-mcp.html) | 61 | 793/wk | active |
 | 27 | [Finzare](https://tashan.sh/capability/pkg-finzare-mcp.html) | 59 | 451/wk | active |
-| 28 | [Zortix](https://tashan.sh/capability/pkg-zortix-mcp.html) | 57 | 317/wk | active |
-| 29 | [Travel Ball Budget Planner](https://tashan.sh/capability/pkg-mrfentmen-travel-ball-budget-mcp.html) | 54 | 309/wk | active |
+| 28 | [Zortix](https://tashan.sh/capability/pkg-zortix-mcp.html) | 56 | 317/wk | active |
+| 29 | [Travel Ball Budget Planner](https://tashan.sh/capability/pkg-mrfentmen-travel-ball-budget-mcp.html) | 53 | 309/wk | active |
 | 30 | [Agents · Joel-hub-dotcom](https://tashan.sh/capability/pkg-xpenvo-mcp.html) | 53 | 100/wk | active |
 | 31 | [Wedding Budget Split Planner](https://tashan.sh/capability/pkg-mrfentmen-wedding-budget-split-mcp.html) | 49 | 96/wk | active |
 | 32 | [Eodhd API](https://tashan.sh/capability/plugin-eodhistoricaldata-eodhd-claude-skills-eodhd-api.html) | 48 | 39 ★ | active |

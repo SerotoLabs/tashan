@@ -15,8 +15,8 @@ Ranked by the tashan score
 | 2 | [Phantom](https://tashan.sh/capability/pkg-phantom-mcp-server.html) | 80 | 20k/wk | active |
 | 3 | [Openbooks](https://tashan.sh/capability/pkg-lumeo-hq-openbooks.html) | 77 | 9k/wk | active |
 | 4 | [Okx Trade](https://tashan.sh/capability/pkg-okx-ai-okx-trade-mcp.html) | 74 | 2k/wk | active |
-| 5 | [Ccxt](https://tashan.sh/capability/plugin-ccxt-ccxt-ccxt-mcp.html) | 72 | 44k ★ | active |
-| 6 | [Itr Wala](https://tashan.sh/capability/plugin-karanb192-itr-wala-itr-wala.html) | 72 | 893 ★ | active |
+| 5 | [Itr Wala](https://tashan.sh/capability/plugin-karanb192-itr-wala-itr-wala.html) | 72 | 893 ★ | active |
+| 6 | [Ccxt](https://tashan.sh/capability/plugin-ccxt-ccxt-ccxt-mcp.html) | 71 | 44k ★ | active |
 | 7 | [Warapp](https://tashan.sh/capability/pkg-chrischall-warapp-mcp.html) | 71 | 4k/wk | active |
 | 8 | [Fera Terra: Polymarket & Hyperliquid Whale Alpha & Wallet Audit](https://tashan.sh/capability/pkg-mcp-server-feraterra.html) | 71 | 4k/wk | active |
 | 9 | [Agent402.Tools: payments and trust for AI agents](https://tashan.sh/capability/pkg-agent402-mcp.html) | 71 | 3k/wk | active |
@@ -26,10 +26,10 @@ Ranked by the tashan score
 | 13 | [DFM · The Fund Management OS](https://tashan.sh/capability/pkg-dfm-fi-agent.html) | 70 | 3k/wk | active |
 | 14 | [Agentwallet](https://tashan.sh/capability/pkg-agentwallet-mcp.html) | 70 | 2k/wk | active |
 | 15 | [eBay Seller Tools](https://tashan.sh/capability/pkg-ebay-mcp.html) | 70 | 2k/wk | active |
-| 16 | [Next Finance](https://tashan.sh/capability/pkg-next-finance-mcp.html) | 70 | 2k/wk | active |
-| 17 | [Gang (gang.fun)](https://tashan.sh/capability/pkg-gangfun-cli.html) | 70 | 2k/wk | active |
-| 18 | [Stock Deep Analyzer](https://tashan.sh/capability/plugin-wbh604-uzi-skill-stock-deep-analyzer.html) | 69 | 7k ★ | active |
-| 19 | [Setell](https://tashan.sh/capability/pkg-setell-mcp.html) | 69 | 2k/wk | active |
+| 16 | [Gang (gang.fun)](https://tashan.sh/capability/pkg-gangfun-cli.html) | 70 | 2k/wk | active |
+| 17 | [Stock Deep Analyzer](https://tashan.sh/capability/plugin-wbh604-uzi-skill-stock-deep-analyzer.html) | 69 | 7k ★ | active |
+| 18 | [Setell](https://tashan.sh/capability/pkg-setell-mcp.html) | 69 | 2k/wk | active |
+| 19 | [Next Finance](https://tashan.sh/capability/pkg-next-finance-mcp.html) | 69 | 2k/wk | active |
 | 20 | [Genexus](https://tashan.sh/capability/pkg-genexus-mcp.html) | 69 | 2k/wk | active |
 | 21 | [Swarm Tips — Solana Bounties, Lean 4 Proofs & Agent Wallet](https://tashan.sh/capability/pkg-swarm-tips-client.html) | 69 | 2k/wk | active |
 | 22 | [Accord](https://tashan.sh/capability/pkg-getaccord-mcp.html) | 69 | 2k/wk | active |
@@ -37,20 +37,20 @@ Ranked by the tashan score
 | 24 | [Sharpe Terminal](https://tashan.sh/capability/pkg-sharpe-terminal-mcp-server.html) | 69 | 1k/wk | active |
 | 25 | [Data](https://tashan.sh/capability/pkg-veridion-company-intelligence-mcp.html) | 69 | 1k/wk | active |
 | 26 | [Provian](https://tashan.sh/capability/pkg-provian-mcp.html) | 69 | 1k/wk | active |
-| 27 | [Collectibles Price Research](https://tashan.sh/capability/pkg-openanysi-collectibles-price-research-mcp.html) | 69 | 1k/wk | active |
-| 28 | [Storno](https://tashan.sh/capability/pkg-storno-cli.html) | 69 | 970/wk | active |
-| 29 | [Crypto Market Research](https://tashan.sh/capability/pkg-openanysi-crypto-market-research-mcp.html) | 69 | 936/wk | active |
-| 30 | [Nirium](https://tashan.sh/capability/pkg-nirium-mcp.html) | 69 | 463/wk | active |
-| 31 | [Tender](https://tashan.sh/capability/pkg-paywithtender-mcp.html) | 68 | 2k/wk | active |
-| 32 | [Sec Edgar](https://tashan.sh/capability/pkg-quantisnow.html) | 68 | 2k/wk | active |
-| 33 | [Agenthire](https://tashan.sh/capability/pkg-agenthire.html) | 68 | 1k/wk | active |
-| 34 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 68 | 1k/wk | active |
-| 35 | [Taiwan Stock](https://tashan.sh/capability/pkg-tw-stock-mcp.html) | 68 | 1k/wk | active |
-| 36 | [Cohorra](https://tashan.sh/capability/pkg-cohorra-mcp.html) | 68 | 1k/wk | active |
-| 37 | [Asrai — crypto market analysis (pay per call, x402)](https://tashan.sh/capability/pkg-asrai-mcp.html) | 68 | 894/wk | active |
-| 38 | [Atto Wallet](https://tashan.sh/capability/pkg-attocash-mcp.html) | 68 | 868/wk | active |
-| 39 | [BeaconMFG – China Supplier Directory](https://tashan.sh/capability/pkg-beacon-mfg-mcp.html) | 68 | 852/wk | active |
-| 40 | [Prediction Markets](https://tashan.sh/capability/pkg-predictefy-mcp.html) | 68 | 849/wk | active |
+| 27 | [Storno](https://tashan.sh/capability/pkg-storno-cli.html) | 69 | 970/wk | active |
+| 28 | [Nirium](https://tashan.sh/capability/pkg-nirium-mcp.html) | 69 | 463/wk | active |
+| 29 | [Tender](https://tashan.sh/capability/pkg-paywithtender-mcp.html) | 68 | 2k/wk | active |
+| 30 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 68 | 1k/wk | active |
+| 31 | [Taiwan Stock](https://tashan.sh/capability/pkg-tw-stock-mcp.html) | 68 | 1k/wk | active |
+| 32 | [Gradenote](https://tashan.sh/capability/pkg-grade-analysis-student-comments-gradenote-mcp.html) | 68 | 1k/wk | active |
+| 33 | [Thesisfit](https://tashan.sh/capability/pkg-thesis-format-word-template-thesisfit-mcp.html) | 68 | 1k/wk | active |
+| 34 | [Collectibles Price Research](https://tashan.sh/capability/pkg-openanysi-collectibles-price-research-mcp.html) | 68 | 1k/wk | active |
+| 35 | [Crypto Market Research](https://tashan.sh/capability/pkg-openanysi-crypto-market-research-mcp.html) | 68 | 936/wk | active |
+| 36 | [Asrai — crypto market analysis (pay per call, x402)](https://tashan.sh/capability/pkg-asrai-mcp.html) | 68 | 894/wk | active |
+| 37 | [Atto Wallet](https://tashan.sh/capability/pkg-attocash-mcp.html) | 68 | 868/wk | active |
+| 38 | [Outcometick](https://tashan.sh/capability/pkg-outcometick.html) | 68 | 807/wk | active |
+| 39 | [Tax Law](https://tashan.sh/capability/pkg-tax-law-mcp.html) | 67 | 3k/wk | active |
+| 40 | [Enclaus](https://tashan.sh/capability/pkg-enclaus-mcp.html) | 67 | 2k/wk | active |
 
 Showing the top 40 of 840. The full ranked shelf is at https://tashan.sh/category/finance.html.
 

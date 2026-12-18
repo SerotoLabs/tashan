@@ -11,9 +11,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Ckan](https://tashan.sh/capability/pkg-aborruso-ckan-mcp-server.html) | 72 | 3k/wk | active |
+| 1 | [Ckan](https://tashan.sh/capability/pkg-aborruso-ckan-mcp-server.html) | 71 | 3k/wk | active |
 | 2 | [Oe](https://tashan.sh/capability/pkg-openenthrium-oe-mcp.html) | 49 | 301/wk | active |
-| 3 | [Orchestra](https://tashan.sh/capability/plugin-orchestra-hq-orchestra-skills-orchestra.html) | 40 | 9 ★ | active |
+| 3 | [Orchestra](https://tashan.sh/capability/plugin-orchestra-hq-orchestra-skills-orchestra.html) | 39 | 9 ★ | active |
 | 4 | [ClickHouse Best Practices](https://tashan.sh/capability/plugin-clickhouse-agent-skills-clickhouse-best-practices.html) | 58 | 498 ★ | active |
 | 5 | [Databricks](https://tashan.sh/capability/plugin-databricks-databricks-agent-skills-databricks.html) | 56 | 228 ★ | active |
 | 6 | [Data Agent Kit Starter Pack](https://tashan.sh/capability/plugin-gemini-cli-extensions-data-agent-kit-starter-pack-data-agent-kit-starter-pack.html) | 54 | 151 ★ | active |
@@ -24,7 +24,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Sentio AI Kit](https://tashan.sh/capability/plugin-sentioxyz-sentio-ai-kit-sentio-ai-kit.html) | 46 | 100 ★ | active |
 | 12 | [Dataproc](https://tashan.sh/capability/plugin-gemini-cli-extensions-dataproc-dataproc.html) | 37 | 1 ★ | active |
 | 13 | [Deepread](https://tashan.sh/capability/plugin-deepread-tech-skills-deepread.html) | 36 | 4 ★ | active |
-| 14 | [Daft](https://tashan.sh/capability/plugin-eventual-inc-daft-daft.html) | 63 | 6k ★ | active |
+| 14 | [Daft](https://tashan.sh/capability/plugin-eventual-inc-daft-daft.html) | 62 | 6k ★ | active |
 | 15 | [AWS Data Analytics](https://tashan.sh/capability/plugin-aws-agent-toolkit-for-aws-aws-data-analytics.html) | 48 | 3 marketplaces | — |
 | 16 | [Oracle AI Data Platform Workbench Spark Connectors](https://tashan.sh/capability/plugin-oracle-samples-oracle-aidp-samples-oracle-ai-data-platform-workbench-spark-connectors.html) | 48 | 3 marketplaces | — |
 | 17 | [Sap Abap Cds](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-abap-cds.html) | 42 | 1 marketplaces | — |
@@ -39,7 +39,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [Scylladb](https://tashan.sh/capability/plugin-scylladb-agent-skills-scylladb.html) | 38 | 6 ★ | active |
 | 27 | [Altimate Code](https://tashan.sh/capability/plugin-altimateai-altimate-claude-plugin-altimate-code.html) | 34 | 3 ★ | active |
 | 28 | [Agentia MCP Server by Copado](https://tashan.sh/capability/pkg-copado-agentia-cli.html) | 77 | 4k/wk | active |
-| 29 | [Launch Kit](https://tashan.sh/capability/pkg-launchsecure-launch-kit.html) | 68 | 2k/wk | active |
+| 29 | [Launch Kit](https://tashan.sh/capability/pkg-launchsecure-launch-kit.html) | 71 | 4k/wk | active |
 | 30 | [Grape Kit](https://tashan.sh/capability/pkg-grape-dev-grape-kit.html) | 68 | 372/wk | active |
 | 31 | [Visual Data Pipeline & DAG Workflow · WireDag](https://tashan.sh/capability/pkg-wiredag-mcp.html) | 65 | 1k/wk | active |
 | 32 | [Agent Tasks](https://tashan.sh/capability/pkg-agent-tasks.html) | 64 | 639/wk | active |

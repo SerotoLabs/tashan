@@ -1,10 +1,10 @@
 # How many MCP servers charge agents per call?
 
 Canonical: https://tashan.sh/learn/mcp-servers-that-charge-agents
-Measured: 2026-12-17
+Measured: 2026-12-18
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** **254** of the **13,627** capabilities tashan tracks mention **x402** in their own npm description, and **296** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
+> **Quick answer.** **252** of the **13,628** capabilities tashan tracks mention **x402** in their own npm description, and **294** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
 
 ## Which ones, by adoption?
 
@@ -14,7 +14,7 @@ Source: tashan (https://tashan.sh)
 | run402-mcp | 6,024 | x402 pay-per-call infra for agents: $0.03 image generation, Postgres, auth, storage, funct | measured |
 | @agent402-dev/pay-mcp | 3,589 | Pay x402 APIs (USDC, PREQ) and run Agent402 Bond deals from your own wallet. Refuses by de | measured |
 | agent402-mcp | 3,152 | Agentic Finance: your AI acts on live pages, market data, images and voice, paid by card o | measured |
-| @paystage/preflight | 2,923 | x402 payment safety: agent spend policy enforced before the wallet signs. | measured |
+| @paystage/preflight | 2,942 | x402 payment safety: agent spend policy enforced before the wallet signs. | measured |
 | agentwallet-mcp | 2,462 | Wallet infrastructure for Ai agents. EVM + Solana. x402 payments. No KYC. | measured |
 | @blockrun/mcp | 2,415 | Web search, deep research, prediction markets & crypto data for AI agents. Pay per call vi | measured |
 | foundry-x402 | 2,172 | Auto-paying x402 MCP wallet bridge, honeypot & wash-trade oracle, route failover & ICP gua | measured |

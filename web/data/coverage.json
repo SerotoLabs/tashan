@@ -1,12 +1,12 @@
 {
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
-  "full": 1123,
+  "full": 1122,
   "grade": 3817,
-  "n": 161190,
-  "scan": 12018,
-  "score": 95479,
-  "task": 6275
+  "n": 162529,
+  "scan": 12049,
+  "score": 96009,
+  "task": 6301
  },
  "axes": [
   {
@@ -33,13 +33,13 @@
  "headline": {
   "graded_pct": 25,
   "scanned_pct": 100,
-  "scored_pct": 97,
+  "scored_pct": 96,
   "tasked_pct": 50,
   "tier": "top1000"
  },
  "queue": [
   {
-   "downloads": 4823314,
+   "downloads": 5783762,
    "id": "pkg:agent-install",
    "kind": "npm",
    "missing": [
@@ -293,16 +293,6 @@
    "name": "figma-developer-mcp"
   },
   {
-   "downloads": 139846,
-   "id": "pkg:@modelcontextprotocol/server-postgres",
-   "kind": "npm",
-   "missing": [
-    "score",
-    "grade"
-   ],
-   "name": "@modelcontextprotocol/server-postgres"
-  },
-  {
    "downloads": 139414,
    "id": "pkg:@cargo-ai/cli",
    "kind": "npm",
@@ -320,6 +310,16 @@
     "task"
    ],
    "name": "@azure/mcp-win32-x64"
+  },
+  {
+   "downloads": 132410,
+   "id": "pkg:@modelcontextprotocol/server-postgres",
+   "kind": "npm",
+   "missing": [
+    "score",
+    "grade"
+   ],
+   "name": "@modelcontextprotocol/server-postgres"
   },
   {
    "downloads": 124337,
@@ -418,20 +418,20 @@
  ],
  "tiers": {
   "top100": {
-   "full": 37,
-   "grade": 41,
+   "full": 38,
+   "grade": 42,
    "n": 100,
    "scan": 100,
    "score": 97,
    "task": 67
   },
   "top1000": {
-   "full": 195,
+   "full": 194,
    "grade": 247,
    "n": 1000,
    "scan": 1000,
-   "score": 968,
-   "task": 498
+   "score": 965,
+   "task": 499
   }
  }
 }

@@ -13,7 +13,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Agent Loops](https://tashan.sh/capability/plugin-gaasher-agent-loop-skills-agent-loops.html) | 34 | 143 ★ | active |
 | 2 | [Clinicaltrialsgov](https://tashan.sh/capability/pkg-clinicaltrialsgov-mcp-server.html) | 71 | 4k/wk | active |
-| 3 | [Sciagent Skills](https://tashan.sh/capability/plugin-jaechang-hits-sciagent-skills-sciagent-skills.html) | 52 | 284 ★ | active |
+| 3 | [Sciagent Skills](https://tashan.sh/capability/plugin-jaechang-hits-sciagent-skills-sciagent-skills.html) | 51 | 284 ★ | active |
 | 4 | [Gyoshu](https://tashan.sh/capability/plugin-yeachan-heo-my-jogyo-gyoshu.html) | 49 | 240 ★ | stable |
 | 5 | [Sciverse](https://tashan.sh/capability/plugin-opendatalab-sciverse-agent-tools-sciverse.html) | 49 | 78 ★ | active |
 | 6 | [Openephemeris](https://tashan.sh/capability/pkg-openephemeris-mcp-server.html) | 44 | 197/wk | active |
@@ -27,7 +27,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 14 | [Biodata](https://tashan.sh/capability/pkg-biodata-mcp.html) | 51 | 109/wk | active |
 | 15 | [science fair audit Audit](https://tashan.sh/capability/pkg-mrfentmen-science-fair-audit-mcp.html) | 49 | 84/wk | active |
 | 16 | [Scios Skill](https://tashan.sh/capability/pkg-scios-skill.html) | 43 | 243/wk | active |
-| 17 | [Figshare](https://tashan.sh/capability/pkg-figshare-mcp.html) | 41 | 127/wk | active |
+| 17 | [Figshare](https://tashan.sh/capability/pkg-figshare-mcp.html) | 40 | 127/wk | active |
 | 18 | [Plos](https://tashan.sh/capability/pkg-plos-mcp.html) | 39 | 104/wk | active |
 | 19 | [Uniprot · cyanheads](https://tashan.sh/capability/pkg-cyanheads-uniprot-mcp-server.html) | 39 | 99/wk | active |
 

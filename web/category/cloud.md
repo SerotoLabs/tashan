@@ -11,14 +11,14 @@ Ranked by the tashan score
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Hostinger API](https://tashan.sh/capability/pkg-hostinger-api-mcp.html) | 89 | 214k/wk | active |
+| 1 | [Hostinger API](https://tashan.sh/capability/pkg-hostinger-api-mcp.html) | 88 | 214k/wk | active |
 | 2 | [Kubernetes](https://tashan.sh/capability/pkg-mcp-server-kubernetes.html) | 86 | 36k/wk | active |
-| 3 | [Azure](https://tashan.sh/capability/pkg-azure-mcp.html) | 86 | 226k/wk | active |
-| 4 | [Win32 X64](https://tashan.sh/capability/pkg-azure-mcp-win32-x64.html) | 86 | 134k/wk | active |
-| 5 | [Kubernetes · containers](https://tashan.sh/capability/pkg-kubernetes-mcp-server.html) | 85 | 56k/wk | active |
-| 6 | [Darwin Arm64](https://tashan.sh/capability/pkg-azure-mcp-darwin-arm64.html) | 85 | 67k/wk | active |
-| 7 | [Cloudbase](https://tashan.sh/capability/pkg-cloudbase-cloudbase-mcp.html) | 84 | 18k/wk | active |
-| 8 | [Azure Devops](https://tashan.sh/capability/pkg-azure-devops-mcp.html) | 84 | 288k/wk | active |
+| 3 | [Kubernetes · containers](https://tashan.sh/capability/pkg-kubernetes-mcp-server.html) | 85 | 56k/wk | active |
+| 4 | [Azure](https://tashan.sh/capability/pkg-azure-mcp.html) | 85 | 226k/wk | active |
+| 5 | [Win32 X64](https://tashan.sh/capability/pkg-azure-mcp-win32-x64.html) | 85 | 134k/wk | active |
+| 6 | [Cloudbase](https://tashan.sh/capability/pkg-cloudbase-cloudbase-mcp.html) | 84 | 18k/wk | active |
+| 7 | [Azure Devops](https://tashan.sh/capability/pkg-azure-devops-mcp.html) | 84 | 288k/wk | active |
+| 8 | [Darwin Arm64](https://tashan.sh/capability/pkg-azure-mcp-darwin-arm64.html) | 84 | 67k/wk | active |
 | 9 | [Spacefast](https://tashan.sh/capability/pkg-spacefast-mcp.html) | 84 | 35k/wk | active |
 | 10 | [Netlify](https://tashan.sh/capability/pkg-netlify-mcp.html) | 82 | 77k/wk | active |
 | 11 | [E2e](https://tashan.sh/capability/pkg-e2e.html) | 80 | 1.4m/wk | active |
@@ -29,13 +29,13 @@ Ranked by the tashan score
 | 16 | [Win32 Arm64](https://tashan.sh/capability/pkg-azure-mcp-win32-arm64.html) | 75 | 2k/wk | active |
 | 17 | [Veryfront](https://tashan.sh/capability/pkg-veryfront.html) | 74 | 17k/wk | active |
 | 18 | [Azure Devops · tiberriver256](https://tashan.sh/capability/pkg-tiberriver256-mcp-server-azure-devops.html) | 74 | 14k/wk | active |
-| 19 | [Octopusdeploy](https://tashan.sh/capability/pkg-octopusdeploy-mcp-server.html) | 74 | 4k/wk | active |
-| 20 | [Agent App](https://tashan.sh/capability/pkg-tangle-network-agent-app.html) | 73 | 11k/wk | active |
-| 21 | [SSH Manager](https://tashan.sh/capability/pkg-mcp-ssh-manager.html) | 73 | 7k/wk | active |
-| 22 | [Claude Notifications Go](https://tashan.sh/capability/plugin-777genius-agent-notifications-claude-notifications-go.html) | 72 | 842 ★ | active |
-| 23 | [Reliant Forge](https://tashan.sh/capability/pkg-reliantlabs-forge.html) | 72 | 6k/wk | active |
-| 24 | [Run402](https://tashan.sh/capability/pkg-run402-mcp.html) | 72 | 6k/wk | active |
-| 25 | [SSH MCP Pro](https://tashan.sh/capability/pkg-ssh-mcp-pro.html) | 72 | 3k/wk | active |
+| 19 | [Agent App](https://tashan.sh/capability/pkg-tangle-network-agent-app.html) | 73 | 11k/wk | active |
+| 20 | [Claude Notifications Go](https://tashan.sh/capability/plugin-777genius-agent-notifications-claude-notifications-go.html) | 72 | 842 ★ | active |
+| 21 | [SSH Manager](https://tashan.sh/capability/pkg-mcp-ssh-manager.html) | 72 | 7k/wk | active |
+| 22 | [Reliant Forge](https://tashan.sh/capability/pkg-reliantlabs-forge.html) | 72 | 6k/wk | active |
+| 23 | [Run402](https://tashan.sh/capability/pkg-run402-mcp.html) | 72 | 6k/wk | active |
+| 24 | [SSH MCP Pro](https://tashan.sh/capability/pkg-ssh-mcp-pro.html) | 72 | 3k/wk | active |
+| 25 | [Octopusdeploy](https://tashan.sh/capability/pkg-octopusdeploy-mcp-server.html) | 72 | 2k/wk | active |
 | 26 | [B3IQ Platform](https://tashan.sh/capability/pkg-b3iq-mcp.html) | 72 | 1k/wk | active |
 | 27 | [Beads](https://tashan.sh/capability/plugin-gastownhall-beads-beads.html) | 71 | 27k ★ | active |
 | 28 | [Container](https://tashan.sh/capability/plugin-apple-container-container.html) | 71 | 50k ★ | active |
@@ -52,7 +52,7 @@ Ranked by the tashan score
 | 39 | [Atto Marketplace](https://tashan.sh/capability/pkg-attocash-marketplace-mcp.html) | 69 | 1k/wk | active |
 | 40 | [AWS](https://tashan.sh/capability/pkg-yawlabs-aws-mcp.html) | 69 | 1k/wk | active |
 
-Showing the top 40 of 339. The full ranked shelf is at https://tashan.sh/category/cloud.html.
+Showing the top 40 of 336. The full ranked shelf is at https://tashan.sh/category/cloud.html.
 
 ## What these numbers are not
 

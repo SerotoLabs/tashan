@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Kiwoom Securities](https://tashan.sh/capability/pkg-kiwoom-mcp-server.html) | 42 | 92/wk | active |
-| 2 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 41 | 13 ★ | active |
+| 2 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 40 | 13 ★ | active |
 | 3 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 38 | 6 ★ | active |
 | 4 | [Mangrovetrader](https://tashan.sh/capability/plugin-mangrovetechnologies-mangrove-trader-plugin-mangrovetrader.html) | 36 | 3 ★ | active |
 | 5 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 75 | 2k/wk | active |
@@ -32,11 +32,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Bigdata Com](https://tashan.sh/capability/plugin-bigdata-com-bigdata-plugins-marketplace-bigdata-com.html) | 37 | 2 ★ | abandoned |
 | 20 | [Barker Stablecoin Skills](https://tashan.sh/capability/plugin-ybsbarker-barker-stablecoin-skills-barker-stablecoin-skills.html) | 37 | 3 ★ | active |
 | 21 | [Crypto Price](https://tashan.sh/capability/pkg-mcp-crypto-price.html) | 40 | 205/wk | active |
-| 22 | [Commercial Property Research](https://tashan.sh/capability/pkg-openanysi-commercial-property-research-mcp.html) | 69 | 939/wk | active |
-| 23 | [Hyperliquid Perps Research](https://tashan.sh/capability/pkg-openanysi-hyperliquid-perps-research-mcp.html) | 65 | 409/wk | active |
-| 24 | [Prediction Market Research](https://tashan.sh/capability/pkg-openanysi-prediction-market-research-mcp.html) | 65 | 407/wk | active |
-| 25 | [Research](https://tashan.sh/capability/pkg-userintuition-ai-mcp.html) | 60 | 328/wk | active |
-| 26 | [Sandbase Skills](https://tashan.sh/capability/plugin-sandbaseai-sandbase-skills-sandbase-skills.html) | 47 | 29 ★ | active |
+| 22 | [Commercial Property Research](https://tashan.sh/capability/pkg-openanysi-commercial-property-research-mcp.html) | 68 | 939/wk | active |
+| 23 | [Hyperliquid Perps Research](https://tashan.sh/capability/pkg-openanysi-hyperliquid-perps-research-mcp.html) | 64 | 409/wk | active |
+| 24 | [Prediction Market Research](https://tashan.sh/capability/pkg-openanysi-prediction-market-research-mcp.html) | 64 | 407/wk | active |
+| 25 | [Research](https://tashan.sh/capability/pkg-userintuition-ai-mcp.html) | 59 | 328/wk | active |
+| 26 | [Sandbase Skills](https://tashan.sh/capability/plugin-sandbaseai-sandbase-skills-sandbase-skills.html) | 46 | 29 ★ | active |
 | 27 | [Cryptocapi](https://tashan.sh/capability/pkg-cryptocapi-mcp.html) | 44 | 278/wk | active |
 
 ## What these numbers are not

@@ -16,43 +16,43 @@ Ranked by the tashan score
 | 3 | [Taste Skill](https://tashan.sh/capability/plugin-leonxlnx-taste-skill-taste-skill.html) | 80 | 127k ★ | active |
 | 4 | [Mui](https://tashan.sh/capability/pkg-mui-mcp.html) | 80 | 22k/wk | active |
 | 5 | [Taiga UI](https://tashan.sh/capability/pkg-taiga-ui-mcp.html) | 79 | 8k/wk | active |
-| 6 | [Anymd](https://tashan.sh/capability/pkg-sylphx-anymd.html) | 78 | 28k/wk | active |
-| 7 | [Design System](https://tashan.sh/capability/pkg-infineon-design-system-mcp.html) | 78 | 6k/wk | active |
-| 8 | [Semiotic](https://tashan.sh/capability/pkg-semiotic.html) | 77 | 18k/wk | active |
-| 9 | [WordPress Studio](https://tashan.sh/capability/pkg-wp-studio.html) | 77 | 4k/wk | active |
-| 10 | [Shadcn UI](https://tashan.sh/capability/pkg-jpisnice-shadcn-ui-mcp-server.html) | 76 | 10k/wk | active |
-| 11 | [Emil · emilkowalski](https://tashan.sh/capability/plugin-emilkowalski-skills-emil.html) | 76 | 63k ★ | active |
-| 12 | [Emil](https://tashan.sh/capability/plugin-emilkowalski-skill-emil.html) | 76 | 63k ★ | active |
-| 13 | [Unslop](https://tashan.sh/capability/plugin-heydamir-unslop-unslop.html) | 76 | 27k ★ | active |
-| 14 | [Pandacss](https://tashan.sh/capability/pkg-pandacss-mcp.html) | 76 | 231k/wk | active |
-| 15 | [Open Pencil](https://tashan.sh/capability/pkg-open-pencil-mcp.html) | 76 | 40k/wk | active |
-| 16 | [Axe](https://tashan.sh/capability/pkg-axe-mcp-server.html) | 76 | 33k/wk | active |
-| 17 | [Lib](https://tashan.sh/capability/pkg-aleph-alpha-lib-mcp.html) | 76 | 5k/wk | active |
-| 18 | [Magic](https://tashan.sh/capability/pkg-mastergo-magic-mcp.html) | 76 | 3k/wk | active |
-| 19 | [Design Data](https://tashan.sh/capability/pkg-adobe-design-data-mcp.html) | 76 | 3k/wk | active |
-| 20 | [Figma Developer](https://tashan.sh/capability/pkg-figma-developer-mcp.html) | 75 | 144k/wk | active |
+| 6 | [Design System](https://tashan.sh/capability/pkg-infineon-design-system-mcp.html) | 78 | 6k/wk | active |
+| 7 | [Semiotic](https://tashan.sh/capability/pkg-semiotic.html) | 77 | 18k/wk | active |
+| 8 | [Shadcn UI](https://tashan.sh/capability/pkg-jpisnice-shadcn-ui-mcp-server.html) | 76 | 10k/wk | active |
+| 9 | [Unslop](https://tashan.sh/capability/plugin-heydamir-unslop-unslop.html) | 76 | 27k ★ | active |
+| 10 | [Pandacss](https://tashan.sh/capability/pkg-pandacss-mcp.html) | 76 | 231k/wk | active |
+| 11 | [Open Pencil](https://tashan.sh/capability/pkg-open-pencil-mcp.html) | 76 | 40k/wk | active |
+| 12 | [Axe](https://tashan.sh/capability/pkg-axe-mcp-server.html) | 76 | 33k/wk | active |
+| 13 | [Lib](https://tashan.sh/capability/pkg-aleph-alpha-lib-mcp.html) | 76 | 5k/wk | active |
+| 14 | [WordPress Studio](https://tashan.sh/capability/pkg-wp-studio.html) | 76 | 4k/wk | active |
+| 15 | [Magic](https://tashan.sh/capability/pkg-mastergo-magic-mcp.html) | 76 | 3k/wk | active |
+| 16 | [Design Data](https://tashan.sh/capability/pkg-adobe-design-data-mcp.html) | 76 | 3k/wk | active |
+| 17 | [Nimbus](https://tashan.sh/capability/pkg-commercetools-nimbus-mcp.html) | 76 | 2k/wk | active |
+| 18 | [Figma Developer](https://tashan.sh/capability/pkg-figma-developer-mcp.html) | 75 | 144k/wk | active |
+| 19 | [Emil · emilkowalski](https://tashan.sh/capability/plugin-emilkowalski-skills-emil.html) | 75 | 63k ★ | active |
+| 20 | [Emil](https://tashan.sh/capability/plugin-emilkowalski-skill-emil.html) | 75 | 63k ★ | active |
 | 21 | [Ui5](https://tashan.sh/capability/pkg-ui5-mcp-server.html) | 75 | 75k/wk | active |
 | 22 | [Drawio](https://tashan.sh/capability/pkg-drawio-mcp.html) | 75 | 29k/wk | active |
 | 23 | [Pm Claude Skills](https://tashan.sh/capability/pkg-pm-claude-skills.html) | 75 | 20k/wk | active |
 | 24 | [Primeng](https://tashan.sh/capability/pkg-primeng-mcp.html) | 75 | 9k/wk | active |
 | 25 | [Ix MCP React](https://tashan.sh/capability/pkg-siemens-ix-mcp-react.html) | 75 | 3k/wk | active |
-| 26 | [Vercel](https://tashan.sh/capability/plugin-vercel-labs-agent-skills-vercel.html) | 74 | 36k ★ | active |
-| 27 | [Dembrandt](https://tashan.sh/capability/pkg-dembrandt.html) | 74 | 24k/wk | active |
-| 28 | [Igniteui Theming](https://tashan.sh/capability/pkg-igniteui-theming.html) | 74 | 15k/wk | active |
-| 29 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 74 | 11k/wk | active |
-| 30 | [Magicuidesign](https://tashan.sh/capability/pkg-magicuidesign-mcp.html) | 74 | 6k/wk | active |
-| 31 | [Myoperator](https://tashan.sh/capability/pkg-myoperator-mcp.html) | 74 | 3k/wk | active |
-| 32 | [Nimbus](https://tashan.sh/capability/pkg-commercetools-nimbus-mcp.html) | 74 | 2k/wk | active |
-| 33 | [Ppt Master](https://tashan.sh/capability/plugin-hugohe3-ppt-master-ppt-master.html) | 73 | 50k ★ | active |
-| 34 | [Cds](https://tashan.sh/capability/pkg-coinbase-cds-mcp-server.html) | 73 | 7k/wk | active |
-| 35 | [Dialtone](https://tashan.sh/capability/pkg-dialpad-dialtone-mcp-server.html) | 73 | 1k/wk | active |
-| 36 | [Nextjs](https://tashan.sh/capability/plugin-vercel-next-js-nextjs.html) | 72 | 142k ★ | active |
-| 37 | [Open Design](https://tashan.sh/capability/plugin-nexu-io-open-design-open-design.html) | 72 | 97k ★ | active |
-| 38 | [Next AI Drawio](https://tashan.sh/capability/pkg-next-ai-drawio-mcp-server.html) | 72 | 17k/wk | active |
-| 39 | [React](https://tashan.sh/capability/pkg-heroui-react-mcp.html) | 72 | 10k/wk | active |
-| 40 | [MCP for Adobe Premiere Pro](https://tashan.sh/capability/pkg-premiere-pro-mcp.html) | 72 | 7k/wk | active |
+| 26 | [Dembrandt](https://tashan.sh/capability/pkg-dembrandt.html) | 74 | 24k/wk | active |
+| 27 | [Igniteui Theming](https://tashan.sh/capability/pkg-igniteui-theming.html) | 74 | 15k/wk | active |
+| 28 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 74 | 11k/wk | active |
+| 29 | [Magicuidesign](https://tashan.sh/capability/pkg-magicuidesign-mcp.html) | 74 | 6k/wk | active |
+| 30 | [Myoperator](https://tashan.sh/capability/pkg-myoperator-mcp.html) | 74 | 3k/wk | active |
+| 31 | [Ppt Master](https://tashan.sh/capability/plugin-hugohe3-ppt-master-ppt-master.html) | 73 | 50k ★ | active |
+| 32 | [Vercel](https://tashan.sh/capability/plugin-vercel-labs-agent-skills-vercel.html) | 73 | 36k ★ | active |
+| 33 | [Cds](https://tashan.sh/capability/pkg-coinbase-cds-mcp-server.html) | 73 | 7k/wk | active |
+| 34 | [Dialtone](https://tashan.sh/capability/pkg-dialpad-dialtone-mcp-server.html) | 73 | 1k/wk | active |
+| 35 | [Next AI Drawio](https://tashan.sh/capability/pkg-next-ai-drawio-mcp-server.html) | 72 | 17k/wk | active |
+| 36 | [MCP for Adobe Premiere Pro](https://tashan.sh/capability/pkg-premiere-pro-mcp.html) | 72 | 7k/wk | active |
+| 37 | [Store Builder](https://tashan.sh/capability/pkg-sbuilder-mcp.html) | 72 | 6k/wk | active |
+| 38 | [Eui](https://tashan.sh/capability/pkg-eui-mcp.html) | 72 | 6k/wk | active |
+| 39 | [AiCommunicator (AIC)](https://tashan.sh/capability/pkg-aicommunicator.html) | 72 | 4k/wk | active |
+| 40 | [WireCat MAX](https://tashan.sh/capability/pkg-wirecat-max-cli.html) | 72 | 4k/wk | active |
 
-Showing the top 40 of 1,100. The full ranked shelf is at https://tashan.sh/category/design.html.
+Showing the top 40 of 1,097. The full ranked shelf is at https://tashan.sh/category/design.html.
 
 ## What these numbers are not
 

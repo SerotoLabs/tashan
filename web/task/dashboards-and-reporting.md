@@ -30,7 +30,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Flint Chart](https://tashan.sh/capability/pkg-flint-chart-mcp.html) | 70 | 4k/wk | active |
 | 18 | [Ellmos Controlcenter](https://tashan.sh/capability/pkg-ellmos-controlcenter-mcp.html) | 42 | 74/wk | active |
 | 19 | [Excalidraw](https://tashan.sh/capability/pkg-mcp-excalidraw-server.html) | 66 | 3k/wk | active |
-| 20 | [Redash · seob717](https://tashan.sh/capability/pkg-redash-mcp.html) | 48 | 305/wk | active |
+| 20 | [Redash · seob717](https://tashan.sh/capability/pkg-redash-mcp.html) | 47 | 305/wk | active |
 | 21 | [Slickfast](https://tashan.sh/capability/pkg-slickfast-mcp.html) | 44 | 334/wk | active |
 | 22 | [Dashboards](https://tashan.sh/capability/pkg-mcp-dashboards.html) | 37 | 212/wk | active |
 | 23 | [Antv Infographic Skills](https://tashan.sh/capability/plugin-antvis-infographic-antv-infographic-skills.html) | 73 | 7k ★ | active |
@@ -38,10 +38,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 25 | [Kibana](https://tashan.sh/capability/pkg-tocharianou-mcp-server-kibana.html) | 70 | 5k/wk | active |
 | 26 | [Task Eta](https://tashan.sh/capability/pkg-task-eta-mcp.html) | 67 | 1k/wk | active |
 | 27 | [Thingd](https://tashan.sh/capability/pkg-thingd-cli.html) | 67 | 850/wk | active |
-| 28 | [Garphield](https://tashan.sh/capability/pkg-garphield-mcp.html) | 63 | 1k/wk | active |
+| 28 | [Garphield](https://tashan.sh/capability/pkg-garphield-mcp.html) | 62 | 1k/wk | active |
 | 29 | [Bid Manager](https://tashan.sh/capability/pkg-cesteral-dbm-mcp.html) | 62 | 641/wk | active |
-| 30 | [Klar charts](https://tashan.sh/capability/pkg-klar-mcp.html) | 61 | 631/wk | active |
-| 31 | [Opencad](https://tashan.sh/capability/plugin-caid-technologies-opencad-opencad.html) | 60 | 66 ★ | active |
+| 30 | [Opencad](https://tashan.sh/capability/plugin-caid-technologies-opencad-opencad.html) | 60 | 66 ★ | active |
+| 31 | [Klar charts](https://tashan.sh/capability/pkg-klar-mcp.html) | 60 | 631/wk | active |
 | 32 | [Aiusagemcp](https://tashan.sh/capability/pkg-aiusagewebmcp.html) | 59 | 531/wk | active |
 | 33 | [Lopebase](https://tashan.sh/capability/pkg-lopebase.html) | 56 | 385/wk | active |
 | 34 | [Repomap](https://tashan.sh/capability/pkg-sylphx-repomap.html) | 56 | 183/wk | active |

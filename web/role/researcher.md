@@ -13,7 +13,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 - **Web scraping** — [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) · tashan score 83
 - **Web research** — [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) · tashan score 71
 - **Scientific research** — [Clinicaltrialsgov](https://tashan.sh/capability/pkg-clinicaltrialsgov-mcp-server.html) · tashan score 71
-- **Literature review** — [Exa · exa-labs](https://tashan.sh/capability/plugin-exa-labs-exa-mcp-server-exa.html) · tashan score 68
+- **Literature review** — [Exa · exa-labs](https://tashan.sh/capability/plugin-exa-labs-exa-mcp-server-exa.html) · tashan score 67
 
 ## Ranked
 
@@ -22,7 +22,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 83 | 25k/wk | active |
 | 2 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 71 | 6k/wk | active |
 | 3 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 71 | 4k/wk | active |
-| 4 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 70 | 2k/wk | active |
+| 4 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 69 | 2k/wk | active |
 | 5 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 69 | 2k/wk | active |
 | 6 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 66 | 3k/wk | active |
 | 7 | [Minutes](https://tashan.sh/capability/plugin-silverstein-minutes-minutes.html) | 58 | 1k ★ | active |
@@ -47,20 +47,20 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 34 | 7 ★ | active |
 | 27 | [Agent Loops](https://tashan.sh/capability/plugin-gaasher-agent-loop-skills-agent-loops.html) | 34 | 143 ★ | active |
 | 28 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 32 | 28 ★ | active |
-| 29 | [Arx](https://tashan.sh/capability/plugin-eric-tramel-arx-arx.html) | 28 | 7 ★ | active |
+| 29 | [Arx](https://tashan.sh/capability/plugin-eric-tramel-arx-arx.html) | 27 | 7 ★ | active |
 | 30 | [Perplexity API Platform](https://tashan.sh/capability/pkg-perplexity-ai-mcp-server.html) | 84 | 263k/wk | active |
-| 31 | [Blockrun](https://tashan.sh/capability/pkg-blockrun-mcp.html) | 72 | 2k/wk | active |
-| 32 | [Clinicaltrialsgov](https://tashan.sh/capability/pkg-clinicaltrialsgov-mcp-server.html) | 71 | 4k/wk | active |
-| 33 | [Desktop Commander · wonderwhy-er](https://tashan.sh/capability/plugin-wonderwhy-er-desktopcommandermcp-desktop-commander.html) | 69 | 9k ★ | active |
-| 34 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 69 | 62k ★ | active |
-| 35 | [Faf CLI](https://tashan.sh/capability/pkg-faf-cli.html) | 69 | 2k/wk | active |
+| 31 | [Faf CLI](https://tashan.sh/capability/pkg-faf-cli.html) | 72 | 3k/wk | active |
+| 32 | [Blockrun](https://tashan.sh/capability/pkg-blockrun-mcp.html) | 72 | 2k/wk | active |
+| 33 | [Clinicaltrialsgov](https://tashan.sh/capability/pkg-clinicaltrialsgov-mcp-server.html) | 71 | 4k/wk | active |
+| 34 | [Desktop Commander · wonderwhy-er](https://tashan.sh/capability/plugin-wonderwhy-er-desktopcommandermcp-desktop-commander.html) | 69 | 9k ★ | active |
+| 35 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 69 | 62k ★ | active |
 | 36 | [Notion · suekou](https://tashan.sh/capability/pkg-suekou-mcp-notion-server.html) | 68 | 7k/wk | active |
-| 37 | [Exa · exa-labs](https://tashan.sh/capability/plugin-exa-labs-exa-mcp-server-exa.html) | 68 | 5k ★ | active |
-| 38 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 68 | 54k ★ | active |
+| 37 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 68 | 54k ★ | active |
+| 38 | [Exa · exa-labs](https://tashan.sh/capability/plugin-exa-labs-exa-mcp-server-exa.html) | 67 | 5k ★ | active |
 | 39 | [Seekstone](https://tashan.sh/capability/pkg-seekstone.html) | 64 | 498/wk | active |
 | 40 | [Tavily · tavily-ai](https://tashan.sh/capability/plugin-tavily-ai-skills-tavily.html) | 56 | 433 ★ | stable |
 
-Showing the top 40 of 471. The full ranked shelf is at https://tashan.sh/role/researcher.html.
+Showing the top 40 of 470. The full ranked shelf is at https://tashan.sh/role/researcher.html.
 
 ## What these numbers are not
 

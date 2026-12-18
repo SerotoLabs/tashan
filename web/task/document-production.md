@@ -23,36 +23,36 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Pdfops](https://tashan.sh/capability/pkg-pdfops-mcp.html) | 40 | 353/wk | active |
 | 11 | [Docx · knorq](https://tashan.sh/capability/pkg-knorq-docx-mcp-server.html) | 37 | 297/wk | abandoned |
 | 12 | [Md2word](https://tashan.sh/capability/plugin-cp-yu-md2word-md2word.html) | 28 | 13 ★ | active |
-| 13 | [Anymd](https://tashan.sh/capability/pkg-sylphx-anymd.html) | 78 | 28k/wk | active |
-| 14 | [Ppt Master](https://tashan.sh/capability/plugin-hugohe3-ppt-master-ppt-master.html) | 73 | 50k ★ | active |
+| 13 | [Ppt Master](https://tashan.sh/capability/plugin-hugohe3-ppt-master-ppt-master.html) | 73 | 50k ★ | active |
+| 14 | [Anymd](https://tashan.sh/capability/pkg-sylphx-anymd.html) | 72 | 2k/wk | active |
 | 15 | [Opencalque](https://tashan.sh/capability/pkg-opencalque.html) | 70 | 2k/wk | active |
-| 16 | [Truecopy](https://tashan.sh/capability/pkg-truecopy.html) | 69 | 1k/wk | active |
-| 17 | [Linkbrief](https://tashan.sh/capability/pkg-linkbrief-mcp.html) | 68 | 3k/wk | active |
+| 16 | [Elephant: PDF AI & Docs Q&A](https://tashan.sh/capability/pkg-calypsohq-elephant-mcp-server.html) | 70 | 2k/wk | active |
+| 17 | [Truecopy](https://tashan.sh/capability/pkg-truecopy.html) | 69 | 1k/wk | active |
 | 18 | [Gruntkit](https://tashan.sh/capability/pkg-gruntkit.html) | 68 | 1k/wk | active |
-| 19 | [Sprint Review](https://tashan.sh/capability/pkg-guuskeunen-sprint-review.html) | 68 | 1k/wk | active |
-| 20 | [Hilvana](https://tashan.sh/capability/pkg-hilvana-mcp.html) | 68 | 1k/wk | active |
-| 21 | [Pdfsift](https://tashan.sh/capability/pkg-vitorsilverio-pdfsift.html) | 67 | 2k/wk | active |
-| 22 | [Pptrunner](https://tashan.sh/capability/pkg-pptrunner-mcp.html) | 67 | 1k/wk | active |
-| 23 | [Elephant: PDF AI & Docs Q&A](https://tashan.sh/capability/pkg-calypsohq-elephant-mcp-server.html) | 65 | 1k/wk | active |
-| 24 | [Official Document Format & Gongwen · RedMast](https://tashan.sh/capability/pkg-gongwen-official-document-format-redmast-mcp.html) | 64 | 868/wk | active |
-| 25 | [Zarazhangrui Frontend Slides](https://tashan.sh/capability/plugin-zarazhangrui-frontend-slides-zarazhangrui-frontend-slides.html) | 63 | 29k ★ | active |
-| 26 | [Image PDF OCR](https://tashan.sh/capability/pkg-mambalabsdev-mcp-image-pdf-ocr.html) | 63 | 1k/wk | active |
-| 27 | [Datum](https://tashan.sh/capability/pkg-aqentra-datum.html) | 63 | 989/wk | active |
-| 28 | [Localpdf](https://tashan.sh/capability/pkg-localpdf-mcp.html) | 63 | 979/wk | active |
-| 29 | [Pressjet](https://tashan.sh/capability/pkg-pressjet.html) | 63 | 969/wk | active |
+| 19 | [Thesisfit](https://tashan.sh/capability/pkg-thesis-format-word-template-thesisfit-mcp.html) | 68 | 1k/wk | active |
+| 20 | [app.ionelul.com tools](https://tashan.sh/capability/pkg-app-ionelul-mcp.html) | 68 | 1k/wk | active |
+| 21 | [Hilvana](https://tashan.sh/capability/pkg-hilvana-mcp.html) | 68 | 1k/wk | active |
+| 22 | [Pdfsift](https://tashan.sh/capability/pkg-vitorsilverio-pdfsift.html) | 67 | 2k/wk | active |
+| 23 | [Pptrunner](https://tashan.sh/capability/pkg-pptrunner-mcp.html) | 67 | 1k/wk | active |
+| 24 | [Sprint Review](https://tashan.sh/capability/pkg-guuskeunen-sprint-review.html) | 67 | 1k/wk | active |
+| 25 | [Matrix](https://tashan.sh/capability/pkg-matthiasnordwig-matrix-mcp.html) | 65 | 501/wk | active |
+| 26 | [Official Document Format & Gongwen · RedMast](https://tashan.sh/capability/pkg-gongwen-official-document-format-redmast-mcp.html) | 64 | 868/wk | active |
+| 27 | [Image PDF OCR](https://tashan.sh/capability/pkg-mambalabsdev-mcp-image-pdf-ocr.html) | 63 | 1k/wk | active |
+| 28 | [Datum](https://tashan.sh/capability/pkg-aqentra-datum.html) | 63 | 989/wk | active |
+| 29 | [Localpdf](https://tashan.sh/capability/pkg-localpdf-mcp.html) | 63 | 979/wk | active |
 | 30 | [Bayxa](https://tashan.sh/capability/pkg-bayxa-mcp-server.html) | 63 | 955/wk | active |
-| 31 | [Artiwright](https://tashan.sh/capability/pkg-artiwright.html) | 63 | 927/wk | active |
-| 32 | [Matrix](https://tashan.sh/capability/pkg-matthiasnordwig-matrix-mcp.html) | 63 | 693/wk | active |
-| 33 | [Document Scanner](https://tashan.sh/capability/pkg-guardbee-mcp-document-scanner.html) | 63 | 565/wk | active |
-| 34 | [Word To Markdown](https://tashan.sh/capability/pkg-word-to-markdown.html) | 62 | 685/wk | active |
-| 35 | [Markdown PDF Export](https://tashan.sh/capability/pkg-markdown-pdf-export.html) | 62 | 424/wk | active |
-| 36 | [Aiworkdeck](https://tashan.sh/capability/pkg-aiworkdeck-mcp-stdio-bridge.html) | 61 | 595/wk | active |
-| 37 | [Cmd Op](https://tashan.sh/capability/pkg-cmd-op.html) | 60 | 726/wk | active |
-| 38 | [Crawl](https://tashan.sh/capability/pkg-crawlapi.html) | 60 | 577/wk | active |
+| 31 | [Document Scanner](https://tashan.sh/capability/pkg-guardbee-mcp-document-scanner.html) | 63 | 565/wk | active |
+| 32 | [Zarazhangrui Frontend Slides](https://tashan.sh/capability/plugin-zarazhangrui-frontend-slides-zarazhangrui-frontend-slides.html) | 62 | 29k ★ | active |
+| 33 | [Pressjet](https://tashan.sh/capability/pkg-pressjet.html) | 62 | 969/wk | active |
+| 34 | [Artiwright](https://tashan.sh/capability/pkg-artiwright.html) | 62 | 927/wk | active |
+| 35 | [Word To Markdown](https://tashan.sh/capability/pkg-word-to-markdown.html) | 62 | 685/wk | active |
+| 36 | [Markdown PDF Export](https://tashan.sh/capability/pkg-markdown-pdf-export.html) | 62 | 424/wk | active |
+| 37 | [Aiworkdeck](https://tashan.sh/capability/pkg-aiworkdeck-mcp-stdio-bridge.html) | 61 | 595/wk | active |
+| 38 | [Cmd Op](https://tashan.sh/capability/pkg-cmd-op.html) | 60 | 726/wk | active |
 | 39 | [On Document](https://tashan.sh/capability/pkg-on-munseo-local.html) | 60 | 389/wk | active |
-| 40 | [Onyxcine PDF & OG Card API](https://tashan.sh/capability/pkg-onyxcine-pdf-mcp.html) | 59 | 513/wk | active |
+| 40 | [Crawl](https://tashan.sh/capability/pkg-crawlapi.html) | 59 | 577/wk | active |
 
-Showing the top 40 of 100. The full ranked shelf is at https://tashan.sh/task/document-production.html.
+Showing the top 40 of 101. The full ranked shelf is at https://tashan.sh/task/document-production.html.
 
 ## What these numbers are not
 

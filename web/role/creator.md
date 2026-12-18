@@ -18,11 +18,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Comfyui](https://tashan.sh/capability/pkg-comfyui-mcp.html) | 69 | 16k/wk | active |
 | 2 | [Watch](https://tashan.sh/capability/plugin-bradautomates-claude-video-watch.html) | 45 | 11k ★ | active |
-| 3 | [Webmotion](https://tashan.sh/capability/plugin-superhq-ai-webmotion-webmotion.html) | 38 | 5 ★ | active |
-| 4 | [Phantom · fadelabs](https://tashan.sh/capability/plugin-fadelabs-phantom-phantom.html) | 38 | 21 ★ | active |
+| 3 | [Phantom · fadelabs](https://tashan.sh/capability/plugin-fadelabs-phantom-phantom.html) | 38 | 21 ★ | active |
+| 4 | [Webmotion](https://tashan.sh/capability/plugin-superhq-ai-webmotion-webmotion.html) | 37 | 5 ★ | active |
 | 5 | [Sanzaru](https://tashan.sh/capability/plugin-tjc-lp-sanzaru-sanzaru.html) | 27 | 6 ★ | active |
 | 6 | [Touchdesigner](https://tashan.sh/capability/pkg-touchdesigner-mcp-server.html) | 70 | 4k/wk | active |
-| 7 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 50 | 137 ★ | active |
+| 7 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 49 | 137 ★ | active |
 | 8 | [Inference Sh](https://tashan.sh/capability/plugin-inference-sh-skills-inference-sh.html) | 41 | 660 ★ | active |
 | 9 | [Peepshow](https://tashan.sh/capability/plugin-t0mtaylor-peepshow-peepshow.html) | 39 | 65 ★ | stable |
 | 10 | [Hamel Tools](https://tashan.sh/capability/plugin-hamelsmu-hamel-hamel-tools.html) | 37 | 58 ★ | active |
@@ -40,15 +40,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 22 | [Agent Canvas](https://tashan.sh/capability/pkg-modellix-agent-canvas.html) | 44 | 276/wk | active |
 | 23 | [Rendobar](https://tashan.sh/capability/pkg-rendobar-mcp.html) | 43 | 197/wk | active |
 | 24 | [Chamade](https://tashan.sh/capability/pkg-chamade-mcp-server.html) | 39 | 116/wk | active |
-| 25 | [Apple Podcasts](https://tashan.sh/capability/pkg-conorbronsdon-apple-podcasts-mcp.html) | 38 | 248/wk | active |
-| 26 | [Notation](https://tashan.sh/capability/pkg-gradusmusic-notation-mcp.html) | 38 | 165/wk | active |
+| 25 | [Notation](https://tashan.sh/capability/pkg-gradusmusic-notation-mcp.html) | 38 | 165/wk | active |
+| 26 | [Apple Podcasts](https://tashan.sh/capability/pkg-conorbronsdon-apple-podcasts-mcp.html) | 37 | 248/wk | active |
 | 27 | [Image](https://tashan.sh/capability/pkg-mcp-image.html) | 70 | 3k/wk | active |
 | 28 | [Video Analyzer](https://tashan.sh/capability/pkg-mcp-video-analyzer.html) | 69 | 2k/wk | active |
-| 29 | [Runapi](https://tashan.sh/capability/pkg-runapi-ai-mcp.html) | 66 | 622/wk | active |
+| 29 | [Runapi](https://tashan.sh/capability/pkg-runapi-ai-mcp.html) | 65 | 622/wk | active |
 | 30 | [Runware](https://tashan.sh/capability/pkg-runware-mcp.html) | 53 | 305/wk | active |
-| 31 | [Vaaya](https://tashan.sh/capability/pkg-vaaya-mcp.html) | 52 | 197/wk | active |
-| 32 | [Oh My Cassette](https://tashan.sh/capability/plugin-cassette-editor-oh-my-cassette-oh-my-cassette.html) | 52 | 138 ★ | active |
-| 33 | [Rivemcp](https://tashan.sh/capability/pkg-rivemcp.html) | 51 | 362/wk | active |
+| 31 | [Oh My Cassette](https://tashan.sh/capability/plugin-cassette-editor-oh-my-cassette-oh-my-cassette.html) | 52 | 138 ★ | active |
+| 32 | [Vaaya](https://tashan.sh/capability/pkg-vaaya-mcp.html) | 51 | 197/wk | active |
+| 33 | [Rivemcp](https://tashan.sh/capability/pkg-rivemcp.html) | 50 | 362/wk | active |
 | 34 | [Paxalabs](https://tashan.sh/capability/pkg-paxalabs-mcp.html) | 47 | 253/wk | active |
 | 35 | [Kodelyth Ecc](https://tashan.sh/capability/pkg-kodelyth-ecc.html) | 43 | 307/wk | active |
 | 36 | [Vaaya CLI](https://tashan.sh/capability/pkg-vaaya-cli.html) | 43 | 164/wk | active |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Gpt Image](https://tashan.sh/capability/pkg-runapi-ai-gpt-image-mcp.html) | 40 | 221/wk | active |
 | 40 | [Z Image](https://tashan.sh/capability/pkg-runapi-ai-z-image-mcp.html) | 40 | 219/wk | active |
 
-Showing the top 40 of 218. The full ranked shelf is at https://tashan.sh/role/creator.html.
+Showing the top 40 of 216. The full ranked shelf is at https://tashan.sh/role/creator.html.
 
 ## What these numbers are not
 

@@ -31,28 +31,28 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 18 | [Conduyt CRM](https://tashan.sh/capability/pkg-conduyt-mcp.html) | 70 | 3k/wk | active |
 | 19 | [Plugforms](https://tashan.sh/capability/pkg-plugforms-mcp.html) | 62 | 726/wk | active |
 | 20 | [Revnu](https://tashan.sh/capability/pkg-revnu-cli.html) | 60 | 303/wk | active |
-| 21 | [Generect](https://tashan.sh/capability/pkg-generect-ultimate-mcp.html) | 57 | 325/wk | active |
-| 22 | [GhostPaw Affinity](https://tashan.sh/capability/pkg-ghostpaw-affinity.html) | 57 | 228/wk | active |
-| 23 | [sales tax audit Audit](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-audit-mcp.html) | 56 | 465/wk | active |
-| 24 | [Alter HubSpot CRM](https://tashan.sh/capability/pkg-alter-ai-hubspot-mcp.html) | 56 | 113/wk | active |
-| 25 | [Affinity](https://tashan.sh/capability/pkg-alludium-affinity-mcp-server.html) | 53 | 364/wk | active |
-| 26 | [Lagueco](https://tashan.sh/capability/pkg-altiusanalytics-lagueco-mcp.html) | 53 | 129/wk | active |
-| 27 | [Crmincloud](https://tashan.sh/capability/pkg-memori-ai-mcp-crmincloud.html) | 50 | 374/wk | active |
-| 28 | [Skills · vruum](https://tashan.sh/capability/pkg-vruum-skills.html) | 50 | 284/wk | active |
+| 21 | [GhostPaw Affinity](https://tashan.sh/capability/pkg-ghostpaw-affinity.html) | 57 | 228/wk | active |
+| 22 | [Generect](https://tashan.sh/capability/pkg-generect-ultimate-mcp.html) | 56 | 325/wk | active |
+| 23 | [Alter HubSpot CRM](https://tashan.sh/capability/pkg-alter-ai-hubspot-mcp.html) | 55 | 113/wk | active |
+| 24 | [Affinity](https://tashan.sh/capability/pkg-alludium-affinity-mcp-server.html) | 53 | 364/wk | active |
+| 25 | [Lagueco](https://tashan.sh/capability/pkg-altiusanalytics-lagueco-mcp.html) | 53 | 129/wk | active |
+| 26 | [Crmincloud](https://tashan.sh/capability/pkg-memori-ai-mcp-crmincloud.html) | 50 | 374/wk | active |
+| 27 | [Opstoolkit](https://tashan.sh/capability/pkg-opstoolkit-mcp.html) | 50 | 85/wk | active |
+| 28 | [Skills · vruum](https://tashan.sh/capability/pkg-vruum-skills.html) | 49 | 284/wk | active |
 | 29 | [sales tax tracker Tracker](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-tracker-mcp.html) | 48 | 71/wk | active |
-| 30 | [B2bleads](https://tashan.sh/capability/pkg-b2bleads-mcp.html) | 46 | 90/wk | active |
-| 31 | [Gambot WhatsApp Business API](https://tashan.sh/capability/pkg-gambot-mcp.html) | 45 | 236/wk | active |
-| 32 | [Free AI Ops](https://tashan.sh/capability/pkg-miraigent-free-ai-ops-mcp.html) | 43 | 115/wk | active |
-| 33 | [Luca](https://tashan.sh/capability/pkg-setluca-mcp.html) | 42 | 346/wk | active |
-| 34 | [Holded](https://tashan.sh/capability/pkg-t4dhg-mcp-holded.html) | 42 | 156/wk | active |
-| 35 | [Outbound Infrastructure Fingerprint](https://tashan.sh/capability/pkg-mambalabsdev-mcp-outbound-infrastructure-fingerprint.html) | 40 | 341/wk | active |
-| 36 | [Hubertino: Google Maps leads](https://tashan.sh/capability/pkg-hubertino-mcp-server.html) | 40 | 98/wk | active |
-| 37 | [Salesforce Cloud](https://tashan.sh/capability/pkg-aaronsb-salesforce-cloud-mcp.html) | 40 | 60/wk | active |
-| 38 | [Livespace CRM](https://tashan.sh/capability/pkg-livespace-crm-mcp.html) | 39 | 313/wk | active |
-| 39 | [Fullstackgtm](https://tashan.sh/capability/pkg-fullstackgtm.html) | 39 | 99/wk | active |
-| 40 | [Misarreach](https://tashan.sh/capability/pkg-misarreach-mcp.html) | 39 | 44/wk | active |
+| 30 | [sales tax audit Audit](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-audit-mcp.html) | 48 | 68/wk | active |
+| 31 | [sales tax guide Guide](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-guide-mcp.html) | 47 | 65/wk | active |
+| 32 | [B2bleads](https://tashan.sh/capability/pkg-b2bleads-mcp.html) | 46 | 90/wk | active |
+| 33 | [Gambot WhatsApp Business API](https://tashan.sh/capability/pkg-gambot-mcp.html) | 45 | 236/wk | active |
+| 34 | [Free AI Ops](https://tashan.sh/capability/pkg-miraigent-free-ai-ops-mcp.html) | 43 | 115/wk | active |
+| 35 | [Luca](https://tashan.sh/capability/pkg-setluca-mcp.html) | 42 | 346/wk | active |
+| 36 | [Holded](https://tashan.sh/capability/pkg-t4dhg-mcp-holded.html) | 42 | 156/wk | active |
+| 37 | [Outbound Infrastructure Fingerprint](https://tashan.sh/capability/pkg-mambalabsdev-mcp-outbound-infrastructure-fingerprint.html) | 40 | 341/wk | active |
+| 38 | [Hubertino: Google Maps leads](https://tashan.sh/capability/pkg-hubertino-mcp-server.html) | 40 | 98/wk | active |
+| 39 | [Salesforce Cloud](https://tashan.sh/capability/pkg-aaronsb-salesforce-cloud-mcp.html) | 40 | 60/wk | active |
+| 40 | [Livespace CRM](https://tashan.sh/capability/pkg-livespace-crm-mcp.html) | 39 | 313/wk | active |
 
-Showing the top 40 of 41. The full ranked shelf is at https://tashan.sh/task/sales-pipeline.html.
+Showing the top 40 of 43. The full ranked shelf is at https://tashan.sh/task/sales-pipeline.html.
 
 ## What these numbers are not
 

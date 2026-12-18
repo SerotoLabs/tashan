@@ -13,7 +13,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Genshijin](https://tashan.sh/capability/plugin-interfacex-co-jp-genshijin-genshijin.html) | 52 | 287 ★ | active |
 | 2 | [Reprompter](https://tashan.sh/capability/plugin-aytuncyildizli-reprompter-reprompter.html) | 49 | 111 ★ | active |
-| 3 | [Cxpak](https://tashan.sh/capability/plugin-barnett-studios-cxpak-cxpak.html) | 43 | 19 ★ | active |
+| 3 | [Cxpak](https://tashan.sh/capability/plugin-barnett-studios-cxpak-cxpak.html) | 42 | 19 ★ | active |
 | 4 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 33 | 27 ★ | active |
 | 5 | [Caveman](https://tashan.sh/capability/plugin-juliusbrussee-caveman-caveman.html) | 69 | 93k ★ | active |
 | 6 | [Token Saver](https://tashan.sh/capability/plugin-ppgranger-token-saver-token-saver.html) | 49 | 121 ★ | stable |
@@ -48,11 +48,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Daybrain](https://tashan.sh/capability/pkg-daybrain.html) | 40 | 274/wk | active |
 | 36 | [Stackguide](https://tashan.sh/capability/pkg-stackguide-mcp-server.html) | 40 | 104/wk | active |
 | 37 | [Nx](https://tashan.sh/capability/pkg-nx-mcp.html) | 83 | 106k/wk | active |
-| 38 | [Tokensafe](https://tashan.sh/capability/pkg-tokensafe.html) | 75 | 16k/wk | active |
+| 38 | [Tokensafe](https://tashan.sh/capability/pkg-tokensafe.html) | 74 | 10k/wk | active |
 | 39 | [Prompts Chat](https://tashan.sh/capability/plugin-f-prompts-chat-prompts-chat.html) | 71 | 171k ★ | active |
 | 40 | [Gpt Image 2 Style Library](https://tashan.sh/capability/plugin-freestylefly-awesome-gpt-image-2-gpt-image-2-style-library.html) | 71 | 32k ★ | active |
 
-Showing the top 40 of 94. The full ranked shelf is at https://tashan.sh/task/prompt-engineering.html.
+Showing the top 40 of 93. The full ranked shelf is at https://tashan.sh/task/prompt-engineering.html.
 
 ## What these numbers are not
 

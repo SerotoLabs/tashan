@@ -27,7 +27,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 14 | [Brightdata Plugin](https://tashan.sh/capability/plugin-brightdata-skills-brightdata-plugin.html) | 50 | 4 marketplaces | — |
 | 15 | [Actionbook](https://tashan.sh/capability/plugin-actionbook-actionbook-actionbook.html) | 58 | 2k ★ | active |
 | 16 | [Tinyfish](https://tashan.sh/capability/plugin-tinyfish-io-tinyfish-web-agent-integrations-tinyfish.html) | 44 | 14 ★ | active |
-| 17 | [Firecrawl Workflows](https://tashan.sh/capability/plugin-firecrawl-firecrawl-workflows-firecrawl-workflows.html) | 39 | 101 ★ | active |
+| 17 | [Firecrawl Workflows](https://tashan.sh/capability/plugin-firecrawl-firecrawl-workflows-firecrawl-workflows.html) | 38 | 101 ★ | active |
 | 18 | [Browser Act](https://tashan.sh/capability/plugin-browser-act-claude-code-browser-act-browser-act.html) | 36 | 21 ★ | active |
 | 19 | [Wigolo](https://tashan.sh/capability/pkg-wigolo.html) | 70 | 2k/wk | active |
 | 20 | [4A](https://tashan.sh/capability/pkg-fouradata-mcp.html) | 48 | 255/wk | active |
@@ -42,9 +42,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 29 | [Fetch](https://tashan.sh/capability/pkg-mcp-fetch-server.html) | 76 | 22k/wk | active |
 | 30 | [Tavily](https://tashan.sh/capability/pkg-tavily-mcp.html) | 73 | 20k/wk | active |
 | 31 | [Crw](https://tashan.sh/capability/pkg-crw-mcp.html) | 69 | 2k/wk | active |
-| 32 | [True402 Dev](https://tashan.sh/capability/pkg-true402-dev-mcp-server.html) | 46 | 351/wk | active |
-| 33 | [Anakin IO](https://tashan.sh/capability/pkg-anakin-io-mcp.html) | 46 | 253/wk | active |
-| 34 | [Search1api](https://tashan.sh/capability/pkg-search1api-mcp.html) | 46 | 241/wk | active |
+| 32 | [Anakin IO](https://tashan.sh/capability/pkg-anakin-io-mcp.html) | 46 | 253/wk | active |
+| 33 | [Search1api](https://tashan.sh/capability/pkg-search1api-mcp.html) | 46 | 241/wk | active |
+| 34 | [True402 Dev](https://tashan.sh/capability/pkg-true402-dev-mcp-server.html) | 45 | 351/wk | active |
 | 35 | [Auxiliar](https://tashan.sh/capability/pkg-auxiliar-mcp.html) | 44 | 158/wk | active |
 | 36 | [Vaaya CLI](https://tashan.sh/capability/pkg-vaaya-cli.html) | 43 | 164/wk | active |
 | 37 | [Octen](https://tashan.sh/capability/pkg-octen-mcp.html) | 42 | 288/wk | active |

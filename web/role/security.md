@@ -17,7 +17,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 74 | 11k/wk | active |
-| 2 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 50 | 41 ★ | active |
+| 2 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 49 | 41 ★ | active |
 | 3 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 49 | 363/wk | active |
 | 4 | [Openstates](https://tashan.sh/capability/pkg-cyanheads-openstates-mcp-server.html) | 46 | 317/wk | active |
 | 5 | [GitHub Autopilot](https://tashan.sh/capability/plugin-shweta-mishra-ai-github-autopilot-github-autopilot.html) | 44 | 23 ★ | active |
@@ -33,12 +33,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [AI Agent Firewall](https://tashan.sh/capability/pkg-fidacy-mcp.html) | 49 | 304/wk | active |
 | 16 | [Shieldcortex](https://tashan.sh/capability/pkg-shieldcortex.html) | 49 | 281/wk | active |
 | 17 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 48 | 22 ★ | active |
-| 18 | [Armorclaude](https://tashan.sh/capability/plugin-armoriq-armorclaude-armorclaude.html) | 48 | 44 ★ | active |
+| 18 | [Armorclaude](https://tashan.sh/capability/plugin-armoriq-armorclaude-armorclaude.html) | 47 | 44 ★ | active |
 | 19 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 45 | 284 ★ | active |
 | 20 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 44 | 21 ★ | active |
 | 21 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 44 | 27 ★ | active |
-| 22 | [Malchela](https://tashan.sh/capability/plugin-dwmetz-malchela-malchela.html) | 43 | 114 ★ | active |
-| 23 | [Nist Nvd](https://tashan.sh/capability/pkg-cyanheads-nist-nvd-mcp-server.html) | 43 | 139/wk | active |
+| 22 | [Nist Nvd](https://tashan.sh/capability/pkg-cyanheads-nist-nvd-mcp-server.html) | 43 | 139/wk | active |
+| 23 | [Malchela](https://tashan.sh/capability/plugin-dwmetz-malchela-malchela.html) | 42 | 114 ★ | active |
 | 24 | [Akf](https://tashan.sh/capability/plugin-hmakt99-akf-akf.html) | 40 | 13 ★ | active |
 | 25 | [Descope Skills](https://tashan.sh/capability/plugin-descope-skills-descope-skills.html) | 39 | 12 ★ | active |
 | 26 | [Ris Austria](https://tashan.sh/capability/pkg-cyanheads-ris-austria-mcp-server.html) | 38 | 82/wk | active |
@@ -55,7 +55,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 37 | [Prodsec Skills Ge Core](https://tashan.sh/capability/plugin-redhatproductsecurity-prodsec-skills-prodsec-skills-ge-core.html) | 44 | 43 ★ | active |
 | 38 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 44 | 37 ★ | active |
 | 39 | [Fresh Eyes Review](https://tashan.sh/capability/plugin-2389-research-claude-plugins-fresh-eyes-review.html) | 42 | 1 marketplaces | — |
-| 40 | [Stackhawk Skills For Claude](https://tashan.sh/capability/plugin-stackhawk-claude-skills-stackhawk-skills-for-claude.html) | 41 | 12 ★ | active |
+| 40 | [Clawvet Guard](https://tashan.sh/capability/plugin-mohibshaikh-clawvet-clawvet-guard.html) | 41 | 11 ★ | active |
 
 Showing the top 40 of 175. The full ranked shelf is at https://tashan.sh/role/security.html.
 

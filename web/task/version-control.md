@@ -21,30 +21,29 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 8 | [worktree-compose (wtc)](https://tashan.sh/capability/pkg-worktree-compose.html) | 69 | 4k/wk | active |
 | 9 | [Git Diff Review & Split Commit · ClaimDiff](https://tashan.sh/capability/pkg-claimdiff-mcp.html) | 68 | 2k/wk | active |
 | 10 | [Kobo](https://tashan.sh/capability/pkg-loicngr-kobo.html) | 68 | 1k/wk | active |
-| 11 | [Sprint Review](https://tashan.sh/capability/pkg-guuskeunen-sprint-review.html) | 68 | 1k/wk | active |
-| 12 | [AI Refactor & Bugfix Guard · KeepFix](https://tashan.sh/capability/pkg-keepfix-mcp.html) | 65 | 1k/wk | active |
-| 13 | [Rebase](https://tashan.sh/capability/pkg-rebasepro-mcp.html) | 64 | 745/wk | active |
-| 14 | [Agent Supervisor](https://tashan.sh/capability/pkg-agent-supervisor-mcp.html) | 61 | 1k/wk | active |
-| 15 | [Bkt](https://tashan.sh/capability/plugin-avivsinai-bitbucket-cli-bkt.html) | 57 | 211 ★ | active |
-| 16 | [Guardgit](https://tashan.sh/capability/pkg-guardgit-mcp.html) | 52 | 115/wk | active |
-| 17 | [Komnet](https://tashan.sh/capability/pkg-komnet.html) | 50 | 347/wk | active |
-| 18 | [Avcs](https://tashan.sh/capability/pkg-izagood-avcs.html) | 49 | 389/wk | active |
-| 19 | [Gitwand](https://tashan.sh/capability/pkg-gitwand-mcp.html) | 49 | 214/wk | active |
-| 20 | [Git Reflog Archaeologist](https://tashan.sh/capability/pkg-git-reflog-archaeologist-mcp.html) | 45 | 267/wk | active |
-| 21 | [Git History](https://tashan.sh/capability/pkg-mcp-server-git-history.html) | 44 | 67/wk | active |
-| 22 | [Evidence Diff](https://tashan.sh/capability/pkg-evidence-diff-mcp.html) | 43 | 244/wk | active |
-| 23 | [Git Why](https://tashan.sh/capability/pkg-alliecatowo-git-why.html) | 43 | 85/wk | active |
-| 24 | [General](https://tashan.sh/capability/plugin-kingstinct-github-general.html) | 42 | 1 marketplaces | — |
-| 25 | [Dryrun Pr Review](https://tashan.sh/capability/plugin-dryrunsecurity-external-plugin-marketplace-dryrun-pr-review.html) | 42 | 1 marketplaces | — |
-| 26 | [Git Clean Gone](https://tashan.sh/capability/plugin-smykla-skalski-sai-git-clean-gone.html) | 42 | 1 marketplaces | — |
-| 27 | [Git Stage Hunk](https://tashan.sh/capability/plugin-smykla-skalski-sai-git-stage-hunk.html) | 42 | 1 marketplaces | — |
-| 28 | [Repo Forensics · mrfentmen](https://tashan.sh/capability/pkg-repo-forensics-mcp.html) | 42 | 203/wk | active |
-| 29 | [Git · paretools](https://tashan.sh/capability/pkg-paretools-git.html) | 42 | 171/wk | active |
-| 30 | [Quilt](https://tashan.sh/capability/pkg-quilt-dev-cli.html) | 41 | 119/wk | active |
-| 31 | [Merge Conflict Forecaster](https://tashan.sh/capability/pkg-merge-conflict-forecaster-mcp.html) | 40 | 123/wk | active |
-| 32 | [Overleaf](https://tashan.sh/capability/pkg-mcp-server-overleaf.html) | 40 | 57/wk | active |
-| 33 | [Worktree Orbit](https://tashan.sh/capability/pkg-worktree-orbit-mcp.html) | 39 | 105/wk | active |
-| 34 | [Atlassian Bitbucket](https://tashan.sh/capability/pkg-aashari-mcp-server-atlassian-bitbucket.html) | 38 | 8k/wk | abandoned |
+| 11 | [Sprint Review](https://tashan.sh/capability/pkg-guuskeunen-sprint-review.html) | 67 | 1k/wk | active |
+| 12 | [Rebase](https://tashan.sh/capability/pkg-rebasepro-mcp.html) | 64 | 745/wk | active |
+| 13 | [Agent Supervisor](https://tashan.sh/capability/pkg-agent-supervisor-mcp.html) | 61 | 1k/wk | active |
+| 14 | [Bkt](https://tashan.sh/capability/plugin-avivsinai-bitbucket-cli-bkt.html) | 57 | 211 ★ | active |
+| 15 | [Guardgit](https://tashan.sh/capability/pkg-guardgit-mcp.html) | 52 | 115/wk | active |
+| 16 | [Komnet](https://tashan.sh/capability/pkg-komnet.html) | 50 | 347/wk | active |
+| 17 | [Avcs](https://tashan.sh/capability/pkg-izagood-avcs.html) | 49 | 389/wk | active |
+| 18 | [Gitwand](https://tashan.sh/capability/pkg-gitwand-mcp.html) | 49 | 214/wk | active |
+| 19 | [Git Reflog Archaeologist](https://tashan.sh/capability/pkg-git-reflog-archaeologist-mcp.html) | 44 | 267/wk | active |
+| 20 | [Git History](https://tashan.sh/capability/pkg-mcp-server-git-history.html) | 44 | 67/wk | active |
+| 21 | [Evidence Diff](https://tashan.sh/capability/pkg-evidence-diff-mcp.html) | 43 | 244/wk | active |
+| 22 | [Git Why](https://tashan.sh/capability/pkg-alliecatowo-git-why.html) | 43 | 85/wk | active |
+| 23 | [General](https://tashan.sh/capability/plugin-kingstinct-github-general.html) | 42 | 1 marketplaces | — |
+| 24 | [Dryrun Pr Review](https://tashan.sh/capability/plugin-dryrunsecurity-external-plugin-marketplace-dryrun-pr-review.html) | 42 | 1 marketplaces | — |
+| 25 | [Git Clean Gone](https://tashan.sh/capability/plugin-smykla-skalski-sai-git-clean-gone.html) | 42 | 1 marketplaces | — |
+| 26 | [Git Stage Hunk](https://tashan.sh/capability/plugin-smykla-skalski-sai-git-stage-hunk.html) | 42 | 1 marketplaces | — |
+| 27 | [Git · paretools](https://tashan.sh/capability/pkg-paretools-git.html) | 42 | 171/wk | active |
+| 28 | [Repo Forensics · mrfentmen](https://tashan.sh/capability/pkg-repo-forensics-mcp.html) | 41 | 203/wk | active |
+| 29 | [Quilt](https://tashan.sh/capability/pkg-quilt-dev-cli.html) | 41 | 119/wk | active |
+| 30 | [Merge Conflict Forecaster](https://tashan.sh/capability/pkg-merge-conflict-forecaster-mcp.html) | 40 | 123/wk | active |
+| 31 | [Overleaf](https://tashan.sh/capability/pkg-mcp-server-overleaf.html) | 40 | 57/wk | active |
+| 32 | [Worktree Orbit](https://tashan.sh/capability/pkg-worktree-orbit-mcp.html) | 39 | 105/wk | active |
+| 33 | [Atlassian Bitbucket](https://tashan.sh/capability/pkg-aashari-mcp-server-atlassian-bitbucket.html) | 38 | 8k/wk | abandoned |
 
 ## What these numbers are not
 

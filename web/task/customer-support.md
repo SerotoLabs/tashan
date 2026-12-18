@@ -20,9 +20,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [NexTool MCP for GLPI](https://tashan.sh/capability/pkg-nextoolsolutions-mcp-glpi.html) | 69 | 2k/wk | active |
 | 8 | [cStar Help Desk](https://tashan.sh/capability/pkg-cstar-help-cli.html) | 66 | 586/wk | active |
 | 9 | [Ha Tang](https://tashan.sh/capability/pkg-hatang-mcp.html) | 62 | 709/wk | active |
-| 10 | [Lupeno](https://tashan.sh/capability/pkg-lupeno-mcp.html) | 57 | 561/wk | active |
-| 11 | [Grief Support Guide Matcher](https://tashan.sh/capability/pkg-mrfentmen-grief-support-guide-mcp.html) | 55 | 369/wk | active |
-| 12 | [Ticket Demo](https://tashan.sh/capability/pkg-mcp-ticket-demo.html) | 54 | 962/wk | active |
+| 10 | [Lupeno](https://tashan.sh/capability/pkg-lupeno-mcp.html) | 56 | 561/wk | active |
+| 11 | [Ticket Demo](https://tashan.sh/capability/pkg-mcp-ticket-demo.html) | 54 | 962/wk | active |
+| 12 | [Grief Support Guide Matcher](https://tashan.sh/capability/pkg-mrfentmen-grief-support-guide-mcp.html) | 54 | 369/wk | active |
 | 13 | [Bridge · mgsoftwarebv](https://tashan.sh/capability/pkg-mgsoftwarebv-mcp-server-bridge.html) | 51 | 450/wk | active |
 | 14 | [Tethlo MCP server for Zammad (unofficial)](https://tashan.sh/capability/pkg-tethlo-mcp-for-zammad.html) | 47 | 63/wk | active |
 | 15 | [Quick Desk](https://tashan.sh/capability/pkg-quick-desk-mcp.html) | 38 | 202/wk | active |

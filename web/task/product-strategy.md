@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 41 | 13 ★ | active |
+| 1 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 40 | 13 ★ | active |
 | 2 | [Ideonomy](https://tashan.sh/capability/plugin-latentwill-ideonomy-skill-ideonomy.html) | 40 | 39 ★ | abandoned |
 | 3 | [AI Adoption Playbook](https://tashan.sh/capability/plugin-adimango-ai-adoption-playbook-ai-adoption-playbook.html) | 42 | 20 ★ | active |
 | 4 | [Product Discovery](https://tashan.sh/capability/plugin-lenar-amirov-product-pipeline-public-product-discovery.html) | 41 | 13 ★ | active |
@@ -22,8 +22,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [Mindpowers](https://tashan.sh/capability/plugin-rohitgehe05-mindpowers-mindpowers.html) | 29 | 3 ★ | active |
 | 10 | [Pm Skills](https://tashan.sh/capability/plugin-product-on-purpose-pm-skills-pm-skills.html) | 56 | 504 ★ | active |
 | 11 | [Amplitude](https://tashan.sh/capability/plugin-amplitude-mcp-marketplace-amplitude.html) | 48 | 30 ★ | active |
-| 12 | [Repo Test Architect](https://tashan.sh/capability/pkg-repo-test-architect.html) | 39 | 239/wk | active |
-| 13 | [Roadraven](https://tashan.sh/capability/pkg-roadraven-mcp.html) | 51 | 157/wk | active |
+| 12 | [Repo Test Architect](https://tashan.sh/capability/pkg-repo-test-architect.html) | 38 | 239/wk | active |
+| 13 | [Roadraven](https://tashan.sh/capability/pkg-roadraven-mcp.html) | 50 | 157/wk | active |
 | 14 | [product shelf guide Guide](https://tashan.sh/capability/pkg-mrfentmen-product-shelf-guide-mcp.html) | 47 | 61/wk | active |
 
 ## What these numbers are not

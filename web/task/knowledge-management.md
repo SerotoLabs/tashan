@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 71 | 6k/wk | active |
-| 2 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 70 | 2k/wk | active |
+| 2 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 69 | 2k/wk | active |
 | 3 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 69 | 2k/wk | active |
 | 4 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 66 | 3k/wk | active |
 | 5 | [Minutes](https://tashan.sh/capability/plugin-silverstein-minutes-minutes.html) | 58 | 1k ★ | active |
@@ -30,9 +30,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 35 | 12 ★ | active |
 | 18 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 34 | 7 ★ | active |
 | 19 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 32 | 28 ★ | active |
-| 20 | [Desktop Commander · wonderwhy-er](https://tashan.sh/capability/plugin-wonderwhy-er-desktopcommandermcp-desktop-commander.html) | 69 | 9k ★ | active |
-| 21 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 69 | 62k ★ | active |
-| 22 | [Faf CLI](https://tashan.sh/capability/pkg-faf-cli.html) | 69 | 2k/wk | active |
+| 20 | [Faf CLI](https://tashan.sh/capability/pkg-faf-cli.html) | 72 | 3k/wk | active |
+| 21 | [Desktop Commander · wonderwhy-er](https://tashan.sh/capability/plugin-wonderwhy-er-desktopcommandermcp-desktop-commander.html) | 69 | 9k ★ | active |
+| 22 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 69 | 62k ★ | active |
 | 23 | [Notion · suekou](https://tashan.sh/capability/pkg-suekou-mcp-notion-server.html) | 68 | 7k/wk | active |
 | 24 | [Seekstone](https://tashan.sh/capability/pkg-seekstone.html) | 64 | 498/wk | active |
 | 25 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
@@ -45,14 +45,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 32 | [Immich Photo Manager](https://tashan.sh/capability/plugin-drolosoft-immich-photo-manager-immich-photo-manager.html) | 44 | 33 ★ | active |
 | 33 | [LLM Wiki Compiler](https://tashan.sh/capability/plugin-ussumant-llm-wiki-compiler-llm-wiki-compiler.html) | 44 | 303 ★ | active |
 | 34 | [Box · box](https://tashan.sh/capability/plugin-box-box-for-ai-box.html) | 43 | 5 ★ | active |
-| 35 | [Mycelium](https://tashan.sh/capability/plugin-arjunrajlaboratory-mycelium-mycelium.html) | 43 | 54 ★ | active |
-| 36 | [Private Journal](https://tashan.sh/capability/plugin-obra-private-journal-mcp-private-journal-mcp.html) | 43 | 416 ★ | active |
-| 37 | [Oh My Obsidian](https://tashan.sh/capability/plugin-hongdangmoo49-oh-my-obsidian-oh-my-obsidian.html) | 42 | 27 ★ | stable |
+| 35 | [Oh My Obsidian](https://tashan.sh/capability/plugin-hongdangmoo49-oh-my-obsidian-oh-my-obsidian.html) | 42 | 27 ★ | stable |
+| 36 | [Mycelium](https://tashan.sh/capability/plugin-arjunrajlaboratory-mycelium-mycelium.html) | 42 | 54 ★ | active |
+| 37 | [Private Journal](https://tashan.sh/capability/plugin-obra-private-journal-mcp-private-journal-mcp.html) | 42 | 416 ★ | active |
 | 38 | [Dark Memory](https://tashan.sh/capability/pkg-opitacode-dark-memory-mcp.html) | 42 | 119/wk | active |
 | 39 | [Loreconvo](https://tashan.sh/capability/plugin-labyrinth-analytics-loreconvo-loreconvo.html) | 40 | 10 ★ | active |
 | 40 | [Origin](https://tashan.sh/capability/plugin-7xuanlu-origin-origin.html) | 40 | 47 ★ | active |
 
-Showing the top 40 of 310. The full ranked shelf is at https://tashan.sh/task/knowledge-management.html.
+Showing the top 40 of 309. The full ranked shelf is at https://tashan.sh/task/knowledge-management.html.
 
 ## What these numbers are not
 

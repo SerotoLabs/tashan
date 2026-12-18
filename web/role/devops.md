@@ -19,7 +19,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Argocd](https://tashan.sh/capability/pkg-argocd-mcp.html) | 69 | 15k/wk | active |
 | 2 | [Self-Hosted Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 69 | 10k/wk | active |
 | 3 | [Vercel · vercel](https://tashan.sh/capability/plugin-vercel-vercel-plugin-vercel.html) | 57 | 246 ★ | active |
-| 4 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 50 | 41 ★ | active |
+| 4 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 49 | 41 ★ | active |
 | 5 | [Langfuse Observability](https://tashan.sh/capability/plugin-langfuse-claude-observability-plugin-langfuse-observability.html) | 46 | 15 ★ | active |
 | 6 | [Cockroachdb](https://tashan.sh/capability/plugin-cockroachdb-claude-plugin-cockroachdb.html) | 42 | 3 ★ | active |
 | 7 | [Local CI](https://tashan.sh/capability/plugin-mrpuls-local-ci-local-ci.html) | 33 | 3 ★ | abandoned |
@@ -39,8 +39,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [Posthog](https://tashan.sh/capability/plugin-posthog-ai-plugin-posthog.html) | 51 | 64 ★ | active |
 | 22 | [Defang](https://tashan.sh/capability/plugin-defanglabs-defang-defang.html) | 50 | 163 ★ | active |
 | 23 | [Mlflow](https://tashan.sh/capability/plugin-mlflow-skills-mlflow.html) | 49 | 61 ★ | active |
-| 24 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 48 | 22 ★ | active |
-| 25 | [Cloud SQL PostgreSQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-postgresql-cloud-sql-postgresql.html) | 48 | 41 ★ | active |
+| 24 | [Cloud SQL PostgreSQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-postgresql-cloud-sql-postgresql.html) | 48 | 41 ★ | active |
+| 25 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 47 | 22 ★ | active |
 | 26 | [Insforge · insforge](https://tashan.sh/capability/plugin-insforge-insforge-skills-insforge.html) | 47 | 33 ★ | active |
 | 27 | [Autocode](https://tashan.sh/capability/plugin-ilang-ai-autocode-autocode.html) | 45 | 85 ★ | active |
 | 28 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 44 | 21 ★ | active |
@@ -50,7 +50,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 32 | [Launchdarkly · launchdarkly](https://tashan.sh/capability/plugin-launchdarkly-ai-tooling-launchdarkly.html) | 42 | 20 ★ | active |
 | 33 | [Mirrord Agent Skills](https://tashan.sh/capability/plugin-metalbear-co-skills-mirrord-agent-skills.html) | 42 | 21 ★ | active |
 | 34 | [Azure Cost Calculator](https://tashan.sh/capability/plugin-ahmadabdalla-azure-cost-calculator-azure-cost-calculator.html) | 42 | 17 ★ | active |
-| 35 | [AWS Dev Toolkit](https://tashan.sh/capability/plugin-aws-samples-sample-claude-code-plugins-for-startups-aws-dev-toolkit.html) | 41 | 12 ★ | abandoned |
+| 35 | [AWS Dev Toolkit](https://tashan.sh/capability/plugin-aws-samples-sample-claude-code-plugins-for-startups-aws-dev-toolkit.html) | 40 | 12 ★ | abandoned |
 | 36 | [Itential Builder](https://tashan.sh/capability/plugin-itential-builder-skills-itential-builder.html) | 39 | 12 ★ | active |
 | 37 | [Parseable](https://tashan.sh/capability/pkg-parseable-parseable-mcp-server.html) | 39 | 91/wk | active |
 | 38 | [Basicdeploy](https://tashan.sh/capability/pkg-basicdeploy-mcp.html) | 38 | 97/wk | active |

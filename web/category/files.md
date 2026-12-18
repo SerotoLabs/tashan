@@ -13,7 +13,7 @@ Ranked by the tashan score
 |---|---|---|---|---|
 | 1 | [Filesystem](https://tashan.sh/capability/pkg-modelcontextprotocol-server-filesystem.html) | 98 | 1.4m/wk | active |
 | 2 | [Memory](https://tashan.sh/capability/pkg-modelcontextprotocol-server-memory.html) | 97 | 240k/wk | active |
-| 3 | [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) | 85 | 1.2m/wk | active |
+| 3 | [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) | 87 | 1.1m/wk | active |
 | 4 | [Preferences](https://tashan.sh/capability/pkg-transcend-io-mcp-server-preferences.html) | 82 | 34k/wk | active |
 | 5 | [Discourse](https://tashan.sh/capability/pkg-discourse-mcp.html) | 80 | 12k/wk | active |
 | 6 | [Kumoba](https://tashan.sh/capability/pkg-kumoba.html) | 71 | 4k/wk | active |
@@ -44,8 +44,8 @@ Ranked by the tashan score
 | 31 | [Solomon Sop Maker](https://tashan.sh/capability/plugin-mbadali25-useful-claude-add-ons-solomon-sop-maker.html) | 44 | 1 marketplaces | active |
 | 32 | [Engram](https://tashan.sh/capability/pkg-devinmlowe-engram.html) | 43 | 219/wk | active |
 | 33 | [Lassocut](https://tashan.sh/capability/pkg-lassocut-mcp.html) | 43 | 139/wk | active |
-| 34 | [Kawacode](https://tashan.sh/capability/pkg-kawacode-mcp.html) | 43 | 135/wk | active |
-| 35 | [Recall · @clauderecallhq](https://tashan.sh/capability/pkg-clauderecallhq-cli.html) | 42 | 221/wk | active |
+| 34 | [Recall · @clauderecallhq](https://tashan.sh/capability/pkg-clauderecallhq-cli.html) | 42 | 221/wk | active |
+| 35 | [Kawacode](https://tashan.sh/capability/pkg-kawacode-mcp.html) | 42 | 135/wk | active |
 | 36 | [Daileyos](https://tashan.sh/capability/pkg-daileyos-mcp-server.html) | 42 | 109/wk | active |
 | 37 | [Compositor](https://tashan.sh/capability/pkg-compositor-mcp.html) | 42 | 100/wk | active |
 | 38 | [Bourdon](https://tashan.sh/capability/pkg-getbourdon-mcp-server.html) | 42 | 77/wk | active |

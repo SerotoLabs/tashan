@@ -24,15 +24,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [AI Devkit](https://tashan.sh/capability/plugin-codeaholicguy-ai-devkit-ai-devkit.html) | 58 | 2k ★ | active |
 | 12 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 53 | 93 ★ | active |
 | 13 | [Qodo](https://tashan.sh/capability/plugin-qodo-ai-qodo-skills-qodo.html) | 51 | 44 ★ | active |
-| 14 | [Postman · postman-devrel](https://tashan.sh/capability/plugin-postman-devrel-postman-claude-code-plugin-postman.html) | 49 | 34 ★ | active |
-| 15 | [Evalview](https://tashan.sh/capability/plugin-hidai25-eval-view-evalview.html) | 49 | 124 ★ | active |
-| 16 | [Mergify](https://tashan.sh/capability/plugin-mergifyio-mergify-cli-mergify.html) | 48 | 28 ★ | active |
-| 17 | [Subtext](https://tashan.sh/capability/plugin-fullstorydev-subtext-subtext.html) | 47 | 64 ★ | active |
-| 18 | [Harness Kit](https://tashan.sh/capability/plugin-romabeckman-harness-kit-harness-kit.html) | 46 | 25 ★ | active |
+| 14 | [Evalview](https://tashan.sh/capability/plugin-hidai25-eval-view-evalview.html) | 49 | 124 ★ | active |
+| 15 | [Mergify](https://tashan.sh/capability/plugin-mergifyio-mergify-cli-mergify.html) | 48 | 28 ★ | active |
+| 16 | [Postman · postman-devrel](https://tashan.sh/capability/plugin-postman-devrel-postman-claude-code-plugin-postman.html) | 48 | 34 ★ | active |
+| 17 | [Harness Kit](https://tashan.sh/capability/plugin-romabeckman-harness-kit-harness-kit.html) | 46 | 25 ★ | active |
+| 18 | [Subtext](https://tashan.sh/capability/plugin-fullstorydev-subtext-subtext.html) | 46 | 64 ★ | active |
 | 19 | [Evanflow](https://tashan.sh/capability/plugin-evanklem-evanflow-evanflow.html) | 44 | 417 ★ | stable |
 | 20 | [Pdca Framework](https://tashan.sh/capability/plugin-kenjudy-pdca-framework-pdca-framework.html) | 44 | 41 ★ | active |
 | 21 | [Dx Aem](https://tashan.sh/capability/plugin-easingthemes-dx-aem-flow-dx-aem.html) | 41 | 6 ★ | active |
-| 22 | [Testing · kobiton](https://tashan.sh/capability/plugin-kobiton-automate-testing.html) | 41 | 12 ★ | active |
+| 22 | [Testing · kobiton](https://tashan.sh/capability/plugin-kobiton-automate-testing.html) | 40 | 12 ★ | active |
 | 23 | [AI Craftsman Superpowers](https://tashan.sh/capability/plugin-buldee-ai-craftsman-superpowers-ai-craftsman-superpowers.html) | 39 | 35 ★ | active |
 | 24 | [Groundwork](https://tashan.sh/capability/plugin-etr-groundwork-groundwork.html) | 39 | 41 ★ | active |
 | 25 | [Super Ralph](https://tashan.sh/capability/plugin-aezizhu-super-ralph-super-ralph.html) | 33 | 9 ★ | active |
@@ -40,7 +40,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 27 | [Three Pillars](https://tashan.sh/capability/plugin-curtisthe-three-pillars-plugin-three-pillars.html) | 32 | 4 ★ | active |
 | 28 | [Axe](https://tashan.sh/capability/pkg-axe-mcp-server.html) | 76 | 33k/wk | active |
 | 29 | [Playwright Pro](https://tashan.sh/capability/plugin-alirezarezvani-claude-skills-playwright-pro.html) | 66 | 23k ★ | active |
-| 30 | [Fastpilot](https://tashan.sh/capability/pkg-fastpilot.html) | 64 | 698/wk | active |
+| 30 | [Fastpilot](https://tashan.sh/capability/pkg-fastpilot.html) | 63 | 698/wk | active |
 | 31 | [Aldc Spec Tdd Development Framework For Al](https://tashan.sh/capability/plugin-javiarmesto-aldc-al-development-collection-aldc-spec-tdd-development-framework-for-al.html) | 46 | 96 ★ | active |
 | 32 | [Scenario Testing](https://tashan.sh/capability/plugin-2389-research-claude-plugins-scenario-testing.html) | 42 | 1 marketplaces | — |
 | 33 | [Testdino](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-testdino.html) | 42 | 1 marketplaces | — |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Auto Mobile](https://tashan.sh/capability/pkg-kaeawc-auto-mobile.html) | 68 | 1k/wk | active |
 | 40 | [Tdd Guard](https://tashan.sh/capability/plugin-nizos-tdd-guard-tdd-guard.html) | 57 | 2k ★ | active |
 
-Showing the top 40 of 136. The full ranked shelf is at https://tashan.sh/task/test-automation.html.
+Showing the top 40 of 134. The full ranked shelf is at https://tashan.sh/task/test-automation.html.
 
 ## What these numbers are not
 

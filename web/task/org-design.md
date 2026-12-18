@@ -11,11 +11,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Workshop Pack](https://tashan.sh/capability/plugin-polar-bear-org-claude-skills-workshop-pack.html) | 38 | 1 marketplaces | active |
-| 2 | [Review Cycle Pack](https://tashan.sh/capability/plugin-polar-bear-org-claude-skills-review-cycle-pack.html) | 38 | 1 marketplaces | active |
-| 3 | [Editing Pack](https://tashan.sh/capability/plugin-polar-bear-org-claude-skills-editing-pack.html) | 38 | 1 marketplaces | active |
-| 4 | [Design Thinking Pack](https://tashan.sh/capability/plugin-polar-bear-org-claude-skills-design-thinking-pack.html) | 38 | 1 marketplaces | active |
-| 5 | [Fourchan](https://tashan.sh/capability/pkg-fourchan-mcp.html) | 42 | 193/wk | active |
+| 1 | [Workshop Pack](https://tashan.sh/capability/plugin-polar-bear-org-claude-skills-workshop-pack.html) | 37 | 1 marketplaces | active |
+| 2 | [Review Cycle Pack](https://tashan.sh/capability/plugin-polar-bear-org-claude-skills-review-cycle-pack.html) | 37 | 1 marketplaces | active |
+| 3 | [Editing Pack](https://tashan.sh/capability/plugin-polar-bear-org-claude-skills-editing-pack.html) | 37 | 1 marketplaces | active |
+| 4 | [Design Thinking Pack](https://tashan.sh/capability/plugin-polar-bear-org-claude-skills-design-thinking-pack.html) | 37 | 1 marketplaces | active |
+| 5 | [Fourchan](https://tashan.sh/capability/pkg-fourchan-mcp.html) | 41 | 193/wk | active |
 
 ## What these numbers are not
 

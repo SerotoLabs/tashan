@@ -11,14 +11,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Anki](https://tashan.sh/capability/pkg-ankimcp-anki-mcp-server.html) | 79 | 2k/wk | active |
+| 1 | [Anki](https://tashan.sh/capability/pkg-ankimcp-anki-mcp-server.html) | 78 | 2k/wk | active |
 | 2 | [Guide · OriNachum](https://tashan.sh/capability/plugin-orinachum-onboarding-claude-code-guide.html) | 47 | 117 ★ | stable |
 | 3 | [Campus CLI](https://tashan.sh/capability/pkg-campus-cli.html) | 39 | 50/wk | active |
 | 4 | [Claude English Buddy](https://tashan.sh/capability/plugin-xiaolai-claude-english-buddy-for-claude-claude-english-buddy.html) | 34 | 26 ★ | abandoned |
 | 5 | [Gogcli MCP Classroom](https://tashan.sh/capability/pkg-gogcli-mcp-classroom.html) | 48 | 226/wk | active |
 | 6 | [Learning Output Style](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-learning-output-style.html) | 46 | 2 marketplaces | — |
 | 7 | [Claude Education Skills Library](https://tashan.sh/capability/plugin-garethmanning-claude-education-skills-claude-education-skills-library.html) | 46 | 471 ★ | active |
-| 8 | [Learn API](https://tashan.sh/capability/pkg-foreverlearning-learn-mcp.html) | 67 | 1k/wk | active |
+| 8 | [Learn API](https://tashan.sh/capability/pkg-foreverlearning-learn-mcp.html) | 66 | 1k/wk | active |
 | 9 | [Anton](https://tashan.sh/capability/pkg-udondan-anton.html) | 61 | 341/wk | active |
 | 10 | [Hexacore Agent](https://tashan.sh/capability/pkg-hexacore-agent.html) | 55 | 204/wk | active |
 | 11 | [Hluaguo Learn Faster Kit](https://tashan.sh/capability/plugin-hluaguo-learn-faster-kit-hluaguo-learn-faster-kit.html) | 54 | 411 ★ | active |
