@@ -13,7 +13,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 - **Messaging and email** — [Agentmail](https://tashan.sh/capability/pkg-agentmail-mcp.html) · tashan score 68
 - **Browser automation** — [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) · tashan score 88
 - **Document production** — [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) · tashan score 70
-- **Project management** — [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) · tashan score 81
+- **Project management** — [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) · tashan score 80
 - **Web research** — [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) · tashan score 83
 
 ## Ranked
@@ -22,10 +22,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) | 88 | 3.3m/wk | active |
 | 2 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 83 | 25k/wk | active |
-| 3 | [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) | 81 | 24k/wk | active |
+| 3 | [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) | 80 | 24k/wk | active |
 | 4 | [Trusty Squire](https://tashan.sh/capability/pkg-trusty-squire-mcp.html) | 78 | 5k/wk | active |
 | 5 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 71 | 6k/wk | active |
-| 6 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 71 | 4k/wk | active |
+| 6 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 70 | 4k/wk | active |
 | 7 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 69 | 2k/wk | active |
 | 8 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 69 | 2k/wk | active |
 | 9 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 66 | 3k/wk | active |
@@ -47,10 +47,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 25 | [Obsidian Visual Skills](https://tashan.sh/capability/plugin-axtonliu-axton-obsidian-visual-skills-obsidian-visual-skills.html) | 42 | 3k ★ | active |
 | 26 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 42 | 32 ★ | active |
 | 27 | [Imessage · linq-team](https://tashan.sh/capability/plugin-linq-team-claude-code-imessage-channel-imessage.html) | 42 | 24 ★ | active |
-| 28 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 40 | 10 ★ | active |
-| 29 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 39 | 7 ★ | active |
-| 30 | [Notebooklm · PleasePrompto](https://tashan.sh/capability/pkg-notebooklm-mcp.html) | 39 | 3k/wk | abandoned |
-| 31 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 39 | 3 ★ | active |
+| 28 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 39 | 7 ★ | active |
+| 29 | [Notebooklm · PleasePrompto](https://tashan.sh/capability/pkg-notebooklm-mcp.html) | 39 | 3k/wk | abandoned |
+| 30 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 39 | 3 ★ | active |
+| 31 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 39 | 10 ★ | active |
 | 32 | [Enzyme](https://tashan.sh/capability/plugin-jshph-enzyme-enzyme.html) | 38 | 51 ★ | active |
 | 33 | [Bluesky · cyanheads](https://tashan.sh/capability/pkg-cyanheads-bluesky-mcp-server.html) | 38 | 121/wk | active |
 | 34 | [Fluf](https://tashan.sh/capability/pkg-fluf-mcp.html) | 38 | 154/wk | active |
@@ -61,7 +61,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 34 | 7 ★ | active |
 | 40 | [Dominion Flow](https://tashan.sh/capability/plugin-thierryn-fire-flow-dominion-flow.html) | 33 | 77 ★ | stable |
 
-Showing the top 40 of 1,007. The full ranked shelf is at https://tashan.sh/role/ops.html.
+Showing the top 40 of 1,014. The full ranked shelf is at https://tashan.sh/role/ops.html.
 
 ## What these numbers are not
 

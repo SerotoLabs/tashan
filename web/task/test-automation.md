@@ -34,11 +34,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [Dx Aem](https://tashan.sh/capability/plugin-easingthemes-dx-aem-flow-dx-aem.html) | 41 | 6 ★ | active |
 | 22 | [Testing · kobiton](https://tashan.sh/capability/plugin-kobiton-automate-testing.html) | 40 | 12 ★ | active |
 | 23 | [AI Craftsman Superpowers](https://tashan.sh/capability/plugin-buldee-ai-craftsman-superpowers-ai-craftsman-superpowers.html) | 39 | 35 ★ | active |
-| 24 | [Groundwork](https://tashan.sh/capability/plugin-etr-groundwork-groundwork.html) | 39 | 41 ★ | active |
+| 24 | [Groundwork](https://tashan.sh/capability/plugin-etr-groundwork-groundwork.html) | 38 | 41 ★ | active |
 | 25 | [Super Ralph](https://tashan.sh/capability/plugin-aezizhu-super-ralph-super-ralph.html) | 33 | 9 ★ | active |
-| 26 | [Tailtest](https://tashan.sh/capability/plugin-avansaber-tailtest-tailtest.html) | 32 | 9 ★ | active |
-| 27 | [Three Pillars](https://tashan.sh/capability/plugin-curtisthe-three-pillars-plugin-three-pillars.html) | 32 | 4 ★ | active |
-| 28 | [Axe](https://tashan.sh/capability/pkg-axe-mcp-server.html) | 76 | 33k/wk | active |
+| 26 | [Three Pillars](https://tashan.sh/capability/plugin-curtisthe-three-pillars-plugin-three-pillars.html) | 32 | 4 ★ | active |
+| 27 | [Tailtest](https://tashan.sh/capability/plugin-avansaber-tailtest-tailtest.html) | 31 | 9 ★ | active |
+| 28 | [Axe](https://tashan.sh/capability/pkg-axe-mcp-server.html) | 75 | 33k/wk | active |
 | 29 | [Playwright Pro](https://tashan.sh/capability/plugin-alirezarezvani-claude-skills-playwright-pro.html) | 66 | 23k ★ | active |
 | 30 | [Fastpilot](https://tashan.sh/capability/pkg-fastpilot.html) | 63 | 698/wk | active |
 | 31 | [Aldc Spec Tdd Development Framework For Al](https://tashan.sh/capability/plugin-javiarmesto-aldc-al-development-collection-aldc-spec-tdd-development-framework-for-al.html) | 46 | 96 ★ | active |
@@ -47,7 +47,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 34 | [Super Claude For Sap](https://tashan.sh/capability/plugin-babamba2-superclaude-for-sap-super-claude-for-sap.html) | 39 | 46 ★ | active |
 | 35 | [42crunch API Security Testing](https://tashan.sh/capability/plugin-42crunch-ai-claude-plugins-42crunch-api-security-testing.html) | 37 | 1 ★ | active |
 | 36 | [Localstack · localstack](https://tashan.sh/capability/plugin-localstack-skills-localstack.html) | 34 | 12 ★ | active |
-| 37 | [Ironflow](https://tashan.sh/capability/plugin-zhijiang-li1111-ironflow-ironflow.html) | 33 | 10 ★ | abandoned |
+| 37 | [Ironflow](https://tashan.sh/capability/plugin-zhijiang-li1111-ironflow-ironflow.html) | 32 | 10 ★ | abandoned |
 | 38 | [Quick Question](https://tashan.sh/capability/plugin-tykisgod-quick-question-quick-question.html) | 29 | 10 ★ | active |
 | 39 | [Auto Mobile](https://tashan.sh/capability/pkg-kaeawc-auto-mobile.html) | 68 | 1k/wk | active |
 | 40 | [Tdd Guard](https://tashan.sh/capability/plugin-nizos-tdd-guard-tdd-guard.html) | 57 | 2k ★ | active |

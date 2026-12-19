@@ -29,7 +29,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Azure Cosmos DB Assistant](https://tashan.sh/capability/plugin-azurecosmosdb-cosmosdb-claude-code-plugin-azure-cosmos-db-assistant.html) | 38 | 2 ★ | active |
 | 17 | [Sap Sqlscript](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-sqlscript.html) | 42 | 1 marketplaces | — |
 | 18 | [MongoDB · mongodb](https://tashan.sh/capability/plugin-mongodb-agent-skills-mongodb.html) | 54 | 164 ★ | active |
-| 19 | [Firestore Native](https://tashan.sh/capability/plugin-gemini-cli-extensions-firestore-native-firestore-native.html) | 48 | 30 ★ | active |
+| 19 | [Firestore Native](https://tashan.sh/capability/plugin-gemini-cli-extensions-firestore-native-firestore-native.html) | 47 | 30 ★ | active |
 | 20 | [Spanner](https://tashan.sh/capability/plugin-gemini-cli-extensions-spanner-spanner.html) | 46 | 19 ★ | active |
 | 21 | [Oracledb](https://tashan.sh/capability/plugin-gemini-cli-extensions-oracledb-oracledb.html) | 44 | 10 ★ | active |
 | 22 | [ClickHouse · clickhouse](https://tashan.sh/capability/plugin-clickhouse-clickhouse-claude-code-plugin-clickhouse.html) | 43 | 5 ★ | active |
@@ -40,9 +40,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 27 | [Scylladb](https://tashan.sh/capability/plugin-scylladb-agent-skills-scylladb.html) | 38 | 6 ★ | active |
 | 28 | [Altimate Code](https://tashan.sh/capability/plugin-altimateai-altimate-claude-plugin-altimate-code.html) | 34 | 3 ★ | active |
 | 29 | [PostgreSQL](https://tashan.sh/capability/pkg-yawlabs-postgres-mcp.html) | 69 | 2k/wk | active |
-| 30 | [Querydig](https://tashan.sh/capability/pkg-querydig.html) | 66 | 1k/wk | active |
+| 30 | [Querydig](https://tashan.sh/capability/pkg-querydig.html) | 65 | 1k/wk | active |
 | 31 | [Prodcheck · FarzamHabibi](https://tashan.sh/capability/pkg-prodcheck.html) | 47 | 282/wk | active |
-| 32 | [Sqlserver](https://tashan.sh/capability/pkg-cevelas-mcp-sqlserver.html) | 38 | 82/wk | active |
 
 ## What these numbers are not
 

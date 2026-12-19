@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 49 | 41 ★ | active |
-| 2 | [GitHub Autopilot](https://tashan.sh/capability/plugin-shweta-mishra-ai-github-autopilot-github-autopilot.html) | 44 | 23 ★ | active |
+| 2 | [GitHub Autopilot](https://tashan.sh/capability/plugin-shweta-mishra-ai-github-autopilot-github-autopilot.html) | 43 | 23 ★ | active |
 | 3 | [Agentic Security](https://tashan.sh/capability/plugin-clear-capabilities-agentic-security-agentic-security.html) | 37 | 73 ★ | active |
 | 4 | [NPM Sentinel](https://tashan.sh/capability/pkg-nekzus-mcp-server.html) | 66 | 863/wk | active |
 | 5 | [Js Reverse](https://tashan.sh/capability/pkg-js-reverse-mcp.html) | 54 | 1k/wk | active |
@@ -24,11 +24,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 48 | 22 ★ | active |
 | 12 | [Armorclaude](https://tashan.sh/capability/plugin-armoriq-armorclaude-armorclaude.html) | 47 | 44 ★ | active |
 | 13 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 44 | 21 ★ | active |
-| 14 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 44 | 27 ★ | active |
+| 14 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 43 | 27 ★ | active |
 | 15 | [Nist Nvd](https://tashan.sh/capability/pkg-cyanheads-nist-nvd-mcp-server.html) | 43 | 139/wk | active |
 | 16 | [Malchela](https://tashan.sh/capability/plugin-dwmetz-malchela-malchela.html) | 42 | 114 ★ | active |
 | 17 | [Descope Skills](https://tashan.sh/capability/plugin-descope-skills-descope-skills.html) | 39 | 12 ★ | active |
-| 18 | [Fort](https://tashan.sh/capability/plugin-djadmin-fort-fort.html) | 34 | 73 ★ | active |
+| 18 | [Fort](https://tashan.sh/capability/plugin-djadmin-fort-fort.html) | 33 | 73 ★ | active |
 | 19 | [Dreamforge Audit](https://tashan.sh/capability/plugin-brainit-consulting-dreamforgesoftwareagentskills-dreamforge-audit.html) | 33 | 6 ★ | active |
 | 20 | [Dotsecenv](https://tashan.sh/capability/plugin-dotsecenv-dotsecenv-dotsecenv.html) | 33 | 5 ★ | active |
 | 21 | [Kernel Vuln Analyzer](https://tashan.sh/capability/plugin-winmin-kernel-vuln-analyzer-kernel-vuln-analyzer.html) | 32 | 39 ★ | active |
@@ -38,7 +38,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 25 | [Claude Security](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-claude-security.html) | 46 | 2 marketplaces | — |
 | 26 | [Jfrog](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-jfrog.html) | 46 | 2 marketplaces | — |
 | 27 | [Security Guidance](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-security-guidance.html) | 46 | 2 marketplaces | — |
-| 28 | [Prodsec Skills Ge Core](https://tashan.sh/capability/plugin-redhatproductsecurity-prodsec-skills-prodsec-skills-ge-core.html) | 44 | 43 ★ | active |
+| 28 | [Prodsec Skills Ge Core](https://tashan.sh/capability/plugin-redhatproductsecurity-prodsec-skills-prodsec-skills-ge-core.html) | 43 | 43 ★ | active |
 | 29 | [Fresh Eyes Review](https://tashan.sh/capability/plugin-2389-research-claude-plugins-fresh-eyes-review.html) | 42 | 1 marketplaces | — |
 | 30 | [Clawvet Guard](https://tashan.sh/capability/plugin-mohibshaikh-clawvet-clawvet-guard.html) | 41 | 11 ★ | active |
 | 31 | [Stackhawk Skills For Claude](https://tashan.sh/capability/plugin-stackhawk-claude-skills-stackhawk-skills-for-claude.html) | 40 | 12 ★ | active |

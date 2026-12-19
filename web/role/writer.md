@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Kroki Diagrams](https://tashan.sh/capability/plugin-smoldrago-kroki-diagrams-kroki-diagrams.html) | 26 | 5 ★ | active |
 | 40 | [Deepwiki](https://tashan.sh/capability/pkg-mcp-deepwiki.html) | not scored | 2k/wk | abandoned |
 
-Showing the top 40 of 227. The full ranked shelf is at https://tashan.sh/role/writer.html.
+Showing the top 40 of 229. The full ranked shelf is at https://tashan.sh/role/writer.html.
 
 ## What these numbers are not
 

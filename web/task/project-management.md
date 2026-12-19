@@ -11,13 +11,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) | 81 | 24k/wk | active |
+| 1 | [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) | 80 | 24k/wk | active |
 | 2 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 66 | 3k/wk | active |
 | 3 | [Huly](https://tashan.sh/capability/pkg-firfi-huly-mcp.html) | 50 | 387/wk | active |
 | 4 | [Vikunja Fastmcp](https://tashan.sh/capability/pkg-vikunja-fastmcp.html) | 45 | 306/wk | active |
 | 5 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 44 | 191 ★ | active |
-| 6 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 40 | 10 ★ | active |
-| 7 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 39 | 3 ★ | active |
+| 6 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 39 | 3 ★ | active |
+| 7 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 39 | 10 ★ | active |
 | 8 | [Dominion Flow](https://tashan.sh/capability/plugin-thierryn-fire-flow-dominion-flow.html) | 33 | 77 ★ | stable |
 | 9 | [Astravue](https://tashan.sh/capability/plugin-astravueorg-astravue-mcp-server-astravue.html) | 32 | 12 ★ | abandoned |
 | 10 | [GitLab](https://tashan.sh/capability/pkg-zereight-mcp-gitlab.html) | 78 | 175k/wk | active |
@@ -34,7 +34,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [Agent Estimate](https://tashan.sh/capability/plugin-haoranc-agent-estimate-agent-estimate.html) | 35 | 3 ★ | active |
 | 22 | [Coordinator Claude](https://tashan.sh/capability/plugin-oduffy-delphi-coordinator-claude-coordinator-claude.html) | 32 | 5 ★ | active |
 | 23 | [Next Task](https://tashan.sh/capability/plugin-agent-sh-next-task-next-task.html) | 32 | 4 ★ | active |
-| 24 | [Prd Ce](https://tashan.sh/capability/plugin-mattgierhart-prd-driven-context-engineering-prd-ce.html) | 50 | 205 ★ | active |
+| 24 | [Prd Ce](https://tashan.sh/capability/plugin-mattgierhart-prd-driven-context-engineering-prd-ce.html) | 49 | 205 ★ | active |
 | 25 | [Asana](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-asana.html) | 46 | 2 marketplaces | — |
 | 26 | [GitHub · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-github.html) | 46 | 2 marketplaces | — |
 | 27 | [GitLab · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-gitlab.html) | 46 | 2 marketplaces | — |

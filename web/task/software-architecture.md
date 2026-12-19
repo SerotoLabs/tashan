@@ -11,27 +11,27 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Cocoindex Code](https://tashan.sh/capability/plugin-cocoindex-io-cocoindex-code-cocoindex-code.html) | 60 | 3k ★ | active |
+| 1 | [Cocoindex Code](https://tashan.sh/capability/plugin-cocoindex-io-cocoindex-code-cocoindex-code.html) | 59 | 3k ★ | active |
 | 2 | [Codedna](https://tashan.sh/capability/plugin-larens94-codedna-codedna.html) | 48 | 143 ★ | active |
 | 3 | [Excalidraw Skill](https://tashan.sh/capability/plugin-edwingao28-excalidraw-toolkit-excalidraw-skill.html) | 42 | 182 ★ | stable |
 | 4 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 40 | 13 ★ | active |
 | 5 | [Archy](https://tashan.sh/capability/plugin-hslee16-archy-archy.html) | 39 | 6 ★ | active |
 | 6 | [Gitnexus](https://tashan.sh/capability/pkg-gitnexus.html) | 72 | 66k/wk | active |
-| 7 | [Understand Anything](https://tashan.sh/capability/plugin-lum1104-understand-anything-understand-anything.html) | 67 | 76k ★ | active |
+| 7 | [Understand Anything](https://tashan.sh/capability/plugin-lum1104-understand-anything-understand-anything.html) | 66 | 76k ★ | active |
 | 8 | [Adr Analysis](https://tashan.sh/capability/pkg-mcp-adr-analysis-server.html) | 64 | 212/wk | active |
 | 9 | [Opentrace Oss](https://tashan.sh/capability/plugin-opentrace-opentrace-opentrace-oss.html) | 47 | 104 ★ | active |
 | 10 | [Reqvire](https://tashan.sh/capability/plugin-reqvire-org-reqvire-reqvire.html) | 40 | 15 ★ | active |
 | 11 | [AI Craftsman Superpowers](https://tashan.sh/capability/plugin-buldee-ai-craftsman-superpowers-ai-craftsman-superpowers.html) | 39 | 35 ★ | active |
-| 12 | [Groundwork](https://tashan.sh/capability/plugin-etr-groundwork-groundwork.html) | 39 | 41 ★ | active |
-| 13 | [Nova Thesis](https://tashan.sh/capability/plugin-jerry7991-nova-thesis-nova-thesis.html) | 39 | 12 ★ | stable |
-| 14 | [Supergraph](https://tashan.sh/capability/plugin-datit309-supergraph-supergraph.html) | 38 | 22 ★ | active |
+| 12 | [Nova Thesis](https://tashan.sh/capability/plugin-jerry7991-nova-thesis-nova-thesis.html) | 39 | 12 ★ | stable |
+| 13 | [Supergraph](https://tashan.sh/capability/plugin-datit309-supergraph-supergraph.html) | 38 | 22 ★ | active |
+| 14 | [Groundwork](https://tashan.sh/capability/plugin-etr-groundwork-groundwork.html) | 38 | 41 ★ | active |
 | 15 | [Drift Detect](https://tashan.sh/capability/plugin-agent-sh-drift-detect-drift-detect.html) | 37 | 4 ★ | active |
 | 16 | [Adr Kit](https://tashan.sh/capability/plugin-rvdbreemen-adr-kit-adr-kit.html) | 37 | 4 ★ | active |
 | 17 | [Archcore](https://tashan.sh/capability/plugin-archcore-ai-archcore-plugin-archcore.html) | 34 | 50 ★ | active |
 | 18 | [Three Pillars](https://tashan.sh/capability/plugin-curtisthe-three-pillars-plugin-three-pillars.html) | 32 | 4 ★ | active |
 | 19 | [Excalidrawer](https://tashan.sh/capability/plugin-guohaonan-shy-excalidrawer-excalidrawer.html) | 30 | 3 ★ | active |
 | 20 | [Kroki Diagrams](https://tashan.sh/capability/plugin-smoldrago-kroki-diagrams-kroki-diagrams.html) | 26 | 5 ★ | active |
-| 21 | [Fallow](https://tashan.sh/capability/pkg-fallow.html) | 78 | 2.9m/wk | active |
+| 21 | [Fallow](https://tashan.sh/capability/pkg-fallow.html) | 80 | 3.2m/wk | active |
 | 22 | [Next AI Drawio · DayuanJiang](https://tashan.sh/capability/plugin-dayuanjiang-next-ai-draw-io-next-ai-drawio.html) | 67 | 34k ★ | active |
 | 23 | [Manifest](https://tashan.sh/capability/pkg-absolutejs-manifest.html) | 58 | 11k/wk | active |
 | 24 | [Praxis Engineering](https://tashan.sh/capability/plugin-borghei-claude-skills-praxis-engineering.html) | 53 | 413 ★ | active |
@@ -45,14 +45,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 32 | [Sqlew](https://tashan.sh/capability/pkg-sqlew.html) | 38 | 47/wk | active |
 | 33 | [Weavatrix Online](https://tashan.sh/capability/pkg-weavatrix-online.html) | 40 | 374/wk | active |
 | 34 | [Diagrams So](https://tashan.sh/capability/pkg-diagrams-so-mcp.html) | 40 | 373/wk | active |
-| 35 | [Repolens](https://tashan.sh/capability/pkg-chappibunny-repolens.html) | 66 | 859/wk | active |
+| 35 | [Repolens](https://tashan.sh/capability/pkg-chappibunny-repolens.html) | 70 | 2k/wk | active |
 | 36 | [Radicaltools](https://tashan.sh/capability/pkg-radicaltools-mcp.html) | 66 | 392/wk | active |
-| 37 | [Guard](https://tashan.sh/capability/pkg-codapult-guard.html) | 65 | 720/wk | active |
+| 37 | [Guard](https://tashan.sh/capability/pkg-codapult-guard.html) | 64 | 720/wk | active |
 | 38 | [Luw AI](https://tashan.sh/capability/pkg-luw-ai-mcp.html) | 62 | 507/wk | active |
 | 39 | [Archseed](https://tashan.sh/capability/pkg-archseed-cli.html) | 62 | 364/wk | active |
 | 40 | [Redlinify](https://tashan.sh/capability/pkg-redlinify.html) | 61 | 822/wk | active |
 
-Showing the top 40 of 54. The full ranked shelf is at https://tashan.sh/task/software-architecture.html.
+Showing the top 40 of 55. The full ranked shelf is at https://tashan.sh/task/software-architecture.html.
 
 ## What these numbers are not
 

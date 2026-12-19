@@ -29,9 +29,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 80 | 45k/wk | active |
 | 17 | [GraphQL Enhanced](https://tashan.sh/capability/pkg-letoribo-mcp-graphql-enhanced.html) | 78 | 62k/wk | active |
 | 18 | [Mdk](https://tashan.sh/capability/pkg-sap-mdk-mcp-server.html) | 73 | 7k/wk | active |
-| 19 | [Ponytail](https://tashan.sh/capability/plugin-dietrichgebert-ponytail-ponytail.html) | 70 | 90k ★ | active |
-| 20 | [Sfmc](https://tashan.sh/capability/pkg-mcp-server-sfmc.html) | 66 | 651/wk | active |
-| 21 | [Expo](https://tashan.sh/capability/plugin-expo-skills-expo.html) | 65 | 2k ★ | active |
+| 19 | [Ponytail](https://tashan.sh/capability/plugin-dietrichgebert-ponytail-ponytail.html) | 69 | 90k ★ | active |
+| 20 | [Expo](https://tashan.sh/capability/plugin-expo-skills-expo.html) | 65 | 2k ★ | active |
+| 21 | [Sfmc](https://tashan.sh/capability/pkg-mcp-server-sfmc.html) | 65 | 651/wk | active |
 | 22 | [Swiftui Expert](https://tashan.sh/capability/plugin-avdlee-swiftui-agent-skill-swiftui-expert.html) | 63 | 3k ★ | active |
 | 23 | [XcodeBuildMCP](https://tashan.sh/capability/pkg-xcodebuildmcp.html) | 62 | 87k/wk | active |
 | 24 | [Dart Flutter](https://tashan.sh/capability/plugin-flutter-agent-plugins-dart-flutter.html) | 60 | 3k ★ | active |
@@ -41,7 +41,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 28 | [Godot Prompter](https://tashan.sh/capability/plugin-jame581-godotprompter-godot-prompter.html) | 54 | 485 ★ | active |
 | 29 | [Apollo Skills](https://tashan.sh/capability/plugin-apollographql-skills-apollo-skills.html) | 53 | 100 ★ | active |
 | 30 | [Laravel API Tool Kit](https://tashan.sh/capability/plugin-ahmedesa-laravel-api-tool-kit-laravel-api-tool-kit.html) | 52 | 532 ★ | stable |
-| 31 | [Auth0](https://tashan.sh/capability/plugin-auth0-agent-skills-auth0.html) | 51 | 40 ★ | active |
+| 31 | [Auth0](https://tashan.sh/capability/plugin-auth0-agent-skills-auth0.html) | 50 | 40 ★ | active |
 | 32 | [Quarkus Agent](https://tashan.sh/capability/plugin-quarkusio-quarkus-agent-mcp-quarkus-agent.html) | 49 | 45 ★ | active |
 | 33 | [Workos](https://tashan.sh/capability/plugin-workos-skills-workos.html) | 49 | 43 ★ | active |
 | 34 | [Twilio Developer Kit](https://tashan.sh/capability/plugin-twilio-ai-twilio-developer-kit.html) | 48 | 26 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 47 | 167 ★ | active |
 | 40 | [Salesforce Metadata](https://tashan.sh/capability/pkg-salesforce-metadata-mcp.html) | 47 | 274/wk | active |
 
-Showing the top 40 of 269. The full ranked shelf is at https://tashan.sh/task/application-development.html.
+Showing the top 40 of 270. The full ranked shelf is at https://tashan.sh/task/application-development.html.
 
 ## What these numbers are not
 

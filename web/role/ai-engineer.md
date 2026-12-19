@@ -20,8 +20,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 97 | 1.8m/wk | active |
 | 2 | [Loki Mode](https://tashan.sh/capability/pkg-loki-mode.html) | 74 | 14k/wk | active |
-| 3 | [Agent Afk](https://tashan.sh/capability/pkg-agent-afk.html) | 74 | 12k/wk | active |
-| 4 | [Genshijin](https://tashan.sh/capability/plugin-interfacex-co-jp-genshijin-genshijin.html) | 52 | 287 ★ | active |
+| 3 | [Agent Afk](https://tashan.sh/capability/pkg-agent-afk.html) | 73 | 12k/wk | active |
+| 4 | [Genshijin](https://tashan.sh/capability/plugin-interfacex-co-jp-genshijin-genshijin.html) | 51 | 287 ★ | active |
 | 5 | [Reprompter](https://tashan.sh/capability/plugin-aytuncyildizli-reprompter-reprompter.html) | 49 | 111 ★ | active |
 | 6 | [Adcp Client](https://tashan.sh/capability/plugin-adcontextprotocol-adcp-client-adcp-client.html) | 45 | 18 ★ | active |
 | 7 | [Inkbox](https://tashan.sh/capability/plugin-inkbox-ai-inkbox-inkbox.html) | 44 | 33 ★ | active |
@@ -39,16 +39,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 85 | 2.1m/wk | active |
 | 20 | [Handler](https://tashan.sh/capability/pkg-mcp-handler.html) | 84 | 2m/wk | active |
 | 21 | [Use](https://tashan.sh/capability/pkg-mcp-use.html) | 84 | 64k/wk | active |
-| 22 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 74 | 20k/wk | active |
+| 22 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 77 | 34k/wk | active |
 | 23 | [Keryx](https://tashan.sh/capability/pkg-keryx.html) | 71 | 4k/wk | active |
-| 24 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 69 | 62k ★ | active |
-| 25 | [Caveman](https://tashan.sh/capability/plugin-juliusbrussee-caveman-caveman.html) | 69 | 93k ★ | active |
-| 26 | [Deepeval](https://tashan.sh/capability/plugin-confident-ai-deepeval-deepeval.html) | 69 | 17k ★ | active |
-| 27 | [Atomic Agents](https://tashan.sh/capability/plugin-brainblend-ai-atomic-agents-atomic-agents.html) | 67 | 6k ★ | active |
+| 24 | [Caveman](https://tashan.sh/capability/plugin-juliusbrussee-caveman-caveman.html) | 69 | 93k ★ | active |
+| 25 | [Deepeval](https://tashan.sh/capability/plugin-confident-ai-deepeval-deepeval.html) | 69 | 17k ★ | active |
+| 26 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 68 | 62k ★ | active |
+| 27 | [Atomic Agents](https://tashan.sh/capability/plugin-brainblend-ai-atomic-agents-atomic-agents.html) | 66 | 6k ★ | active |
 | 28 | [Harness](https://tashan.sh/capability/plugin-revfactory-harness-harness.html) | 66 | 9k ★ | active |
 | 29 | [Parser](https://tashan.sh/capability/pkg-mcp-parser.html) | 62 | 2k/wk | active |
 | 30 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 58 | 426 ★ | active |
-| 31 | [Prjct CLI](https://tashan.sh/capability/pkg-prjct-cli.html) | 58 | 4k/wk | active |
+| 31 | [Prjct CLI](https://tashan.sh/capability/pkg-prjct-cli.html) | 57 | 4k/wk | active |
 | 32 | [Create MCP Use App](https://tashan.sh/capability/pkg-create-mcp-use-app.html) | 54 | 132/wk | active |
 | 33 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
 | 34 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 53 | 93 ★ | active |
@@ -59,7 +59,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Token Saver](https://tashan.sh/capability/plugin-ppgranger-token-saver-token-saver.html) | 49 | 121 ★ | stable |
 | 40 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 49 | 23 ★ | active |
 
-Showing the top 40 of 746. The full ranked shelf is at https://tashan.sh/role/ai-engineer.html.
+Showing the top 40 of 743. The full ranked shelf is at https://tashan.sh/role/ai-engineer.html.
 
 ## What these numbers are not
 

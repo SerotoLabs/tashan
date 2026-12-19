@@ -12,16 +12,16 @@ Ranked by the tashan score
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Hostinger API](https://tashan.sh/capability/pkg-hostinger-api-mcp.html) | 88 | 214k/wk | active |
-| 2 | [Kubernetes](https://tashan.sh/capability/pkg-mcp-server-kubernetes.html) | 86 | 36k/wk | active |
-| 3 | [Kubernetes · containers](https://tashan.sh/capability/pkg-kubernetes-mcp-server.html) | 85 | 56k/wk | active |
-| 4 | [Azure](https://tashan.sh/capability/pkg-azure-mcp.html) | 85 | 226k/wk | active |
-| 5 | [Win32 X64](https://tashan.sh/capability/pkg-azure-mcp-win32-x64.html) | 85 | 134k/wk | active |
-| 6 | [Cloudbase](https://tashan.sh/capability/pkg-cloudbase-cloudbase-mcp.html) | 84 | 18k/wk | active |
+| 2 | [Cloudbase](https://tashan.sh/capability/pkg-cloudbase-cloudbase-mcp.html) | 86 | 19k/wk | active |
+| 3 | [Kubernetes](https://tashan.sh/capability/pkg-kubernetes-mcp-server.html) | 85 | 56k/wk | active |
+| 4 | [Kubernetes · Flux159](https://tashan.sh/capability/pkg-mcp-server-kubernetes.html) | 85 | 36k/wk | active |
+| 5 | [Azure](https://tashan.sh/capability/pkg-azure-mcp.html) | 85 | 226k/wk | active |
+| 6 | [Win32 X64](https://tashan.sh/capability/pkg-azure-mcp-win32-x64.html) | 85 | 134k/wk | active |
 | 7 | [Azure Devops](https://tashan.sh/capability/pkg-azure-devops-mcp.html) | 84 | 288k/wk | active |
 | 8 | [Darwin Arm64](https://tashan.sh/capability/pkg-azure-mcp-darwin-arm64.html) | 84 | 67k/wk | active |
 | 9 | [Spacefast](https://tashan.sh/capability/pkg-spacefast-mcp.html) | 84 | 35k/wk | active |
 | 10 | [Netlify](https://tashan.sh/capability/pkg-netlify-mcp.html) | 82 | 77k/wk | active |
-| 11 | [E2e](https://tashan.sh/capability/pkg-e2e.html) | 80 | 1.4m/wk | active |
+| 11 | [E2e](https://tashan.sh/capability/pkg-e2e.html) | 81 | 1.6m/wk | active |
 | 12 | [Arbor](https://tashan.sh/capability/pkg-lambdacurry-arbor.html) | 78 | 6k/wk | active |
 | 13 | [Spacefast · spacefast](https://tashan.sh/capability/pkg-spacefast.html) | 77 | 18k/wk | active |
 | 14 | [Registry Registry](https://tashan.sh/capability/pkg-mastra-mcp-registry-registry.html) | 76 | 5k/wk | active |
@@ -33,26 +33,26 @@ Ranked by the tashan score
 | 20 | [Claude Notifications Go](https://tashan.sh/capability/plugin-777genius-agent-notifications-claude-notifications-go.html) | 72 | 842 ★ | active |
 | 21 | [SSH Manager](https://tashan.sh/capability/pkg-mcp-ssh-manager.html) | 72 | 7k/wk | active |
 | 22 | [Reliant Forge](https://tashan.sh/capability/pkg-reliantlabs-forge.html) | 72 | 6k/wk | active |
-| 23 | [Run402](https://tashan.sh/capability/pkg-run402-mcp.html) | 72 | 6k/wk | active |
-| 24 | [SSH MCP Pro](https://tashan.sh/capability/pkg-ssh-mcp-pro.html) | 72 | 3k/wk | active |
-| 25 | [Octopusdeploy](https://tashan.sh/capability/pkg-octopusdeploy-mcp-server.html) | 72 | 2k/wk | active |
-| 26 | [B3IQ Platform](https://tashan.sh/capability/pkg-b3iq-mcp.html) | 72 | 1k/wk | active |
-| 27 | [Beads](https://tashan.sh/capability/plugin-gastownhall-beads-beads.html) | 71 | 27k ★ | active |
-| 28 | [Container](https://tashan.sh/capability/plugin-apple-container-container.html) | 71 | 50k ★ | active |
-| 29 | [Openapi](https://tashan.sh/capability/pkg-ivotoby-openapi-mcp-server.html) | 71 | 10k/wk | active |
-| 30 | [Tori](https://tashan.sh/capability/pkg-tori-host.html) | 71 | 5k/wk | active |
-| 31 | [Liveme](https://tashan.sh/capability/pkg-liveme-mcp.html) | 71 | 4k/wk | active |
-| 32 | [Openapi · roxybrowser](https://tashan.sh/capability/pkg-roxybrowser-openapi.html) | 71 | 849/wk | active |
+| 23 | [B3IQ Platform](https://tashan.sh/capability/pkg-b3iq-mcp.html) | 72 | 1k/wk | active |
+| 24 | [Beads](https://tashan.sh/capability/plugin-gastownhall-beads-beads.html) | 71 | 27k ★ | active |
+| 25 | [Container](https://tashan.sh/capability/plugin-apple-container-container.html) | 71 | 50k ★ | active |
+| 26 | [Openapi](https://tashan.sh/capability/pkg-ivotoby-openapi-mcp-server.html) | 71 | 10k/wk | active |
+| 27 | [Run402](https://tashan.sh/capability/pkg-run402-mcp.html) | 71 | 6k/wk | active |
+| 28 | [Tori](https://tashan.sh/capability/pkg-tori-host.html) | 71 | 5k/wk | active |
+| 29 | [Liveme](https://tashan.sh/capability/pkg-liveme-mcp.html) | 71 | 4k/wk | active |
+| 30 | [SSH MCP Pro](https://tashan.sh/capability/pkg-ssh-mcp-pro.html) | 71 | 3k/wk | active |
+| 31 | [Apex Inc](https://tashan.sh/capability/pkg-apex-inc-mcp-server.html) | 71 | 3k/wk | active |
+| 32 | [Octopusdeploy](https://tashan.sh/capability/pkg-octopusdeploy-mcp-server.html) | 71 | 2k/wk | active |
 | 33 | [Ohmyhost](https://tashan.sh/capability/pkg-amerged-ohmyhost-mcp.html) | 70 | 3k/wk | active |
 | 34 | [Shipstatic](https://tashan.sh/capability/pkg-shipstatic-mcp.html) | 70 | 2k/wk | active |
-| 35 | [Opute Host Agent](https://tashan.sh/capability/pkg-opute-host-agent.html) | 69 | 2k/wk | active |
-| 36 | [Syncky Health](https://tashan.sh/capability/pkg-syncky-agent.html) | 69 | 2k/wk | active |
-| 37 | [Domain Search](https://tashan.sh/capability/pkg-domain-search-mcp.html) | 69 | 2k/wk | active |
-| 38 | [Vpndetection](https://tashan.sh/capability/pkg-vpndetection-mcp.html) | 69 | 1k/wk | active |
-| 39 | [Atto Marketplace](https://tashan.sh/capability/pkg-attocash-marketplace-mcp.html) | 69 | 1k/wk | active |
-| 40 | [AWS](https://tashan.sh/capability/pkg-yawlabs-aws-mcp.html) | 69 | 1k/wk | active |
+| 35 | [Tailscale](https://tashan.sh/capability/pkg-yawlabs-tailscale-mcp.html) | 70 | 2k/wk | active |
+| 36 | [Openapi · roxybrowser](https://tashan.sh/capability/pkg-roxybrowser-openapi.html) | 70 | 849/wk | active |
+| 37 | [Opute Host Agent](https://tashan.sh/capability/pkg-opute-host-agent.html) | 69 | 2k/wk | active |
+| 38 | [Syncky Health](https://tashan.sh/capability/pkg-syncky-agent.html) | 69 | 2k/wk | active |
+| 39 | [Domain Search](https://tashan.sh/capability/pkg-domain-search-mcp.html) | 69 | 2k/wk | active |
+| 40 | [Vpndetection](https://tashan.sh/capability/pkg-vpndetection-mcp.html) | 69 | 1k/wk | active |
 
-Showing the top 40 of 336. The full ranked shelf is at https://tashan.sh/category/cloud.html.
+Showing the top 40 of 335. The full ranked shelf is at https://tashan.sh/category/cloud.html.
 
 ## What these numbers are not
 

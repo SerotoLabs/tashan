@@ -3,10 +3,10 @@
  "all": {
   "full": 1122,
   "grade": 3817,
-  "n": 162529,
-  "scan": 12049,
-  "score": 96009,
-  "task": 6301
+  "n": 163792,
+  "scan": 12132,
+  "score": 96557,
+  "task": 6332
  },
  "axes": [
   {
@@ -33,7 +33,7 @@
  "headline": {
   "graded_pct": 25,
   "scanned_pct": 100,
-  "scored_pct": 96,
+  "scored_pct": 97,
   "tasked_pct": 50,
   "tier": "top1000"
  },
@@ -48,7 +48,7 @@
    "name": "agent-install"
   },
   {
-   "downloads": 2858911,
+   "downloads": 3215096,
    "id": "pkg:fallow",
    "kind": "npm",
    "missing": [
@@ -76,7 +76,7 @@
    "name": "agent-device"
   },
   {
-   "downloads": 1371688,
+   "downloads": 1592775,
    "id": "pkg:e2e",
    "kind": "npm",
    "missing": [
@@ -160,7 +160,7 @@
    "name": "@tanstack/ai-mcp"
   },
   {
-   "downloads": 328553,
+   "downloads": 308811,
    "id": "pkg:@modelcontextprotocol/server-everything",
    "kind": "npm",
    "missing": [
@@ -340,6 +340,15 @@
    "name": "context-mode"
   },
   {
+   "downloads": 117435,
+   "id": "pkg:@mastra/mcp-docs-server",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "@mastra/mcp-docs-server"
+  },
+  {
    "downloads": 116688,
    "id": "pkg:@claude-flow/cli",
    "kind": "npm",
@@ -388,15 +397,6 @@
    "name": "@aikidosec/mcp"
   },
   {
-   "downloads": 96762,
-   "id": "pkg:@mastra/mcp-docs-server",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@mastra/mcp-docs-server"
-  },
-  {
    "downloads": 95381,
    "id": "pkg:@launchdarkly/mcp-server",
    "kind": "npm",
@@ -423,15 +423,15 @@
    "n": 100,
    "scan": 100,
    "score": 97,
-   "task": 67
+   "task": 68
   },
   "top1000": {
    "full": 194,
-   "grade": 247,
+   "grade": 246,
    "n": 1000,
    "scan": 1000,
-   "score": 965,
-   "task": 499
+   "score": 966,
+   "task": 502
   }
  }
 }

@@ -14,12 +14,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Cvx](https://tashan.sh/capability/pkg-hrtips-cvx.html) | 45 | 349/wk | active |
 | 2 | [Freehire](https://tashan.sh/capability/pkg-freehire-mcp.html) | 38 | 204/wk | active |
 | 3 | [Xing Jobs Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-xing-jobs-scraper.html) | 63 | 1k/wk | active |
-| 4 | [Hn Who Is Hiring Jobs](https://tashan.sh/capability/pkg-mambalabsdev-mcp-hn-who-is-hiring-jobs.html) | 63 | 1k/wk | active |
+| 4 | [Hn Who Is Hiring Jobs](https://tashan.sh/capability/pkg-mambalabsdev-mcp-hn-who-is-hiring-jobs.html) | 62 | 1k/wk | active |
 | 5 | [Employed by Guaq AI](https://tashan.sh/capability/pkg-employed-mcp.html) | 61 | 501/wk | active |
 | 6 | [Cutshort Jobs Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-cutshort-jobs-scraper.html) | 60 | 379/wk | active |
 | 7 | [Sanctions List Screening](https://tashan.sh/capability/pkg-mambalabsdev-mcp-sanctions-list-screening.html) | 60 | 346/wk | active |
-| 8 | [Remote Job Boards Feed](https://tashan.sh/capability/pkg-mambalabsdev-mcp-remote-job-boards-feed.html) | 58 | 440/wk | active |
-| 9 | [Unified B2B ATS Jobs Scraper & MCP (Greenhouse, Workday, Lever, Ashby) | RevClamp TalentPulse](https://tashan.sh/capability/pkg-revclamp-unified-ats-jobs-mcp.html) | 58 | 196/wk | active |
+| 8 | [Unified B2B ATS Jobs Scraper & MCP (Greenhouse, Workday, Lever, Ashby) | RevClamp TalentPulse](https://tashan.sh/capability/pkg-revclamp-unified-ats-jobs-mcp.html) | 58 | 196/wk | active |
+| 9 | [Remote Job Boards Feed](https://tashan.sh/capability/pkg-mambalabsdev-mcp-remote-job-boards-feed.html) | 57 | 440/wk | active |
 | 10 | [Interview Star Prep Tracker](https://tashan.sh/capability/pkg-mrfentmen-interview-star-prep-mcp.html) | 54 | 377/wk | active |
 | 11 | [Payperscreen](https://tashan.sh/capability/pkg-payperscreen-mcp.html) | 54 | 153/wk | active |
 | 12 | [ArcBounty](https://tashan.sh/capability/pkg-arcbounty-mcp.html) | 52 | 282/wk | active |
@@ -30,12 +30,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Glassdoor](https://tashan.sh/capability/pkg-hasdata-glassdoor-mcp.html) | 47 | 109/wk | active |
 | 18 | [MCP FactorialHR](https://tashan.sh/capability/pkg-t4dhg-mcp-factorial.html) | 45 | 158/wk | active |
 | 19 | [Hirelayer](https://tashan.sh/capability/pkg-hirelayer-mcp.html) | 45 | 67/wk | active |
-| 20 | [Ashby](https://tashan.sh/capability/pkg-mcp-ashby.html) | 44 | 352/wk | active |
-| 21 | [Santifer Career Ops](https://tashan.sh/capability/plugin-santifer-career-ops-santifer-career-ops.html) | 43 | 1 marketplaces | active |
-| 22 | [Ask Xverum](https://tashan.sh/capability/pkg-at-xverum-mcp.html) | 43 | 316/wk | active |
-| 23 | [Hiringindex](https://tashan.sh/capability/pkg-hiringindex-mcp.html) | 43 | 301/wk | active |
-| 24 | [Staff Resume](https://tashan.sh/capability/plugin-smykla-skalski-sai-staff-resume.html) | 42 | 1 marketplaces | — |
-| 25 | [Bothire](https://tashan.sh/capability/pkg-bothire-mcp.html) | 42 | 381/wk | active |
+| 20 | [Santifer Career Ops](https://tashan.sh/capability/plugin-santifer-career-ops-santifer-career-ops.html) | 43 | 1 marketplaces | active |
+| 21 | [Ashby](https://tashan.sh/capability/pkg-mcp-ashby.html) | 43 | 352/wk | active |
+| 22 | [Hiringindex](https://tashan.sh/capability/pkg-hiringindex-mcp.html) | 43 | 301/wk | active |
+| 23 | [Staff Resume](https://tashan.sh/capability/plugin-smykla-skalski-sai-staff-resume.html) | 42 | 1 marketplaces | — |
+| 24 | [Bothire](https://tashan.sh/capability/pkg-bothire-mcp.html) | 42 | 381/wk | active |
+| 25 | [Ask Xverum](https://tashan.sh/capability/pkg-at-xverum-mcp.html) | 42 | 316/wk | active |
 | 26 | [Matchcv](https://tashan.sh/capability/pkg-matchcv-mcp.html) | 41 | 257/wk | active |
 | 27 | [ATS Jobs — open roles and hiring changes](https://tashan.sh/capability/pkg-ats-jobs-mcp.html) | 40 | 187/wk | active |
 | 28 | [Job Agent Skills](https://tashan.sh/capability/plugin-comedianhhh-job-agent-skills-job-agent-skills.html) | 39 | 2 ★ | active |

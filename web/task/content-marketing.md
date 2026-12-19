@@ -28,29 +28,29 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Reddit](https://tashan.sh/capability/pkg-reddit-mcp-server.html) | 68 | 2k/wk | active |
 | 16 | [Socialneuron](https://tashan.sh/capability/pkg-socialneuron-mcp-server.html) | 67 | 941/wk | active |
 | 17 | [Postfast · peturgeorgievv-factory](https://tashan.sh/capability/pkg-postfast-mcp.html) | 40 | 103/wk | active |
-| 18 | [Opedd — Licensed Content for AI](https://tashan.sh/capability/pkg-opedd-mcp.html) | 46 | 122/wk | active |
+| 18 | [Opedd — Licensed Content for AI](https://tashan.sh/capability/pkg-opedd-mcp.html) | 45 | 122/wk | active |
 | 19 | [Socialclaw](https://tashan.sh/capability/pkg-socialclaw.html) | 42 | 242/wk | active |
 | 20 | [Makers Page](https://tashan.sh/capability/pkg-makers-page-mcp.html) | not scored | 0/wk | abandoned |
 | 21 | [Marketing Skills](https://tashan.sh/capability/plugin-coreyhaines31-marketingskills-marketing-skills.html) | 71 | 51k ★ | active |
 | 22 | [Feima Design](https://tashan.sh/capability/pkg-feimacode-open-design-agent-kit-mcp.html) | 71 | 3k/wk | active |
-| 23 | [Apinoa](https://tashan.sh/capability/pkg-apinoa-mcp.html) | 68 | 2k/wk | active |
-| 24 | [Bundlesocial](https://tashan.sh/capability/pkg-bundlesocial-mcp.html) | 68 | 1k/wk | active |
+| 23 | [Apinoa](https://tashan.sh/capability/pkg-apinoa-mcp.html) | 69 | 1k/wk | active |
+| 24 | [Bundlesocial](https://tashan.sh/capability/pkg-bundlesocial-mcp.html) | 67 | 1k/wk | active |
 | 25 | [Fetch · kazuph](https://tashan.sh/capability/pkg-kazuph-mcp-fetch.html) | 66 | 1k/wk | active |
-| 26 | [Postfast](https://tashan.sh/capability/pkg-postfast.html) | 65 | 794/wk | active |
-| 27 | [Transcript1](https://tashan.sh/capability/pkg-transcript1-mcp.html) | 65 | 399/wk | active |
-| 28 | [Dingcard](https://tashan.sh/capability/pkg-dingcard-mcp.html) | 63 | 584/wk | active |
-| 29 | [Socialgummy](https://tashan.sh/capability/pkg-socialgummy-mcp.html) | 62 | 759/wk | active |
-| 30 | [Telegram Channel Messages](https://tashan.sh/capability/pkg-mambalabsdev-mcp-telegram-channel-messages.html) | 58 | 475/wk | active |
+| 26 | [Transcript1](https://tashan.sh/capability/pkg-transcript1-mcp.html) | 65 | 399/wk | active |
+| 27 | [Postfast](https://tashan.sh/capability/pkg-postfast.html) | 64 | 794/wk | active |
+| 28 | [Socialgummy](https://tashan.sh/capability/pkg-socialgummy-mcp.html) | 62 | 759/wk | active |
+| 29 | [Dingcard](https://tashan.sh/capability/pkg-dingcard-mcp.html) | 62 | 584/wk | active |
+| 30 | [Telegram Channel Messages](https://tashan.sh/capability/pkg-mambalabsdev-mcp-telegram-channel-messages.html) | 60 | 420/wk | active |
 | 31 | [Aaron Marketing](https://tashan.sh/capability/plugin-aaron-he-zhu-aaron-marketing-skills-aaron-marketing.html) | 55 | 3k ★ | active |
 | 32 | [Ocoya Com](https://tashan.sh/capability/pkg-ocoya-com-mcp.html) | 54 | 151/wk | active |
-| 33 | [Bulkpublish](https://tashan.sh/capability/pkg-bulkpublish-mcp-server.html) | 52 | 140/wk | active |
-| 34 | [Markaestro](https://tashan.sh/capability/pkg-markaestro-mcp.html) | 51 | 118/wk | active |
-| 35 | [Meta Ads · mikusnuz](https://tashan.sh/capability/pkg-mikusnuz-meta-ads-mcp.html) | 50 | 434/wk | active |
+| 33 | [Meta Ads · mikusnuz](https://tashan.sh/capability/pkg-mikusnuz-meta-ads-mcp.html) | 52 | 348/wk | active |
+| 34 | [Bulkpublish](https://tashan.sh/capability/pkg-bulkpublish-mcp-server.html) | 52 | 140/wk | active |
+| 35 | [Markaestro](https://tashan.sh/capability/pkg-markaestro-mcp.html) | 51 | 118/wk | active |
 | 36 | [Omnisocials](https://tashan.sh/capability/pkg-omnisocials-mcp-server.html) | 48 | 179/wk | active |
 | 37 | [Persuasion Taxonomy](https://tashan.sh/capability/pkg-coppica-persuasion-mcp.html) | 46 | 282/wk | active |
-| 38 | [Marketing Studio](https://tashan.sh/capability/plugin-ucsandman-marketing-studio-marketing-studio.html) | 44 | 248 ★ | active |
-| 39 | [Posterly](https://tashan.sh/capability/pkg-posterly-mcp-server.html) | 44 | 310/wk | active |
-| 40 | [Postsider](https://tashan.sh/capability/pkg-postsider-mcp.html) | 44 | 274/wk | active |
+| 38 | [Posterly](https://tashan.sh/capability/pkg-posterly-mcp-server.html) | 44 | 310/wk | active |
+| 39 | [Postsider](https://tashan.sh/capability/pkg-postsider-mcp.html) | 44 | 274/wk | active |
+| 40 | [Postraid](https://tashan.sh/capability/pkg-postraid-mcp.html) | 44 | 244/wk | active |
 
 Showing the top 40 of 52. The full ranked shelf is at https://tashan.sh/task/content-marketing.html.
 

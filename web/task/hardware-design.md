@@ -20,7 +20,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Bringup](https://tashan.sh/capability/pkg-bringup-mcp.html) | 62 | 964/wk | active |
 | 8 | [Malaysia Payroll](https://tashan.sh/capability/pkg-malaysia-payroll-mcp.html) | 62 | 723/wk | active |
 | 9 | [Copperflow](https://tashan.sh/capability/pkg-copperflow.html) | 56 | 157/wk | active |
-| 10 | [pcb review audit Audit](https://tashan.sh/capability/pkg-mrfentmen-pcb-review-audit-mcp.html) | 50 | 98/wk | active |
+| 10 | [pcb review audit Audit](https://tashan.sh/capability/pkg-mrfentmen-pcb-review-audit-mcp.html) | 49 | 98/wk | active |
 | 11 | [Embedcalc](https://tashan.sh/capability/pkg-embedcalc-mcp.html) | 40 | 208/wk | active |
 
 ## What these numbers are not

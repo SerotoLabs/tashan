@@ -24,28 +24,28 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Quickdesign](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-quickdesign.html) | 42 | 1 marketplaces | — |
 | 12 | [Claude Video Vision](https://tashan.sh/capability/pkg-claude-video-vision.html) | 58 | 3k/wk | active |
 | 13 | [Rendobar](https://tashan.sh/capability/pkg-rendobar-mcp.html) | 43 | 197/wk | active |
-| 14 | [Video Analyzer](https://tashan.sh/capability/pkg-mcp-video-analyzer.html) | 69 | 2k/wk | active |
+| 14 | [Video Analyzer](https://tashan.sh/capability/pkg-mcp-video-analyzer.html) | 68 | 2k/wk | active |
 | 15 | [Oh My Cassette](https://tashan.sh/capability/plugin-cassette-editor-oh-my-cassette-oh-my-cassette.html) | 52 | 138 ★ | active |
 | 16 | [Uploadcheck](https://tashan.sh/capability/pkg-drantoniou-uploadcheck-mcp.html) | 38 | 92/wk | active |
-| 17 | [Codesign](https://tashan.sh/capability/pkg-imgly-codesign-mcp.html) | 84 | 75k/wk | active |
-| 18 | [Transloadit Media Processing](https://tashan.sh/capability/pkg-transloadit-mcp-server.html) | 75 | 3k/wk | active |
+| 17 | [Codesign](https://tashan.sh/capability/pkg-imgly-codesign-mcp.html) | 83 | 75k/wk | active |
+| 18 | [Transloadit Media Processing](https://tashan.sh/capability/pkg-transloadit-mcp-server.html) | 78 | 3k/wk | active |
 | 19 | [Ffmpeg Skill](https://tashan.sh/capability/pkg-ffmpeg-skill.html) | 74 | 12k/wk | active |
 | 20 | [sync. labs](https://tashan.sh/capability/pkg-sync-so-mcp-server.html) | 73 | 2k/wk | active |
 | 21 | [Editor](https://tashan.sh/capability/pkg-makemyclip-editor.html) | 71 | 3k/wk | active |
 | 22 | [Enarro](https://tashan.sh/capability/pkg-enarro-mcp.html) | 69 | 2k/wk | active |
-| 23 | [Rushes](https://tashan.sh/capability/pkg-rushes.html) | 69 | 1k/wk | active |
-| 24 | [Screencast](https://tashan.sh/capability/pkg-tmhs-screencast-mcp.html) | 68 | 2k/wk | active |
+| 23 | [Screencast](https://tashan.sh/capability/pkg-tmhs-screencast-mcp.html) | 68 | 2k/wk | active |
+| 24 | [Rushes](https://tashan.sh/capability/pkg-rushes.html) | 68 | 1k/wk | active |
 | 25 | [app.ionelul.com tools](https://tashan.sh/capability/pkg-app-ionelul-mcp.html) | 68 | 1k/wk | active |
 | 26 | [Hookcut](https://tashan.sh/capability/pkg-cancelyoursaas-hookcut-mcp.html) | 68 | 824/wk | active |
 | 27 | [Demoreel](https://tashan.sh/capability/pkg-phil65-demoreel.html) | 67 | 2k/wk | active |
 | 28 | [Cutdock](https://tashan.sh/capability/pkg-cutdock.html) | 67 | 1k/wk | active |
 | 29 | [Bilibili Huasheng Video](https://tashan.sh/capability/pkg-huasheng-labs-hs.html) | 65 | 1k/wk | active |
-| 30 | [Tourwright](https://tashan.sh/capability/pkg-tourwright.html) | 64 | 542/wk | active |
+| 30 | [Opencaptions](https://tashan.sh/capability/pkg-opencaptions.html) | 65 | 481/wk | active |
 | 31 | [Compressor](https://tashan.sh/capability/pkg-compressor-app-cli.html) | 63 | 806/wk | active |
-| 32 | [Ffmpeg](https://tashan.sh/capability/pkg-ash-j1997-ffmpeg-mcp-server.html) | 62 | 698/wk | active |
-| 33 | [Halfsize](https://tashan.sh/capability/pkg-halfsize.html) | 62 | 431/wk | active |
-| 34 | [HappyWan (Black Falcon) Video MCP — BeatAPI](https://tashan.sh/capability/pkg-beatapi-happywan-mcp.html) | 62 | 395/wk | active |
-| 35 | [Opencaptions](https://tashan.sh/capability/pkg-opencaptions.html) | 60 | 561/wk | active |
+| 32 | [Tourwright](https://tashan.sh/capability/pkg-tourwright.html) | 63 | 542/wk | active |
+| 33 | [Ffmpeg](https://tashan.sh/capability/pkg-ash-j1997-ffmpeg-mcp-server.html) | 62 | 698/wk | active |
+| 34 | [Halfsize](https://tashan.sh/capability/pkg-halfsize.html) | 62 | 431/wk | active |
+| 35 | [HappyWan (Black Falcon) Video MCP — BeatAPI](https://tashan.sh/capability/pkg-beatapi-happywan-mcp.html) | 62 | 395/wk | active |
 | 36 | [Tutdub](https://tashan.sh/capability/pkg-tutdub-mcp.html) | 60 | 471/wk | active |
 | 37 | [Cuecaps](https://tashan.sh/capability/pkg-cuecaps-mcp.html) | 60 | 312/wk | active |
 | 38 | [Makersmcp](https://tashan.sh/capability/pkg-makersmcp.html) | 59 | 374/wk | active |

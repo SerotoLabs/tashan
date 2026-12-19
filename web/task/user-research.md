@@ -16,7 +16,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Deepmiro](https://tashan.sh/capability/plugin-kakarot-dev-deepmiro-deepmiro.html) | 34 | 7 ★ | abandoned |
 | 4 | [Fullstory](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-fullstory.html) | 46 | 2 marketplaces | — |
 | 5 | [Pm Skills](https://tashan.sh/capability/plugin-product-on-purpose-pm-skills-pm-skills.html) | 56 | 504 ★ | active |
-| 6 | [Fullstory · fullstorydev](https://tashan.sh/capability/plugin-fullstorydev-fullstory-skills-fullstory.html) | 36 | 9 ★ | abandoned |
+| 6 | [Fullstory · fullstorydev](https://tashan.sh/capability/plugin-fullstorydev-fullstory-skills-fullstory.html) | 35 | 9 ★ | abandoned |
 | 7 | [Research](https://tashan.sh/capability/pkg-userintuition-ai-mcp.html) | 59 | 328/wk | active |
 | 8 | [Design Skills](https://tashan.sh/capability/plugin-cuellarfr-design-skills-design-skills.html) | 52 | 144 ★ | active |
 

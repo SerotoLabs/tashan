@@ -22,10 +22,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [PR Risk Score (opendrs)](https://tashan.sh/capability/pkg-error-path-opendrs.html) | 59 | 379/wk | active |
 | 10 | [Risk Calculation](https://tashan.sh/capability/pkg-risk-calculation-mcp.html) | 57 | 432/wk | active |
 | 11 | [Coss](https://tashan.sh/capability/pkg-coss-mcp.html) | 54 | 131/wk | active |
-| 12 | [Grc](https://tashan.sh/capability/pkg-nozomtechs-grc-mcp.html) | 50 | 239/wk | active |
+| 12 | [Grc](https://tashan.sh/capability/pkg-nozomtechs-grc-mcp.html) | 49 | 239/wk | active |
 | 13 | [bridge risk guide Guide](https://tashan.sh/capability/pkg-mrfentmen-bridge-risk-guide-mcp.html) | 48 | 66/wk | active |
-| 14 | [Chainward](https://tashan.sh/capability/pkg-chainward-mcp-server.html) | 44 | 196/wk | active |
-| 15 | [Reins](https://tashan.sh/capability/pkg-r2rlabs-reins.html) | 44 | 105/wk | active |
+| 14 | [Reins](https://tashan.sh/capability/pkg-r2rlabs-reins.html) | 44 | 105/wk | active |
+| 15 | [Chainward](https://tashan.sh/capability/pkg-chainward-mcp-server.html) | 43 | 196/wk | active |
 | 16 | [Deadchannel](https://tashan.sh/capability/pkg-deadchannel-mcp.html) | 41 | 353/wk | active |
 | 17 | [Crypto Signals](https://tashan.sh/capability/pkg-forgemeshlabs-crypto-signals-mcp.html) | 41 | 186/wk | active |
 | 18 | [Pairbook](https://tashan.sh/capability/pkg-pairbook-mcp.html) | not scored | 120/wk | abandoned |

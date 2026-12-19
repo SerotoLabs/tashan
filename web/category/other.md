@@ -20,11 +20,11 @@ Ranked by the tashan score
 | 7 | [Workflows](https://tashan.sh/capability/pkg-transcend-io-mcp-server-workflows.html) | 83 | 29k/wk | active |
 | 8 | [Actors](https://tashan.sh/capability/pkg-apify-actors-mcp-server.html) | 82 | 31k/wk | active |
 | 9 | [Circleci](https://tashan.sh/capability/pkg-circleci-mcp-server-circleci.html) | 82 | 29k/wk | active |
-| 10 | [Meshy](https://tashan.sh/capability/pkg-meshy-ai-meshy-mcp-server.html) | 82 | 25k/wk | active |
-| 11 | [Aikidosec](https://tashan.sh/capability/pkg-aikidosec-mcp.html) | 81 | 99k/wk | active |
-| 12 | [Transcend IO](https://tashan.sh/capability/pkg-transcend-io-mcp.html) | 81 | 29k/wk | active |
-| 13 | [Fastmcp Ts](https://tashan.sh/capability/pkg-prefecthq-fastmcp-ts.html) | 81 | 24k/wk | active |
-| 14 | [Discovery](https://tashan.sh/capability/pkg-transcend-io-mcp-server-discovery.html) | 81 | 22k/wk | active |
+| 10 | [Transcend IO](https://tashan.sh/capability/pkg-transcend-io-mcp.html) | 81 | 29k/wk | active |
+| 11 | [Meshy](https://tashan.sh/capability/pkg-meshy-ai-meshy-mcp-server.html) | 81 | 25k/wk | active |
+| 12 | [Fastmcp Ts](https://tashan.sh/capability/pkg-prefecthq-fastmcp-ts.html) | 81 | 24k/wk | active |
+| 13 | [Discovery](https://tashan.sh/capability/pkg-transcend-io-mcp-server-discovery.html) | 81 | 22k/wk | active |
+| 14 | [Aikidosec](https://tashan.sh/capability/pkg-aikidosec-mcp.html) | 80 | 99k/wk | active |
 | 15 | [Brightdata](https://tashan.sh/capability/pkg-brightdata-mcp.html) | 80 | 18k/wk | active |
 | 16 | [Unleash](https://tashan.sh/capability/pkg-unleash-mcp.html) | 80 | 14k/wk | active |
 | 17 | [Agent Swarm](https://tashan.sh/capability/pkg-desplega-ai-agent-swarm.html) | 79 | 24k/wk | active |
@@ -38,21 +38,21 @@ Ranked by the tashan score
 | 25 | [Cargo](https://tashan.sh/capability/pkg-cargo-ai-cli.html) | 78 | 139k/wk | active |
 | 26 | [Microsoft 365](https://tashan.sh/capability/pkg-softeria-ms-365-mcp-server.html) | 78 | 92k/wk | active |
 | 27 | [SDK](https://tashan.sh/capability/pkg-adcp-sdk.html) | 78 | 25k/wk | active |
-| 28 | [Firefox DevTools](https://tashan.sh/capability/pkg-mozilla-firefox-devtools-mcp.html) | 78 | 11k/wk | active |
-| 29 | [Vibe](https://tashan.sh/capability/pkg-vibe-mcp.html) | 78 | 6k/wk | active |
-| 30 | [Avallon Labs](https://tashan.sh/capability/pkg-avallon-labs-mcp.html) | 78 | 6k/wk | active |
-| 31 | [Warmhub](https://tashan.sh/capability/pkg-warmhub-cli.html) | 78 | 5k/wk | active |
+| 28 | [Vibe](https://tashan.sh/capability/pkg-vibe-mcp.html) | 78 | 6k/wk | active |
+| 29 | [Avallon Labs](https://tashan.sh/capability/pkg-avallon-labs-mcp.html) | 78 | 6k/wk | active |
+| 30 | [Warmhub](https://tashan.sh/capability/pkg-warmhub-cli.html) | 78 | 5k/wk | active |
+| 31 | [Jelou](https://tashan.sh/capability/pkg-jelou-cli.html) | 78 | 5k/wk | active |
 | 32 | [Digitalocean](https://tashan.sh/capability/pkg-digitalocean-mcp.html) | 78 | 5k/wk | active |
-| 33 | [Kubb](https://tashan.sh/capability/pkg-kubb-mcp.html) | 77 | 155k/wk | active |
-| 34 | [Tauri](https://tashan.sh/capability/pkg-hypothesi-tauri-mcp-server.html) | 77 | 63k/wk | active |
-| 35 | [Ctxlint](https://tashan.sh/capability/pkg-yawlabs-ctxlint.html) | 77 | 54k/wk | active |
-| 36 | [Linux Arm64](https://tashan.sh/capability/pkg-azure-mcp-linux-arm64.html) | 77 | 4k/wk | active |
-| 37 | [Iterable](https://tashan.sh/capability/pkg-iterable-mcp.html) | 77 | 4k/wk | active |
-| 38 | [Cotal AI](https://tashan.sh/capability/pkg-cotal-ai.html) | 76 | 25k/wk | active |
-| 39 | [Fetch](https://tashan.sh/capability/pkg-mcp-fetch-server.html) | 76 | 22k/wk | active |
-| 40 | [Weather Data](https://tashan.sh/capability/pkg-dangahagan-weather-mcp.html) | 76 | 19k/wk | active |
+| 33 | [Transloadit Media Processing](https://tashan.sh/capability/pkg-transloadit-mcp-server.html) | 78 | 3k/wk | active |
+| 34 | [Kubb](https://tashan.sh/capability/pkg-kubb-mcp.html) | 77 | 155k/wk | active |
+| 35 | [Tauri](https://tashan.sh/capability/pkg-hypothesi-tauri-mcp-server.html) | 77 | 63k/wk | active |
+| 36 | [Ctxlint](https://tashan.sh/capability/pkg-yawlabs-ctxlint.html) | 77 | 54k/wk | active |
+| 37 | [Firefox DevTools](https://tashan.sh/capability/pkg-mozilla-firefox-devtools-mcp.html) | 77 | 11k/wk | active |
+| 38 | [Linux Arm64](https://tashan.sh/capability/pkg-azure-mcp-linux-arm64.html) | 77 | 4k/wk | active |
+| 39 | [Iterable](https://tashan.sh/capability/pkg-iterable-mcp.html) | 77 | 4k/wk | active |
+| 40 | [Cotal AI](https://tashan.sh/capability/pkg-cotal-ai.html) | 76 | 25k/wk | active |
 
-Showing the top 40 of 4,774. The full ranked shelf is at https://tashan.sh/category/other.html.
+Showing the top 40 of 4,760. The full ranked shelf is at https://tashan.sh/category/other.html.
 
 ## What these numbers are not
 

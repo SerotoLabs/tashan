@@ -28,8 +28,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Excalidrawer](https://tashan.sh/capability/plugin-guohaonan-shy-excalidrawer-excalidrawer.html) | 30 | 3 ★ | active |
 | 16 | [Kroki Diagrams](https://tashan.sh/capability/plugin-smoldrago-kroki-diagrams-kroki-diagrams.html) | 26 | 5 ★ | active |
 | 17 | [Deepwiki](https://tashan.sh/capability/pkg-mcp-deepwiki.html) | not scored | 2k/wk | abandoned |
-| 18 | [Docs](https://tashan.sh/capability/pkg-mastra-mcp-docs-server.html) | 85 | 97k/wk | active |
-| 19 | [Fallow](https://tashan.sh/capability/pkg-fallow.html) | 78 | 2.9m/wk | active |
+| 18 | [Docs](https://tashan.sh/capability/pkg-mastra-mcp-docs-server.html) | 87 | 117k/wk | active |
+| 19 | [Fallow](https://tashan.sh/capability/pkg-fallow.html) | 80 | 3.2m/wk | active |
 | 20 | [Repomix](https://tashan.sh/capability/pkg-repomix.html) | 75 | 194k/wk | active |
 | 21 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 74 | 11k/wk | active |
 | 22 | [React](https://tashan.sh/capability/pkg-heroui-react-mcp.html) | 71 | 10k/wk | active |
@@ -44,10 +44,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 31 | [Google Workspace · pm990320](https://tashan.sh/capability/pkg-google-workspace-mcp.html) | 64 | 1k/wk | active |
 | 32 | [Docs Skills](https://tashan.sh/capability/pkg-docs-skills.html) | 47 | 371/wk | active |
 | 33 | [Mantine](https://tashan.sh/capability/pkg-mantine-mcp-server.html) | 74 | 17k/wk | active |
-| 34 | [Sosumi](https://tashan.sh/capability/pkg-nshipster-sosumi.html) | 66 | 782/wk | active |
+| 34 | [Sosumi](https://tashan.sh/capability/pkg-nshipster-sosumi.html) | 65 | 782/wk | active |
 | 35 | [Lockdocs](https://tashan.sh/capability/pkg-sylphx-lockdocs.html) | 62 | 234/wk | active |
 | 36 | [Google](https://tashan.sh/capability/pkg-foreverworks-mcp-google.html) | 61 | 211/wk | active |
-| 37 | [Choreo Labs Docs](https://tashan.sh/capability/pkg-choreo-labs-docs-mcp-server.html) | 59 | 347/wk | active |
+| 37 | [Choreo Labs Docs](https://tashan.sh/capability/pkg-choreo-labs-docs-mcp-server.html) | 58 | 347/wk | active |
 | 38 | [Anaydhawan Oss Launch](https://tashan.sh/capability/plugin-anaydhawan-oss-launch-anaydhawan-oss-launch.html) | 54 | 17 ★ | active |
 | 39 | [Casama](https://tashan.sh/capability/pkg-casama-mcp.html) | 53 | 172/wk | active |
 | 40 | [Matra](https://tashan.sh/capability/pkg-matrajs-mcp.html) | 47 | 355/wk | active |
