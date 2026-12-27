@@ -3,7 +3,7 @@
 Local steward for Claude Code, Cursor, VS Code and Codex. Zero account, zero config uploads.
 
 1. **Audit static context tax & MCP supply-chain risk (`doctor`):** Measures exact `o200k_base` startup tokens in `CLAUDE.md`, `AGENTS.md`, `.cursor/rules/*`, `.github/copilot-instructions.md` and `SKILL.md`, and checks installed MCP servers against OSV advisories, `postinstall` commands, CI build provenance and deprecation notices.
-2. **Scrub leaked secrets free & cut MCP JSON token overhead (`guard`):** Wraps local stdio MCP servers with automatic `*.tashan.bak` backups (reversible via `--restore --apply`). Local secret redaction (`--redact`) is always free; deterministic JSON compaction (`--prune`, `--table`, `--spill`) trims repetitive JSON responses without lossy summarization.
+2. **Scrub leaked secrets free & cut MCP JSON token overhead (`guard`):** Wraps local stdio MCP servers with automatic `*.tashan.bak` backups (reversible via `--restore --apply`). Local secret redaction (`--redact`) is always free before model context (it does not rewrite upstream server logs or client session transcripts on disk); deterministic JSON compaction (`--prune`, `--table`, `--spill`) trims repetitive JSON responses without lossy summarization.
 3. **Gate pull requests in CI:** Drop a 5-line GitHub Action into any repo to audit `.mcp.json`, `.cursor/mcp.json` and `.claude/skills` on every PR.
 
 ```sh

@@ -18,6 +18,7 @@ on:
         options:
           - both
           - devto
+          - devto_refresh
           - bluesky
           - bluesky_profile
 
@@ -47,6 +48,7 @@ jobs:
           else
             case "${TARGET:-both}" in
               devto)           python3 pipeline/syndicate.py --devto ;;
+              devto_refresh)   python3 pipeline/syndicate.py --devto-refresh ;;
               bluesky)         python3 pipeline/syndicate.py --bluesky ;;
               bluesky_profile) python3 pipeline/syndicate.py --bluesky-profile ;;
               *)               python3 pipeline/syndicate.py --devto --bluesky ;;
