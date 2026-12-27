@@ -23,8 +23,8 @@ BASE = "https://tashan.sh"
 
 BSKY_DISPLAY_NAME = "tashan"
 BSKY_BIO = (
-    "Public MCP server index & local CLI for Claude Code, Cursor and Codex.\n"
-    "Security audits, deprecation watch, and local token savings.\n\n"
+    "Local steward for your AI agent stack (Claude Code, Cursor, Codex).\n"
+    "Cut MCP token bloat, catch leaked keys & risky packages — curated by public evidence.\n\n"
     "https://tashan.sh\n"
     "https://github.com/SerotoLabs/tashan"
 )
@@ -307,6 +307,55 @@ def post_devto(digest, dry=False):
     return 0
 
 
+def refresh_devto_existing(digest, dry=False):
+    """Refresh the census article and every already-syndicated /learn/ guide in place via PUT."""
+    key = os.environ.get("DEVTO_API_KEY", "").strip()
+    if dry:
+        print(f"syndicate(devto-refresh): dry-run census + existing guides in queue ({len(GUIDE_QUEUE)} total)")
+        return 0
+    if not key:
+        print("syndicate(devto-refresh): DEVTO_API_KEY not set — skipped")
+        return 0
+    existing = fetch_devto_mine(key)
+    targets = []
+    canon_key = digest["canonical_url"].rstrip("/")
+    if canon_key in existing:
+        targets.append((existing[canon_key], {
+            "article": {
+                "title": digest["title"],
+                "published": True,
+                "body_markdown": digest["body_markdown"],
+                "tags": digest["tags"],
+                "canonical_url": digest["canonical_url"],
+            }
+        }))
+    for slug, tags in GUIDE_QUEUE:
+        g = load_learn_guide(slug, tags)
+        if not g:
+            continue
+        ck = g["canonical_url"].rstrip("/")
+        if ck in existing:
+            targets.append((existing[ck], {
+                "article": {
+                    "title": g["title"],
+                    "published": True,
+                    "body_markdown": g["body_markdown"],
+                    "tags": g["tags"],
+                    "canonical_url": g["canonical_url"],
+                }
+            }))
+    print(f"syndicate(devto-refresh): refreshing {len(targets)} existing article(s) in place")
+    for idx, (art_id, payload) in enumerate(targets):
+        if idx > 0:
+            time.sleep(DEVTO_WRITE_COOLDOWN)
+        try:
+            res = _devto_write(f"https://dev.to/api/articles/{art_id}", "PUT", payload, key)
+            print(f"syndicate(devto-refresh): updated #{art_id} -> {res.get('url', '(no url)')}")
+        except urllib.error.HTTPError as e:
+            print(f"syndicate(devto-refresh): #{art_id} HTTP {e.code} — {e.read().decode('utf-8', 'replace')[:200]}")
+    return 0
+
+
 def _bsky_session(handle, pw):
     sess_req = urllib.request.Request(
         "https://bsky.social/xrpc/com.atproto.server.createSession",
@@ -544,7 +593,9 @@ def main():
     caps = raw["capabilities"]
     gen_date = (raw.get("generated_at") or datetime.now(timezone.utc).isoformat())[:10]
     digest = build_digest(caps, gen_date)
-    if "--devto" in sys.argv or dry:
+    if "--devto-refresh" in sys.argv:
+        refresh_devto_existing(digest, dry=dry)
+    elif "--devto" in sys.argv or dry:
         post_devto(digest, dry=dry)
     if "--bluesky" in sys.argv or dry:
         post_bluesky(digest, dry=dry)

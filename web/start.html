@@ -70,8 +70,8 @@
       <p class="capsec__sub">Wraps local stdio MCP servers (Claude Code, Cursor, VS Code, Windsurf) with
         <code>--prune --table --redact</code> and saves <code>*.tashan.bak</code> backups. Preview
         without <code>--apply</code>, or undo with <code>guard --restore --apply</code>.</p>
-      <p class="capsec__sub">Secret redaction (<code>--redact</code>) scrubs high-confidence API keys and private
-        keys locally before model context — always free. Inspect per-tool savings and call receipts with <code>npx tashan-cli daily</code>.</p>
+      <p class="capsec__sub"><code>--redact</code> scrubs high-confidence keys before model context — always free
+        (does not rewrite upstream logs or local session transcripts on disk). Inspect receipts with <code>npx tashan-cli daily</code>.</p>
     </section>
 
     <section class="capsec use-step" id="ci">

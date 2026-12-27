@@ -43,7 +43,7 @@ You can also [paste a config in the browser](https://tashan.sh/audit) or read [f
 
 ## What are the honest limits of these checks?
 
-Pattern-based redaction catches known high-confidence key formats, not arbitrary custom passwords or PII. Output redaction happens before text enters your LLM context window, not inside an upstream server’s own logs or disk output — always scope MCP file permissions tightly in addition to redacting output.
+Pattern-based redaction catches known high-confidence key formats, not arbitrary custom passwords or PII. Output redaction happens before text enters your LLM context window — not inside an upstream server’s own logs or a client’s local session transcript written to disk. Always scope MCP file permissions tightly and keep literal secrets out of `.mcp.json`.
 
 OSV advisory checks match the server’s own npm package at its current version, not transitive dependencies (also stated directly in CI check output), and tashan does not execute servers or perform manual source audits.
 

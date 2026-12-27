@@ -688,8 +688,9 @@ def secret_redaction_ci_article(caps):
                      '<a class="link" href="/start.html#ci">full CI setup options</a>.</p>'},
             {"q": "What are the honest limits of these checks?",
              "body": "<p>Pattern-based redaction catches known high-confidence key formats, not arbitrary custom passwords or "
-                     "PII. Output redaction happens before text enters your LLM context window, not inside an upstream server&rsquo;s "
-                     "own logs or disk output — always scope MCP file permissions tightly in addition to redacting output.</p>"
+                     "PII. Output redaction happens before text enters your LLM context window — not inside an upstream server&rsquo;s "
+                     "own logs or a client&rsquo;s local session transcript written to disk. Always scope MCP file permissions tightly "
+                     "and keep literal secrets out of <code>.mcp.json</code>.</p>"
                      "<p>OSV advisory checks match the server&rsquo;s own npm package at its current version, not transitive "
                      "dependencies (also stated directly in CI check output), and tashan does not execute servers or perform manual source audits.</p>"},
         ],
