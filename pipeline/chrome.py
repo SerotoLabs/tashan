@@ -41,8 +41,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # asserts every nav destination exists on disk — correctly, since a nav link to a 404 is worse than
 # no link at all. Add the item when the index page exists.
 NAV = [
-    ("/", "Index"), ("/paid.html", "Payments"),
-    ("/for-hosts.html", "Agent API"), ("/pricing.html", "Pricing"),
+    ("/", "Index"), ("/audit.html", "Audit"),
+    ("/start.html", "CLI & MCP"), ("/pricing.html", "Pricing"),
 ]
 
 # The account is not a sixth thing to read. It sits apart, as a glyph, in the corner — the position
@@ -52,7 +52,7 @@ ACCOUNT = ("/account.html", "Your account")
 FOOTER = [
     ("Explore", [("/browse.html", "Jobs & categories"), ("/compare.html", "Compare tools"),
                  ("/changes.html", "What changed"), ("/stats.html", "Coverage"), ("/learn/", "Guides")]),
-    ("Use the data", [("/audit.html", "Check my setup"), ("/start.html", "CLI & MCP"),
+    ("Use the data", [("/for-hosts.html", "Agent API"), ("/paid.html", "Payments (x402)"),
                       ("/openapi.json", "OpenAPI"), ("/llms.txt", "Agent guide")]),
     ("About", [("/methodology.html", "Methodology"), ("/about.html", "About Tashan"),
                ("/requests.html", "Request a grade"), ("/support.html", "Support")]),
@@ -60,7 +60,7 @@ FOOTER = [
                ("/refunds.html", "Cancel & refunds"), ("mailto:hello@tashan.sh", "hello@tashan.sh")]),
 ]
 
-TAGLINE = "The trusted directory for your AI's toolbox."
+TAGLINE = "Local steward for your AI agent stack — safer tools, smaller token bills."
 
 
 # WHAT THE GRADE MEANS, defined once for every Python generator. The chips shipped as a bare word —

@@ -61,6 +61,9 @@
     // enriched_npm, which counts npm metadata fetches and is not a quality measurement at all.
     set("sCaps", fmt(d.measured || d.ranked));
     set("sRepos", fmt(d.total_capabilities));
+    if (d.risk_scanned) set("sScanned", fmt(d.risk_scanned));
+    if (d.expertise_graded) set("sGraded", fmt(d.expertise_graded));
+    if (d.job_mapped) set("sJobs", fmt(d.job_mapped));
     set("sDate", "measured " + fdate(d.generated_at));
     var fm = document.getElementById("footMethod");
     if (fm) fm.textContent = fmt(d.total_capabilities) + " capabilities · measured " + fdate(d.generated_at);
