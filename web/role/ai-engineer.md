@@ -9,57 +9,57 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 ## The short answer
 
-- **Agent development** — [Loki Mode](https://tashan.sh/capability/pkg-loki-mode.html) · tashan score 74
-- **Retrieval systems** — [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) · tashan score 97
-- **Prompt engineering** — [Caveman](https://tashan.sh/capability/plugin-juliusbrussee-caveman-caveman.html) · tashan score 69
-- **Model evaluation** — [Deepeval](https://tashan.sh/capability/plugin-confident-ai-deepeval-deepeval.html) · tashan score 69
+- **Agent development** — [Loki Mode](https://tashan.sh/capability/pkg-loki-mode.html) · tashan score 76
+- **Retrieval systems** — [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) · tashan score 98
+- **Prompt engineering** — [Caveman](https://tashan.sh/capability/plugin-juliusbrussee-caveman-caveman.html) · tashan score 68
+- **Model evaluation** — [Deepeval](https://tashan.sh/capability/plugin-confident-ai-deepeval-deepeval.html) · tashan score 68
 
 ## Ranked
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 97 | 1.8m/wk | active |
-| 2 | [Loki Mode](https://tashan.sh/capability/pkg-loki-mode.html) | 74 | 14k/wk | active |
-| 3 | [Agent Afk](https://tashan.sh/capability/pkg-agent-afk.html) | 73 | 12k/wk | active |
+| 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 98 | 1.2m/wk | active |
+| 2 | [Loki Mode](https://tashan.sh/capability/pkg-loki-mode.html) | 76 | 24k/wk | active |
+| 3 | [Agent Afk](https://tashan.sh/capability/pkg-agent-afk.html) | 73 | 7k/wk | active |
 | 4 | [Genshijin](https://tashan.sh/capability/plugin-interfacex-co-jp-genshijin-genshijin.html) | 51 | 287 ★ | active |
-| 5 | [Reprompter](https://tashan.sh/capability/plugin-aytuncyildizli-reprompter-reprompter.html) | 49 | 111 ★ | active |
-| 6 | [Adcp Client](https://tashan.sh/capability/plugin-adcontextprotocol-adcp-client-adcp-client.html) | 45 | 18 ★ | active |
-| 7 | [Inkbox](https://tashan.sh/capability/plugin-inkbox-ai-inkbox-inkbox.html) | 44 | 33 ★ | active |
+| 5 | [Reprompter](https://tashan.sh/capability/plugin-aytuncyildizli-reprompter-reprompter.html) | 48 | 111 ★ | active |
+| 6 | [Adcp Client](https://tashan.sh/capability/plugin-adcontextprotocol-adcp-client-adcp-client.html) | 44 | 18 ★ | active |
+| 7 | [Inkbox](https://tashan.sh/capability/plugin-inkbox-ai-inkbox-inkbox.html) | 43 | 33 ★ | active |
 | 8 | [Cxpak](https://tashan.sh/capability/plugin-barnett-studios-cxpak-cxpak.html) | 42 | 19 ★ | active |
-| 9 | [Statsclaw](https://tashan.sh/capability/plugin-statsclaw-statsclaw-statsclaw.html) | 41 | 87 ★ | active |
-| 10 | [Twining](https://tashan.sh/capability/plugin-daveangulo-twining-mcp-twining.html) | 39 | 7 ★ | active |
-| 11 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 39 | 7 ★ | active |
-| 12 | [Claude Relay](https://tashan.sh/capability/plugin-innestic-claude-relay-claude-relay.html) | 38 | 62 ★ | active |
-| 13 | [Writ](https://tashan.sh/capability/plugin-infinri-writ-writ.html) | 37 | 163 ★ | active |
-| 14 | [Mistral](https://tashan.sh/capability/plugin-swih-mistral-mcp-mistral-mcp.html) | 36 | 14 ★ | active |
-| 15 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 35 | 12 ★ | active |
-| 16 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 34 | 7 ★ | active |
-| 17 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 33 | 27 ★ | active |
+| 9 | [Statsclaw](https://tashan.sh/capability/plugin-statsclaw-statsclaw-statsclaw.html) | 40 | 87 ★ | active |
+| 10 | [Claude Relay](https://tashan.sh/capability/plugin-innestic-claude-relay-claude-relay.html) | 38 | 62 ★ | active |
+| 11 | [Twining](https://tashan.sh/capability/plugin-daveangulo-twining-mcp-twining.html) | 38 | 7 ★ | active |
+| 12 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 38 | 7 ★ | active |
+| 13 | [Writ](https://tashan.sh/capability/plugin-infinri-writ-writ.html) | 36 | 163 ★ | active |
+| 14 | [Mistral](https://tashan.sh/capability/plugin-swih-mistral-mcp-mistral-mcp.html) | 35 | 14 ★ | active |
+| 15 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 34 | 12 ★ | active |
+| 16 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 33 | 7 ★ | active |
+| 17 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 32 | 27 ★ | active |
 | 18 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 32 | 28 ★ | active |
-| 19 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 85 | 2.1m/wk | active |
-| 20 | [Handler](https://tashan.sh/capability/pkg-mcp-handler.html) | 84 | 2m/wk | active |
-| 21 | [Use](https://tashan.sh/capability/pkg-mcp-use.html) | 84 | 64k/wk | active |
-| 22 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 77 | 34k/wk | active |
-| 23 | [Keryx](https://tashan.sh/capability/pkg-keryx.html) | 71 | 4k/wk | active |
-| 24 | [Caveman](https://tashan.sh/capability/plugin-juliusbrussee-caveman-caveman.html) | 69 | 93k ★ | active |
-| 25 | [Deepeval](https://tashan.sh/capability/plugin-confident-ai-deepeval-deepeval.html) | 69 | 17k ★ | active |
-| 26 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 68 | 62k ★ | active |
+| 19 | [Handler](https://tashan.sh/capability/pkg-mcp-handler.html) | 85 | 2m/wk | active |
+| 20 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 84 | 2.1m/wk | active |
+| 21 | [Use](https://tashan.sh/capability/pkg-mcp-use.html) | 84 | 51k/wk | active |
+| 22 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 76 | 34k/wk | active |
+| 23 | [Keryx](https://tashan.sh/capability/pkg-keryx.html) | 70 | 4k/wk | active |
+| 24 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 68 | 62k ★ | active |
+| 25 | [Caveman](https://tashan.sh/capability/plugin-juliusbrussee-caveman-caveman.html) | 68 | 93k ★ | active |
+| 26 | [Deepeval](https://tashan.sh/capability/plugin-confident-ai-deepeval-deepeval.html) | 68 | 17k ★ | active |
 | 27 | [Atomic Agents](https://tashan.sh/capability/plugin-brainblend-ai-atomic-agents-atomic-agents.html) | 66 | 6k ★ | active |
-| 28 | [Harness](https://tashan.sh/capability/plugin-revfactory-harness-harness.html) | 66 | 9k ★ | active |
-| 29 | [Parser](https://tashan.sh/capability/pkg-mcp-parser.html) | 62 | 2k/wk | active |
-| 30 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 58 | 426 ★ | active |
-| 31 | [Prjct CLI](https://tashan.sh/capability/pkg-prjct-cli.html) | 57 | 4k/wk | active |
-| 32 | [Create MCP Use App](https://tashan.sh/capability/pkg-create-mcp-use-app.html) | 54 | 132/wk | active |
-| 33 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
-| 34 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 53 | 93 ★ | active |
-| 35 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 53 | 482 ★ | active |
-| 36 | [Pinecone](https://tashan.sh/capability/plugin-pinecone-io-pinecone-claude-code-plugin-pinecone.html) | 50 | 68 ★ | active |
-| 37 | [Claude Code Hermit](https://tashan.sh/capability/plugin-gtapps-claude-code-hermit-claude-code-hermit.html) | 49 | 68 ★ | active |
-| 38 | [Airweave MCP Search](https://tashan.sh/capability/pkg-airweave-mcp-search.html) | 49 | 1k/wk | abandoned |
-| 39 | [Token Saver](https://tashan.sh/capability/plugin-ppgranger-token-saver-token-saver.html) | 49 | 121 ★ | stable |
-| 40 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 49 | 23 ★ | active |
+| 28 | [Harness](https://tashan.sh/capability/plugin-revfactory-harness-harness.html) | 65 | 9k ★ | active |
+| 29 | [Parser](https://tashan.sh/capability/pkg-mcp-parser.html) | 61 | 3k/wk | active |
+| 30 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 56 | 426 ★ | active |
+| 31 | [Prjct CLI](https://tashan.sh/capability/pkg-prjct-cli.html) | 56 | 4k/wk | active |
+| 32 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
+| 33 | [Create MCP Use App](https://tashan.sh/capability/pkg-create-mcp-use-app.html) | 53 | 132/wk | active |
+| 34 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 52 | 93 ★ | active |
+| 35 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 52 | 482 ★ | active |
+| 36 | [Pinecone](https://tashan.sh/capability/plugin-pinecone-io-pinecone-claude-code-plugin-pinecone.html) | 49 | 68 ★ | active |
+| 37 | [Token Saver](https://tashan.sh/capability/plugin-ppgranger-token-saver-token-saver.html) | 49 | 121 ★ | stable |
+| 38 | [Claude Code Hermit](https://tashan.sh/capability/plugin-gtapps-claude-code-hermit-claude-code-hermit.html) | 48 | 68 ★ | active |
+| 39 | [Airweave MCP Search](https://tashan.sh/capability/pkg-airweave-mcp-search.html) | 48 | 1k/wk | abandoned |
+| 40 | [Prompt Improver](https://tashan.sh/capability/plugin-severity1-claude-code-prompt-improver-prompt-improver.html) | 48 | 2k ★ | stable |
 
-Showing the top 40 of 743. The full ranked shelf is at https://tashan.sh/role/ai-engineer.html.
+Showing the top 40 of 733. The full ranked shelf is at https://tashan.sh/role/ai-engineer.html.
 
 ## What these numbers are not
 

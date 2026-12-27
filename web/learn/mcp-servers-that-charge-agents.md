@@ -1,30 +1,30 @@
 # How many MCP servers charge agents per call?
 
 Canonical: https://tashan.sh/learn/mcp-servers-that-charge-agents
-Measured: 2026-12-19
+Measured: 2026-12-27
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** **257** of the **13,635** capabilities tashan tracks mention **x402** in their own npm description, and **299** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
+> **Quick answer.** **255** of the **13,683** capabilities tashan tracks mention **x402** in their own npm description, and **298** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
 
 ## Which ones, by adoption?
 
 | package | weekly | what it says | evidence |
 | --- | --- | --- | --- |
-| shinjuku-shield | 10,217 | Private x402 payments on Solana: shield, pay, and unshield USDC with optional spending lim | measured |
-| run402-mcp | 6,024 | x402 pay-per-call infra for agents: $0.03 image generation, Postgres, auth, storage, funct | measured |
+| run402-mcp | 8,113 | x402 pay-per-call infra for agents: $0.03 image generation, Postgres, auth, storage, funct | measured |
+| shinjuku-shield | 4,821 | Private x402 payments on Solana: shield, pay, and unshield USDC with optional spending lim | measured |
 | agentcash | 4,540 | Generic MCP server for calling x402-protected APIs with automatic payment handling | measured |
-| @agent402-dev/pay-mcp | 3,589 | Pay x402 APIs (USDC, PREQ) and run Agent402 Bond deals from your own wallet. Refuses by de | measured |
+| mcp-server-feraterra | 3,876 | 32-tool Polymarket, Kalshi & Hyperliquid L2 arb, UMA traps, macro hedge & whale MCP ($0.01 | measured |
 | agent402-mcp | 3,152 | Agentic Finance: your AI acts on live pages, market data, images and voice, paid by card o | measured |
+| skdatalabs-b2b-mcp | 3,124 | 46 B2B lead registries, FMCSA/Form D CSVs & 9-chain USDT/IBAN/OFAC KYB ($0.01 x402, $5 500 | measured |
 | @paystage/preflight | 2,942 | x402 payment safety: agent spend policy enforced before the wallet signs. | measured |
-| agentwallet-mcp | 2,462 | Wallet infrastructure for Ai agents. EVM + Solana. x402 payments. No KYC. | measured |
-| @blockrun/mcp | 2,415 | Web search, deep research, prediction markets & crypto data for AI agents. Pay per call vi | measured |
-| foundry-x402 | 2,172 | Auto-paying x402 MCP wallet bridge, honeypot & wash-trade oracle, route failover & ICP gua | measured |
-| @paywithtender/mcp | 2,088 | Let AI agents pay x402 APIs with any token on Robinhood Chain. Merchants get exact USDG. | measured |
-| shinjuku-shielded | 1,562 | Private x402 payments on Solana: shield, pay, and unshield USDC under caps you set. | measured |
+| agentwallet-mcp | 1,940 | Wallet infrastructure for Ai agents. EVM + Solana. x402 payments. No KYC. | measured |
+| moni-watch-cli | 1,626 | Free DevOps MCP + in-band x402 Pro: Mock JSON APIs, webhook bin, URL-to-Markdown, HTTP/DNS | measured |
 | @paystage/mcp | 1,535 | x402 payment safety: judge a payment against your policy before signing. No keys, never si | measured |
-| latam-market-mcp | 1,300 | Real-time LATAM FX rates (ARS, BRL, MXN, CLP) & KYB credit risk checks via x402 on Base. | measured |
+| @aqb-foundation/trade-mcp | 1,249 | Quantum-safe Base MCP: x402 USDC audit, QuoterV2 live quotes, honeypot sim & ML-DSA-65. | measured |
 | aegis-swap-mcp | 1,074 | Zero-custody DeFi rug scanner, KKT split router, MEV shield & local calldata firewall via | measured |
 | rpc402-mcp | 1,009 | RPC402: composed on-chain reads (balances, chain status, tx, logs) - $0.002 USDC per call | measured |
+| @gattycheng/gatty-agent-mcp | 949 | x402 Base USDC ($0.005+): HK SFC crypto check, HKEX filings, WeChat scraper & scanned PDF | measured |
+| x402apis-mcp | 945 | Find pay-per-call x402 APIs by task, compare prices and health, and get payment details. | measured |
 
 ## Why does the distinction between 'says' and 'does' matter here?
 

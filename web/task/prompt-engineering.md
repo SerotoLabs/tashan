@@ -12,47 +12,47 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Genshijin](https://tashan.sh/capability/plugin-interfacex-co-jp-genshijin-genshijin.html) | 51 | 287 ★ | active |
-| 2 | [Reprompter](https://tashan.sh/capability/plugin-aytuncyildizli-reprompter-reprompter.html) | 49 | 111 ★ | active |
+| 2 | [Reprompter](https://tashan.sh/capability/plugin-aytuncyildizli-reprompter-reprompter.html) | 48 | 111 ★ | active |
 | 3 | [Cxpak](https://tashan.sh/capability/plugin-barnett-studios-cxpak-cxpak.html) | 42 | 19 ★ | active |
-| 4 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 33 | 27 ★ | active |
-| 5 | [Caveman](https://tashan.sh/capability/plugin-juliusbrussee-caveman-caveman.html) | 69 | 93k ★ | active |
+| 4 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 32 | 27 ★ | active |
+| 5 | [Caveman](https://tashan.sh/capability/plugin-juliusbrussee-caveman-caveman.html) | 68 | 93k ★ | active |
 | 6 | [Token Saver](https://tashan.sh/capability/plugin-ppgranger-token-saver-token-saver.html) | 49 | 121 ★ | stable |
 | 7 | [Prompt Improver](https://tashan.sh/capability/plugin-severity1-claude-code-prompt-improver-prompt-improver.html) | 48 | 2k ★ | stable |
-| 8 | [Laconic](https://tashan.sh/capability/plugin-gabrielbarberini-laconic-laconic.html) | 41 | 18 ★ | active |
-| 9 | [Supertool](https://tashan.sh/capability/plugin-digital-process-tools-claude-supertool-supertool.html) | 41 | 14 ★ | active |
-| 10 | [Slm Agent](https://tashan.sh/capability/plugin-scaledown-team-slm-agent-slm-agent.html) | 40 | 14 ★ | active |
-| 11 | [Enhance](https://tashan.sh/capability/plugin-agent-sh-enhance-enhance.html) | 36 | 3 ★ | active |
-| 12 | [Sema](https://tashan.sh/capability/plugin-emergent-wisdom-sema-sema.html) | 35 | 9 ★ | active |
-| 13 | [Claude Md Optimizer](https://tashan.sh/capability/plugin-wrsmith108-claude-md-optimizer-claude-md-optimizer.html) | 34 | 21 ★ | active |
-| 14 | [Gpt Image 2 Prompts](https://tashan.sh/capability/plugin-youmind-openlab-gpt-image-2-prompts-search-gpt-image-2-prompts.html) | 34 | 6 ★ | active |
-| 15 | [LLM Transpile](https://tashan.sh/capability/plugin-epicsagas-llm-transpile-llm-transpile.html) | 33 | 5 ★ | active |
-| 16 | [Agent Runway](https://tashan.sh/capability/plugin-rennf93-agent-runway-agent-runway.html) | 31 | 3 ★ | active |
-| 17 | [Ferrox Core](https://tashan.sh/capability/plugin-ferroxlabs-ferrox-factory-ferrox-core.html) | 32 | 20 ★ | active |
-| 18 | [Langfuse](https://tashan.sh/capability/plugin-langfuse-skills-langfuse.html) | 57 | 218 ★ | active |
-| 19 | [Prompt Engineering Skills](https://tashan.sh/capability/plugin-treylom-prompt-engineering-skills-prompt-engineering-skills.html) | 49 | 168 ★ | active |
-| 20 | [Co Dialectic](https://tashan.sh/capability/plugin-thewhyman-prompt-engineering-in-action-co-dialectic.html) | 38 | 9 ★ | active |
-| 21 | [Contextecf Codeledger](https://tashan.sh/capability/pkg-contextecf-codeledger.html) | 46 | 283/wk | active |
-| 22 | [Claude Prompts](https://tashan.sh/capability/pkg-claude-prompts.html) | 41 | 110/wk | active |
-| 23 | [Forkmind](https://tashan.sh/capability/pkg-forkmind.html) | 38 | 143/wk | active |
-| 24 | [Clarifyprompt](https://tashan.sh/capability/pkg-clarifyprompt-mcp.html) | 38 | 81/wk | active |
-| 25 | [Tanuki Context](https://tashan.sh/capability/pkg-tanuki-context.html) | 38 | 60/wk | active |
-| 26 | [Kubernetes](https://tashan.sh/capability/pkg-kubernetes-mcp-server.html) | 85 | 56k/wk | active |
-| 27 | [Lean Ctx Bin](https://tashan.sh/capability/pkg-lean-ctx-bin.html) | 72 | 4k/wk | active |
-| 28 | [Codesight](https://tashan.sh/capability/pkg-codesight.html) | 51 | 3k/wk | active |
-| 29 | [Framework](https://tashan.sh/capability/pkg-mcp-framework.html) | 49 | 65k/wk | abandoned |
-| 30 | [Caveman Shrink](https://tashan.sh/capability/pkg-caveman-shrink.html) | 48 | 1k/wk | active |
-| 31 | [Llmtrim](https://tashan.sh/capability/pkg-llmtrim-cli.html) | 47 | 225/wk | active |
-| 32 | [Madar](https://tashan.sh/capability/pkg-lubab-madar.html) | 44 | 233/wk | active |
-| 33 | [Cortex](https://tashan.sh/capability/pkg-danielblomma-cortex-mcp.html) | 42 | 153/wk | active |
-| 34 | [Odin · OutlineDriven](https://tashan.sh/capability/plugin-outlinedriven-odin-claude-plugin-odin.html) | 40 | 34 ★ | active |
-| 35 | [Stackguide](https://tashan.sh/capability/pkg-stackguide-mcp-server.html) | 40 | 104/wk | active |
-| 36 | [Daybrain](https://tashan.sh/capability/pkg-daybrain.html) | 39 | 274/wk | active |
-| 37 | [Nx](https://tashan.sh/capability/pkg-nx-mcp.html) | 83 | 106k/wk | active |
-| 38 | [Tokensafe](https://tashan.sh/capability/pkg-tokensafe.html) | 74 | 10k/wk | active |
-| 39 | [Prompts Chat](https://tashan.sh/capability/plugin-f-prompts-chat-prompts-chat.html) | 71 | 171k ★ | active |
-| 40 | [Gpt Image 2 Style Library](https://tashan.sh/capability/plugin-freestylefly-awesome-gpt-image-2-gpt-image-2-style-library.html) | 71 | 32k ★ | active |
+| 8 | [Laconic](https://tashan.sh/capability/plugin-gabrielbarberini-laconic-laconic.html) | 40 | 18 ★ | active |
+| 9 | [Slm Agent](https://tashan.sh/capability/plugin-scaledown-team-slm-agent-slm-agent.html) | 40 | 14 ★ | active |
+| 10 | [Supertool](https://tashan.sh/capability/plugin-digital-process-tools-claude-supertool-supertool.html) | 40 | 14 ★ | active |
+| 11 | [Sema](https://tashan.sh/capability/plugin-emergent-wisdom-sema-sema.html) | 34 | 9 ★ | active |
+| 12 | [Claude Md Optimizer](https://tashan.sh/capability/plugin-wrsmith108-claude-md-optimizer-claude-md-optimizer.html) | 33 | 21 ★ | abandoned |
+| 13 | [Gpt Image 2 Prompts](https://tashan.sh/capability/plugin-youmind-openlab-gpt-image-2-prompts-search-gpt-image-2-prompts.html) | 33 | 6 ★ | active |
+| 14 | [LLM Transpile](https://tashan.sh/capability/plugin-epicsagas-llm-transpile-llm-transpile.html) | 32 | 5 ★ | active |
+| 15 | [Ferrox Core](https://tashan.sh/capability/plugin-ferroxlabs-ferrox-factory-ferrox-core.html) | 31 | 20 ★ | active |
+| 16 | [Langfuse](https://tashan.sh/capability/plugin-langfuse-skills-langfuse.html) | 56 | 218 ★ | active |
+| 17 | [Prompt Engineering Skills](https://tashan.sh/capability/plugin-treylom-prompt-engineering-skills-prompt-engineering-skills.html) | 48 | 168 ★ | active |
+| 18 | [Co Dialectic](https://tashan.sh/capability/plugin-thewhyman-prompt-engineering-in-action-co-dialectic.html) | 37 | 9 ★ | active |
+| 19 | [Contextecf Codeledger](https://tashan.sh/capability/pkg-contextecf-codeledger.html) | 46 | 283/wk | active |
+| 20 | [Claude Prompts](https://tashan.sh/capability/pkg-claude-prompts.html) | 41 | 110/wk | active |
+| 21 | [Kubernetes](https://tashan.sh/capability/pkg-kubernetes-mcp-server.html) | 86 | 59k/wk | active |
+| 22 | [Lean Ctx Bin](https://tashan.sh/capability/pkg-lean-ctx-bin.html) | 71 | 4k/wk | active |
+| 23 | [Codesight](https://tashan.sh/capability/pkg-codesight.html) | 50 | 3k/wk | active |
+| 24 | [Framework](https://tashan.sh/capability/pkg-mcp-framework.html) | 48 | 65k/wk | abandoned |
+| 25 | [Caveman Shrink](https://tashan.sh/capability/pkg-caveman-shrink.html) | 47 | 1k/wk | active |
+| 26 | [Llmtrim](https://tashan.sh/capability/pkg-llmtrim-cli.html) | 47 | 225/wk | active |
+| 27 | [Madar](https://tashan.sh/capability/pkg-lubab-madar.html) | 43 | 233/wk | active |
+| 28 | [Cortex](https://tashan.sh/capability/pkg-danielblomma-cortex-mcp.html) | 41 | 153/wk | active |
+| 29 | [Odin · OutlineDriven](https://tashan.sh/capability/plugin-outlinedriven-odin-claude-plugin-odin.html) | 39 | 34 ★ | active |
+| 30 | [Daybrain](https://tashan.sh/capability/pkg-daybrain.html) | 39 | 274/wk | active |
+| 31 | [Stackguide](https://tashan.sh/capability/pkg-stackguide-mcp-server.html) | 39 | 104/wk | active |
+| 32 | [Nx](https://tashan.sh/capability/pkg-nx-mcp.html) | 82 | 106k/wk | active |
+| 33 | [Tokensafe](https://tashan.sh/capability/pkg-tokensafe.html) | 73 | 10k/wk | active |
+| 34 | [Gpt Image 2 Style Library](https://tashan.sh/capability/plugin-freestylefly-awesome-gpt-image-2-gpt-image-2-style-library.html) | 71 | 32k ★ | active |
+| 35 | [Prompts Chat](https://tashan.sh/capability/plugin-f-prompts-chat-prompts-chat.html) | 70 | 171k ★ | active |
+| 36 | [Prompts](https://tashan.sh/capability/pkg-sparesparrow-mcp-prompts.html) | 68 | 713/wk | active |
+| 37 | [Minnimemory](https://tashan.sh/capability/pkg-minnimemory.html) | 65 | 809/wk | active |
+| 38 | [Narrowband](https://tashan.sh/capability/pkg-narrowband-proxy.html) | 63 | 980/wk | active |
+| 39 | [Aitokenmaxxing](https://tashan.sh/capability/pkg-aitokenmaxxing.html) | 62 | 987/wk | active |
+| 40 | [Compress Token](https://tashan.sh/capability/pkg-compress-token.html) | 62 | 597/wk | active |
 
-Showing the top 40 of 92. The full ranked shelf is at https://tashan.sh/task/prompt-engineering.html.
+Showing the top 40 of 91. The full ranked shelf is at https://tashan.sh/task/prompt-engineering.html.
 
 ## What these numbers are not
 

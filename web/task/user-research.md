@@ -11,14 +11,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Frog](https://tashan.sh/capability/pkg-frog.html) | 69 | 50k/wk | active |
-| 2 | [Cookiy](https://tashan.sh/capability/plugin-cookiy-ai-user-research-skill-cookiy.html) | 56 | 1k ★ | active |
-| 3 | [Deepmiro](https://tashan.sh/capability/plugin-kakarot-dev-deepmiro-deepmiro.html) | 34 | 7 ★ | abandoned |
+| 1 | [Frog](https://tashan.sh/capability/pkg-frog.html) | 68 | 50k/wk | active |
+| 2 | [Cookiy](https://tashan.sh/capability/plugin-cookiy-ai-user-research-skill-cookiy.html) | 55 | 1k ★ | active |
+| 3 | [Deepmiro](https://tashan.sh/capability/plugin-kakarot-dev-deepmiro-deepmiro.html) | 33 | 7 ★ | abandoned |
 | 4 | [Fullstory](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-fullstory.html) | 46 | 2 marketplaces | — |
-| 5 | [Pm Skills](https://tashan.sh/capability/plugin-product-on-purpose-pm-skills-pm-skills.html) | 56 | 504 ★ | active |
+| 5 | [Pm Skills](https://tashan.sh/capability/plugin-product-on-purpose-pm-skills-pm-skills.html) | 55 | 504 ★ | active |
 | 6 | [Fullstory · fullstorydev](https://tashan.sh/capability/plugin-fullstorydev-fullstory-skills-fullstory.html) | 35 | 9 ★ | abandoned |
-| 7 | [Research](https://tashan.sh/capability/pkg-userintuition-ai-mcp.html) | 59 | 328/wk | active |
-| 8 | [Design Skills](https://tashan.sh/capability/plugin-cuellarfr-design-skills-design-skills.html) | 52 | 144 ★ | active |
+| 7 | [Job Tracker Student](https://tashan.sh/capability/pkg-job-tracker-student-mcp.html) | 61 | 504/wk | active |
+| 8 | [Research · userintuition-ai](https://tashan.sh/capability/pkg-userintuition-ai-mcp.html) | 58 | 328/wk | active |
+| 9 | [Design Skills](https://tashan.sh/capability/plugin-cuellarfr-design-skills-design-skills.html) | 51 | 144 ★ | active |
 
 ## What these numbers are not
 

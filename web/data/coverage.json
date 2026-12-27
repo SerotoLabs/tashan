@@ -1,12 +1,12 @@
 {
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
-  "full": 1122,
+  "full": 1118,
   "grade": 3817,
-  "n": 163792,
-  "scan": 12132,
-  "score": 96557,
-  "task": 6332
+  "n": 174720,
+  "scan": 12492,
+  "score": 100752,
+  "task": 6555
  },
  "axes": [
   {
@@ -31,7 +31,7 @@
   }
  ],
  "headline": {
-  "graded_pct": 25,
+  "graded_pct": 24,
   "scanned_pct": 100,
   "scored_pct": 97,
   "tasked_pct": 50,
@@ -67,6 +67,16 @@
    "name": "@modelcontextprotocol/server-pdf"
   },
   {
+   "downloads": 1830780,
+   "id": "pkg:@processon/mcp-server-processon-node",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@processon/mcp-server-processon-node"
+  },
+  {
    "downloads": 1726221,
    "id": "pkg:agent-device",
    "kind": "npm",
@@ -94,16 +104,6 @@
    "name": "@modelcontextprotocol/server-filesystem"
   },
   {
-   "downloads": 888179,
-   "id": "pkg:@processon/mcp-server-processon-node",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@processon/mcp-server-processon-node"
-  },
-  {
    "downloads": 855564,
    "id": "pkg:@lovable.dev/mcp-js",
    "kind": "npm",
@@ -114,7 +114,7 @@
    "name": "@lovable.dev/mcp-js"
   },
   {
-   "downloads": 790167,
+   "downloads": 735904,
    "id": "pkg:@modelcontextprotocol/inspector",
    "kind": "npm",
    "missing": [
@@ -178,16 +178,6 @@
    "name": "@raishin/vanguard-frontier-agentic"
   },
   {
-   "downloads": 287514,
-   "id": "pkg:@azure-devops/mcp",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@azure-devops/mcp"
-  },
-  {
    "downloads": 264285,
    "id": "pkg:@swmansion/argent",
    "kind": "npm",
@@ -217,7 +207,7 @@
    "name": "@sentry/mcp-server"
   },
   {
-   "downloads": 230845,
+   "downloads": 242684,
    "id": "pkg:@pandacss/mcp",
    "kind": "npm",
    "missing": [
@@ -234,6 +224,15 @@
     "grade"
    ],
    "name": "azure"
+  },
+  {
+   "downloads": 207023,
+   "id": "pkg:@cargo-ai/cli",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "cargo"
   },
   {
    "downloads": 194155,
@@ -274,16 +273,6 @@
    "name": "agentation-mcp"
   },
   {
-   "downloads": 155078,
-   "id": "pkg:@kubb/mcp",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@kubb/mcp"
-  },
-  {
    "downloads": 143500,
    "id": "pkg:figma-developer-mcp",
    "kind": "npm",
@@ -293,13 +282,14 @@
    "name": "figma-developer-mcp"
   },
   {
-   "downloads": 139414,
-   "id": "pkg:@cargo-ai/cli",
+   "downloads": 142885,
+   "id": "pkg:@azure-devops/mcp",
    "kind": "npm",
    "missing": [
-    "grade"
+    "grade",
+    "task"
    ],
-   "name": "cargo"
+   "name": "@azure-devops/mcp"
   },
   {
    "downloads": 133599,
@@ -320,15 +310,6 @@
     "grade"
    ],
    "name": "@modelcontextprotocol/server-postgres"
-  },
-  {
-   "downloads": 124337,
-   "id": "pkg:@shopify/dev-mcp",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@shopify/dev-mcp"
   },
   {
    "downloads": 118190,
@@ -368,6 +349,16 @@
    "name": "@modelcontextprotocol/server-github"
   },
   {
+   "downloads": 111395,
+   "id": "pkg:@kubb/mcp",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@kubb/mcp"
+  },
+  {
    "downloads": 106351,
    "id": "pkg:nx-mcp",
    "kind": "npm",
@@ -387,16 +378,6 @@
    "name": "cli"
   },
   {
-   "downloads": 98829,
-   "id": "pkg:@aikidosec/mcp",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@aikidosec/mcp"
-  },
-  {
    "downloads": 95381,
    "id": "pkg:@launchdarkly/mcp-server",
    "kind": "npm",
@@ -404,6 +385,15 @@
     "grade"
    ],
    "name": "@launchdarkly/mcp-server"
+  },
+  {
+   "downloads": 93417,
+   "id": "pkg:@shopify/dev-mcp",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "@shopify/dev-mcp"
   },
   {
    "downloads": 92963,
@@ -414,23 +404,33 @@
     "task"
    ],
    "name": "agentic-flow"
+  },
+  {
+   "downloads": 91648,
+   "id": "pkg:@softeria/ms-365-mcp-server",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@softeria/ms-365-mcp-server"
   }
  ],
  "tiers": {
   "top100": {
    "full": 38,
-   "grade": 42,
+   "grade": 43,
    "n": 100,
    "scan": 100,
    "score": 97,
-   "task": 68
+   "task": 70
   },
   "top1000": {
-   "full": 194,
-   "grade": 246,
+   "full": 190,
+   "grade": 242,
    "n": 1000,
    "scan": 1000,
-   "score": 966,
+   "score": 968,
    "task": 502
   }
  }
