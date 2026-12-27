@@ -15,8 +15,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Ios Simulator](https://tashan.sh/capability/pkg-ios-simulator-mcp.html) | 67 | 5k/wk | active |
 | 3 | [Adcp Client](https://tashan.sh/capability/plugin-adcontextprotocol-adcp-client-adcp-client.html) | 44 | 18 ★ | active |
 | 4 | [Playwright](https://tashan.sh/capability/pkg-at-playwright-mcp.html) | 85 | 13.1m/wk | active |
-| 5 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 80 | 15k/wk | active |
-| 6 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 79 | 45k/wk | active |
+| 5 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 82 | 63k/wk | active |
+| 6 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 80 | 15k/wk | active |
 | 7 | [Postman](https://tashan.sh/capability/pkg-postman-postman-mcp-server.html) | 73 | 6k/wk | active |
 | 8 | [Superpowers](https://tashan.sh/capability/plugin-obra-superpowers-superpowers.html) | 71 | 269k ★ | active |
 | 9 | [Mattpocock Skills](https://tashan.sh/capability/plugin-mattpocock-skills-mattpocock-skills.html) | 68 | 191k ★ | active |
@@ -47,12 +47,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 34 | [Localstack · localstack](https://tashan.sh/capability/plugin-localstack-skills-localstack.html) | 34 | 12 ★ | active |
 | 35 | [Ironflow](https://tashan.sh/capability/plugin-zhijiang-li1111-ironflow-ironflow.html) | 32 | 10 ★ | abandoned |
 | 36 | [Quick Question](https://tashan.sh/capability/plugin-tykisgod-quick-question-quick-question.html) | 28 | 10 ★ | active |
-| 37 | [Test Driven Development](https://tashan.sh/capability/skill-obra-test-driven-development.html) | not scored | 5 repos | active |
-| 38 | [Verification Before Completion](https://tashan.sh/capability/skill-obra-verification-before-completion.html) | not scored | 5 repos | active |
-| 39 | [Auto Mobile](https://tashan.sh/capability/pkg-kaeawc-auto-mobile.html) | 67 | 1k/wk | active |
-| 40 | [Tdd Guard](https://tashan.sh/capability/plugin-nizos-tdd-guard-tdd-guard.html) | 56 | 2k ★ | active |
+| 37 | [Test Driven Development](https://tashan.sh/capability/skill-obra-test-driven-development.html) | not scored | 12 repos | active |
+| 38 | [Auto Mobile](https://tashan.sh/capability/pkg-kaeawc-auto-mobile.html) | 67 | 1k/wk | active |
+| 39 | [Tdd Guard](https://tashan.sh/capability/plugin-nizos-tdd-guard-tdd-guard.html) | 56 | 2k ★ | active |
+| 40 | [Dotnet Skills](https://tashan.sh/capability/plugin-aaronontheweb-dotnet-skills-dotnet-skills.html) | 53 | 1k ★ | active |
 
-Showing the top 40 of 134. The full ranked shelf is at https://tashan.sh/task/test-automation.html.
+Showing the top 40 of 136. The full ranked shelf is at https://tashan.sh/task/test-automation.html.
 
 ## What these numbers are not
 

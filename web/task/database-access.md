@@ -19,7 +19,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Sap Hana CLI](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-hana-cli.html) | 42 | 1 marketplaces | — |
 | 7 | [Sap Sqlscript](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-sqlscript.html) | 42 | 1 marketplaces | — |
 | 8 | [Postgres · modelcontextprotocol](https://tashan.sh/capability/pkg-modelcontextprotocol-server-postgres.html) | not scored | 132k/wk | abandoned |
-| 9 | [MySQL · benborla29](https://tashan.sh/capability/pkg-benborla29-mcp-server-mysql.html) | 53 | 34k/wk | abandoned |
+| 9 | [MySQL · benborla29](https://tashan.sh/capability/pkg-benborla29-mcp-server-mysql.html) | 53 | 35k/wk | abandoned |
 | 10 | [Infrawise](https://tashan.sh/capability/pkg-infrawise.html) | 64 | 655/wk | active |
 | 11 | [Mssql](https://tashan.sh/capability/pkg-mssql-mcp.html) | 50 | 792/wk | active |
 | 12 | [Read Only Local Postgres](https://tashan.sh/capability/pkg-hovecapital-read-only-postgres-mcp-server.html) | 44 | 163/wk | active |
@@ -35,9 +35,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 22 | [Mssql · connorbritain](https://tashan.sh/capability/pkg-connorbritain-mssql-mcp-server.html) | 43 | 251/wk | active |
 | 23 | [PostgreSQL (hardened, read-only)](https://tashan.sh/capability/pkg-postgres-mcp-hardened.html) | 43 | 189/wk | active |
 | 24 | [DB Connect](https://tashan.sh/capability/pkg-mcp-db-connect.html) | 40 | 142/wk | active |
-| 25 | [Spacetimedb](https://tashan.sh/capability/plugin-clockworklabs-spacetimedb-spacetimedb.html) | 71 | 25k ★ | active |
-| 26 | [SAP HANA CLI](https://tashan.sh/capability/pkg-hana-cli.html) | 70 | 4k/wk | active |
-| 27 | [Cga](https://tashan.sh/capability/pkg-cga-mcp.html) | 70 | 2k/wk | active |
+| 25 | [Cga](https://tashan.sh/capability/pkg-cga-mcp.html) | 72 | 4k/wk | active |
+| 26 | [Spacetimedb](https://tashan.sh/capability/plugin-clockworklabs-spacetimedb-spacetimedb.html) | 71 | 25k ★ | active |
+| 27 | [SAP HANA CLI](https://tashan.sh/capability/pkg-hana-cli.html) | 70 | 4k/wk | active |
 | 28 | [Postgresai](https://tashan.sh/capability/pkg-postgresai.html) | 70 | 2k/wk | active |
 | 29 | [Multi Dbs](https://tashan.sh/capability/pkg-multi-dbs-mcp.html) | 68 | 3k/wk | active |
 | 30 | [Aegis](https://tashan.sh/capability/pkg-syates-sys-aegis-mcp.html) | 68 | 2k/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Rebase](https://tashan.sh/capability/pkg-rebasepro-mcp.html) | 62 | 745/wk | active |
 | 40 | [Neosql](https://tashan.sh/capability/pkg-neosql-mcp.html) | 62 | 595/wk | active |
 
-Showing the top 40 of 86. The full ranked shelf is at https://tashan.sh/task/database-access.html.
+Showing the top 40 of 87. The full ranked shelf is at https://tashan.sh/task/database-access.html.
 
 ## What these numbers are not
 

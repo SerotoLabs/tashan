@@ -52,7 +52,7 @@ Ranked by the tashan score
 | 39 | [Caldav](https://tashan.sh/capability/pkg-caldav-mcp.html) | 69 | 2k/wk | active |
 | 40 | [Polarion](https://tashan.sh/capability/pkg-polarion-mcp.html) | 69 | 2k/wk | active |
 
-Showing the top 40 of 641. The full ranked shelf is at https://tashan.sh/category/productivity.html.
+Showing the top 40 of 640. The full ranked shelf is at https://tashan.sh/category/productivity.html.
 
 ## What these numbers are not
 

@@ -46,12 +46,12 @@
   <url><loc>https://tashan.sh/category/comms-2</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tashan.sh/category/comms-3</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tashan.sh/category/comms-4</loc><lastmod>2026-12-27</lastmod></url>
-  <url><loc>https://tashan.sh/category/comms-5</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tashan.sh/category/comms</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tashan.sh/category/data-2</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tashan.sh/category/data-3</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tashan.sh/category/data-4</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tashan.sh/category/data-5</loc><lastmod>2026-12-27</lastmod></url>
+  <url><loc>https://tashan.sh/category/data-6</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tashan.sh/category/data</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tashan.sh/category/database-2</loc><lastmod>2026-12-27</lastmod></url>
   <url><loc>https://tashan.sh/category/database-3</loc><lastmod>2026-12-27</lastmod></url>
@@ -256,13 +256,13 @@
   <url><loc>https://tashan.sh/compare/pkg-aashari-mcp-server-atlassian-jira-vs-pkg-photon-ai-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-aashari-mcp-server-atlassian-jira-vs-pkg-sellable-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-aashari-mcp-server-atlassian-jira-vs-pkg-taptap-maker</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-agent402-mcp-vs-pkg-freee-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-agent402-mcp-vs-pkg-genexus-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-agent402-mcp-vs-pkg-lumeo-hq-openbooks</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-agent402-mcp-vs-pkg-mcp-server-feraterra</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-agent402-mcp-vs-pkg-okx-ai-okx-trade-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-agent402-mcp-vs-pkg-phantom-mcp-server</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-agent402-mcp-vs-pkg-tax-law-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-agentwallet-mcp-vs-pkg-freee-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-agentwallet-mcp-vs-pkg-lumeo-hq-openbooks</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-agentwallet-mcp-vs-pkg-mcp-server-feraterra</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-agentwallet-mcp-vs-pkg-okx-ai-okx-trade-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-agentwallet-mcp-vs-pkg-phantom-mcp-server</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-agentwallet-mcp-vs-pkg-swarm-tips-client</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-agentwallet-mcp-vs-pkg-tax-law-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-ankimcp-anki-mcp-server-vs-pkg-eslint-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-ankimcp-anki-mcp-server-vs-pkg-kordoc</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-ankimcp-anki-mcp-server-vs-pkg-mastra-mcp-docs-server</loc></url>
@@ -277,13 +277,6 @@
   <url><loc>https://tashan.sh/compare/pkg-apify-actors-mcp-server-vs-pkg-mcp-use-inspector</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-apify-actors-mcp-server-vs-pkg-prefecthq-fastmcp-ts</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-apify-actors-mcp-server-vs-pkg-tanstack-ai-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-appium-mcp-vs-pkg-mcp-handler</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-appium-mcp-vs-pkg-mcp-use</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-appium-mcp-vs-pkg-modelcontextprotocol-inspector</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-appium-mcp-vs-pkg-modelcontextprotocol-server-everything</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-appium-mcp-vs-pkg-sap-ux-fiori-mcp-server</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-appium-mcp-vs-pkg-shopify-dev-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-appium-mcp-vs-pkg-swmansion-argent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-apple-mail-mcp-vs-pkg-copado-agentia-cli</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-apple-mail-mcp-vs-pkg-hermoso</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-apple-mail-mcp-vs-pkg-lark-project-meegle</loc></url>
@@ -316,22 +309,22 @@
   <url><loc>https://tashan.sh/compare/pkg-azure-devops-mcp-vs-pkg-cloudbase-cloudbase-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-azure-devops-mcp-vs-pkg-kubernetes-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-azure-devops-mcp-vs-pkg-mcp-server-kubernetes</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-azure-devops-mcp-vs-pkg-spacefast-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-azure-devops-mcp-vs-pkg-netlify-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-azure-mcp-linux-x64-vs-pkg-azure-mcp-win32-x64</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-azure-mcp-linux-x64-vs-pkg-cloudbase-cloudbase-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-azure-mcp-linux-x64-vs-pkg-kubernetes-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-azure-mcp-linux-x64-vs-pkg-mcp-server-kubernetes</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-azure-mcp-linux-x64-vs-pkg-spacefast-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-azure-mcp-linux-x64-vs-pkg-netlify-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-azure-mcp-vs-pkg-azure-mcp-linux-x64</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-azure-mcp-vs-pkg-azure-mcp-win32-x64</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-azure-mcp-vs-pkg-cloudbase-cloudbase-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-azure-mcp-vs-pkg-kubernetes-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-azure-mcp-vs-pkg-mcp-server-kubernetes</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-azure-mcp-vs-pkg-spacefast-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-azure-mcp-vs-pkg-netlify-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-azure-mcp-win32-x64-vs-pkg-cloudbase-cloudbase-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-azure-mcp-win32-x64-vs-pkg-kubernetes-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-azure-mcp-win32-x64-vs-pkg-mcp-server-kubernetes</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-azure-mcp-win32-x64-vs-pkg-spacefast-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-azure-mcp-win32-x64-vs-pkg-netlify-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-backlog-mcp-server-vs-pkg-n8n-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-backlog-mcp-server-vs-pkg-photon-ai-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-backlog-mcp-server-vs-pkg-sellable-mcp</loc></url>
@@ -391,7 +384,7 @@
   <url><loc>https://tashan.sh/compare/pkg-cline-vs-pkg-ruflo</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-cloudbase-cloudbase-mcp-vs-pkg-kubernetes-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-cloudbase-cloudbase-mcp-vs-pkg-mcp-server-kubernetes</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-cloudbase-cloudbase-mcp-vs-pkg-spacefast-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-cloudbase-cloudbase-mcp-vs-pkg-netlify-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-comfyui-mcp-vs-pkg-figma-console-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-comfyui-mcp-vs-pkg-imgly-codesign-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-comfyui-mcp-vs-pkg-magicuidesign-mcp</loc></url>
@@ -461,19 +454,14 @@
   <url><loc>https://tashan.sh/compare/pkg-firecrawl-mcp-vs-pkg-gaiventures-pilotfish-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-firecrawl-mcp-vs-pkg-local-api-mcp-typescript</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-firecrawl-mcp-vs-pkg-trusty-squire-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-freee-mcp-vs-pkg-genexus-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-freee-mcp-vs-pkg-lumeo-hq-openbooks</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-freee-mcp-vs-pkg-mcp-server-feraterra</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-freee-mcp-vs-pkg-okx-ai-okx-trade-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-freee-mcp-vs-pkg-phantom-mcp-server</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-freee-mcp-vs-pkg-swarm-tips-client</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-freee-mcp-vs-pkg-tax-law-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-gaiventures-pilotfish-mcp-vs-pkg-local-api-mcp-typescript</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-gaiventures-pilotfish-mcp-vs-pkg-trusty-squire-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-genexus-mcp-vs-pkg-lumeo-hq-openbooks</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-genexus-mcp-vs-pkg-mcp-server-feraterra</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-genexus-mcp-vs-pkg-okx-ai-okx-trade-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-genexus-mcp-vs-pkg-phantom-mcp-server</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-genexus-mcp-vs-pkg-tax-law-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-google-cloud-cloud-run-mcp-vs-pkg-henkey-postgres-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-google-cloud-cloud-run-mcp-vs-pkg-mongodb-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-google-cloud-cloud-run-mcp-vs-pkg-oh-my-pi-pi-mnemopi</loc></url>
@@ -517,7 +505,7 @@
   <url><loc>https://tashan.sh/compare/pkg-kordoc-vs-pkg-transcend-io-mcp-server-inventory</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-kordoc-vs-pkg-upstash-context7-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-kubernetes-mcp-server-vs-pkg-mcp-server-kubernetes</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-kubernetes-mcp-server-vs-pkg-spacefast-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-kubernetes-mcp-server-vs-pkg-netlify-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-kya-os-mcp-vs-pkg-meta-quest-metavr</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-kya-os-mcp-vs-pkg-paystage-preflight</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-kya-os-mcp-vs-pkg-socketsecurity-mcp</loc></url>
@@ -534,6 +522,7 @@
   <url><loc>https://tashan.sh/compare/pkg-lumeo-hq-openbooks-vs-pkg-mcp-server-feraterra</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-lumeo-hq-openbooks-vs-pkg-okx-ai-okx-trade-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-lumeo-hq-openbooks-vs-pkg-phantom-mcp-server</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-lumeo-hq-openbooks-vs-pkg-swarm-tips-client</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-lumeo-hq-openbooks-vs-pkg-tax-law-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-magicuidesign-mcp-vs-pkg-mui-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-magicuidesign-mcp-vs-pkg-open-pencil-mcp</loc></url>
@@ -550,9 +539,10 @@
   <url><loc>https://tashan.sh/compare/pkg-mastra-mcp-docs-server-vs-pkg-obsidian-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mastra-mcp-docs-server-vs-pkg-transcend-io-mcp-server-inventory</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mastra-mcp-docs-server-vs-pkg-upstash-context7-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-mcp-handler-vs-pkg-mcp-use</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-mcp-handler-vs-pkg-modelcontextprotocol-conformance</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-handler-vs-pkg-modelcontextprotocol-inspector</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-handler-vs-pkg-modelcontextprotocol-server-everything</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-mcp-handler-vs-pkg-modelcontextprotocol-server-pdf</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-handler-vs-pkg-sap-ux-fiori-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-handler-vs-pkg-shopify-dev-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-handler-vs-pkg-swmansion-argent</loc></url>
@@ -563,15 +553,11 @@
   <url><loc>https://tashan.sh/compare/pkg-mcp-searxng-vs-pkg-tavily-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-server-feraterra-vs-pkg-okx-ai-okx-trade-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-server-feraterra-vs-pkg-phantom-mcp-server</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-mcp-server-feraterra-vs-pkg-swarm-tips-client</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-server-feraterra-vs-pkg-tax-law-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-mcp-server-kubernetes-vs-pkg-spacefast-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-mcp-server-kubernetes-vs-pkg-netlify-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-use-inspector-vs-pkg-prefecthq-fastmcp-ts</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mcp-use-inspector-vs-pkg-tanstack-ai-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-mcp-use-vs-pkg-modelcontextprotocol-inspector</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-mcp-use-vs-pkg-modelcontextprotocol-server-everything</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-mcp-use-vs-pkg-sap-ux-fiori-mcp-server</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-mcp-use-vs-pkg-shopify-dev-mcp</loc></url>
-  <url><loc>https://tashan.sh/compare/pkg-mcp-use-vs-pkg-swmansion-argent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-meta-quest-metavr-vs-pkg-paystage-preflight</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-meta-quest-metavr-vs-pkg-socketsecurity-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-meta-quest-metavr-vs-pkg-transcend-io-mcp-server-assessment</loc></url>
@@ -582,10 +568,18 @@
   <url><loc>https://tashan.sh/compare/pkg-microsoft-powerbi-modeling-mcp-vs-pkg-microsoft-powerbi-modeling-mcp-win32-x64</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-microsoft-powerbi-modeling-mcp-vs-pkg-sentry-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-microsoft-powerbi-modeling-mcp-win32-x64-vs-pkg-sentry-mcp-server</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-conformance-vs-pkg-modelcontextprotocol-inspector</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-conformance-vs-pkg-modelcontextprotocol-server-everything</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-conformance-vs-pkg-modelcontextprotocol-server-pdf</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-conformance-vs-pkg-sap-ux-fiori-mcp-server</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-conformance-vs-pkg-shopify-dev-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-conformance-vs-pkg-swmansion-argent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-inspector-vs-pkg-modelcontextprotocol-server-everything</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-inspector-vs-pkg-modelcontextprotocol-server-pdf</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-inspector-vs-pkg-sap-ux-fiori-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-inspector-vs-pkg-shopify-dev-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-inspector-vs-pkg-swmansion-argent</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-everything-vs-pkg-modelcontextprotocol-server-pdf</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-everything-vs-pkg-sap-ux-fiori-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-everything-vs-pkg-shopify-dev-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-everything-vs-pkg-swmansion-argent</loc></url>
@@ -600,6 +594,9 @@
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-memory-vs-pkg-taiga-ai-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-memory-vs-pkg-transcend-io-mcp-server-preferences</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-memory-vs-pkg-wonderwhy-er-desktop-commander</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-pdf-vs-pkg-sap-ux-fiori-mcp-server</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-pdf-vs-pkg-shopify-dev-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-pdf-vs-pkg-swmansion-argent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-sequential-thinking-vs-pkg-raishin-vanguard-frontier-agentic</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-modelcontextprotocol-server-sequential-thinking-vs-pkg-ruflo</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-mongodb-mcp-server-vs-pkg-oh-my-pi-pi-mnemopi</loc></url>
@@ -623,6 +620,7 @@
   <url><loc>https://tashan.sh/compare/pkg-oh-my-pi-pi-mnemopi-vs-pkg-runpod-mcp-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-oh-my-pi-pi-mnemopi-vs-pkg-supabase-mcp-server-supabase</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-okx-ai-okx-trade-mcp-vs-pkg-phantom-mcp-server</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-okx-ai-okx-trade-mcp-vs-pkg-swarm-tips-client</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-okx-ai-okx-trade-mcp-vs-pkg-tax-law-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-open-computer-use-vs-pkg-openbnb-mcp-server-airbnb</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-open-computer-use-vs-pkg-perplexity-ai-mcp-server</loc></url>
@@ -639,6 +637,7 @@
   <url><loc>https://tashan.sh/compare/pkg-paystage-preflight-vs-pkg-transcend-io-mcp-server-consent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-perplexity-ai-mcp-server-vs-pkg-reticlehq-server</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-perplexity-ai-mcp-server-vs-pkg-tavily-mcp</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-phantom-mcp-server-vs-pkg-swarm-tips-client</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-phantom-mcp-server-vs-pkg-tax-law-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-photon-ai-mcp-vs-pkg-sellable-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-photon-ai-mcp-vs-pkg-taptap-maker</loc></url>
@@ -658,6 +657,7 @@
   <url><loc>https://tashan.sh/compare/pkg-shopify-dev-mcp-vs-pkg-swmansion-argent</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-socketsecurity-mcp-vs-pkg-transcend-io-mcp-server-assessment</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-socketsecurity-mcp-vs-pkg-transcend-io-mcp-server-consent</loc></url>
+  <url><loc>https://tashan.sh/compare/pkg-swarm-tips-client-vs-pkg-tax-law-mcp</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-taiga-ai-mcp-server-vs-pkg-transcend-io-mcp-server-preferences</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-taiga-ai-mcp-server-vs-pkg-wonderwhy-er-desktop-commander</loc></url>
   <url><loc>https://tashan.sh/compare/pkg-transcend-io-mcp-server-assessment-vs-pkg-transcend-io-mcp-server-consent</loc></url>

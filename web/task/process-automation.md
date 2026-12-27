@@ -37,7 +37,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 24 | [Flow Studio Power Automate](https://tashan.sh/capability/plugin-ninihen1-power-automate-mcp-skills-flow-studio-power-automate.html) | 31 | 26 ★ | abandoned |
 | 25 | [AI](https://tashan.sh/capability/pkg-tanstack-ai-mcp.html) | 85 | 340k/wk | active |
 | 26 | [Google Drive](https://tashan.sh/capability/pkg-piotr-agier-google-drive-mcp.html) | 74 | 17k/wk | active |
-| 27 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 73 | 8k/wk | active |
+| 27 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 73 | 6k/wk | active |
 | 28 | [Openowl](https://tashan.sh/capability/pkg-openowl.html) | 49 | 2k/wk | active |
 | 29 | [Sap Btp Cias](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-btp-cias.html) | 42 | 1 marketplaces | — |
 | 30 | [Sap Btp Integration Suite](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-btp-integration-suite.html) | 42 | 1 marketplaces | — |

@@ -35,7 +35,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Sanity](https://tashan.sh/capability/plugin-sanity-io-agent-toolkit-sanity.html) | 53 | 168 ★ | active |
 | 17 | [Opendirectory](https://tashan.sh/capability/plugin-varnan-tech-opendirectory-opendirectory.html) | 51 | 558 ★ | active |
 | 18 | [Claude Blog](https://tashan.sh/capability/plugin-agricidaniel-claude-blog-claude-blog.html) | 49 | 1k ★ | active |
-| 19 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 49 | 137 ★ | active |
+| 19 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 48 | 137 ★ | active |
 | 20 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 46 | 18 ★ | active |
 | 21 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 45 | 256/wk | active |
 | 22 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 44 | 238 ★ | active |
@@ -56,7 +56,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 37 | [Resend](https://tashan.sh/capability/plugin-resend-resend-skills-resend.html) | 48 | 3 marketplaces | — |
 | 38 | [Botboard Biz](https://tashan.sh/capability/plugin-2389-research-claude-plugins-botboard-biz.html) | 42 | 1 marketplaces | — |
 | 39 | [Xrpl Utilities](https://tashan.sh/capability/pkg-xrpl-utilities-mcp.html) | 42 | 73/wk | active |
-| 40 | [Claude Scholar](https://tashan.sh/capability/plugin-galaxy-dawn-claude-scholar-claude-scholar.html) | 59 | 5k ★ | active |
+| 40 | [Competitive Ads Extractor](https://tashan.sh/capability/skill-composiohq-competitive-ads-extractor.html) | not scored | 4 repos | active |
 
 Showing the top 40 of 178. The full ranked shelf is at https://tashan.sh/role/marketer.html.
 

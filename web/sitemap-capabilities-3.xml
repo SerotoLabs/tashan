@@ -1,5 +1,101 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://tashan.sh/capability/pkg-freetts-mcp</loc><lastmod>2026-09-30</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-media-gen-mcp-server</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-memofs-mcp-server</loc><lastmod>2026-08-17</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-mrfentmen-modrinth-mcp</loc><lastmod>2026-09-21</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-swarmdo</loc><lastmod>2026-07-24</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-cyanheads-ensembl-mcp-server</loc><lastmod>2026-08-22</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-ponch-mcp-server</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-mrfentmen-steam-mcp</loc><lastmod>2026-09-21</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-seamless-engineering-datev-extf-mcp</loc><lastmod>2026-09-26</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-cyanheads-grantsgov-mcp-server</loc><lastmod>2026-09-24</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-peppyneuron-mcp</loc><lastmod>2026-09-02</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-accessflow-mcp-server</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-doab-mcp</loc><lastmod>2026-09-24</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-opentabs-dev-cli</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-paired-mcp</loc><lastmod>2026-09-30</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-psycgod-sage</loc><lastmod>2026-08-01</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-hypnosis-docker-mcp-server</loc><lastmod>2026-08-24</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-ni-c-imap-mcp</loc><lastmod>2026-09-07</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-nulabg-mcp</loc><lastmod>2026-09-26</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-topsms-mcp</loc><lastmod>2026-09-30</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-constellationdev-mcp</loc><lastmod>2026-06-22</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-hikingproject-mcp</loc><lastmod>2026-09-24</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-hiring-change-intelligence</loc><lastmod>2026-09-30</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-vatnode-mcp</loc><lastmod>2026-08-12</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-whooshly-mcp</loc><lastmod>2026-07-18</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-mcp-databnf</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-ada-agent</loc><lastmod>2026-07-29</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-beaconchain-mcp</loc><lastmod>2026-09-24</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-yaktool-pdf-mcp</loc><lastmod>2026-09-01</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-mambalabsdev-mcp-talent-agency-lookup</loc><lastmod>2026-09-23</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-cyanheads-anime-mcp-server</loc><lastmod>2026-08-31</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-payaion-mcp</loc><lastmod>2026-08-15</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-gaffer-sh-mcp</loc><lastmod>2026-08-11</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-hsmkit-mcp-server</loc><lastmod>2026-09-23</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-turtletech-ookcite-mcp</loc><lastmod>2026-08-14</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-ytranscript-mcp</loc><lastmod>2026-09-24</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-creatica-mcp</loc><lastmod>2026-09-06</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-scramble-cloud-lurus-code-cli</loc><lastmod>2026-08-11</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-mrfentmen-setlist-mcp</loc><lastmod>2026-09-21</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-n747ai-clearedindex-mcp-server</loc><lastmod>2026-08-27</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-privadovpn-x402-mcp</loc><lastmod>2026-09-28</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-cartesiancs-cartcut-mcp</loc><lastmod>2026-09-30</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-filerun-mcp</loc><lastmod>2026-09-24</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-livevariant-mcp</loc><lastmod>2026-08-24</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-nightmoose-contractgate-mcp-server</loc><lastmod>2026-09-30</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-breadstone-archipel-mcp</loc><lastmod>2026-07-30</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-htmlradar-mcp</loc><lastmod>2026-09-03</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-ni-c-caldav-mcp</loc><lastmod>2026-09-08</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-sparda-mcp</loc><lastmod>2026-07-30</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-tokenade-cli</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-mcp-prompt-optimizer</loc><lastmod>2026-07-30</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-bios-mcp</loc><lastmod>2026-07-30</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-cyanheads-uk-legislation-mcp-server</loc><lastmod>2026-09-27</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-kahinmcp-kahin</loc><lastmod>2026-08-09</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-oktopeak-clio-mcp</loc><lastmod>2026-09-02</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-mokei-mcp-fetch</loc><lastmod>2026-08-25</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-cyanheads-clipboard-mcp-server</loc><lastmod>2026-08-31</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-intodns-mcp</loc><lastmod>2026-08-21</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-quilt-dev-cli</loc><lastmod>2026-08-14</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-mcp-libraryofcongress</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-paretools-go</loc><lastmod>2026-07-29</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-paretools-github</loc><lastmod>2026-07-29</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-abap-mcp</loc><lastmod>2026-08-24</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-vibeads-mcp</loc><lastmod>2026-09-04</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-paretools-make</loc><lastmod>2026-07-29</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-orchestrui</loc><lastmod>2026-09-09</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-tlders-mcp</loc><lastmod>2026-09-28</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-brave-mcp</loc><lastmod>2026-08-12</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-dmytro-prototypes-dwg-mcp-server</loc><lastmod>2026-08-28</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-identityforge</loc><lastmod>2026-08-15</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-aifra</loc><lastmod>2026-09-21</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-nexus-mcp-agent</loc><lastmod>2026-08-07</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-hasna-telephony</loc><lastmod>2026-08-15</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-cyanheads-workflows-mcp-server</loc><lastmod>2026-09-04</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-qualitymax-qmax-mcp</loc><lastmod>2026-08-28</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-sticky-mcp</loc><lastmod>2026-09-08</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-yakupemreyerli-firefly-mcp</loc><lastmod>2026-08-30</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-intellmedia-basecoat-ui-mcp</loc><lastmod>2026-09-27</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-linkwarden-mcp</loc><lastmod>2026-09-07</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-mailsai-mcp-server</loc><lastmod>2026-09-04</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-pexbot-mcp</loc><lastmod>2026-08-30</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-tabnas-mcp</loc><lastmod>2026-08-22</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-the-long-ride-engram</loc><lastmod>2026-08-11</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-openagenda-mcp</loc><lastmod>2026-07-20</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-stylekit-mcp</loc><lastmod>2026-09-06</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-tokor-desktop-commander</loc><lastmod>2026-08-10</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-tariff-resolver</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-t3ratech-market-pulse-mcp</loc><lastmod>2026-10-04</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-juanklagos-sdd-mcp</loc><lastmod>2026-08-25</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-metamuse-mcp</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-reelier</loc><lastmod>2026-08-10</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-domain-check-skills-mcp</loc><lastmod>2026-08-15</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-flightmaster-aviation-dast-mcp</loc><lastmod>2026-09-08</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-foundrole-ai-job-search-mcp</loc><lastmod>2026-09-01</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-omnifocus-mcp-enhanced</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-steam-games-mcp</loc><lastmod>2026-08-13</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-jp-payroll-mcp</loc><lastmod>2026-09-03</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-md-redline</loc><lastmod>2026-08-12</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-tuskcms-mcp</loc><lastmod>2026-09-14</lastmod><changefreq>weekly</changefreq></url>
@@ -159,6 +255,7 @@
   <url><loc>https://tashan.sh/capability/plugin-gabrielbarberini-laconic-laconic</loc><lastmod>2026-07-12</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-gachijoopging-gachijoopging-gachi</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-omni-alloydb-omni</loc><lastmod>2026-07-10</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/plugin-generous-corp-pulp-pulp</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-gobi-ai-gobi-cli-gobi</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-guillempuche-ai-agent-a11y-accessibility-reviewer-a11y-accessibility-reviewer</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-guinacio-claude-image-gen-media-pipeline</loc><lastmod>2026-08-02</lastmod><changefreq>weekly</changefreq></url>
@@ -189,11 +286,11 @@
   <url><loc>https://tashan.sh/capability/plugin-lousy-agents-skills-skill-reviewer</loc><lastmod>2026-11-05</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-lousy-agents-skills-spec-auditor</loc><lastmod>2026-11-05</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-lousy-agents-skills-triaging-pr-reviews</loc><lastmod>2026-11-05</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/plugin-manderse21-claude-powershell-lsp-powershell-lsp</loc><lastmod>2026-08-24</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-martinffx-atelier-atelier</loc><lastmod>2026-08-09</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-mckruz-claude-code-sdlc-claude-code-sdlc</loc><lastmod>2026-08-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-mistakeknot-tldr-swinton-tldr-swinton</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-mohibshaikh-clawvet-clawvet-guard</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/plugin-naniiluja-ccf-ccf</loc><lastmod>2026-08-02</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-naorsabag-openhop-openhop</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-neoflux-ai-corvio-agent-skills-corvio-workspace</loc><lastmod>2026-09-12</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-obra-the-elements-of-style-elements-of-style</loc><lastmod>2025-10-18</lastmod><changefreq>weekly</changefreq></url>
@@ -222,8 +319,8 @@
   <url><loc>https://tashan.sh/capability/plugin-xclouddev-xcloud-agent-skills-xcloud</loc><lastmod>2026-08-20</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-zoominfo-zoominfo-mcp-plugin-zoominfo</loc><lastmod>2026-07-21</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-google-cloud-gcloud-mcp</loc><lastmod>2026-01-05</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-claude-skills-library</loc><lastmod>2026-04-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-lark-project-mcp</loc><lastmod>2026-03-16</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-claude-skills-library</loc><lastmod>2026-04-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-triz-mcp</loc><lastmod>2026-08-18</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-weavatrix-online</loc><lastmod>2026-07-30</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-diagrams-so-mcp</loc><lastmod>2026-08-05</lastmod><changefreq>weekly</changefreq></url>
@@ -857,7 +954,6 @@
   <url><loc>https://tashan.sh/capability/pkg-ellmos-homebase-mcp</loc><lastmod>2026-08-25</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-guardbee-security-suite</loc><lastmod>2026-09-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-optimalai-optibot-mcp</loc><lastmod>2026-07-17</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-cellarion-mcp</loc><lastmod>2026-07-23</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-agmry</loc><lastmod>2026-09-07</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-flutter-lamp</loc><lastmod>2026-09-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-mobileproxy-mcp-server</loc><lastmod>2026-09-29</lastmod><changefreq>weekly</changefreq></url>
@@ -939,6 +1035,7 @@
   <url><loc>https://tashan.sh/capability/plugin-mkebiclioglu-formlabs-claude-skills-formlabs</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-morpho-org-morpho-skills-morpho-builder</loc><lastmod>2026-08-25</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-motlin-yepnope-yepnope</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/plugin-naniiluja-ccf-ccf</loc><lastmod>2026-08-02</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-noibu-ai-plugin-noibu</loc><lastmod>2026-07-13</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-northisup-skillz-guarded-worktrees</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-northisup-skillz-skillz</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq></url>
@@ -1016,6 +1113,7 @@
   <url><loc>https://tashan.sh/capability/pkg-hubspot-mcp-server</loc><lastmod>2025-06-18</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-roychri-mcp-server-asana</loc><lastmod>2026-03-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-notebooklm-mcp</loc><lastmod>2026-05-01</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-sigmacomputing-slack-mcp-server</loc><lastmod>2026-02-23</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-codex-mcp-server</loc><lastmod>2026-04-10</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-line-line-bot-mcp-server</loc><lastmod>2026-05-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-gitee-mcp-gitee</loc><lastmod>2026-04-23</lastmod><changefreq>weekly</changefreq></url>
@@ -1125,87 +1223,7 @@
   <url><loc>https://tashan.sh/capability/pkg-robinhood-for-agents</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-codey-cms-mcp</loc><lastmod>2026-09-04</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-smartipedia-mcp</loc><lastmod>2026-09-04</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-quality-control-plan-mcp</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-audiolabtools-mcp-server</loc><lastmod>2026-08-11</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-career-compass-mcp</loc><lastmod>2026-08-08</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-coalesce-transform-mcp</loc><lastmod>2026-07-03</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-mnemopay-sdk</loc><lastmod>2026-06-24</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-proctor-mcp</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-grok-faf-mcp</loc><lastmod>2026-07-01</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-wellknown-mcp</loc><lastmod>2026-09-09</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-blackwall-mcp</loc><lastmod>2026-07-14</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-kundali-chart-mcp</loc><lastmod>2026-07-26</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-conventions-mcp</loc><lastmod>2026-07-24</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-a2a-to-mcp</loc><lastmod>2026-09-06</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-opsdoctor-mcp</loc><lastmod>2026-09-09</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-useqr-mcp</loc><lastmod>2026-09-04</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-infytool-mcp</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-rubric-protocol-mcp-server</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-web2md-mcp-server</loc><lastmod>2026-08-05</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-thesmos-governance</loc><lastmod>2026-07-24</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-json-chamber-mcp</loc><lastmod>2026-09-14</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-vk-mcp-server</loc><lastmod>2026-07-26</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-altweb-context</loc><lastmod>2026-08-22</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-botwire-mcp</loc><lastmod>2026-08-07</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-codex-claude-bridge</loc><lastmod>2026-07-09</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-factura-luz-mcp</loc><lastmod>2026-09-11</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-sovseal-mcp-server</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-australian-law-mcp</loc><lastmod>2026-08-20</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-vidlens-mcp</loc><lastmod>2026-07-09</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-mikromcp</loc><lastmod>2026-07-21</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-neuromcp</loc><lastmod>2026-07-13</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-snopek-games-godai</loc><lastmod>2026-08-22</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-vasperamemory</loc><lastmod>2026-07-10</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-inavi-maps-mcp-server</loc><lastmod>2026-07-23</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-inscope</loc><lastmod>2026-07-10</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-agent-orchestrator-mcp-server</loc><lastmod>2026-07-06</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-coolftp</loc><lastmod>2026-09-11</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-mcp-memory-graph</loc><lastmod>2026-07-06</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-reddit-scraper-mcp</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-starwind-ui-mcp</loc><lastmod>2026-08-15</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-agentutility-mcp-compose</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-cryptoapis-io-mcp-address-latest</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-mcp-google-forms</loc><lastmod>2026-08-18</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-nagora-mcp</loc><lastmod>2026-09-11</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-stock-scanner-mcp</loc><lastmod>2026-07-04</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-ojodotso-mcp-server</loc><lastmod>2026-08-14</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-bruzethegreat-gsap-master-mcp-server</loc><lastmod>2025-07-26</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-cyanheads-openfoodfacts-mcp-server</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-domain-security-mcp-server</loc><lastmod>2026-09-11</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-oioxo-mcp</loc><lastmod>2026-07-13</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-mindstone-mcp-server-hubspot</loc><lastmod>2026-08-08</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-seo-geo-mcp-server</loc><lastmod>2026-09-11</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-cryptoapis-io-mcp-address-history</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-oilpriceapi-mcp</loc><lastmod>2026-07-19</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-pulsefeed-x402-mcp</loc><lastmod>2026-08-06</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-email-guard-mcp</loc><lastmod>2026-08-12</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-stellisoft-stellify-mcp</loc><lastmod>2026-07-08</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-cyanheads-federal-regulations-mcp-server</loc><lastmod>2026-08-10</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-genudo-mcp-client</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-roslyn-codelens-mcp</loc><lastmod>2026-08-14</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-myclaw-toolkit</loc><lastmod>2026-07-29</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-peekdev-mcp</loc><lastmod>2026-07-09</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-gitee-mcp</loc><lastmod>2026-09-11</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-line-oa-mcp-ultimate</loc><lastmod>2026-08-05</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-memory-industry</loc><lastmod>2026-09-11</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-openaeo-audit</loc><lastmod>2026-08-15</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-ainative-gtm-mcp</loc><lastmod>2026-08-11</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-cyanheads-bluesky-mcp-server</loc><lastmod>2026-07-31</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-ruvnet-ruview</loc><lastmod>2026-08-19</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-weeek-mcp</loc><lastmod>2026-08-20</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-gadgethumans-x402</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-peon-mem</loc><lastmod>2026-08-17</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-zype-com-mcp</loc><lastmod>2026-08-05</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-chamade-mcp-server</loc><lastmod>2026-07-23</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-claude-mcp-bridge</loc><lastmod>2026-08-03</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-cyanheads-faostat-mcp-server</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-mcptrustchecker</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-diemdesk-mcp</loc><lastmod>2026-08-30</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-solarisdk-mcp</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-thoughtproof-mcp</loc><lastmod>2026-08-18</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-zyno-io-zynohosting</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-backpow-mcp-server</loc><lastmod>2026-09-18</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-tokei-agent</loc><lastmod>2026-08-03</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-4lejandrito-cliferay-cliferay</loc><lastmod>2026-08-20</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-abusadat18-product-handbook-product-handbook</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-achatt89-keel-keel</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq></url>
@@ -1391,18 +1409,6 @@
   <url><loc>https://tashan.sh/capability/plugin-tofunori-puppet-puppet</loc><lastmod>2026-11-03</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-tomgranot-hubspot-admin-skills-hubspot-admin</loc><lastmod>2026-07-12</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-unblocked-skills-unblocked-skills</loc><lastmod>2026-07-20</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/plugin-waterdjiang-wattter-openskills-wtt-app-review-insights-skills</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/plugin-waterdjiang-wattter-openskills-wtt-auto-poster-skills</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/plugin-waterdjiang-wattter-openskills-wtt-course-pptx-builder-skills</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/plugin-waterdjiang-wattter-openskills-wtt-info-collector-skills</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/plugin-waterdjiang-wattter-openskills-wtt-llm-wiki-builder-skills</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/plugin-waterdjiang-wattter-openskills-wtt-magazine-deck-skills</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/plugin-waterdjiang-wattter-openskills-wtt-nine-comic-imagegen-skills</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/plugin-waterdjiang-wattter-openskills-wtt-post-geo-skills</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/plugin-waterdjiang-wattter-openskills-wtt-project-harness-generator-skills</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/plugin-waterdjiang-wattter-openskills-wtt-resume-screener-skills</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/plugin-waterdjiang-wattter-openskills-wtt-seo-geo-writer-skills</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/plugin-waterdjiang-wattter-openskills-wtt-trend-radar-skills</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-yagni-app-claude-plugins-yagni</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-yarikleto-claude-teacher-plugin-yarikleto-claude-teacher-plugin</loc><lastmod>2026-09-06</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-z2297-spec-loop-2-spec-loop-2-2-2</loc><lastmod>2026-11-23</lastmod><changefreq>weekly</changefreq></url>
@@ -1651,7 +1657,6 @@
   <url><loc>https://tashan.sh/capability/plugin-ashmanroonz-fractal-reality-circumpunct-ethics-virtues-plugin</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-brainit-consulting-dreamforgesoftwareagentskills-dreamforge-audit</loc><lastmod>2026-07-16</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-califio-skills-php-unserialize-audit</loc><lastmod>2026-04-30</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/plugin-charan-place-astra-mcp-astra</loc><lastmod>2026-09-06</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-conversiontools-agent-skills-conversiontools</loc><lastmod>2026-07-26</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-curtisthe-three-pillars-plugin-three-pillars</loc><lastmod>2026-07-20</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-danieljohnmorris-ilo-lang-ilo</loc><lastmod>2026-05-25</lastmod><changefreq>weekly</changefreq></url>
@@ -1697,6 +1702,7 @@
   <url><loc>https://tashan.sh/capability/plugin-aporthq-aport-agent-guardrails-aport-guardrails</loc><lastmod>2026-07-19</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-astravueorg-astravue-mcp-server-astravue</loc><lastmod>2026-06-09</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-b12io-b12-claude-plugin-b12-claude-plugin</loc><lastmod>2026-05-15</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/plugin-charan-place-astra-mcp-astra</loc><lastmod>2026-09-06</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-charlesjones-dev-claude-code-plugins-dev-ai-statusline</loc><lastmod>2026-07-16</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-chipkorvyn-strategy-consultant-strategy-consultant</loc><lastmod>2026-05-04</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-codeerhq-bricks-skills-bricks</loc><lastmod>2026-07-15</lastmod><changefreq>weekly</changefreq></url>
@@ -1799,13 +1805,11 @@
   <url><loc>https://tashan.sh/capability/plugin-clankercode-claude-inject-idle-time-idle-timing</loc><lastmod>2026-06-11</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-cookirui-claude-flow-claude-flow</loc><lastmod>2026-05-20</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-farshidghyasi-spec-engine-spec-engine</loc><lastmod>2026-04-14</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/plugin-fuuuuuuma-ai-second-brain-kit-ai-second-brain</loc><lastmod>2026-05-31</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-idiomaticrefactoring-lintconfig-lintconfig</loc><lastmod>2026-02-15</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-jokull-fjarmalalaesi-fjarmalalaesi</loc><lastmod>2026-07-03</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-kennethleungty-claude-music-claude-music</loc><lastmod>2026-04-12</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-kennethleungty-code-music-code-music</loc><lastmod>2026-04-12</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-marcosmarf27-tecjustica-tecjustica</loc><lastmod>2026-06-15</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/plugin-mickeyyaya-evolve-loop-evolve-loop</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-mubit-ai-claude-plugins-mubit-memory</loc><lastmod>2026-09-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-ncoevoet-claude-review-all-review-all</loc><lastmod>2026-06-24</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-oldyade-animated-sketch-diagram-animated-sketch-diagram</loc><lastmod>2026-07-15</lastmod><changefreq>weekly</changefreq></url>
@@ -1832,11 +1836,13 @@
   <url><loc>https://tashan.sh/capability/plugin-eclipseelips-recoil-recoil</loc><lastmod>2026-07-07</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-eric-tramel-arx-arx</loc><lastmod>2026-07-03</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-fomyio-claude-context-monitor-claude-context-monitor</loc><lastmod>2026-06-10</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/plugin-fuuuuuuma-ai-second-brain-kit-ai-second-brain</loc><lastmod>2026-05-31</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-hexsprite-claude-agents-md-agents-md</loc><lastmod>2026-07-15</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-jaan-mustafa-10x-team-10x-team</loc><lastmod>2026-07-03</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-keshrath-agent-knowledge-agent-knowledge</loc><lastmod>2026-04-21</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-marfoerst-the-pragmatic-pm-the-pragmatic-pm-toolkit</loc><lastmod>2026-07-09</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-mboss37-claude-launchpad-claude-launchpad</loc><lastmod>2026-07-08</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/plugin-mickeyyaya-evolve-loop-evolve-loop</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-mnzralee-claude-multi-agent-architecture-claude-multi-agent-architecture</loc><lastmod>2026-07-24</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-p-poss-dj-claude-dj-claude</loc><lastmod>2026-06-02</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/plugin-phact-p2claw-skill-p2claw</loc><lastmod>2026-07-13</lastmod><changefreq>weekly</changefreq></url>
@@ -2113,7 +2119,6 @@
   <url><loc>https://tashan.sh/capability/pkg-agoragentic-mcp</loc><lastmod>2026-07-23</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-valetkey</loc><lastmod>2026-08-25</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-theronap-cortex-mcp</loc><lastmod>2026-10-29</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-echelongraph-mcp</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-mcp-deepwiki</loc><lastmod>2026-11-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-wirecat-cli-memo</loc><lastmod>2026-11-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-supabase-mcp-server-postgrest</loc><lastmod>2026-11-17</lastmod><changefreq>weekly</changefreq></url>
@@ -2121,7 +2126,7 @@
   <url><loc>https://tashan.sh/capability/pkg-salesforce-pwa-kit-mcp</loc><lastmod>2026-07-13</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-bothpage-mcp</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-somewhere-tech-cli</loc><lastmod>2026-10-26</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/pkg-centrex</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-echelongraph-mcp</loc><lastmod>2026-12-14</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-reevesagents</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall-mcp</loc><lastmod>2026-12-16</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-cognium-ai-mcp-server</loc><lastmod>2026-10-08</lastmod><changefreq>weekly</changefreq></url>
@@ -2239,6 +2244,7 @@
   <url><loc>https://tashan.sh/capability/pkg-llmaudit-mcp</loc><lastmod>2026-08-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-mcp-memory-gateway</loc><lastmod>2026-04-06</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-sylphx-iris</loc><lastmod>2026-09-23</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/pkg-meshimize-mcp-server</loc><lastmod>2026-10-21</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-readystack-sepa-pain001-reject-lint</loc><lastmod>2026-09-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-pi-durabletask-mcp</loc><lastmod>2026-10-19</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/pkg-garl-protocol-mcp-server</loc><lastmod>2026-06-08</lastmod><changefreq>weekly</changefreq></url>
@@ -2508,8 +2514,6 @@
   <url><loc>https://tashan.sh/capability/skill-13eholder-api-and-interface-design</loc><lastmod>2026-08-15</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-1989v-init</loc><lastmod>2026-07-14</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-7xuanlu-verify</loc><lastmod>2026-09-30</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-aantriono82-changelog</loc><lastmod>2026-07-13</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-aantriono82-learn</loc><lastmod>2026-07-13</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-aaronkendell-design-review</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-aaronkendell-review</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-aaronontheweb-api-design</loc><lastmod>2026-07-03</lastmod><changefreq>weekly</changefreq></url>
@@ -2520,6 +2524,7 @@
   <url><loc>https://tashan.sh/capability/skill-adityaraj0421-design</loc><lastmod>2026-06-30</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-adobe-prototype</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-agent-sh-code-review</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-agentii-ai-plan</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-agentii-ai-synthesize</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-agilefreaks-code-review</loc><lastmod>2026-09-15</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-ai-screams-setup</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
@@ -2547,10 +2552,11 @@
   <url><loc>https://tashan.sh/capability/skill-amirbiron-code-review</loc><lastmod>2026-10-01</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-amirbiron-research</loc><lastmod>2026-10-01</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-amirbiron-tdd</loc><lastmod>2026-10-01</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-anthropics-analyze</loc><lastmod>2026-09-02</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-anthropics-brand-guidelines</loc><lastmod>2026-07-24</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-anthropics-frontend-design</loc><lastmod>2026-07-24</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-anthropics-verify</loc><lastmod>2026-08-25</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-anthropics-skill-creator</loc><lastmod>2026-07-24</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-anton-haskevych-spec</loc><lastmod>2026-09-08</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-antonio-de-santis-dev-design-system</loc><lastmod>2026-08-10</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-ao-cyber-systems-handoff</loc><lastmod>2026-11-09</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-ao-cyber-systems-help</loc><lastmod>2026-09-03</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-ao-cyber-systems-status</loc><lastmod>2026-11-09</lastmod><changefreq>weekly</changefreq></url>
@@ -2576,6 +2582,7 @@
   <url><loc>https://tashan.sh/capability/skill-backloghq-plan</loc><lastmod>2026-05-30</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-backloghq-spec</loc><lastmod>2026-05-30</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-baleen37-triage</loc><lastmod>2026-08-11</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-bardak1995-setup</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-bendusz-teach</loc><lastmod>2026-09-13</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-benschza-code-review</loc><lastmod>2026-03-31</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-bfollington-plan</loc><lastmod>2026-08-30</lastmod><changefreq>weekly</changefreq></url>
@@ -2586,12 +2593,15 @@
   <url><loc>https://tashan.sh/capability/skill-blyatiful1-media-optimization</loc><lastmod>2026-08-14</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-blyatiful1-server-actions</loc><lastmod>2026-08-14</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-blyatiful1-ship</loc><lastmod>2026-08-14</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-bmad-code-org-bmad-build</loc><lastmod>2026-09-27</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-bmad-code-org-bmad-build-auto</loc><lastmod>2026-09-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-bmad-code-org-bmad-create-story</loc><lastmod>2026-09-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-bmad-code-org-bmad-document-project</loc><lastmod>2026-09-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-bmad-code-org-bmad-generate-project-context</loc><lastmod>2026-09-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-bmvv1995-init</loc><lastmod>2026-08-25</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-bmvv1995-status</loc><lastmod>2026-08-25</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-boboegg-obsidian-cli</loc><lastmod>2026-04-04</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-borda-status</loc><lastmod>2026-12-11</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-borghei-domain-modeling</loc><lastmod>2026-07-21</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-bronsonai-release</loc><lastmod>2026-12-04</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-bryonjacob-audit</loc><lastmod>2026-08-27</lastmod><changefreq>weekly</changefreq></url>
@@ -2622,12 +2632,15 @@
   <url><loc>https://tashan.sh/capability/skill-cjus-init</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-cjus-triage</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-clawpage-init</loc><lastmod>2026-05-10</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-clockworklabs-release</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-clomia-commit</loc><lastmod>2026-07-26</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-clomia-plan</loc><lastmod>2026-07-26</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-cmevietnam-review</loc><lastmod>2026-09-25</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-columbia-university-school-of-the-arts-init</loc><lastmod>2026-09-24</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-comment-hq-code-review</loc><lastmod>2026-10-06</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-comol-handoff</loc><lastmod>2026-11-21</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-composiohq-artifacts-builder</loc><lastmod>2026-07-24</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-composiohq-competitive-ads-extractor</loc><lastmod>2026-07-24</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-cookirui-init</loc><lastmod>2026-05-20</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-copilotkit-chatgpt-app-builder</loc><lastmod>2026-09-23</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-copilotkit-react-core</loc><lastmod>2026-09-23</lastmod><changefreq>weekly</changefreq></url>
@@ -2637,19 +2650,19 @@
   <url><loc>https://tashan.sh/capability/skill-crisandrews-doctor</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-crisandrews-help</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-crisandrews-status</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-ctdes-domain-modeling</loc><lastmod>2026-11-07</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-ctdes-grilling</loc><lastmod>2026-11-07</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-ctdes-to-spec</loc><lastmod>2026-11-07</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-cuhk-geophysics-brand</loc><lastmod>2026-08-31</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-darian-deng-codebase-design</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-darian-deng-domain-modeling</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-darian-deng-research</loc><lastmod>2026-12-25</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-darkraise-handoff</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-darkraise-review</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-darkraise-status</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-darylmcd-update</loc><lastmod>2026-08-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-dashed-obsidian-bases</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-dashed-teach</loc><lastmod>2026-09-10</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-datoga-setup</loc><lastmod>2026-03-17</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-davekim917-orchestrate</loc><lastmod>2026-09-17</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-davekim917-test-audit</loc><lastmod>2026-10-05</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-davidesner-init</loc><lastmod>2026-12-15</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-daymade-peer-message</loc><lastmod>2026-08-23</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-dayvidpham-release</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-derogab-commit</loc><lastmod>2026-08-14</lastmod><changefreq>weekly</changefreq></url>
@@ -2707,8 +2720,9 @@
   <url><loc>https://tashan.sh/capability/skill-galando-grill-me</loc><lastmod>2026-07-25</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-gallop-systems-pr-review</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-garagon-ship</loc><lastmod>2026-06-15</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-gavin-gibson-ad-creative</loc><lastmod>2026-09-04</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-gavin-gibson-agent-browser</loc><lastmod>2026-09-04</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-gavin-gibson-dashboard</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-gavin-gibson-design-review</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-gener8v-audit</loc><lastmod>2026-08-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-gener8v-code-review</loc><lastmod>2026-08-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-gener8v-security-review</loc><lastmod>2026-08-27</lastmod><changefreq>weekly</changefreq></url>
@@ -2720,7 +2734,6 @@
   <url><loc>https://tashan.sh/capability/skill-getaero-io-linkedin-url-lookup</loc><lastmod>2026-08-05</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-getaero-io-niche-signal-discovery</loc><lastmod>2026-08-05</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-gethamster-qa</loc><lastmod>2026-09-03</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-gethamster-ship</loc><lastmod>2026-09-03</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-getsentry-code-review</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-gnh0-review</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-go-to-k-create-pr</loc><lastmod>2026-09-15</lastmod><changefreq>weekly</changefreq></url>
@@ -2732,7 +2745,6 @@
   <url><loc>https://tashan.sh/capability/skill-greglas75-review</loc><lastmod>2026-12-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-griddynamics-design</loc><lastmod>2026-08-25</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-griddynamics-security</loc><lastmod>2026-08-25</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-griddynamics-testing</loc><lastmod>2026-09-04</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-grpcer-init</loc><lastmod>2026-09-02</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-grpcer-recall</loc><lastmod>2026-12-06</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-gtapps-commit</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
@@ -2743,7 +2755,6 @@
   <url><loc>https://tashan.sh/capability/skill-handarbeit-research</loc><lastmod>2026-12-19</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-hassan-mohiddin-commit</loc><lastmod>2026-06-24</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-hec-ovi-research</loc><lastmod>2026-07-23</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-hegemonart-verify</loc><lastmod>2026-07-25</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-helderberto-build</loc><lastmod>2026-07-17</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-helderberto-plan</loc><lastmod>2026-07-17</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-hellotern-debug</loc><lastmod>2026-04-07</lastmod><changefreq>weekly</changefreq></url>
@@ -2784,6 +2795,7 @@
   <url><loc>https://tashan.sh/capability/skill-jasonrr-debug</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-jasonrr-setup</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-jburns24-commit</loc><lastmod>2026-07-26</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-jeffallan-code-reviewer</loc><lastmod>2026-05-20</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-jeffh-council</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-jellydn-code-review</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-jellydn-retro</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq></url>
@@ -2833,7 +2845,6 @@
   <url><loc>https://tashan.sh/capability/skill-kouko-init</loc><lastmod>2026-08-20</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-kouko-review</loc><lastmod>2026-08-20</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-kriangsak1416-ship</loc><lastmod>2026-09-16</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-kyle-mirich-triage</loc><lastmod>2026-08-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-kylesnowschwartz-verify</loc><lastmod>2026-08-05</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-langguard-ai-audit</loc><lastmod>2026-07-23</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-lask3802-status</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq></url>
@@ -2883,14 +2894,26 @@
   <url><loc>https://tashan.sh/capability/skill-mickeyyaya-research</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-millw14-status</loc><lastmod>2026-11-24</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-mistakeknot-agents</loc><lastmod>2026-08-14</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-mistakeknot-autoresearch</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-mistakeknot-autoresearch-multi</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-mistakeknot-beads-workflow</loc><lastmod>2026-09-02</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-mistakeknot-compound</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-mistakeknot-cuj-verification</loc><lastmod>2026-09-06</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-mistakeknot-deep-research</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-mistakeknot-design-analyze</loc><lastmod>2026-09-06</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-mistakeknot-diagnostic-maturation</loc><lastmod>2026-09-06</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-mistakeknot-interlearn</loc><lastmod>2026-07-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-mistakeknot-interstat-analyze</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-mistakeknot-interstat-cost</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-mistakeknot-interstat-report</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-mistakeknot-interstat-status</loc><lastmod>2026-09-19</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-mistakeknot-memory-tidy</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-mistakeknot-pressure</loc><lastmod>2026-09-25</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-mistakeknot-runtime-diagnostics</loc><lastmod>2026-09-06</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-mistakeknot-session-resume</loc><lastmod>2026-08-14</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-mistakeknot-session-search</loc><lastmod>2026-08-14</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-mistakeknot-skill</loc><lastmod>2026-08-03</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-mistakeknot-smoke-test-design</loc><lastmod>2026-09-06</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-mistakeknot-troubleshoot</loc><lastmod>2026-07-22</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-mohammed-abdelhady-plan</loc><lastmod>2026-07-26</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-monta-app-setup</loc><lastmod>2026-11-20</lastmod><changefreq>weekly</changefreq></url>
@@ -2916,12 +2939,10 @@
   <url><loc>https://tashan.sh/capability/skill-mulhamna-sprint-summary</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-mulhamna-watch</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-mulhamna-worklog</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-multica-ai-karpathy-guidelines</loc><lastmod>2026-04-20</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-mumega-com-status</loc><lastmod>2026-09-26</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-muon-m2-release</loc><lastmod>2026-08-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-muon-m2-review</loc><lastmod>2026-08-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-mvkrishna24-design</loc><lastmod>2026-06-30</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-mvkrishna24-design-system</loc><lastmod>2026-06-30</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-mvkrishna24-ui-ux-pro-max</loc><lastmod>2026-06-30</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-mylesmcook-orchestrate</loc><lastmod>2026-12-08</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-naimkatiman-grill-me</loc><lastmod>2026-08-14</lastmod><changefreq>weekly</changefreq></url>
@@ -2952,8 +2973,8 @@
   <url><loc>https://tashan.sh/capability/skill-oaustegard-orchestrating-agents</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-oaustegard-sampling-bluesky-zeitgeist</loc><lastmod>2026-11-30</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-obra-brainstorming</loc><lastmod>2026-07-24</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-obra-systematic-debugging</loc><lastmod>2026-07-24</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-obra-test-driven-development</loc><lastmod>2026-07-24</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-obra-verification-before-completion</loc><lastmod>2026-07-24</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-octavehq-audit</loc><lastmod>2026-08-20</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-octopusreview-code-review</loc><lastmod>2026-04-03</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-oduffy-delphi-review</loc><lastmod>2026-07-14</lastmod><changefreq>weekly</changefreq></url>
@@ -2965,6 +2986,7 @@
   <url><loc>https://tashan.sh/capability/skill-ololand-ai-setup</loc><lastmod>2026-07-26</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-omninode-ai-status</loc><lastmod>2026-09-07</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-onebrain-ai-learn</loc><lastmod>2026-08-28</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-opscrew-hub-speckit-taskstoissues</loc><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-orcait-co-update</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-orcaqubits-spree-security</loc><lastmod>2026-05-13</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-ory-doctor</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
@@ -2991,6 +3013,8 @@
   <url><loc>https://tashan.sh/capability/skill-phnx-labs-plan</loc><lastmod>2026-09-01</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-phnx-labs-review</loc><lastmod>2026-09-01</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-photostructure-review</loc><lastmod>2026-07-19</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-phuryn-code-review</loc><lastmod>2026-11-08</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-phuryn-retro</loc><lastmod>2026-07-03</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-plantgreytrees-design-review</loc><lastmod>2026-09-14</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-plastic-labs-status</loc><lastmod>2026-08-17</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-polaris-cloud-org-design-system</loc><lastmod>2026-09-18</lastmod><changefreq>weekly</changefreq></url>
@@ -2999,7 +3023,9 @@
   <url><loc>https://tashan.sh/capability/skill-psd401-plan</loc><lastmod>2026-09-24</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-psd401-research</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-pspdfkit-labs-nutrient-python-sdk</loc><lastmod>2026-09-05</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-pt-hieu-pr</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-pt-hieu-prototype</loc><lastmod>2026-10-04</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-pt-hieu-teach</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-pulumi-package-usage</loc><lastmod>2026-08-21</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-qhuang20-qa</loc><lastmod>2026-04-06</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-qwerfunch-status</loc><lastmod>2026-08-10</lastmod><changefreq>weekly</changefreq></url>
@@ -3013,7 +3039,6 @@
   <url><loc>https://tashan.sh/capability/skill-reddb-io-triage</loc><lastmod>2026-12-01</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-reevesc88-api-design</loc><lastmod>2026-08-17</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-reevesc88-deep-research</loc><lastmod>2026-11-10</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-reevesc88-tdd-workflow</loc><lastmod>2026-08-17</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-reissui-ship</loc><lastmod>2026-07-21</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-resolve-ai-oss-ask</loc><lastmod>2026-07-02</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-retroboot-audit</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq></url>
@@ -3024,7 +3049,6 @@
   <url><loc>https://tashan.sh/capability/skill-ricky-stevens-handoff</loc><lastmod>2026-06-26</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-rigintelligence-review</loc><lastmod>2026-07-06</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-ripplo-review</loc><lastmod>2026-07-28</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-rixmerz-testing</loc><lastmod>2026-08-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-robinslange-dream</loc><lastmod>2026-09-04</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-robinslange-verify</loc><lastmod>2026-11-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-rohitg00-handoff</loc><lastmod>2026-12-07</lastmod><changefreq>weekly</changefreq></url>
@@ -3094,7 +3118,6 @@
   <url><loc>https://tashan.sh/capability/skill-superset-sh-feedback</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-superset-sh-orchestrate</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-suxrobgm-release</loc><lastmod>2026-07-26</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-suxrobgm-verify</loc><lastmod>2026-07-26</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-szarkans-audit</loc><lastmod>2026-09-29</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-taehyunan-99-help</loc><lastmod>2026-04-25</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-tahircengiz-feedback</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq></url>
@@ -3105,7 +3128,6 @@
   <url><loc>https://tashan.sh/capability/skill-tansuasici-retro</loc><lastmod>2026-12-23</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-tarastsavolyk-release</loc><lastmod>2026-07-14</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-tarunccet-adr</loc><lastmod>2026-07-25</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-tarunccet-retro</loc><lastmod>2026-07-25</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-team-attention-review</loc><lastmod>2026-04-20</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-tellang-tfx-gemini</loc><lastmod>2026-07-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-terrylica-status</loc><lastmod>2026-08-07</lastmod><changefreq>weekly</changefreq></url>
@@ -3130,6 +3152,7 @@
   <url><loc>https://tashan.sh/capability/skill-toss-pr-review</loc><lastmod>2026-09-17</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-toss-release</loc><lastmod>2026-09-17</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-toverux-commit</loc><lastmod>2026-08-04</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-transaurus-copywriting</loc><lastmod>2026-03-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-transaurus-ui-ux-pro-max</loc><lastmod>2026-03-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-trevojan-team</loc><lastmod>2026-12-03</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-trojan0523-verify</loc><lastmod>2026-05-13</lastmod><changefreq>weekly</changefreq></url>
@@ -3143,7 +3166,6 @@
   <url><loc>https://tashan.sh/capability/skill-uk-agents-review</loc><lastmod>2026-05-31</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-uk-agents-status</loc><lastmod>2026-05-31</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-ulises-jeremias-review</loc><lastmod>2026-09-06</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-ulises-jeremias-unslop</loc><lastmod>2026-09-06</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-unju-ai-e2e-testing</loc><lastmod>2026-03-02</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-unju-ai-iterative-retrieval</loc><lastmod>2026-03-02</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-unju-ai-search-first</loc><lastmod>2026-03-02</lastmod><changefreq>weekly</changefreq></url>
@@ -3181,7 +3203,6 @@
   <url><loc>https://tashan.sh/capability/skill-ygongdev-verify</loc><lastmod>2026-03-11</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-yinanli1917-cloud-grill-me</loc><lastmod>2026-07-26</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-yohayetsion-plan</loc><lastmod>2026-07-07</lastmod><changefreq>weekly</changefreq></url>
-  <url><loc>https://tashan.sh/capability/skill-yoliani-unslop</loc><lastmod>2026-07-21</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-yonatangross-verify</loc><lastmod>2026-08-28</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-yoouyeon-grill-me</loc><lastmod>2026-11-26</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-youdotcom-oss-tdd</loc><lastmod>2026-07-23</lastmod><changefreq>weekly</changefreq></url>
@@ -3194,5 +3215,6 @@
   <url><loc>https://tashan.sh/capability/skill-zhizdev-init</loc><lastmod>2026-05-02</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-zjykzj-release</loc><lastmod>2026-08-31</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-zot24-agent-browser</loc><lastmod>2026-12-10</lastmod><changefreq>weekly</changefreq></url>
+  <url><loc>https://tashan.sh/capability/skill-zy-ang-handoff</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq></url>
   <url><loc>https://tashan.sh/capability/skill-zyaoj-review</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq></url>
 </urlset>

@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 82 | 25k/wk | active |
+| 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 86 | 24k/wk | active |
 | 2 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-cli-firecrawl.html) | 53 | 542 ★ | active |
 | 3 | [Openweb](https://tashan.sh/capability/plugin-openweb-org-openweb-openweb.html) | 41 | 35 ★ | abandoned |
 | 4 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 37 | 6 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Ainative Browser](https://tashan.sh/capability/pkg-ainative-browser-mcp.html) | 38 | 219/wk | active |
 | 40 | [Scrapeunblocker](https://tashan.sh/capability/pkg-scrapeunblocker-mcp.html) | 38 | 205/wk | active |
 
-Showing the top 40 of 94. The full ranked shelf is at https://tashan.sh/task/web-scraping.html.
+Showing the top 40 of 95. The full ranked shelf is at https://tashan.sh/task/web-scraping.html.
 
 ## What these numbers are not
 

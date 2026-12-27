@@ -4,17 +4,17 @@ Canonical: https://tashan.sh/learn/mcp-supply-chain-watch
 Measured: 2026-12-27
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** Across **7,489** security-scanned MCP packages in tashan’s nightly index, **4,627 (61.8%)** publish without npm CI build provenance, **360 (4.8%)** execute a lifecycle script during `npm install`, and **584** reach remote content. Every count below is derived nightly from public npm and OSV metadata.
+> **Quick answer.** Across **7,543** security-scanned MCP packages in tashan’s nightly index, **4,643 (61.6%)** publish without npm CI build provenance, **355 (4.7%)** execute a lifecycle script during `npm install`, and **586** reach remote content. Every count below is derived nightly from public npm and OSV metadata.
 
 ## What does the latest nightly scan show?
 
 | Signal | Packages | Share |
 | --- | --- | --- |
-| Security-scanned npm packages | 7,489 | of 13,683 |
-| No CI build provenance (dist.attestations) | 4,627 | 61.8% |
-| Published with CI build provenance | 2,862 | 38.2% |
-| Run an install-time script (postinstall / preinstall) | 360 | 4.8% |
-| Fetch or serve remote content | 584 | 7.8% |
+| Security-scanned npm packages | 7,543 | of 13,690 |
+| No CI build provenance (dist.attestations) | 4,643 | 61.6% |
+| Published with CI build provenance | 2,900 | 38.4% |
+| Run an install-time script (postinstall / preinstall) | 355 | 4.7% |
+| Fetch or serve remote content | 586 | 7.8% |
 | Known OSV advisories at latest release | 0 | latest |
 
 An install script or missing attestation is not proof of malice. It marks where code runs automatically or lacks a verifiable link to source.
@@ -40,8 +40,8 @@ Running `npx -y
 | @hasna/todos | 64,808 | node postinstall.js | dossier |
 | @tacticlaunch/mcp-linear | 49,544 | node -e "try { require('fs').chmodSync('./dist/index.... | dossier |
 | @meta-quest/metavr | 46,917 | node postinstall.js | dossier |
+| loki-mode | 44,586 | node bin/loki-postinstall.js \|\| exit 0 | dossier |
 | agnix | 35,723 | node install.js | dossier |
-| @bike4mind/cli | 29,372 | node -e "try { require('better-sqlite3') } catch (e) ... | dossier |
 
 Many hooks are benign, such as setting executable bits or downloading platform binaries. Inspect the exact command in each dossier before approving it on a developer laptop.
 
@@ -51,13 +51,13 @@ tashan extracts declared capability reach from package metadata and tool schemas
 
 | Surface | Packages | Share |
 | --- | --- | --- |
-| credentials | 456 | 6.1% |
-| network | 416 | 5.6% |
-| database | 266 | 3.6% |
-| browser | 200 | 2.7% |
-| filesystem | 173 | 2.3% |
-| shell | 76 | 1.0% |
-| cloud | 42 | 0.6% |
+| credentials | 454 | 6.0% |
+| network | 416 | 5.5% |
+| database | 264 | 3.5% |
+| browser | 204 | 2.7% |
+| filesystem | 174 | 2.3% |
+| shell | 75 | 1.0% |
+| cloud | 41 | 0.5% |
 
 ## How can I audit my config locally or in pull requests?
 

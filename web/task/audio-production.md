@@ -11,15 +11,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Chamade](https://tashan.sh/capability/pkg-chamade-mcp-server.html) | 38 | 116/wk | active |
-| 2 | [Paxalabs](https://tashan.sh/capability/pkg-paxalabs-mcp.html) | 46 | 253/wk | active |
-| 3 | [GlianaAI](https://tashan.sh/capability/pkg-gliana-ai-mcp.html) | 41 | 239/wk | active |
-| 4 | [Goldbean](https://tashan.sh/capability/pkg-goldbean-mcp.html) | 39 | 130/wk | active |
-| 5 | [Neurolink](https://tashan.sh/capability/pkg-juspay-neurolink.html) | 83 | 26k/wk | active |
-| 6 | [Transloadit Media Processing](https://tashan.sh/capability/pkg-transloadit-mcp-server.html) | 77 | 3k/wk | active |
-| 7 | [Kolbo](https://tashan.sh/capability/pkg-kolbo-mcp.html) | 74 | 13k/wk | active |
+| 1 | [Paxalabs](https://tashan.sh/capability/pkg-paxalabs-mcp.html) | 46 | 253/wk | active |
+| 2 | [GlianaAI](https://tashan.sh/capability/pkg-gliana-ai-mcp.html) | 41 | 239/wk | active |
+| 3 | [Goldbean](https://tashan.sh/capability/pkg-goldbean-mcp.html) | 39 | 130/wk | active |
+| 4 | [Neurolink](https://tashan.sh/capability/pkg-juspay-neurolink.html) | 83 | 26k/wk | active |
+| 5 | [Transloadit Media Processing](https://tashan.sh/capability/pkg-transloadit-mcp-server.html) | 77 | 3k/wk | active |
+| 6 | [Kolbo](https://tashan.sh/capability/pkg-kolbo-mcp.html) | 74 | 13k/wk | active |
+| 7 | [Supercollider Headless](https://tashan.sh/capability/pkg-supercollider-headless-mcp.html) | 70 | 3k/wk | active |
 | 8 | [Tooldrawer](https://tashan.sh/capability/pkg-tooldrawer.html) | 70 | 3k/wk | active |
-| 9 | [Supercollider Headless](https://tashan.sh/capability/pkg-supercollider-headless-mcp.html) | 70 | 3k/wk | active |
+| 9 | [Oscilla](https://tashan.sh/capability/pkg-oscilla-mcp.html) | 69 | 2k/wk | active |
 | 10 | [Audio](https://tashan.sh/capability/pkg-audio.html) | 69 | 458/wk | active |
 | 11 | [Cutpro](https://tashan.sh/capability/pkg-cutpro-mcp.html) | 67 | 1k/wk | active |
 | 12 | [Gruntkit](https://tashan.sh/capability/pkg-gruntkit.html) | 66 | 1k/wk | active |

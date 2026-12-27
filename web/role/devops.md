@@ -16,7 +16,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Self-Hosted Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 80 | 13k/wk | active |
+| 1 | [Self-Hosted Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 80 | 12k/wk | active |
 | 2 | [Argocd](https://tashan.sh/capability/pkg-argocd-mcp.html) | 68 | 15k/wk | active |
 | 3 | [Vercel · vercel](https://tashan.sh/capability/plugin-vercel-vercel-plugin-vercel.html) | 56 | 246 ★ | active |
 | 4 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 48 | 41 ★ | active |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Iris · iris-eval](https://tashan.sh/capability/plugin-iris-eval-mcp-server-iris.html) | 33 | 8 ★ | active |
 | 40 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 32 | 45 ★ | active |
 
-Showing the top 40 of 279. The full ranked shelf is at https://tashan.sh/role/devops.html.
+Showing the top 40 of 280. The full ranked shelf is at https://tashan.sh/role/devops.html.
 
 ## What these numbers are not
 

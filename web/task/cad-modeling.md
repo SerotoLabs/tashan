@@ -14,21 +14,22 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Cad](https://tashan.sh/capability/plugin-earthtojake-text-to-cad-cad.html) | 64 | 11k ★ | active |
 | 2 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 44 | 284 ★ | active |
 | 3 | [Rocketsmith](https://tashan.sh/capability/plugin-ppak10-rocketsmith-rocketsmith.html) | 34 | 18 ★ | abandoned |
-| 4 | [Classcad](https://tashan.sh/capability/pkg-classcad-mcp.html) | 66 | 299/wk | active |
-| 5 | [Bitbybit CAD](https://tashan.sh/capability/pkg-bitbybit-dev-mcp.html) | 64 | 638/wk | active |
-| 6 | [Outprinted](https://tashan.sh/capability/pkg-outprinted.html) | 62 | 733/wk | active |
-| 7 | [Claykit](https://tashan.sh/capability/pkg-claykit.html) | 60 | 746/wk | active |
-| 8 | [Polykitchen](https://tashan.sh/capability/pkg-polykitchen-mcp.html) | 57 | 371/wk | active |
-| 9 | [Partspec](https://tashan.sh/capability/pkg-partspec-mcp.html) | 56 | 371/wk | active |
-| 10 | [Turnery](https://tashan.sh/capability/pkg-turnery-mcp.html) | 55 | 425/wk | active |
-| 11 | [Techdrawai](https://tashan.sh/capability/pkg-techdrawai-mcp.html) | 54 | 308/wk | active |
-| 12 | [AGOS Local Universal File Converter](https://tashan.sh/capability/pkg-agos-convert-mcp.html) | 52 | 165/wk | active |
-| 13 | [Surfcad](https://tashan.sh/capability/pkg-surfcad-mcp.html) | 51 | 144/wk | active |
-| 14 | [Document Svg](https://tashan.sh/capability/plugin-ryusui-hiro-document-svg-document-svg.html) | 44 | 2 ★ | active |
-| 15 | [Onshape](https://tashan.sh/capability/pkg-gpambrozio-onshape-mcp.html) | 44 | 355/wk | active |
-| 16 | [Shapeitup](https://tashan.sh/capability/pkg-shapeitup-mcp-server.html) | 41 | 99/wk | active |
-| 17 | [Onshape · altendky](https://tashan.sh/capability/pkg-onshape-mcp.html) | 40 | 307/wk | active |
-| 18 | [Zelpi](https://tashan.sh/capability/pkg-zelpi.html) | 39 | 138/wk | active |
+| 4 | [Hyperseven Cad](https://tashan.sh/capability/pkg-hyperseven-cad.html) | 66 | 1k/wk | active |
+| 5 | [Classcad](https://tashan.sh/capability/pkg-classcad-mcp.html) | 66 | 299/wk | active |
+| 6 | [Bitbybit CAD](https://tashan.sh/capability/pkg-bitbybit-dev-mcp.html) | 64 | 638/wk | active |
+| 7 | [Outprinted](https://tashan.sh/capability/pkg-outprinted.html) | 62 | 733/wk | active |
+| 8 | [Claykit](https://tashan.sh/capability/pkg-claykit.html) | 60 | 746/wk | active |
+| 9 | [Polykitchen](https://tashan.sh/capability/pkg-polykitchen-mcp.html) | 57 | 371/wk | active |
+| 10 | [Partspec](https://tashan.sh/capability/pkg-partspec-mcp.html) | 56 | 371/wk | active |
+| 11 | [Turnery](https://tashan.sh/capability/pkg-turnery-mcp.html) | 55 | 425/wk | active |
+| 12 | [Techdrawai](https://tashan.sh/capability/pkg-techdrawai-mcp.html) | 54 | 308/wk | active |
+| 13 | [AGOS Local Universal File Converter](https://tashan.sh/capability/pkg-agos-convert-mcp.html) | 52 | 165/wk | active |
+| 14 | [Surfcad](https://tashan.sh/capability/pkg-surfcad-mcp.html) | 51 | 144/wk | active |
+| 15 | [Document Svg](https://tashan.sh/capability/plugin-ryusui-hiro-document-svg-document-svg.html) | 44 | 2 ★ | active |
+| 16 | [Onshape](https://tashan.sh/capability/pkg-gpambrozio-onshape-mcp.html) | 44 | 355/wk | active |
+| 17 | [Shapeitup](https://tashan.sh/capability/pkg-shapeitup-mcp-server.html) | 41 | 99/wk | active |
+| 18 | [Onshape · altendky](https://tashan.sh/capability/pkg-onshape-mcp.html) | 40 | 307/wk | active |
+| 19 | [Zelpi](https://tashan.sh/capability/pkg-zelpi.html) | 39 | 138/wk | active |
 
 ## What these numbers are not
 

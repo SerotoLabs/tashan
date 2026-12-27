@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Aitokenmaxxing](https://tashan.sh/capability/pkg-aitokenmaxxing.html) | 62 | 987/wk | active |
 | 40 | [Compress Token](https://tashan.sh/capability/pkg-compress-token.html) | 62 | 597/wk | active |
 
-Showing the top 40 of 91. The full ranked shelf is at https://tashan.sh/task/prompt-engineering.html.
+Showing the top 40 of 90. The full ranked shelf is at https://tashan.sh/task/prompt-engineering.html.
 
 ## What these numbers are not
 

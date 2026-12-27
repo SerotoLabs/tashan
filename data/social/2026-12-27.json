@@ -1,9 +1,9 @@
 {
- "subject": "pkg:@pandacss/mcp",
+ "subject": "pkg:@netlify/mcp",
  "kind": "ownership_changed",
- "x": "Pandacss changed.\n\nMeasured 2026-12-27. https://tashan.sh/capability/pkg-pandacss-mcp",
- "threads": "Pandacss changed.\n\nPin the version you have audited and read the next release's diff before taking it.\n\nMeasured 2026-12-27 from public evidence, free to check: https://tashan.sh/capability/pkg-pandacss-mcp",
- "farcaster": "Pandacss changed.\n\nPin the version you have audited and read the next release's diff before taking it.\n\nMeasured 2026-12-27 from public evidence, free to check: https://tashan.sh/capability/pkg-pandacss-mcp",
+ "x": "Netlify changed.\n\nMeasured 2026-12-27. https://tashan.sh/capability/pkg-netlify-mcp",
+ "threads": "Netlify changed.\n\nPin the version you have audited and read the next release's diff before taking it.\n\nMeasured 2026-12-27 from public evidence, free to check: https://tashan.sh/capability/pkg-netlify-mcp",
+ "farcaster": "Netlify changed.\n\nPin the version you have audited and read the next release's diff before taking it.\n\nMeasured 2026-12-27 from public evidence, free to check: https://tashan.sh/capability/pkg-netlify-mcp",
  "day": "2026-12-27",
  "status": "draft"
 }

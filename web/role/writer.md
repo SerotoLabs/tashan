@@ -30,8 +30,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Docusaurus Plugin](https://tashan.sh/capability/pkg-docusaurus-plugin-mcp-server.html) | 68 | 9k/wk | active |
 | 13 | [Imqueue](https://tashan.sh/capability/pkg-imqueue-mcp.html) | 54 | 315/wk | active |
 | 14 | [Sanity](https://tashan.sh/capability/plugin-sanity-io-agent-toolkit-sanity.html) | 53 | 168 ★ | active |
-| 15 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 49 | 137 ★ | active |
-| 16 | [Claude Blog](https://tashan.sh/capability/plugin-agricidaniel-claude-blog-claude-blog.html) | 49 | 1k ★ | active |
+| 15 | [Claude Blog](https://tashan.sh/capability/plugin-agricidaniel-claude-blog-claude-blog.html) | 49 | 1k ★ | active |
+| 16 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 48 | 137 ★ | active |
 | 17 | [Gogcli MCP Sheets](https://tashan.sh/capability/pkg-gogcli-mcp-sheets.html) | 47 | 212/wk | active |
 | 18 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 47 | 167 ★ | active |
 | 19 | [Officecli](https://tashan.sh/capability/plugin-officecli-officecli-skills-officecli.html) | 45 | 72 ★ | stable |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Repomix](https://tashan.sh/capability/pkg-repomix.html) | 74 | 194k/wk | active |
 | 40 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 73 | 8k/wk | active |
 
-Showing the top 40 of 242. The full ranked shelf is at https://tashan.sh/role/writer.html.
+Showing the top 40 of 245. The full ranked shelf is at https://tashan.sh/role/writer.html.
 
 ## What these numbers are not
 

@@ -15,11 +15,11 @@ Ranked by the tashan score
 | 2 | [Cloudbase](https://tashan.sh/capability/pkg-cloudbase-cloudbase-mcp.html) | 85 | 19k/wk | active |
 | 3 | [Linux X64](https://tashan.sh/capability/pkg-azure-mcp-linux-x64.html) | 85 | 85k/wk | active |
 | 4 | [Azure](https://tashan.sh/capability/pkg-azure-mcp.html) | 84 | 226k/wk | active |
-| 5 | [Win32 X64](https://tashan.sh/capability/pkg-azure-mcp-win32-x64.html) | 84 | 134k/wk | active |
-| 6 | [Kubernetes · Flux159](https://tashan.sh/capability/pkg-mcp-server-kubernetes.html) | 83 | 15k/wk | active |
-| 7 | [Azure Devops](https://tashan.sh/capability/pkg-azure-devops-mcp.html) | 83 | 143k/wk | active |
-| 8 | [Spacefast](https://tashan.sh/capability/pkg-spacefast-mcp.html) | 83 | 35k/wk | active |
-| 9 | [Netlify](https://tashan.sh/capability/pkg-netlify-mcp.html) | 81 | 77k/wk | active |
+| 5 | [Netlify](https://tashan.sh/capability/pkg-netlify-mcp.html) | 84 | 157k/wk | active |
+| 6 | [Win32 X64](https://tashan.sh/capability/pkg-azure-mcp-win32-x64.html) | 84 | 134k/wk | active |
+| 7 | [Kubernetes · Flux159](https://tashan.sh/capability/pkg-mcp-server-kubernetes.html) | 83 | 15k/wk | active |
+| 8 | [Azure Devops](https://tashan.sh/capability/pkg-azure-devops-mcp.html) | 83 | 143k/wk | active |
+| 9 | [Spacefast](https://tashan.sh/capability/pkg-spacefast-mcp.html) | 83 | 35k/wk | active |
 | 10 | [E2e](https://tashan.sh/capability/pkg-e2e.html) | 80 | 1.6m/wk | active |
 | 11 | [Darwin Arm64](https://tashan.sh/capability/pkg-azure-mcp-darwin-arm64.html) | 80 | 14k/wk | active |
 | 12 | [Spacefast · spacefast](https://tashan.sh/capability/pkg-spacefast.html) | 77 | 15k/wk | active |
@@ -52,7 +52,7 @@ Ranked by the tashan score
 | 39 | [Atto Marketplace](https://tashan.sh/capability/pkg-attocash-marketplace-mcp.html) | 69 | 1k/wk | active |
 | 40 | [One](https://tashan.sh/capability/pkg-noodleseed-one.html) | 69 | 773/wk | active |
 
-Showing the top 40 of 342. The full ranked shelf is at https://tashan.sh/category/cloud.html.
+Showing the top 40 of 343. The full ranked shelf is at https://tashan.sh/category/cloud.html.
 
 ## What these numbers are not
 

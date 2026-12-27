@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Loki Mode](https://tashan.sh/capability/pkg-loki-mode.html) | 76 | 24k/wk | active |
+| 1 | [Loki Mode](https://tashan.sh/capability/pkg-loki-mode.html) | 78 | 45k/wk | active |
 | 2 | [Agent Afk](https://tashan.sh/capability/pkg-agent-afk.html) | 73 | 7k/wk | active |
 | 3 | [Adcp Client](https://tashan.sh/capability/plugin-adcontextprotocol-adcp-client-adcp-client.html) | 44 | 18 ★ | active |
 | 4 | [Inkbox](https://tashan.sh/capability/plugin-inkbox-ai-inkbox-inkbox.html) | 43 | 33 ★ | active |
@@ -23,7 +23,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 32 | 27 ★ | active |
 | 11 | [Handler](https://tashan.sh/capability/pkg-mcp-handler.html) | 85 | 2m/wk | active |
 | 12 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 84 | 2.1m/wk | active |
-| 13 | [Use](https://tashan.sh/capability/pkg-mcp-use.html) | 84 | 51k/wk | active |
+| 13 | [Use](https://tashan.sh/capability/pkg-mcp-use.html) | 84 | 48k/wk | active |
 | 14 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 76 | 34k/wk | active |
 | 15 | [Keryx](https://tashan.sh/capability/pkg-keryx.html) | 70 | 4k/wk | active |
 | 16 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 68 | 62k ★ | active |

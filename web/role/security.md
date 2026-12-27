@@ -10,13 +10,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 ## The short answer
 
 - **Security review** — [Js Reverse](https://tashan.sh/capability/pkg-js-reverse-mcp.html) · tashan score 69
-- **Regulatory compliance** — [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) · tashan score 73
+- **Regulatory compliance** — [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) · tashan score 76
 
 ## Ranked
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 73 | 11k/wk | active |
+| 1 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 76 | 22k/wk | active |
 | 2 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 48 | 41 ★ | active |
 | 3 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 48 | 363/wk | active |
 | 4 | [Openstates](https://tashan.sh/capability/pkg-cyanheads-openstates-mcp-server.html) | 46 | 317/wk | active |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 43 | 37 ★ | active |
 | 40 | [Fresh Eyes Review](https://tashan.sh/capability/plugin-2389-research-claude-plugins-fresh-eyes-review.html) | 42 | 1 marketplaces | — |
 
-Showing the top 40 of 180. The full ranked shelf is at https://tashan.sh/role/security.html.
+Showing the top 40 of 177. The full ranked shelf is at https://tashan.sh/role/security.html.
 
 ## What these numbers are not
 

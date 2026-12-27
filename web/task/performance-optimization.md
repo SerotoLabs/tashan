@@ -17,7 +17,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Proof Pr](https://tashan.sh/capability/pkg-montbaga-proof-pr.html) | 63 | 901/wk | active |
 | 5 | [Lighthouse](https://tashan.sh/capability/pkg-lighthouse-mcp.html) | 62 | 1k/wk | active |
 | 6 | [Javaperf](https://tashan.sh/capability/pkg-javaperf.html) | 52 | 120/wk | active |
-| 7 | [Lighthouse · danielsogl](https://tashan.sh/capability/pkg-danielsogl-lighthouse-mcp.html) | 50 | 2k/wk | active |
+| 7 | [Lighthouse · danielsogl](https://tashan.sh/capability/pkg-danielsogl-lighthouse-mcp.html) | 51 | 2k/wk | active |
 | 8 | [Jprofiler](https://tashan.sh/capability/pkg-ej-technologies-jprofiler-mcp.html) | 47 | 234/wk | active |
 | 9 | [Prodcheck · FarzamHabibi](https://tashan.sh/capability/pkg-prodcheck.html) | 46 | 282/wk | active |
 | 10 | [Perfonext Profiler](https://tashan.sh/capability/pkg-perfonext-profiler-mcp.html) | 46 | 275/wk | active |

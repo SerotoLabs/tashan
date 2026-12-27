@@ -9,12 +9,132 @@
   <author><name>tashan</name><uri>https://tashan.sh</uri></author>
   <rights>CC BY 4.0 — attribute tashan (tashan.sh).</rights>
   <entry>
+    <title>Netlify — @netlify/mcp has a different set of npm maintainers than it did</title>
+    <link href="https://tashan.sh/capability/pkg-netlify-mcp.html"/>
+    <id>https://tashan.sh/capability/pkg-netlify-mcp.html#ownership_changed-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="ownership_changed"/>
+    <summary>Who can publish this package changed — the classic supply-chain handoff, and invisible to a maintainer count that did not move.  Pin the version you have audited and read the next release&#x27;s diff before taking it.</summary>
+  </entry>
+  <entry>
     <title>Pandacss — @pandacss/mcp has a different set of npm maintainers than it did</title>
     <link href="https://tashan.sh/capability/pkg-pandacss-mcp.html"/>
     <id>https://tashan.sh/capability/pkg-pandacss-mcp.html#ownership_changed-2026-12-27</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <category term="ownership_changed"/>
     <summary>Who can publish this package changed — the classic supply-chain handoff, and invisible to a maintainer count that did not move.  Pin the version you have audited and read the next release&#x27;s diff before taking it.</summary>
+  </entry>
+  <entry>
+    <title>Autoresearch · mistakeknot — the author of autoresearch has declared it unmaintained</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-autoresearch.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-autoresearch.html#declared_unmaintained-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="declared_unmaintained"/>
+    <summary>Nobody is going to fix the next problem with this, including a security one.  Plan a replacement. The dossier links what else does this work.</summary>
+  </entry>
+  <entry>
+    <title>Autoresearch Multi — the author of autoresearch-multi has declared it unmaintained</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-autoresearch-multi.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-autoresearch-multi.html#declared_unmaintained-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="declared_unmaintained"/>
+    <summary>Nobody is going to fix the next problem with this, including a security one.  Plan a replacement. The dossier links what else does this work.</summary>
+  </entry>
+  <entry>
+    <title>Beads Workflow — the author of beads-workflow has declared it unmaintained</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-beads-workflow.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-beads-workflow.html#declared_unmaintained-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="declared_unmaintained"/>
+    <summary>Nobody is going to fix the next problem with this, including a security one.  Plan a replacement. The dossier links what else does this work.</summary>
+  </entry>
+  <entry>
+    <title>Bmad Build — the author of bmad-build has declared it unmaintained</title>
+    <link href="https://tashan.sh/capability/skill-bmad-code-org-bmad-build.html"/>
+    <id>https://tashan.sh/capability/skill-bmad-code-org-bmad-build.html#declared_unmaintained-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="declared_unmaintained"/>
+    <summary>Nobody is going to fix the next problem with this, including a security one.  Plan a replacement. The dossier links what else does this work.</summary>
+  </entry>
+  <entry>
+    <title>Bmad Build Auto — the author of bmad-build-auto has declared it unmaintained</title>
+    <link href="https://tashan.sh/capability/skill-bmad-code-org-bmad-build-auto.html"/>
+    <id>https://tashan.sh/capability/skill-bmad-code-org-bmad-build-auto.html#declared_unmaintained-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="declared_unmaintained"/>
+    <summary>Nobody is going to fix the next problem with this, including a security one.  Plan a replacement. The dossier links what else does this work.</summary>
+  </entry>
+  <entry>
+    <title>Compound · mistakeknot — the author of compound has declared it unmaintained</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-compound.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-compound.html#declared_unmaintained-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="declared_unmaintained"/>
+    <summary>Nobody is going to fix the next problem with this, including a security one.  Plan a replacement. The dossier links what else does this work.</summary>
+  </entry>
+  <entry>
+    <title>Cuj Verification — the author of cuj-verification has declared it unmaintained</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-cuj-verification.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-cuj-verification.html#declared_unmaintained-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="declared_unmaintained"/>
+    <summary>Nobody is going to fix the next problem with this, including a security one.  Plan a replacement. The dossier links what else does this work.</summary>
+  </entry>
+  <entry>
+    <title>Design Analyze — the author of design-analyze has declared it unmaintained</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-design-analyze.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-design-analyze.html#declared_unmaintained-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="declared_unmaintained"/>
+    <summary>Nobody is going to fix the next problem with this, including a security one.  Plan a replacement. The dossier links what else does this work.</summary>
+  </entry>
+  <entry>
+    <title>Diagnostic Maturation — the author of diagnostic-maturation has declared it unmaintained</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-diagnostic-maturation.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-diagnostic-maturation.html#declared_unmaintained-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="declared_unmaintained"/>
+    <summary>Nobody is going to fix the next problem with this, including a security one.  Plan a replacement. The dossier links what else does this work.</summary>
+  </entry>
+  <entry>
+    <title>Interlearn — the author of interlearn has declared it unmaintained</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-interlearn.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-interlearn.html#declared_unmaintained-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="declared_unmaintained"/>
+    <summary>Nobody is going to fix the next problem with this, including a security one.  Plan a replacement. The dossier links what else does this work.</summary>
+  </entry>
+  <entry>
+    <title>Pressure — the author of pressure has declared it unmaintained</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-pressure.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-pressure.html#declared_unmaintained-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="declared_unmaintained"/>
+    <summary>Nobody is going to fix the next problem with this, including a security one.  Plan a replacement. The dossier links what else does this work.</summary>
+  </entry>
+  <entry>
+    <title>Runtime Diagnostics — the author of runtime-diagnostics has declared it unmaintained</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-runtime-diagnostics.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-runtime-diagnostics.html#declared_unmaintained-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="declared_unmaintained"/>
+    <summary>Nobody is going to fix the next problem with this, including a security one.  Plan a replacement. The dossier links what else does this work.</summary>
+  </entry>
+  <entry>
+    <title>Skill · mistakeknot — the author of skill has declared it unmaintained</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-skill.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-skill.html#declared_unmaintained-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="declared_unmaintained"/>
+    <summary>Nobody is going to fix the next problem with this, including a security one.  Plan a replacement. The dossier links what else does this work.</summary>
+  </entry>
+  <entry>
+    <title>Smoke Test Design — the author of smoke-test-design has declared it unmaintained</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-smoke-test-design.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-smoke-test-design.html#declared_unmaintained-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="declared_unmaintained"/>
+    <summary>Nobody is going to fix the next problem with this, including a security one.  Plan a replacement. The dossier links what else does this work.</summary>
   </entry>
   <entry>
     <title>Openweb — openweb now reads as abandoned, was active</title>
@@ -49,6 +169,126 @@
     <summary>Upkeep signals stopped, under enough issue pressure that it is not merely finished.  Check whether an alternative is better maintained before you depend on it further.</summary>
   </entry>
   <entry>
+    <title>Autoresearch · mistakeknot — autoresearch now reads as abandoned, was active</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-autoresearch.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-autoresearch.html#abandoned-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="abandoned"/>
+    <summary>Upkeep signals stopped, under enough issue pressure that it is not merely finished.  Check whether an alternative is better maintained before you depend on it further.</summary>
+  </entry>
+  <entry>
+    <title>Autoresearch Multi — autoresearch-multi now reads as abandoned, was active</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-autoresearch-multi.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-autoresearch-multi.html#abandoned-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="abandoned"/>
+    <summary>Upkeep signals stopped, under enough issue pressure that it is not merely finished.  Check whether an alternative is better maintained before you depend on it further.</summary>
+  </entry>
+  <entry>
+    <title>Beads Workflow — beads-workflow now reads as abandoned, was active</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-beads-workflow.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-beads-workflow.html#abandoned-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="abandoned"/>
+    <summary>Upkeep signals stopped, under enough issue pressure that it is not merely finished.  Check whether an alternative is better maintained before you depend on it further.</summary>
+  </entry>
+  <entry>
+    <title>Bmad Build — bmad-build now reads as abandoned, was active</title>
+    <link href="https://tashan.sh/capability/skill-bmad-code-org-bmad-build.html"/>
+    <id>https://tashan.sh/capability/skill-bmad-code-org-bmad-build.html#abandoned-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="abandoned"/>
+    <summary>Upkeep signals stopped, under enough issue pressure that it is not merely finished.  Check whether an alternative is better maintained before you depend on it further.</summary>
+  </entry>
+  <entry>
+    <title>Bmad Build Auto — bmad-build-auto now reads as abandoned, was active</title>
+    <link href="https://tashan.sh/capability/skill-bmad-code-org-bmad-build-auto.html"/>
+    <id>https://tashan.sh/capability/skill-bmad-code-org-bmad-build-auto.html#abandoned-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="abandoned"/>
+    <summary>Upkeep signals stopped, under enough issue pressure that it is not merely finished.  Check whether an alternative is better maintained before you depend on it further.</summary>
+  </entry>
+  <entry>
+    <title>Compound · mistakeknot — compound now reads as abandoned, was active</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-compound.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-compound.html#abandoned-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="abandoned"/>
+    <summary>Upkeep signals stopped, under enough issue pressure that it is not merely finished.  Check whether an alternative is better maintained before you depend on it further.</summary>
+  </entry>
+  <entry>
+    <title>Cuj Verification — cuj-verification now reads as abandoned, was active</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-cuj-verification.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-cuj-verification.html#abandoned-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="abandoned"/>
+    <summary>Upkeep signals stopped, under enough issue pressure that it is not merely finished.  Check whether an alternative is better maintained before you depend on it further.</summary>
+  </entry>
+  <entry>
+    <title>Design Analyze — design-analyze now reads as abandoned, was active</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-design-analyze.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-design-analyze.html#abandoned-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="abandoned"/>
+    <summary>Upkeep signals stopped, under enough issue pressure that it is not merely finished.  Check whether an alternative is better maintained before you depend on it further.</summary>
+  </entry>
+  <entry>
+    <title>Diagnostic Maturation — diagnostic-maturation now reads as abandoned, was active</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-diagnostic-maturation.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-diagnostic-maturation.html#abandoned-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="abandoned"/>
+    <summary>Upkeep signals stopped, under enough issue pressure that it is not merely finished.  Check whether an alternative is better maintained before you depend on it further.</summary>
+  </entry>
+  <entry>
+    <title>Interlearn — interlearn now reads as abandoned, was active</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-interlearn.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-interlearn.html#abandoned-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="abandoned"/>
+    <summary>Upkeep signals stopped, under enough issue pressure that it is not merely finished.  Check whether an alternative is better maintained before you depend on it further.</summary>
+  </entry>
+  <entry>
+    <title>Pressure — pressure now reads as abandoned, was active</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-pressure.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-pressure.html#abandoned-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="abandoned"/>
+    <summary>Upkeep signals stopped, under enough issue pressure that it is not merely finished.  Check whether an alternative is better maintained before you depend on it further.</summary>
+  </entry>
+  <entry>
+    <title>Runtime Diagnostics — runtime-diagnostics now reads as abandoned, was active</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-runtime-diagnostics.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-runtime-diagnostics.html#abandoned-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="abandoned"/>
+    <summary>Upkeep signals stopped, under enough issue pressure that it is not merely finished.  Check whether an alternative is better maintained before you depend on it further.</summary>
+  </entry>
+  <entry>
+    <title>Skill · mistakeknot — skill now reads as abandoned, was active</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-skill.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-skill.html#abandoned-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="abandoned"/>
+    <summary>Upkeep signals stopped, under enough issue pressure that it is not merely finished.  Check whether an alternative is better maintained before you depend on it further.</summary>
+  </entry>
+  <entry>
+    <title>Smoke Test Design — smoke-test-design now reads as abandoned, was active</title>
+    <link href="https://tashan.sh/capability/skill-mistakeknot-smoke-test-design.html"/>
+    <id>https://tashan.sh/capability/skill-mistakeknot-smoke-test-design.html#abandoned-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="abandoned"/>
+    <summary>Upkeep signals stopped, under enough issue pressure that it is not merely finished.  Check whether an alternative is better maintained before you depend on it further.</summary>
+  </entry>
+  <entry>
+    <title>Dbhub — @bytebase/dbhub published 2.8.0, was 2.7.2</title>
+    <link href="https://tashan.sh/capability/pkg-bytebase-dbhub.html"/>
+    <id>https://tashan.sh/capability/pkg-bytebase-dbhub.html#version_published-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="version_published"/>
+    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
+  </entry>
+  <entry>
     <title>Dbhub — @bytebase/dbhub published 2.7.2, was 2.7.1</title>
     <link href="https://tashan.sh/capability/pkg-bytebase-dbhub.html"/>
     <id>https://tashan.sh/capability/pkg-bytebase-dbhub.html#version_published-2026-12-27</id>
@@ -57,9 +297,49 @@
     <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
   </entry>
   <entry>
+    <title>PDF — the tashan score for @modelcontextprotocol/server-pdf rose to 85.0, from 80.0</title>
+    <link href="https://tashan.sh/capability/pkg-modelcontextprotocol-server-pdf.html"/>
+    <id>https://tashan.sh/capability/pkg-modelcontextprotocol-server-pdf.html#score_moved-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="score_moved"/>
+    <summary>Upkeep, freshness or adoption moved enough to change how this measures.  Informational. A sustained fall is the early shape of abandonment.</summary>
+  </entry>
+  <entry>
+    <title>Conformance — the tashan score for @modelcontextprotocol/conformance rose to 85.0, from 61.0</title>
+    <link href="https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html"/>
+    <id>https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html#score_moved-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="score_moved"/>
+    <summary>Upkeep, freshness or adoption moved enough to change how this measures.  Informational. A sustained fall is the early shape of abandonment.</summary>
+  </entry>
+  <entry>
+    <title>MCP Appium - Mobile Development and Automation Server — appium-mcp published 3.22.1, was 3.18.0</title>
+    <link href="https://tashan.sh/capability/pkg-appium-mcp.html"/>
+    <id>https://tashan.sh/capability/pkg-appium-mcp.html#version_published-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="version_published"/>
+    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
+  </entry>
+  <entry>
     <title>MCP Appium - Mobile Development and Automation Server — appium-mcp published 3.18.0, was 3.16.1</title>
     <link href="https://tashan.sh/capability/pkg-appium-mcp.html"/>
     <id>https://tashan.sh/capability/pkg-appium-mcp.html#version_published-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="version_published"/>
+    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
+  </entry>
+  <entry>
+    <title>Obsidian — obsidian-mcp-server published 3.11.0, was 3.10.1</title>
+    <link href="https://tashan.sh/capability/pkg-obsidian-mcp-server.html"/>
+    <id>https://tashan.sh/capability/pkg-obsidian-mcp-server.html#version_published-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="version_published"/>
+    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
+  </entry>
+  <entry>
+    <title>Neurolink — @juspay/neurolink published 13.40.0, was 13.39.6</title>
+    <link href="https://tashan.sh/capability/pkg-juspay-neurolink.html"/>
+    <id>https://tashan.sh/capability/pkg-juspay-neurolink.html#version_published-2026-12-27</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <category term="version_published"/>
     <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
@@ -81,6 +361,14 @@
     <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
   </entry>
   <entry>
+    <title>AI Guard — the tashan score for ai-guard rose to 82.0, from 77.0</title>
+    <link href="https://tashan.sh/capability/pkg-eslint-plugin-ai-guard.html"/>
+    <id>https://tashan.sh/capability/pkg-eslint-plugin-ai-guard.html#score_moved-2026-12-27</id>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <category term="score_moved"/>
+    <summary>Upkeep, freshness or adoption moved enough to change how this measures.  Informational. A sustained fall is the early shape of abandonment.</summary>
+  </entry>
+  <entry>
     <title>Git — @cyanheads/git-mcp-server published 3.0.5, was 3.0.4</title>
     <link href="https://tashan.sh/capability/pkg-cyanheads-git-mcp-server.html"/>
     <id>https://tashan.sh/capability/pkg-cyanheads-git-mcp-server.html#version_published-2026-12-27</id>
@@ -89,17 +377,17 @@
     <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
   </entry>
   <entry>
-    <title>Obsidian — obsidian-mcp-server published 3.11.0, was 3.10.1</title>
-    <link href="https://tashan.sh/capability/pkg-obsidian-mcp-server.html"/>
-    <id>https://tashan.sh/capability/pkg-obsidian-mcp-server.html#version_published-2026-12-27</id>
+    <title>Decocms — decocms published 4.782.3, was 4.781.2</title>
+    <link href="https://tashan.sh/capability/pkg-decocms.html"/>
+    <id>https://tashan.sh/capability/pkg-decocms.html#version_published-2026-12-27</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <category term="version_published"/>
     <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
   </entry>
   <entry>
-    <title>Decocms — decocms published 4.782.3, was 4.781.2</title>
-    <link href="https://tashan.sh/capability/pkg-decocms.html"/>
-    <id>https://tashan.sh/capability/pkg-decocms.html#version_published-2026-12-27</id>
+    <title>Brightdata — @brightdata/mcp published 5.3.0, was 5.2.0</title>
+    <link href="https://tashan.sh/capability/pkg-brightdata-mcp.html"/>
+    <id>https://tashan.sh/capability/pkg-brightdata-mcp.html#version_published-2026-12-27</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <category term="version_published"/>
     <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
@@ -116,294 +404,6 @@
     <title>Wdio — @wdio/mcp published 4.4.1, was 4.3.0</title>
     <link href="https://tashan.sh/capability/pkg-wdio-mcp.html"/>
     <id>https://tashan.sh/capability/pkg-wdio-mcp.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Airbnb Search (local, unofficial) — @openbnb/mcp-server-airbnb published 0.5.0, was 0.4.0</title>
-    <link href="https://tashan.sh/capability/pkg-openbnb-mcp-server-airbnb.html"/>
-    <id>https://tashan.sh/capability/pkg-openbnb-mcp-server-airbnb.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Kordoc — kordoc published 4.26.21, was 4.26.17</title>
-    <link href="https://tashan.sh/capability/pkg-kordoc.html"/>
-    <id>https://tashan.sh/capability/pkg-kordoc.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>GitLab — @zereight/mcp-gitlab published 3.5.3, was 3.5.2</title>
-    <link href="https://tashan.sh/capability/pkg-zereight-mcp-gitlab.html"/>
-    <id>https://tashan.sh/capability/pkg-zereight-mcp-gitlab.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Runtime Cloud — runtime published 1.47.8, was 1.47.1</title>
-    <link href="https://tashan.sh/capability/pkg-withruntime.html"/>
-    <id>https://tashan.sh/capability/pkg-withruntime.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Instar — instar published 1.3.2761, was 1.3.2653</title>
-    <link href="https://tashan.sh/capability/pkg-instar.html"/>
-    <id>https://tashan.sh/capability/pkg-instar.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Comfyui — comfyui-mcp published 1.3.1, was 1.3.0</title>
-    <link href="https://tashan.sh/capability/pkg-comfyui-mcp.html"/>
-    <id>https://tashan.sh/capability/pkg-comfyui-mcp.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Remote — mcp-remote published 0.20.0, was 0.19.1</title>
-    <link href="https://tashan.sh/capability/pkg-mcp-remote.html"/>
-    <id>https://tashan.sh/capability/pkg-mcp-remote.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Claude Mem — claude-mem published 17.21.0, was 17.20.8</title>
-    <link href="https://tashan.sh/capability/pkg-claude-mem.html"/>
-    <id>https://tashan.sh/capability/pkg-claude-mem.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Agent Swarm — agent-swarm published 2.25.0, was 2.24.0</title>
-    <link href="https://tashan.sh/capability/pkg-desplega-ai-agent-swarm.html"/>
-    <id>https://tashan.sh/capability/pkg-desplega-ai-agent-swarm.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Sellable — @sellable/mcp published 0.1.1217, was 0.1.1216</title>
-    <link href="https://tashan.sh/capability/pkg-sellable-mcp.html"/>
-    <id>https://tashan.sh/capability/pkg-sellable-mcp.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Microsoft 365 — @softeria/ms-365-mcp-server published 0.208.1, was 0.208.0</title>
-    <link href="https://tashan.sh/capability/pkg-softeria-ms-365-mcp-server.html"/>
-    <id>https://tashan.sh/capability/pkg-softeria-ms-365-mcp-server.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Install — @sellable/install published 0.1.1147, was 0.1.1146</title>
-    <link href="https://tashan.sh/capability/pkg-sellable-install.html"/>
-    <id>https://tashan.sh/capability/pkg-sellable-install.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Clawdi — clawdi published 0.16.41, was 0.16.39</title>
-    <link href="https://tashan.sh/capability/pkg-clawdi.html"/>
-    <id>https://tashan.sh/capability/pkg-clawdi.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Photon AI — mcp published 0.1.39, was 0.1.38</title>
-    <link href="https://tashan.sh/capability/pkg-photon-ai-mcp.html"/>
-    <id>https://tashan.sh/capability/pkg-photon-ai-mcp.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Ts Core — @cyanheads/mcp-ts-core published 0.13.28, was 0.13.27</title>
-    <link href="https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html"/>
-    <id>https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Brain — @rizom/brain published 0.2.0-alpha.1261, was 0.2.0-alpha.1249</title>
-    <link href="https://tashan.sh/capability/pkg-rizom-brain.html"/>
-    <id>https://tashan.sh/capability/pkg-rizom-brain.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Xopc — @xopcai/xopc published 0.0.604, was 0.0.603</title>
-    <link href="https://tashan.sh/capability/pkg-xopcai-xopc.html"/>
-    <id>https://tashan.sh/capability/pkg-xopcai-xopc.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Loki Mode — loki-mode published 13.102.1, was 13.98.3</title>
-    <link href="https://tashan.sh/capability/pkg-loki-mode.html"/>
-    <id>https://tashan.sh/capability/pkg-loki-mode.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Flisk — flisk published 1.4.98, was 1.4.96</title>
-    <link href="https://tashan.sh/capability/pkg-flisk-sh-flisk.html"/>
-    <id>https://tashan.sh/capability/pkg-flisk-sh-flisk.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Cotal AI — cotal-ai published 0.238.0, was 0.234.0</title>
-    <link href="https://tashan.sh/capability/pkg-cotal-ai.html"/>
-    <id>https://tashan.sh/capability/pkg-cotal-ai.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Productbrain — @productbrain/mcp published 0.0.1-beta.18965, was 0.0.1-beta.18899</title>
-    <link href="https://tashan.sh/capability/pkg-productbrain-mcp.html"/>
-    <id>https://tashan.sh/capability/pkg-productbrain-mcp.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Weather Data — @dangahagan/weather-mcp published 1.124.0, was 1.114.0</title>
-    <link href="https://tashan.sh/capability/pkg-dangahagan-weather-mcp.html"/>
-    <id>https://tashan.sh/capability/pkg-dangahagan-weather-mcp.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Davinci Resolve — davinci-resolve-mcp published 11.18.1, was 11.13.0</title>
-    <link href="https://tashan.sh/capability/pkg-davinci-resolve-mcp.html"/>
-    <id>https://tashan.sh/capability/pkg-davinci-resolve-mcp.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Aidevops — aidevops published 3.39.484, was 3.39.481</title>
-    <link href="https://tashan.sh/capability/pkg-aidevops.html"/>
-    <id>https://tashan.sh/capability/pkg-aidevops.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Arbor — @lambdacurry/arbor published 0.24.111, was 0.24.110</title>
-    <link href="https://tashan.sh/capability/pkg-lambdacurry-arbor.html"/>
-    <id>https://tashan.sh/capability/pkg-lambdacurry-arbor.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>cachly — Explain it once. Every AI knows it. — @cachly-dev/mcp-server published 0.14.84, was 0.14.82</title>
-    <link href="https://tashan.sh/capability/pkg-cachly-dev-mcp-server.html"/>
-    <id>https://tashan.sh/capability/pkg-cachly-dev-mcp-server.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Reliant Forge — forge published 1.60.0, was 1.58.0</title>
-    <link href="https://tashan.sh/capability/pkg-reliantlabs-forge.html"/>
-    <id>https://tashan.sh/capability/pkg-reliantlabs-forge.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Antigravity — antigravity-mcp published 2.15.2, was 2.14.2</title>
-    <link href="https://tashan.sh/capability/pkg-pymodel-antigravity-mcp.html"/>
-    <id>https://tashan.sh/capability/pkg-pymodel-antigravity-mcp.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>SSH Manager — mcp-ssh-manager published 4.6.1, was 4.6.0</title>
-    <link href="https://tashan.sh/capability/pkg-mcp-ssh-manager.html"/>
-    <id>https://tashan.sh/capability/pkg-mcp-ssh-manager.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Tsrx — @tsrx/mcp published 0.1.52, was 0.1.50</title>
-    <link href="https://tashan.sh/capability/pkg-tsrx-mcp.html"/>
-    <id>https://tashan.sh/capability/pkg-tsrx-mcp.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Ffmpeg Skill — ffmpeg-skill published 5.5.1, was 5.5.0</title>
-    <link href="https://tashan.sh/capability/pkg-ffmpeg-skill.html"/>
-    <id>https://tashan.sh/capability/pkg-ffmpeg-skill.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Tokensafe — tokensafe published 5.26.5, was 5.26.2</title>
-    <link href="https://tashan.sh/capability/pkg-tokensafe.html"/>
-    <id>https://tashan.sh/capability/pkg-tokensafe.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Aventure — aventure-mcp published 0.8.694, was 0.8.690</title>
-    <link href="https://tashan.sh/capability/pkg-aventurevc-mcp-server.html"/>
-    <id>https://tashan.sh/capability/pkg-aventurevc-mcp-server.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Hermoso: Google Ads, Meta, Instagram, TikTok, YouTube and LinkedIn — hermoso published 0.1.769, was 0.1.762</title>
-    <link href="https://tashan.sh/capability/pkg-hermoso.html"/>
-    <id>https://tashan.sh/capability/pkg-hermoso.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Skills — @acedatacloud/skills published 2026.1226.386001, was 2026.1225.385001</title>
-    <link href="https://tashan.sh/capability/pkg-acedatacloud-skills.html"/>
-    <id>https://tashan.sh/capability/pkg-acedatacloud-skills.html#version_published-2026-12-27</id>
-    <updated>2026-12-27T00:00:00Z</updated>
-    <category term="version_published"/>
-    <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>
-  </entry>
-  <entry>
-    <title>Typeroll CMS — typeroll published 0.45.235, was 0.45.231</title>
-    <link href="https://tashan.sh/capability/pkg-typeroll-mcp-server.html"/>
-    <id>https://tashan.sh/capability/pkg-typeroll-mcp-server.html#version_published-2026-12-27</id>
     <updated>2026-12-27T00:00:00Z</updated>
     <category term="version_published"/>
     <summary>A new release is available.  Upgrade at your convenience; check the advisory row first if one is open.</summary>

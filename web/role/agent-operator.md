@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Session Orchestrator](https://tashan.sh/capability/plugin-kanevry-session-orchestrator-session-orchestrator.html) | 45 | 48 ★ | active |
 | 40 | [Network AI](https://tashan.sh/capability/plugin-jovancoding-network-ai-network-ai.html) | 45 | 70 ★ | active |
 
-Showing the top 40 of 122. The full ranked shelf is at https://tashan.sh/role/agent-operator.html.
+Showing the top 40 of 123. The full ranked shelf is at https://tashan.sh/role/agent-operator.html.
 
 ## What these numbers are not
 

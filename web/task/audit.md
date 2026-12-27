@@ -11,19 +11,19 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 61 | 257k/wk | abandoned |
+| 1 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 85 | 456k/wk | active |
 | 2 | [Nsauditor AI](https://tashan.sh/capability/pkg-nsauditor-ai.html) | 67 | 1k/wk | active |
 | 3 | [Chron](https://tashan.sh/capability/pkg-chron-mcp.html) | 47 | 242/wk | active |
 | 4 | [Bastion](https://tashan.sh/capability/pkg-mcp-bastion.html) | 42 | 328/wk | active |
 | 5 | [Nexus Agents](https://tashan.sh/capability/pkg-nexus-agents.html) | 41 | 194/wk | active |
 | 6 | [Trustcard](https://tashan.sh/capability/pkg-mcp-trustcard.html) | 39 | 177/wk | active |
-| 7 | [Audit · charlacsina](https://tashan.sh/capability/pkg-openaeo-audit.html) | 38 | 125/wk | active |
-| 8 | [Kya OS](https://tashan.sh/capability/pkg-kya-os-mcp.html) | 76 | 8k/wk | active |
-| 9 | [Kikori](https://tashan.sh/capability/pkg-kikori.html) | 68 | 2k/wk | active |
-| 10 | [Qawai](https://tashan.sh/capability/pkg-qawai.html) | 68 | 1k/wk | active |
-| 11 | [Deps Watch](https://tashan.sh/capability/pkg-deps-watch-mcp.html) | 63 | 898/wk | active |
-| 12 | [Nuxt UI Scan](https://tashan.sh/capability/pkg-nuxt-ui-scan.html) | 62 | 540/wk | active |
-| 13 | [Qnsi](https://tashan.sh/capability/pkg-heossihq-qnsi-mcp.html) | 60 | 516/wk | active |
+| 7 | [Kya OS](https://tashan.sh/capability/pkg-kya-os-mcp.html) | 75 | 8k/wk | active |
+| 8 | [Kikori](https://tashan.sh/capability/pkg-kikori.html) | 68 | 2k/wk | active |
+| 9 | [Qawai](https://tashan.sh/capability/pkg-qawai.html) | 68 | 1k/wk | active |
+| 10 | [Deps Watch](https://tashan.sh/capability/pkg-deps-watch-mcp.html) | 63 | 898/wk | active |
+| 11 | [Nuxt UI Scan](https://tashan.sh/capability/pkg-nuxt-ui-scan.html) | 62 | 540/wk | active |
+| 12 | [Qnsi](https://tashan.sh/capability/pkg-heossihq-qnsi-mcp.html) | 60 | 516/wk | active |
+| 13 | [Windows Winrm](https://tashan.sh/capability/pkg-hugolsramos01-bit-windows-winrm-mcp.html) | 59 | 471/wk | active |
 | 14 | [Crosscheck](https://tashan.sh/capability/pkg-crosscheck-mcp.html) | 58 | 286/wk | active |
 | 15 | [Tastepro](https://tashan.sh/capability/pkg-tastepro.html) | 57 | 778/wk | active |
 | 16 | [MCP configuration audit](https://tashan.sh/capability/pkg-asterionsec-mcp-audit.html) | 56 | 636/wk | active |
@@ -36,8 +36,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [training track audit Audit](https://tashan.sh/capability/pkg-mrfentmen-training-track-audit-mcp.html) | 54 | 429/wk | active |
 | 24 | [backflow test audit Audit](https://tashan.sh/capability/pkg-mrfentmen-backflow-test-audit-mcp.html) | 54 | 424/wk | active |
 | 25 | [Claude Ads](https://tashan.sh/capability/plugin-agricidaniel-claude-ads-claude-ads.html) | 53 | 8k ★ | active |
-| 26 | [Claude Code](https://tashan.sh/capability/pkg-ory-claude-code.html) | 51 | 83/wk | active |
-| 27 | [Lighthouse · danielsogl](https://tashan.sh/capability/pkg-danielsogl-lighthouse-mcp.html) | 50 | 2k/wk | active |
+| 26 | [Lighthouse · danielsogl](https://tashan.sh/capability/pkg-danielsogl-lighthouse-mcp.html) | 51 | 2k/wk | active |
+| 27 | [Claude Code](https://tashan.sh/capability/pkg-ory-claude-code.html) | 51 | 83/wk | active |
 | 28 | [skin consult audit Audit](https://tashan.sh/capability/pkg-mrfentmen-skin-consult-audit-mcp.html) | 49 | 118/wk | active |
 | 29 | [Security Guard](https://tashan.sh/capability/pkg-mcp-security-guard.html) | 49 | 104/wk | active |
 | 30 | [time off audit Audit](https://tashan.sh/capability/pkg-mrfentmen-time-off-audit-mcp.html) | 48 | 103/wk | active |

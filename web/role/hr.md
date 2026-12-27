@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Payperscreen](https://tashan.sh/capability/pkg-payperscreen-mcp.html) | 52 | 153/wk | active |
 | 40 | [Indeed](https://tashan.sh/capability/pkg-hasdata-indeed-mcp.html) | 51 | 155/wk | active |
 
-Showing the top 40 of 78. The full ranked shelf is at https://tashan.sh/role/hr.html.
+Showing the top 40 of 77. The full ranked shelf is at https://tashan.sh/role/hr.html.
 
 ## What these numbers are not
 

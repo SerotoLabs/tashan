@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Feature Dev](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-feature-dev.html) | 46 | 2 marketplaces | — |
 | 40 | [GitHub · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-github.html) | 46 | 2 marketplaces | — |
 
-Showing the top 40 of 147. The full ranked shelf is at https://tashan.sh/task/code-review.html.
+Showing the top 40 of 148. The full ranked shelf is at https://tashan.sh/task/code-review.html.
 
 ## What these numbers are not
 

@@ -7,11 +7,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
   (upkeep and freshness, gated by real adoption). Public evidence only — nothing paid can
   change a rank. Method: https://tashan.sh/methodology.html
 
+## The short answer
+
+- **Audit** — [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) · tashan score 85
+- **Regulatory compliance** — [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) · tashan score 76
+
 ## Ranked
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 73 | 11k/wk | active |
+| 1 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 76 | 22k/wk | active |
 | 2 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 48 | 363/wk | active |
 | 3 | [Openstates](https://tashan.sh/capability/pkg-cyanheads-openstates-mcp-server.html) | 46 | 317/wk | active |
 | 4 | [Courtlistener · cyanheads](https://tashan.sh/capability/pkg-cyanheads-courtlistener-mcp-server.html) | 40 | 157/wk | active |
@@ -25,7 +30,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Legalrabbit Docx](https://tashan.sh/capability/plugin-legalrabbit-ai-legalrabbit-docx-claude-plugin-legalrabbit-docx.html) | 37 | 46 ★ | active |
 | 13 | [Fort](https://tashan.sh/capability/plugin-djadmin-fort-fort.html) | 33 | 73 ★ | active |
 | 14 | [Secure Sdlc Agents](https://tashan.sh/capability/plugin-kaademos-secure-sdlc-agents-secure-sdlc-agents.html) | 29 | 12 ★ | active |
-| 15 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 61 | 257k/wk | abandoned |
+| 15 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 85 | 456k/wk | active |
 | 16 | [Vanta MCP Plugin](https://tashan.sh/capability/plugin-vantainc-vanta-mcp-plugin-vanta-mcp-plugin.html) | 50 | 4 marketplaces | — |
 | 17 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 43 | 37 ★ | active |
 | 18 | [Langguard Scope](https://tashan.sh/capability/plugin-langguard-ai-scope-mcp-langguard-scope-mcp.html) | 32 | 5 ★ | active |
@@ -39,20 +44,20 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [Nexus Agents](https://tashan.sh/capability/pkg-nexus-agents.html) | 41 | 194/wk | active |
 | 27 | [SWT3 AI Witness](https://tashan.sh/capability/pkg-tenova-swt3-mcp.html) | 41 | 241/wk | active |
 | 28 | [Trustcard](https://tashan.sh/capability/pkg-mcp-trustcard.html) | 39 | 177/wk | active |
-| 29 | [Audit · charlacsina](https://tashan.sh/capability/pkg-openaeo-audit.html) | 38 | 125/wk | active |
-| 30 | [Thesmos Governance](https://tashan.sh/capability/pkg-thesmos-governance.html) | 38 | 150/wk | active |
-| 31 | [PiQrypt Audit Trail](https://tashan.sh/capability/pkg-piqrypt-mcp-server.html) | not scored | 91/wk | abandoned |
-| 32 | [Company Gi](https://tashan.sh/capability/pkg-company-gi-mcp.html) | not scored | 55/wk | abandoned |
-| 33 | [Kya OS](https://tashan.sh/capability/pkg-kya-os-mcp.html) | 76 | 8k/wk | active |
-| 34 | [Prowler](https://tashan.sh/capability/plugin-prowler-cloud-prowler-prowler.html) | 70 | 15k ★ | active |
-| 35 | [Agt Governance](https://tashan.sh/capability/plugin-microsoft-agent-governance-toolkit-agt-governance.html) | 69 | 6k ★ | active |
-| 36 | [Kikori](https://tashan.sh/capability/pkg-kikori.html) | 68 | 2k/wk | active |
-| 37 | [Qawai](https://tashan.sh/capability/pkg-qawai.html) | 68 | 1k/wk | active |
-| 38 | [Airlock](https://tashan.sh/capability/pkg-mcp-airlock.html) | 67 | 675/wk | active |
-| 39 | [Intelation Nexis](https://tashan.sh/capability/pkg-intelation-nexis-mcp.html) | 66 | 408/wk | active |
-| 40 | [Seges Farm](https://tashan.sh/capability/pkg-engineering-science-seges-ai.html) | 65 | 1k/wk | active |
+| 29 | [PiQrypt Audit Trail](https://tashan.sh/capability/pkg-piqrypt-mcp-server.html) | not scored | 91/wk | abandoned |
+| 30 | [Company Gi](https://tashan.sh/capability/pkg-company-gi-mcp.html) | not scored | 55/wk | abandoned |
+| 31 | [Kya OS](https://tashan.sh/capability/pkg-kya-os-mcp.html) | 75 | 8k/wk | active |
+| 32 | [Prowler](https://tashan.sh/capability/plugin-prowler-cloud-prowler-prowler.html) | 70 | 15k ★ | active |
+| 33 | [Agt Governance](https://tashan.sh/capability/plugin-microsoft-agent-governance-toolkit-agt-governance.html) | 69 | 6k ★ | active |
+| 34 | [Kikori](https://tashan.sh/capability/pkg-kikori.html) | 68 | 2k/wk | active |
+| 35 | [Qawai](https://tashan.sh/capability/pkg-qawai.html) | 68 | 1k/wk | active |
+| 36 | [Airlock](https://tashan.sh/capability/pkg-mcp-airlock.html) | 67 | 675/wk | active |
+| 37 | [Intelation Nexis](https://tashan.sh/capability/pkg-intelation-nexis-mcp.html) | 66 | 408/wk | active |
+| 38 | [Seges Farm](https://tashan.sh/capability/pkg-engineering-science-seges-ai.html) | 65 | 1k/wk | active |
+| 39 | [Compliance Checker](https://tashan.sh/capability/pkg-guardbee-mcp-compliance-checker.html) | 64 | 575/wk | active |
+| 40 | [Deps Watch](https://tashan.sh/capability/pkg-deps-watch-mcp.html) | 63 | 898/wk | active |
 
-Showing the top 40 of 199. The full ranked shelf is at https://tashan.sh/role/legal.html.
+Showing the top 40 of 197. The full ranked shelf is at https://tashan.sh/role/legal.html.
 
 ## What these numbers are not
 

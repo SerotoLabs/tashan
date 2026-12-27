@@ -14,12 +14,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Watch](https://tashan.sh/capability/plugin-bradautomates-claude-video-watch.html) | 43 | 11k ★ | active |
 | 2 | [Phantom · fadelabs](https://tashan.sh/capability/plugin-fadelabs-phantom-phantom.html) | 37 | 21 ★ | active |
 | 3 | [Webmotion](https://tashan.sh/capability/plugin-superhq-ai-webmotion-webmotion.html) | 37 | 5 ★ | active |
-| 4 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 49 | 137 ★ | active |
+| 4 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 48 | 137 ★ | active |
 | 5 | [Peepshow](https://tashan.sh/capability/plugin-t0mtaylor-peepshow-peepshow.html) | 39 | 65 ★ | stable |
 | 6 | [Hamel Tools](https://tashan.sh/capability/plugin-hamelsmu-hamel-hamel-tools.html) | 38 | 58 ★ | stable |
 | 7 | [Twelvelabs](https://tashan.sh/capability/plugin-twelvelabs-io-twelve-labs-claude-code-plugin-twelvelabs.html) | 36 | 20 ★ | abandoned |
 | 8 | [Letmewatch](https://tashan.sh/capability/plugin-binyamineden-letmewatch-letmewatch.html) | 36 | 9 ★ | abandoned |
-| 9 | [Davinci Resolve](https://tashan.sh/capability/pkg-davinci-resolve-mcp.html) | 75 | 18k/wk | active |
+| 9 | [Davinci Resolve](https://tashan.sh/capability/pkg-davinci-resolve-mcp.html) | 76 | 21k/wk | active |
 | 10 | [Adobe For Creativity](https://tashan.sh/capability/plugin-adobe-skills-adobe-for-creativity.html) | 54 | 150 ★ | active |
 | 11 | [Quickdesign](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-quickdesign.html) | 42 | 1 marketplaces | — |
 | 12 | [Claude Video Vision](https://tashan.sh/capability/pkg-claude-video-vision.html) | 56 | 3k/wk | active |
@@ -28,29 +28,29 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Oh My Cassette](https://tashan.sh/capability/plugin-cassette-editor-oh-my-cassette-oh-my-cassette.html) | 51 | 138 ★ | active |
 | 16 | [Codesign](https://tashan.sh/capability/pkg-imgly-codesign-mcp.html) | 83 | 75k/wk | active |
 | 17 | [Transloadit Media Processing](https://tashan.sh/capability/pkg-transloadit-mcp-server.html) | 77 | 3k/wk | active |
-| 18 | [Ffmpeg Skill](https://tashan.sh/capability/pkg-ffmpeg-skill.html) | 73 | 12k/wk | active |
+| 18 | [Ffmpeg Skill](https://tashan.sh/capability/pkg-ffmpeg-skill.html) | 76 | 23k/wk | active |
 | 19 | [sync. labs](https://tashan.sh/capability/pkg-sync-so-mcp-server.html) | 72 | 2k/wk | active |
-| 20 | [Editor](https://tashan.sh/capability/pkg-makemyclip-editor.html) | 70 | 3k/wk | active |
-| 21 | [Mosio](https://tashan.sh/capability/pkg-usemosio-cli.html) | 70 | 2k/wk | active |
-| 22 | [Lazycow](https://tashan.sh/capability/pkg-lazycow.html) | 69 | 2k/wk | active |
-| 23 | [Enarro](https://tashan.sh/capability/pkg-enarro-mcp.html) | 68 | 2k/wk | active |
-| 24 | [ToolPepper video and audio tools](https://tashan.sh/capability/pkg-toolpepper-mcp.html) | 67 | 2k/wk | active |
-| 25 | [Screencast](https://tashan.sh/capability/pkg-tmhs-screencast-mcp.html) | 67 | 2k/wk | active |
-| 26 | [Rushes](https://tashan.sh/capability/pkg-rushes.html) | 67 | 1k/wk | active |
-| 27 | [Hookcut](https://tashan.sh/capability/pkg-cancelyoursaas-hookcut-mcp.html) | 67 | 824/wk | active |
-| 28 | [app.ionelul.com tools](https://tashan.sh/capability/pkg-app-ionelul-mcp.html) | 66 | 1k/wk | active |
-| 29 | [Cutdock](https://tashan.sh/capability/pkg-cutdock.html) | 65 | 1k/wk | active |
-| 30 | [Demoreel](https://tashan.sh/capability/pkg-phil65-demoreel.html) | 64 | 639/wk | active |
-| 31 | [Bilibili Huasheng Video](https://tashan.sh/capability/pkg-huasheng-labs-hs.html) | 63 | 1k/wk | active |
+| 20 | [Enarro](https://tashan.sh/capability/pkg-enarro-mcp.html) | 71 | 3k/wk | active |
+| 21 | [Editor](https://tashan.sh/capability/pkg-makemyclip-editor.html) | 70 | 3k/wk | active |
+| 22 | [Mosio](https://tashan.sh/capability/pkg-usemosio-cli.html) | 70 | 2k/wk | active |
+| 23 | [Lazycow](https://tashan.sh/capability/pkg-lazycow.html) | 69 | 2k/wk | active |
+| 24 | [Screencast](https://tashan.sh/capability/pkg-tmhs-screencast-mcp.html) | 67 | 2k/wk | active |
+| 25 | [Rushes](https://tashan.sh/capability/pkg-rushes.html) | 67 | 1k/wk | active |
+| 26 | [Hookcut](https://tashan.sh/capability/pkg-cancelyoursaas-hookcut-mcp.html) | 67 | 824/wk | active |
+| 27 | [app.ionelul.com tools](https://tashan.sh/capability/pkg-app-ionelul-mcp.html) | 66 | 1k/wk | active |
+| 28 | [Cutdock](https://tashan.sh/capability/pkg-cutdock.html) | 65 | 1k/wk | active |
+| 29 | [Demoreel](https://tashan.sh/capability/pkg-phil65-demoreel.html) | 64 | 639/wk | active |
+| 30 | [Bilibili Huasheng Video](https://tashan.sh/capability/pkg-huasheng-labs-hs.html) | 63 | 1k/wk | active |
+| 31 | [Inspect](https://tashan.sh/capability/pkg-dougabako-inspect.html) | 63 | 775/wk | active |
 | 32 | [Opencaptions](https://tashan.sh/capability/pkg-opencaptions.html) | 63 | 481/wk | active |
 | 33 | [Tourwright](https://tashan.sh/capability/pkg-tourwright.html) | 62 | 542/wk | active |
-| 34 | [Compressor](https://tashan.sh/capability/pkg-compressor-app-cli.html) | 61 | 806/wk | active |
-| 35 | [Ffmpeg](https://tashan.sh/capability/pkg-ash-j1997-ffmpeg-mcp-server.html) | 61 | 698/wk | active |
-| 36 | [Halfsize](https://tashan.sh/capability/pkg-halfsize.html) | 61 | 431/wk | active |
-| 37 | [HappyWan (Black Falcon) Video MCP — BeatAPI](https://tashan.sh/capability/pkg-beatapi-happywan-mcp.html) | 61 | 395/wk | active |
-| 38 | [Mousify](https://tashan.sh/capability/pkg-getmousify-mcp.html) | 60 | 648/wk | active |
-| 39 | [Ninesixteenai](https://tashan.sh/capability/pkg-ninesixteenai-mcp.html) | 60 | 543/wk | active |
-| 40 | [Tutdub](https://tashan.sh/capability/pkg-tutdub-mcp.html) | 59 | 471/wk | active |
+| 34 | [ToolPepper video and audio tools](https://tashan.sh/capability/pkg-toolpepper-mcp.html) | 62 | 537/wk | active |
+| 35 | [Compressor](https://tashan.sh/capability/pkg-compressor-app-cli.html) | 61 | 806/wk | active |
+| 36 | [Ffmpeg](https://tashan.sh/capability/pkg-ash-j1997-ffmpeg-mcp-server.html) | 61 | 698/wk | active |
+| 37 | [Halfsize](https://tashan.sh/capability/pkg-halfsize.html) | 61 | 431/wk | active |
+| 38 | [HappyWan (Black Falcon) Video MCP — BeatAPI](https://tashan.sh/capability/pkg-beatapi-happywan-mcp.html) | 61 | 395/wk | active |
+| 39 | [Mousify](https://tashan.sh/capability/pkg-getmousify-mcp.html) | 60 | 648/wk | active |
+| 40 | [Ninesixteenai](https://tashan.sh/capability/pkg-ninesixteenai-mcp.html) | 60 | 543/wk | active |
 
 Showing the top 40 of 68. The full ranked shelf is at https://tashan.sh/task/video-editing.html.
 

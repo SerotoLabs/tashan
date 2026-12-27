@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 74 | 8k/wk | active |
-| 2 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 72 | 4k/wk | active |
+| 2 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 73 | 5k/wk | active |
 | 3 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 70 | 2k/wk | active |
 | 4 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 65 | 3k/wk | active |
 | 5 | [Minutes](https://tashan.sh/capability/plugin-silverstein-minutes-minutes.html) | 56 | 1k ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Bedrock](https://tashan.sh/capability/plugin-iurykrieger-claude-bedrock-bedrock.html) | 39 | 86 ★ | stable |
 | 40 | [Loreconvo](https://tashan.sh/capability/plugin-labyrinth-analytics-loreconvo-loreconvo.html) | 39 | 10 ★ | active |
 
-Showing the top 40 of 305. The full ranked shelf is at https://tashan.sh/task/knowledge-management.html.
+Showing the top 40 of 301. The full ranked shelf is at https://tashan.sh/task/knowledge-management.html.
 
 ## What these numbers are not
 

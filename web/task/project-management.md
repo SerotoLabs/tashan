@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Workfile](https://tashan.sh/capability/pkg-illodev-workfile.html) | 48 | 251/wk | active |
 | 40 | [State Memory](https://tashan.sh/capability/pkg-putervision-state-memory-mcp.html) | 42 | 335/wk | active |
 
-Showing the top 40 of 85. The full ranked shelf is at https://tashan.sh/task/project-management.html.
+Showing the top 40 of 86. The full ranked shelf is at https://tashan.sh/task/project-management.html.
 
 ## What these numbers are not
 

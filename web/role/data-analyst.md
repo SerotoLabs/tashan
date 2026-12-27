@@ -53,7 +53,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Sap Hana Cloud Data Intelligence](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-hana-cloud-data-intelligence.html) | 42 | 1 marketplaces | — |
 | 36 | [Sap Hana Ml](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-hana-ml.html) | 42 | 1 marketplaces | — |
 | 37 | [Postgres · modelcontextprotocol](https://tashan.sh/capability/pkg-modelcontextprotocol-server-postgres.html) | not scored | 132k/wk | abandoned |
-| 38 | [MySQL · benborla29](https://tashan.sh/capability/pkg-benborla29-mcp-server-mysql.html) | 53 | 34k/wk | abandoned |
+| 38 | [MySQL · benborla29](https://tashan.sh/capability/pkg-benborla29-mcp-server-mysql.html) | 53 | 35k/wk | abandoned |
 | 39 | [Looker](https://tashan.sh/capability/plugin-gemini-cli-extensions-looker-looker.html) | 48 | 52 ★ | active |
 | 40 | [Amplitude](https://tashan.sh/capability/plugin-amplitude-mcp-marketplace-amplitude.html) | 47 | 30 ★ | active |
 

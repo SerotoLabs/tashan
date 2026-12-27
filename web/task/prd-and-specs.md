@@ -19,9 +19,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Don Cheli Sdd Framework](https://tashan.sh/capability/plugin-doncheli-don-cheli-sdd-don-cheli-sdd-framework.html) | 44 | 56 ★ | stable |
 | 7 | [Draft](https://tashan.sh/capability/plugin-mayurpise-draft-draft.html) | 43 | 39 ★ | active |
 | 8 | [Product Discovery](https://tashan.sh/capability/plugin-lenar-amirov-product-pipeline-public-product-discovery.html) | 40 | 13 ★ | active |
-| 9 | [Ccf](https://tashan.sh/capability/plugin-naniiluja-ccf-ccf.html) | 40 | 9 ★ | active |
-| 10 | [Sdd · applica-software-guru](https://tashan.sh/capability/plugin-applica-software-guru-sdd-sdd.html) | 39 | 11 ★ | active |
-| 11 | [Reqvire](https://tashan.sh/capability/plugin-reqvire-org-reqvire-reqvire.html) | 39 | 15 ★ | active |
+| 9 | [Sdd · applica-software-guru](https://tashan.sh/capability/plugin-applica-software-guru-sdd-sdd.html) | 39 | 11 ★ | active |
+| 10 | [Reqvire](https://tashan.sh/capability/plugin-reqvire-org-reqvire-reqvire.html) | 39 | 15 ★ | active |
+| 11 | [Ccf](https://tashan.sh/capability/plugin-naniiluja-ccf-ccf.html) | 39 | 9 ★ | active |
 | 12 | [Groundwork](https://tashan.sh/capability/plugin-etr-groundwork-groundwork.html) | 38 | 41 ★ | active |
 | 13 | [Specops](https://tashan.sh/capability/plugin-sanmak-specops-specops.html) | 38 | 50 ★ | stable |
 | 14 | [Jig](https://tashan.sh/capability/plugin-ramboz-jig-jig.html) | 37 | 4 ★ | active |
@@ -35,7 +35,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 22 | [Belmont](https://tashan.sh/capability/plugin-blake-simpson-belmont-belmont.html) | 33 | 4 ★ | abandoned |
 | 23 | [Pm AI Partner Framework](https://tashan.sh/capability/plugin-ahmedkhaledmohamed-pm-ai-partner-framework-pm-ai-partner-framework.html) | 32 | 5 ★ | active |
 | 24 | [Ferrox Core](https://tashan.sh/capability/plugin-ferroxlabs-ferrox-factory-ferrox-core.html) | 31 | 20 ★ | active |
-| 25 | [Brainstorming · obra](https://tashan.sh/capability/skill-obra-brainstorming.html) | not scored | 5 repos | active |
+| 25 | [Brainstorming](https://tashan.sh/capability/skill-obra-brainstorming.html) | not scored | 13 repos | active |
 | 26 | [Pm Skills](https://tashan.sh/capability/plugin-product-on-purpose-pm-skills-pm-skills.html) | 55 | 504 ★ | active |
 | 27 | [Spec First](https://tashan.sh/capability/plugin-bitcraft-apps-spec-first-spec-first.html) | 29 | 4 ★ | active |
 | 28 | [Aioproductoscom](https://tashan.sh/capability/pkg-aioproductoscom-mcp.html) | 42 | 215/wk | active |

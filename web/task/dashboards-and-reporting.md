@@ -30,10 +30,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Flint Chart](https://tashan.sh/capability/pkg-flint-chart-mcp.html) | 69 | 4k/wk | active |
 | 18 | [Ellmos Controlcenter](https://tashan.sh/capability/pkg-ellmos-controlcenter-mcp.html) | 40 | 74/wk | active |
 | 19 | [Excalidraw](https://tashan.sh/capability/pkg-mcp-excalidraw-server.html) | 64 | 3k/wk | active |
-| 20 | [Miro](https://tashan.sh/capability/plugin-miroapp-miro-ai-miro.html) | 53 | 142 ★ | stable |
-| 21 | [Redash · seob717](https://tashan.sh/capability/pkg-redash-mcp.html) | 46 | 305/wk | active |
-| 22 | [Slickfast](https://tashan.sh/capability/pkg-slickfast-mcp.html) | 43 | 334/wk | active |
-| 23 | [Antv Infographic Skills](https://tashan.sh/capability/plugin-antvis-infographic-antv-infographic-skills.html) | 72 | 7k ★ | active |
+| 20 | [Redash · seob717](https://tashan.sh/capability/pkg-redash-mcp.html) | 46 | 305/wk | active |
+| 21 | [Slickfast](https://tashan.sh/capability/pkg-slickfast-mcp.html) | 43 | 334/wk | active |
+| 22 | [Antv Infographic Skills](https://tashan.sh/capability/plugin-antvis-infographic-antv-infographic-skills.html) | 72 | 7k ★ | active |
+| 23 | [Flashboard](https://tashan.sh/capability/pkg-flash-board-cli.html) | 71 | 3k/wk | active |
 | 24 | [Metabase](https://tashan.sh/capability/pkg-serdnaley-metabase-mcp.html) | 70 | 47k/wk | active |
 | 25 | [Kibana](https://tashan.sh/capability/pkg-tocharianou-mcp-server-kibana.html) | 69 | 5k/wk | active |
 | 26 | [Groundcontrol](https://tashan.sh/capability/pkg-selucus-groundcontrol.html) | 65 | 1k/wk | active |

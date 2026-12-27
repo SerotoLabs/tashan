@@ -45,8 +45,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 32 | [Matchcv](https://tashan.sh/capability/pkg-matchcv-mcp.html) | 40 | 257/wk | active |
 | 33 | [Jobs by FoundRole](https://tashan.sh/capability/pkg-foundrole-ai-job-search-mcp.html) | 40 | 94/wk | active |
 | 34 | [Delx](https://tashan.sh/capability/pkg-delx-mcp-server.html) | 39 | 73/wk | active |
-| 35 | [Career Compass](https://tashan.sh/capability/pkg-career-compass-mcp.html) | 38 | 165/wk | active |
-| 36 | [Olegvg Resume Tailor Plugin](https://tashan.sh/capability/plugin-olegvg-resume-tailor-plugin-olegvg-resume-tailor-plugin.html) | 25 | 43 ★ | abandoned |
+| 35 | [Olegvg Resume Tailor Plugin](https://tashan.sh/capability/plugin-olegvg-resume-tailor-plugin-olegvg-resume-tailor-plugin.html) | 25 | 43 ★ | abandoned |
 
 ## What these numbers are not
 

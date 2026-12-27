@@ -4,7 +4,7 @@ Canonical: https://tashan.sh/learn/mcp-servers-that-charge-agents
 Measured: 2026-12-27
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** **255** of the **13,683** capabilities tashan tracks mention **x402** in their own npm description, and **298** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
+> **Quick answer.** **251** of the **13,690** capabilities tashan tracks mention **x402** in their own npm description, and **294** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
 
 ## Which ones, by adoption?
 
@@ -17,7 +17,7 @@ Source: tashan (https://tashan.sh)
 | agent402-mcp | 3,152 | Agentic Finance: your AI acts on live pages, market data, images and voice, paid by card o | measured |
 | skdatalabs-b2b-mcp | 3,124 | 46 B2B lead registries, FMCSA/Form D CSVs & 9-chain USDT/IBAN/OFAC KYB ($0.01 x402, $5 500 | measured |
 | @paystage/preflight | 2,942 | x402 payment safety: agent spend policy enforced before the wallet signs. | measured |
-| agentwallet-mcp | 1,940 | Wallet infrastructure for Ai agents. EVM + Solana. x402 payments. No KYC. | measured |
+| agentwallet-mcp | 2,337 | Wallet infrastructure for Ai agents. EVM + Solana. x402 payments. No KYC. | measured |
 | moni-watch-cli | 1,626 | Free DevOps MCP + in-band x402 Pro: Mock JSON APIs, webhook bin, URL-to-Markdown, HTTP/DNS | measured |
 | @paystage/mcp | 1,535 | x402 payment safety: judge a payment against your policy before signing. No keys, never si | measured |
 | @aqb-foundation/trade-mcp | 1,249 | Quantum-safe Base MCP: x402 USDC audit, QuoterV2 live quotes, honeypot sim & ML-DSA-65. | measured |

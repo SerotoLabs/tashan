@@ -14,18 +14,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 - **Browser automation** — [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) · tashan score 89
 - **Document production** — [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) · tashan score 69
 - **Project management** — [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) · tashan score 84
-- **Web research** — [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) · tashan score 82
+- **Web research** — [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) · tashan score 86
 
 ## Ranked
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) | 89 | 3.7m/wk | active |
-| 2 | [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) | 84 | 37k/wk | active |
-| 3 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 82 | 25k/wk | active |
+| 2 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 86 | 24k/wk | active |
+| 3 | [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) | 84 | 37k/wk | active |
 | 4 | [Trusty Squire](https://tashan.sh/capability/pkg-trusty-squire-mcp.html) | 77 | 5k/wk | active |
 | 5 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 74 | 8k/wk | active |
-| 6 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 72 | 4k/wk | active |
+| 6 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 73 | 5k/wk | active |
 | 7 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 70 | 2k/wk | active |
 | 8 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 70 | 4k/wk | active |
 | 9 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 65 | 3k/wk | active |
@@ -51,17 +51,17 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 29 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 38 | 7 ★ | active |
 | 30 | [Notebooklm · PleasePrompto](https://tashan.sh/capability/pkg-notebooklm-mcp.html) | 38 | 3k/wk | abandoned |
 | 31 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 38 | 3 ★ | active |
-| 32 | [Bluesky · cyanheads](https://tashan.sh/capability/pkg-cyanheads-bluesky-mcp-server.html) | 38 | 121/wk | active |
-| 33 | [Enzyme](https://tashan.sh/capability/plugin-jshph-enzyme-enzyme.html) | 37 | 51 ★ | active |
-| 34 | [Loredocs](https://tashan.sh/capability/plugin-labyrinth-analytics-loredocs-loredocs.html) | 37 | 4 ★ | active |
-| 35 | [Kindex](https://tashan.sh/capability/plugin-jmcentire-kindex-kindex.html) | 36 | 24 ★ | active |
-| 36 | [LLM Wiki Plugin](https://tashan.sh/capability/plugin-praneybehl-llm-wiki-plugin-llm-wiki-plugin.html) | 34 | 76 ★ | active |
-| 37 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 34 | 12 ★ | active |
-| 38 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 33 | 7 ★ | active |
-| 39 | [Dominion Flow](https://tashan.sh/capability/plugin-thierryn-fire-flow-dominion-flow.html) | 33 | 77 ★ | stable |
-| 40 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 32 | 28 ★ | active |
+| 32 | [Enzyme](https://tashan.sh/capability/plugin-jshph-enzyme-enzyme.html) | 37 | 51 ★ | active |
+| 33 | [Loredocs](https://tashan.sh/capability/plugin-labyrinth-analytics-loredocs-loredocs.html) | 37 | 4 ★ | active |
+| 34 | [Kindex](https://tashan.sh/capability/plugin-jmcentire-kindex-kindex.html) | 36 | 24 ★ | active |
+| 35 | [LLM Wiki Plugin](https://tashan.sh/capability/plugin-praneybehl-llm-wiki-plugin-llm-wiki-plugin.html) | 34 | 76 ★ | active |
+| 36 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 34 | 12 ★ | active |
+| 37 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 33 | 7 ★ | active |
+| 38 | [Dominion Flow](https://tashan.sh/capability/plugin-thierryn-fire-flow-dominion-flow.html) | 33 | 77 ★ | stable |
+| 39 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 32 | 28 ★ | active |
+| 40 | [Astravue](https://tashan.sh/capability/plugin-astravueorg-astravue-mcp-server-astravue.html) | 31 | 12 ★ | abandoned |
 
-Showing the top 40 of 1,025. The full ranked shelf is at https://tashan.sh/role/ops.html.
+Showing the top 40 of 1,023. The full ranked shelf is at https://tashan.sh/role/ops.html.
 
 ## What these numbers are not
 

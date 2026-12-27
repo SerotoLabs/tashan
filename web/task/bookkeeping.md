@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Agentcash](https://tashan.sh/capability/pkg-agentcash.html) | 51 | 5k/wk | active |
 | 40 | [Cigalpay](https://tashan.sh/capability/pkg-cigalpay-mcp.html) | 51 | 108/wk | active |
 
-Showing the top 40 of 72. The full ranked shelf is at https://tashan.sh/task/bookkeeping.html.
+Showing the top 40 of 71. The full ranked shelf is at https://tashan.sh/task/bookkeeping.html.
 
 ## What these numbers are not
 

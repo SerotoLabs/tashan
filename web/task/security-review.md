@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Observatory](https://tashan.sh/capability/pkg-kryptosai-mcp-observatory.html) | 47 | 335/wk | active |
 | 40 | [Guardvibe](https://tashan.sh/capability/pkg-guardvibe.html) | 42 | 251/wk | active |
 
-Showing the top 40 of 126. The full ranked shelf is at https://tashan.sh/task/security-review.html.
+Showing the top 40 of 125. The full ranked shelf is at https://tashan.sh/task/security-review.html.
 
 ## What these numbers are not
 

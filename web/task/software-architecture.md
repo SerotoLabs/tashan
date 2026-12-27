@@ -44,15 +44,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 31 | [Weavatrix Online](https://tashan.sh/capability/pkg-weavatrix-online.html) | 39 | 374/wk | active |
 | 32 | [Diagrams So](https://tashan.sh/capability/pkg-diagrams-so-mcp.html) | 39 | 373/wk | active |
 | 33 | [Repolens](https://tashan.sh/capability/pkg-chappibunny-repolens.html) | 69 | 2k/wk | active |
-| 34 | [Wirepulse](https://tashan.sh/capability/pkg-wirepulse.html) | 64 | 688/wk | active |
-| 35 | [Radicaltools](https://tashan.sh/capability/pkg-radicaltools-mcp.html) | 64 | 392/wk | active |
-| 36 | [Guard](https://tashan.sh/capability/pkg-codapult-guard.html) | 63 | 720/wk | active |
-| 37 | [Archseed](https://tashan.sh/capability/pkg-archseed-cli.html) | 61 | 364/wk | active |
-| 38 | [Luw AI](https://tashan.sh/capability/pkg-luw-ai-mcp.html) | 60 | 507/wk | active |
-| 39 | [Redlinify](https://tashan.sh/capability/pkg-redlinify.html) | 59 | 822/wk | active |
-| 40 | [Codearchy](https://tashan.sh/capability/pkg-codearchy.html) | 58 | 267/wk | active |
+| 34 | [Hyperseven Cad](https://tashan.sh/capability/pkg-hyperseven-cad.html) | 66 | 1k/wk | active |
+| 35 | [Wirepulse](https://tashan.sh/capability/pkg-wirepulse.html) | 64 | 688/wk | active |
+| 36 | [Radicaltools](https://tashan.sh/capability/pkg-radicaltools-mcp.html) | 64 | 392/wk | active |
+| 37 | [Guard](https://tashan.sh/capability/pkg-codapult-guard.html) | 63 | 720/wk | active |
+| 38 | [Archseed](https://tashan.sh/capability/pkg-archseed-cli.html) | 61 | 364/wk | active |
+| 39 | [Luw AI](https://tashan.sh/capability/pkg-luw-ai-mcp.html) | 60 | 507/wk | active |
+| 40 | [Redlinify](https://tashan.sh/capability/pkg-redlinify.html) | 59 | 822/wk | active |
 
-Showing the top 40 of 51. The full ranked shelf is at https://tashan.sh/task/software-architecture.html.
+Showing the top 40 of 52. The full ranked shelf is at https://tashan.sh/task/software-architecture.html.
 
 ## What these numbers are not
 

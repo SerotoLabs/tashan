@@ -11,8 +11,8 @@ Ranked by the tashan score
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Perplexity API Platform](https://tashan.sh/capability/pkg-perplexity-ai-mcp-server.html) | 83 | 147k/wk | active |
-| 2 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 82 | 25k/wk | active |
+| 1 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 86 | 24k/wk | active |
+| 2 | [Perplexity API Platform](https://tashan.sh/capability/pkg-perplexity-ai-mcp-server.html) | 83 | 147k/wk | active |
 | 3 | [Airbnb Search (local, unofficial)](https://tashan.sh/capability/pkg-openbnb-mcp-server-airbnb.html) | 80 | 10k/wk | active |
 | 4 | [Brave Search](https://tashan.sh/capability/pkg-brave-brave-search-mcp-server.html) | 79 | 33k/wk | active |
 | 5 | [SearXNG Search](https://tashan.sh/capability/pkg-mcp-searxng.html) | 73 | 17k/wk | active |
@@ -20,7 +20,7 @@ Ranked by the tashan score
 | 7 | [Open Computer Use](https://tashan.sh/capability/pkg-open-computer-use.html) | 72 | 9k/wk | active |
 | 8 | [Reticle](https://tashan.sh/capability/pkg-reticlehq-server.html) | 72 | 7k/wk | active |
 | 9 | [K Dense AI Scientific Agent Skills](https://tashan.sh/capability/plugin-k-dense-ai-scientific-agent-skills-k-dense-ai-scientific-agent-skills.html) | 71 | 45k ★ | active |
-| 10 | [Guessit Js](https://tashan.sh/capability/pkg-guessit-js.html) | 71 | 10k/wk | active |
+| 10 | [Guessit Js](https://tashan.sh/capability/pkg-guessit-js.html) | 71 | 9k/wk | active |
 | 11 | [Websearch](https://tashan.sh/capability/pkg-websearch-mcp.html) | 71 | 5k/wk | active |
 | 12 | [Local RAG](https://tashan.sh/capability/pkg-mcp-local-rag.html) | 71 | 4k/wk | active |
 | 13 | [FeedKeeper Core – News, Podcasts & YouTube](https://tashan.sh/capability/pkg-feedkeeper.html) | 71 | 2k/wk | active |
@@ -48,11 +48,11 @@ Ranked by the tashan score
 | 35 | [Localdive](https://tashan.sh/capability/pkg-localdive.html) | 65 | 1k/wk | active |
 | 36 | [Onadit](https://tashan.sh/capability/pkg-onadit.html) | 65 | 748/wk | active |
 | 37 | [Zhihu Answer Research](https://tashan.sh/capability/pkg-openanysi-zhihu-answer-research-mcp.html) | 65 | 742/wk | active |
-| 38 | [Reddit & Hacker News Pain-Point & Product Discovery](https://tashan.sh/capability/pkg-openanysi-reddit-hn-painpoint-mcp.html) | 64 | 444/wk | active |
-| 39 | [Hubfluencer](https://tashan.sh/capability/pkg-hubfluencer-mcp.html) | 64 | 396/wk | active |
-| 40 | [Serper Search Scrape](https://tashan.sh/capability/pkg-serper-search-scrape-mcp-server.html) | 63 | 1k/wk | active |
+| 38 | [Nih Reporter](https://tashan.sh/capability/pkg-cyanheads-nih-reporter-mcp-server.html) | 64 | 1k/wk | active |
+| 39 | [Reddit & Hacker News Pain-Point & Product Discovery](https://tashan.sh/capability/pkg-openanysi-reddit-hn-painpoint-mcp.html) | 64 | 444/wk | active |
+| 40 | [Hubfluencer](https://tashan.sh/capability/pkg-hubfluencer-mcp.html) | 64 | 396/wk | active |
 
-Showing the top 40 of 416. The full ranked shelf is at https://tashan.sh/category/search.html.
+Showing the top 40 of 417. The full ranked shelf is at https://tashan.sh/category/search.html.
 
 ## What these numbers are not
 

@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Sapui5](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sapui5.html) | 42 | 1 marketplaces | — |
 | 40 | [Sapui5 CLI](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sapui5-cli.html) | 42 | 1 marketplaces | — |
 
-Showing the top 40 of 116. The full ranked shelf is at https://tashan.sh/task/web-development.html.
+Showing the top 40 of 117. The full ranked shelf is at https://tashan.sh/task/web-development.html.
 
 ## What these numbers are not
 

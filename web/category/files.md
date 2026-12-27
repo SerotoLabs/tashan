@@ -16,9 +16,9 @@ Ranked by the tashan score
 | 3 | [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) | 86 | 1.1m/wk | active |
 | 4 | [Discourse](https://tashan.sh/capability/pkg-discourse-mcp.html) | 79 | 12k/wk | active |
 | 5 | [Preferences](https://tashan.sh/capability/pkg-transcend-io-mcp-server-preferences.html) | 77 | 6k/wk | active |
-| 6 | [Taiga AI](https://tashan.sh/capability/pkg-taiga-ai-mcp-server.html) | 73 | 15k/wk | active |
-| 7 | [Respira WordPress](https://tashan.sh/capability/pkg-respira-wordpress-mcp-server.html) | 73 | 6k/wk | active |
-| 8 | [Mempalace](https://tashan.sh/capability/plugin-mempalace-mempalace-mempalace.html) | 70 | 58k ★ | active |
+| 6 | [Respira WordPress](https://tashan.sh/capability/pkg-respira-wordpress-mcp-server.html) | 73 | 6k/wk | active |
+| 7 | [Taiga AI](https://tashan.sh/capability/pkg-taiga-ai-mcp-server.html) | 72 | 9k/wk | active |
+| 8 | [Mempalace](https://tashan.sh/capability/plugin-mempalace-mempalace-mempalace.html) | 69 | 58k ★ | active |
 | 9 | [Desktop Commander · wonderwhy-er](https://tashan.sh/capability/plugin-wonderwhy-er-desktopcommandermcp-desktop-commander.html) | 68 | 9k ★ | active |
 | 10 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 68 | 62k ★ | active |
 | 11 | [Kumoba](https://tashan.sh/capability/pkg-kumoba.html) | 68 | 859/wk | active |

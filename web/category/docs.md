@@ -14,17 +14,17 @@ Ranked by the tashan score
 | 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 98 | 1.2m/wk | active |
 | 2 | [Notion](https://tashan.sh/capability/pkg-notionhq-notion-mcp-server.html) | 91 | 410k/wk | active |
 | 3 | [Docs](https://tashan.sh/capability/pkg-mastra-mcp-docs-server.html) | 86 | 117k/wk | active |
-| 4 | [Obsidian](https://tashan.sh/capability/pkg-obsidian-mcp-server.html) | 81 | 6k/wk | active |
-| 5 | [Kordoc](https://tashan.sh/capability/pkg-kordoc.html) | 80 | 111k/wk | active |
-| 6 | [Inventory](https://tashan.sh/capability/pkg-transcend-io-mcp-server-inventory.html) | 80 | 10k/wk | active |
+| 4 | [Obsidian](https://tashan.sh/capability/pkg-obsidian-mcp-server.html) | 83 | 5k/wk | active |
+| 5 | [Inventory](https://tashan.sh/capability/pkg-transcend-io-mcp-server-inventory.html) | 81 | 16k/wk | active |
+| 6 | [Kordoc](https://tashan.sh/capability/pkg-kordoc.html) | 80 | 111k/wk | active |
 | 7 | [Anki](https://tashan.sh/capability/pkg-ankimcp-anki-mcp-server.html) | 79 | 2k/wk | active |
 | 8 | [Eslint](https://tashan.sh/capability/pkg-eslint-mcp.html) | 77 | 51k/wk | active |
 | 9 | [Brain](https://tashan.sh/capability/pkg-rizom-brain.html) | 76 | 30k/wk | active |
-| 10 | [Docs · transcend-io](https://tashan.sh/capability/pkg-transcend-io-mcp-server-docs.html) | 76 | 11k/wk | active |
-| 11 | [Productbrain](https://tashan.sh/capability/pkg-productbrain-mcp.html) | 75 | 25k/wk | active |
-| 12 | [Mantine](https://tashan.sh/capability/pkg-mantine-mcp-server.html) | 74 | 10k/wk | active |
-| 13 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 74 | 8k/wk | active |
-| 14 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 73 | 11k/wk | active |
+| 10 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 76 | 22k/wk | active |
+| 11 | [Docs · transcend-io](https://tashan.sh/capability/pkg-transcend-io-mcp-server-docs.html) | 76 | 11k/wk | active |
+| 12 | [Productbrain](https://tashan.sh/capability/pkg-productbrain-mcp.html) | 75 | 25k/wk | active |
+| 13 | [Mantine](https://tashan.sh/capability/pkg-mantine-mcp-server.html) | 74 | 10k/wk | active |
+| 14 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 74 | 8k/wk | active |
 | 15 | [FERS Structural Analysis](https://tashan.sh/capability/pkg-ferscloud-fers-mcp.html) | 73 | 6k/wk | active |
 | 16 | [Pubmed](https://tashan.sh/capability/pkg-cyanheads-pubmed-mcp-server.html) | 72 | 7k/wk | active |
 | 17 | [Clipform](https://tashan.sh/capability/pkg-clipform-mcp-server.html) | 72 | 5k/wk | active |
@@ -52,7 +52,7 @@ Ranked by the tashan score
 | 39 | [Obsidian Hybrid Search](https://tashan.sh/capability/pkg-obsidian-hybrid-search.html) | 67 | 1k/wk | active |
 | 40 | [Eur Lex](https://tashan.sh/capability/pkg-cyanheads-eur-lex-mcp-server.html) | 67 | 1k/wk | active |
 
-Showing the top 40 of 485. The full ranked shelf is at https://tashan.sh/category/docs.html.
+Showing the top 40 of 484. The full ranked shelf is at https://tashan.sh/category/docs.html.
 
 ## What these numbers are not
 

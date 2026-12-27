@@ -29,7 +29,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Fallow](https://tashan.sh/capability/pkg-fallow.html) | 79 | 3.2m/wk | active |
 | 17 | [Repomix](https://tashan.sh/capability/pkg-repomix.html) | 74 | 194k/wk | active |
 | 18 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 73 | 8k/wk | active |
-| 19 | [React](https://tashan.sh/capability/pkg-heroui-react-mcp.html) | 71 | 10k/wk | active |
+| 19 | [React](https://tashan.sh/capability/pkg-heroui-react-mcp.html) | 70 | 7k/wk | active |
 | 20 | [Integration Guide](https://tashan.sh/capability/pkg-tosspayments-integration-guide-mcp.html) | 65 | 1k/wk | active |
 | 21 | [Sap API Style](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-api-style.html) | 42 | 1 marketplaces | — |
 | 22 | [Mintlify](https://tashan.sh/capability/plugin-mintlify-mintlify-claude-plugin-mintlify.html) | 36 | 5 ★ | active |

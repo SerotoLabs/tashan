@@ -2,11 +2,11 @@
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
   "full": 1118,
-  "grade": 3817,
-  "n": 174720,
-  "scan": 12492,
-  "score": 100752,
-  "task": 6555
+  "grade": 3818,
+  "n": 175349,
+  "scan": 12628,
+  "score": 101286,
+  "task": 6588
  },
  "axes": [
   {
@@ -57,16 +57,6 @@
    "name": "fallow"
   },
   {
-   "downloads": 2617774,
-   "id": "pkg:@modelcontextprotocol/server-pdf",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@modelcontextprotocol/server-pdf"
-  },
-  {
    "downloads": 1830780,
    "id": "pkg:@processon/mcp-server-processon-node",
    "kind": "npm",
@@ -114,6 +104,16 @@
    "name": "@lovable.dev/mcp-js"
   },
   {
+   "downloads": 745955,
+   "id": "pkg:@modelcontextprotocol/server-pdf",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@modelcontextprotocol/server-pdf"
+  },
+  {
    "downloads": 735904,
    "id": "pkg:@modelcontextprotocol/inspector",
    "kind": "npm",
@@ -133,7 +133,16 @@
    "name": "@copilotkit/aimock"
   },
   {
-   "downloads": 417822,
+   "downloads": 456391,
+   "id": "pkg:@modelcontextprotocol/conformance",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "@modelcontextprotocol/conformance"
+  },
+  {
+   "downloads": 441781,
    "id": "pkg:@oh-my-pi/pi-mnemopi",
    "kind": "npm",
    "missing": [
@@ -186,15 +195,6 @@
     "task"
    ],
    "name": "@swmansion/argent"
-  },
-  {
-   "downloads": 257301,
-   "id": "pkg:@modelcontextprotocol/conformance",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@modelcontextprotocol/conformance"
   },
   {
    "downloads": 243328,
@@ -263,14 +263,14 @@
    "name": "@modelcontextprotocol/server-sequential-thinking"
   },
   {
-   "downloads": 173273,
-   "id": "pkg:agentation-mcp",
+   "downloads": 156910,
+   "id": "pkg:@netlify/mcp",
    "kind": "npm",
    "missing": [
     "grade",
     "task"
    ],
-   "name": "agentation-mcp"
+   "name": "@netlify/mcp"
   },
   {
    "downloads": 143500,
@@ -339,14 +339,14 @@
    "name": "@claude-flow/cli"
   },
   {
-   "downloads": 113002,
-   "id": "pkg:@modelcontextprotocol/server-github",
+   "downloads": 112979,
+   "id": "pkg:agentation-mcp",
    "kind": "npm",
    "missing": [
-    "score",
-    "grade"
+    "grade",
+    "task"
    ],
-   "name": "@modelcontextprotocol/server-github"
+   "name": "agentation-mcp"
   },
   {
    "downloads": 111395,
@@ -378,6 +378,16 @@
    "name": "cli"
   },
   {
+   "downloads": 100423,
+   "id": "pkg:@modelcontextprotocol/server-github",
+   "kind": "npm",
+   "missing": [
+    "score",
+    "grade"
+   ],
+   "name": "@modelcontextprotocol/server-github"
+  },
+  {
    "downloads": 95381,
    "id": "pkg:@launchdarkly/mcp-server",
    "kind": "npm",
@@ -404,16 +414,6 @@
     "task"
    ],
    "name": "agentic-flow"
-  },
-  {
-   "downloads": 91648,
-   "id": "pkg:@softeria/ms-365-mcp-server",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@softeria/ms-365-mcp-server"
   }
  ],
  "tiers": {
@@ -426,12 +426,12 @@
    "task": 70
   },
   "top1000": {
-   "full": 190,
-   "grade": 242,
+   "full": 189,
+   "grade": 241,
    "n": 1000,
    "scan": 1000,
-   "score": 968,
-   "task": 502
+   "score": 969,
+   "task": 503
   }
  }
 }

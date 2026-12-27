@@ -26,13 +26,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 13 | [Product Org OS](https://tashan.sh/capability/plugin-yohayetsion-product-org-os-product-org-os.html) | 30 | 4 ★ | active |
 | 14 | [Aventure](https://tashan.sh/capability/pkg-aventurevc-mcp-server.html) | 73 | 10k/wk | active |
 | 15 | [Xrpl Utilities](https://tashan.sh/capability/pkg-xrpl-utilities-mcp.html) | 42 | 73/wk | active |
-| 16 | [Crypto Price](https://tashan.sh/capability/pkg-mcp-crypto-price.html) | 39 | 205/wk | active |
-| 17 | [Commercial Property Research](https://tashan.sh/capability/pkg-openanysi-commercial-property-research-mcp.html) | 67 | 939/wk | active |
-| 18 | [Hyperliquid Perps Research](https://tashan.sh/capability/pkg-openanysi-hyperliquid-perps-research-mcp.html) | 63 | 409/wk | active |
-| 19 | [Prediction Market Research](https://tashan.sh/capability/pkg-openanysi-prediction-market-research-mcp.html) | 63 | 407/wk | active |
-| 20 | [Research · userintuition-ai](https://tashan.sh/capability/pkg-userintuition-ai-mcp.html) | 58 | 328/wk | active |
-| 21 | [Sandbase Skills](https://tashan.sh/capability/plugin-sandbaseai-sandbase-skills-sandbase-skills.html) | 45 | 29 ★ | active |
-| 22 | [Cryptocapi](https://tashan.sh/capability/pkg-cryptocapi-mcp.html) | 43 | 278/wk | active |
+| 16 | [Competitive Ads Extractor](https://tashan.sh/capability/skill-composiohq-competitive-ads-extractor.html) | not scored | 4 repos | active |
+| 17 | [Crypto Price](https://tashan.sh/capability/pkg-mcp-crypto-price.html) | 39 | 205/wk | active |
+| 18 | [Commercial Property Research](https://tashan.sh/capability/pkg-openanysi-commercial-property-research-mcp.html) | 67 | 939/wk | active |
+| 19 | [Hyperliquid Perps Research](https://tashan.sh/capability/pkg-openanysi-hyperliquid-perps-research-mcp.html) | 63 | 409/wk | active |
+| 20 | [Prediction Market Research](https://tashan.sh/capability/pkg-openanysi-prediction-market-research-mcp.html) | 63 | 407/wk | active |
+| 21 | [Research · userintuition-ai](https://tashan.sh/capability/pkg-userintuition-ai-mcp.html) | 58 | 328/wk | active |
+| 22 | [Sandbase Skills](https://tashan.sh/capability/plugin-sandbaseai-sandbase-skills-sandbase-skills.html) | 45 | 29 ★ | active |
+| 23 | [Cryptocapi](https://tashan.sh/capability/pkg-cryptocapi-mcp.html) | 43 | 278/wk | active |
 
 ## What these numbers are not
 

@@ -3,7 +3,7 @@
   "via": "subgraph-mcp",
   "cohort_date": "2026-12-19",
   "last_refresh_attempt": {
-    "at": "2026-12-27T08:53:56.464565+00:00",
+    "at": "2026-12-27T14:06:09.702974+00:00",
     "status": "updated"
   },
   "directory": {
@@ -49,24 +49,24 @@
     "x402_union_urls": 71974
   },
   "indexed_block": {
-    "number": 75856195,
-    "timestamp": "2026-12-27T08:53:34+00:00"
+    "number": 75949857,
+    "timestamp": "2026-12-27T14:05:47+00:00"
   },
   "distribution_basis": "all sampled receiver addresses",
-  "measured_at": "2026-12-27T08:53:56.368446+00:00",
+  "measured_at": "2026-12-27T14:06:09.607344+00:00",
   "paid_measured": true,
   "economy": {
-    "paid_usd": 688869.307375,
-    "calls": 50976455,
+    "paid_usd": 689086.130171,
+    "calls": 50982450,
     "receivers_paid": 3301,
     "receivers_never_paid": 160,
-    "mean_payment_usd": 0.013513,
+    "mean_payment_usd": 0.013516,
     "receivers": 3461,
-    "median_usd": 0.292,
-    "top1_share": 0.2439,
-    "top5_share": 0.593,
+    "median_usd": 0.294,
+    "top1_share": 0.2438,
+    "top5_share": 0.5929,
     "under_1_usd": 2422,
-    "under_10_usd": 3065,
+    "under_10_usd": 3064,
     "over_1000_usd": 38
   },
   "receivers_indexed": 3461,
@@ -89,11 +89,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 167992.929937,
-      "calls": 8787796,
+      "paid_usd": 167993.225964,
+      "calls": 8787862,
       "payers": null,
       "first": 1766711773,
-      "last": 1798361534,
+      "last": 1798380332,
       "attributable": false
     },
     {
@@ -120,11 +120,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 51825.56,
-      "calls": 24767,
+      "paid_usd": 51919.16,
+      "calls": 24806,
       "payers": null,
       "first": 1770722827,
-      "last": 1798360575,
+      "last": 1798379547,
       "attributable": false
     },
     {
@@ -166,11 +166,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 39759.828,
-      "calls": 2084896,
+      "paid_usd": 39776.661,
+      "calls": 2085913,
       "payers": null,
       "first": 1788774967,
-      "last": 1798361610,
+      "last": 1798380345,
       "attributable": false
     },
     {
@@ -213,11 +213,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 20866.24,
-      "calls": 128910,
+      "paid_usd": 20866.2425,
+      "calls": 128911,
       "payers": null,
       "first": 1770982761,
-      "last": 1798358046,
+      "last": 1798373079,
       "attributable": false
     },
     {
@@ -229,11 +229,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 18756.8506,
-      "calls": 619911,
+      "paid_usd": 18759.8772,
+      "calls": 620106,
       "payers": null,
       "first": 1770067117,
-      "last": 1798361487,
+      "last": 1798380335,
       "attributable": false
     },
     {
@@ -274,11 +274,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 9380.327,
-      "calls": 454793,
+      "paid_usd": 9418.142,
+      "calls": 456359,
       "payers": null,
       "first": 1789136255,
-      "last": 1798360437,
+      "last": 1798379575,
       "attributable": false
     },
     {
@@ -335,11 +335,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 5340.678495,
-      "calls": 16092,
+      "paid_usd": 5340.728495,
+      "calls": 16097,
       "payers": null,
       "first": 1767646977,
-      "last": 1798361114,
+      "last": 1798376393,
       "attributable": false
     },
     {
@@ -380,11 +380,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 4416.56,
-      "calls": 147083,
+      "paid_usd": 4423.3,
+      "calls": 147376,
       "payers": null,
       "first": 1774638771,
-      "last": 1798361592,
+      "last": 1798380340,
       "attributable": false
     },
     {
@@ -411,11 +411,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 3296.25442,
-      "calls": 137643,
+      "paid_usd": 3305.65142,
+      "calls": 138126,
       "payers": null,
       "first": 1769193827,
-      "last": 1798361612,
+      "last": 1798380334,
       "attributable": false
     },
     {
@@ -467,11 +467,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 2335.5,
-      "calls": 10607,
+      "paid_usd": 2350.9,
+      "calls": 10761,
       "payers": null,
       "first": 1770910123,
-      "last": 1798358896,
+      "last": 1798374858,
       "attributable": false
     },
     {
@@ -655,11 +655,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 1099.065,
-      "calls": 21989,
+      "paid_usd": 1101.615,
+      "calls": 22040,
       "payers": null,
       "first": 1785309909,
-      "last": 1798359949,
+      "last": 1798380217,
       "attributable": false
     },
     {
@@ -685,11 +685,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 919.29,
-      "calls": 34311,
+      "paid_usd": 919.52,
+      "calls": 34318,
       "payers": null,
       "first": 1771258263,
-      "last": 1798352592,
+      "last": 1798376422,
       "attributable": false
     },
     {
@@ -777,11 +777,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 706.13,
-      "calls": 103232,
+      "paid_usd": 706.146,
+      "calls": 103236,
       "payers": null,
       "first": 1774581967,
-      "last": 1798356651,
+      "last": 1798373172,
       "attributable": false
     },
     {
@@ -808,11 +808,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 657.13,
-      "calls": 2812,
+      "paid_usd": 659.38,
+      "calls": 2821,
       "payers": null,
       "first": 1771974947,
-      "last": 1798352515,
+      "last": 1798380136,
       "attributable": false
     },
     {
@@ -853,11 +853,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 623.5945,
-      "calls": 25456,
+      "paid_usd": 623.8675,
+      "calls": 25471,
       "payers": null,
       "first": 1777910857,
-      "last": 1798356288,
+      "last": 1798377910,
       "attributable": false
     },
     {
@@ -868,11 +868,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 622.637848,
-      "calls": 13123,
+      "paid_usd": 623.242648,
+      "calls": 13148,
       "payers": null,
       "first": 1776202805,
-      "last": 1798358532,
+      "last": 1798380151,
       "attributable": false
     },
     {
@@ -1059,11 +1059,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 385.254,
-      "calls": 2081,
+      "paid_usd": 386.354,
+      "calls": 2092,
       "payers": null,
       "first": 1793830099,
-      "last": 1798356245,
+      "last": 1798377664,
       "attributable": false
     },
     {
@@ -1076,11 +1076,11 @@
       ],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 381.655,
-      "calls": 76191,
+      "paid_usd": 382.675,
+      "calls": 76395,
       "payers": null,
       "first": 1789850335,
-      "last": 1798361569,
+      "last": 1798380298,
       "attributable": true
     },
     {
@@ -1128,11 +1128,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 324.77,
-      "calls": 12375,
+      "paid_usd": 325.76,
+      "calls": 12417,
       "payers": null,
       "first": 1782081089,
-      "last": 1798360886,
+      "last": 1798379585,
       "attributable": false
     },
     {
@@ -1158,11 +1158,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 311.925,
-      "calls": 46496,
+      "paid_usd": 311.978,
+      "calls": 46506,
       "payers": null,
       "first": 1776422017,
-      "last": 1798353253,
+      "last": 1798378835,
       "attributable": false
     },
     {
@@ -1282,11 +1282,11 @@
       ],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 274.595952,
-      "calls": 21720,
+      "paid_usd": 274.647952,
+      "calls": 21727,
       "payers": null,
       "first": 1781146709,
-      "last": 1798361268,
+      "last": 1798376539,
       "attributable": true
     },
     {
@@ -1367,6 +1367,21 @@
       "attributable": false
     },
     {
+      "address": "0x2c34eb776aa5ec50987a32774eb242a5bc20b357",
+      "hosts": [
+        "api.messyvirgo.com"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 209.49,
+      "calls": 326,
+      "payers": null,
+      "first": 1789539051,
+      "last": 1798378867,
+      "attributable": false
+    },
+    {
       "address": "0x7dd5be069f2d2ead75ec7c3423b116ff043c2629",
       "hosts": [
         "x402-gateway-production.up.railway.app",
@@ -1417,21 +1432,6 @@
       "attributable": true
     },
     {
-      "address": "0x2c34eb776aa5ec50987a32774eb242a5bc20b357",
-      "hosts": [
-        "api.messyvirgo.com"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 193.64,
-      "calls": 309,
-      "payers": null,
-      "first": 1789539051,
-      "last": 1798360945,
-      "attributable": false
-    },
-    {
       "address": "0x0e84ddedaae6a779c462c22a59f301ec31b6b808",
       "hosts": [
         "api.aidress.ai",
@@ -1440,11 +1440,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 190.642,
-      "calls": 44018,
+      "paid_usd": 190.652,
+      "calls": 44022,
       "payers": null,
       "first": 1769439789,
-      "last": 1798361130,
+      "last": 1798377507,
       "attributable": false
     },
     {
@@ -1516,11 +1516,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 179.146,
-      "calls": 38370,
+      "paid_usd": 179.19,
+      "calls": 38381,
       "payers": null,
       "first": 1771529923,
-      "last": 1798354429,
+      "last": 1798376134,
       "attributable": false
     },
     {
@@ -1592,11 +1592,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 166.5,
-      "calls": 43986,
+      "paid_usd": 166.59,
+      "calls": 44058,
       "payers": null,
       "first": 1790983897,
-      "last": 1798361365,
+      "last": 1798380205,
       "attributable": false
     },
     {
@@ -1683,11 +1683,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 150.749,
-      "calls": 35752,
+      "paid_usd": 150.7745,
+      "calls": 35755,
       "payers": null,
       "first": 1773757273,
-      "last": 1798329891,
+      "last": 1798378998,
       "attributable": false
     },
     {
@@ -1816,11 +1816,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 138.968,
-      "calls": 496,
+      "paid_usd": 138.982,
+      "calls": 497,
       "payers": null,
       "first": 1781219477,
-      "last": 1798158307,
+      "last": 1798363505,
       "attributable": false
     },
     {
@@ -1906,11 +1906,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 126.481,
-      "calls": 315,
+      "paid_usd": 126.486,
+      "calls": 316,
       "payers": null,
       "first": 1793817833,
-      "last": 1798206967,
+      "last": 1798373879,
       "attributable": false
     },
     {
@@ -2115,11 +2115,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 97.3,
-      "calls": 2046,
+      "paid_usd": 97.35,
+      "calls": 2047,
       "payers": null,
       "first": 1782309117,
-      "last": 1798349662,
+      "last": 1798376557,
       "attributable": false
     },
     {
@@ -2166,11 +2166,11 @@
       ],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 94.811,
-      "calls": 3970,
+      "paid_usd": 94.831,
+      "calls": 3971,
       "payers": null,
       "first": 1797157410,
-      "last": 1798242868,
+      "last": 1798377908,
       "attributable": false
     },
     {
@@ -2405,6 +2405,21 @@
       "attributable": false
     },
     {
+      "address": "0xa7f3ad0e69f61864092fabba6cee00af6e584689",
+      "hosts": [
+        "x402.aispace.bot"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 69.939891,
+      "calls": 2439,
+      "payers": null,
+      "first": 1785432041,
+      "last": 1798377449,
+      "attributable": false
+    },
+    {
       "address": "0x5d51ecc50813e0937a5c43be298e9146796ad60d",
       "hosts": [
         "stratalize.com"
@@ -2417,21 +2432,6 @@
       "payers": null,
       "first": 1778504053,
       "last": 1798341526,
-      "attributable": false
-    },
-    {
-      "address": "0xa7f3ad0e69f61864092fabba6cee00af6e584689",
-      "hosts": [
-        "x402.aispace.bot"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 69.549891,
-      "calls": 2436,
-      "payers": null,
-      "first": 1785432041,
-      "last": 1798353986,
       "attributable": false
     },
     {
@@ -2604,11 +2604,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 60.1325,
-      "calls": 448,
+      "paid_usd": 60.1425,
+      "calls": 453,
       "payers": null,
       "first": 1796592082,
-      "last": 1798359174,
+      "last": 1798369342,
       "attributable": false
     },
     {
@@ -2868,11 +2868,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 51.622,
-      "calls": 615,
+      "paid_usd": 51.624,
+      "calls": 617,
       "payers": null,
       "first": 1790870483,
-      "last": 1798340506,
+      "last": 1798368439,
       "attributable": false
     },
     {
@@ -2885,11 +2885,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 51.353,
-      "calls": 5561,
+      "paid_usd": 51.355,
+      "calls": 5562,
       "payers": null,
       "first": 1776912331,
-      "last": 1798292720,
+      "last": 1798374680,
       "attributable": false
     },
     {
@@ -2930,11 +2930,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 50.87,
-      "calls": 1985,
+      "paid_usd": 50.88,
+      "calls": 1986,
       "payers": null,
       "first": 1770475575,
-      "last": 1798361269,
+      "last": 1798362000,
       "attributable": false
     },
     {
@@ -2951,56 +2951,6 @@
       "first": 1770700921,
       "last": 1798318947,
       "attributable": false
-    },
-    {
-      "address": "0xca87adbcffdf6539a387783fef17a91dbabeef52",
-      "hosts": [
-        "api.signalfuse.co",
-        "signal-engine-production-d88d.up.railway.app"
-      ],
-      "capabilities": [
-        "pkg:signalfuse-mcp"
-      ],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 50.029,
-      "calls": 50029,
-      "payers": null,
-      "first": 1775613263,
-      "last": 1797749395,
-      "attributable": false
-    },
-    {
-      "address": "0x4053338c7cb38624c0bc23c900f78cf8470b4e38",
-      "hosts": [
-        "x402station.io"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 49.932,
-      "calls": 415,
-      "payers": null,
-      "first": 1777137065,
-      "last": 1796605864,
-      "attributable": false
-    },
-    {
-      "address": "0x973a31858f4d2125f48c880542da11a2796f12d6",
-      "hosts": [
-        "402.com.tr"
-      ],
-      "capabilities": [
-        "pkg:x402-bazaar-mcp"
-      ],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 49.871,
-      "calls": 1392,
-      "payers": null,
-      "first": 1782198027,
-      "last": 1798361404,
-      "attributable": true
     },
     {
       "address": "0x2880edfff13100677bf97a3cbdf3bc34771c4e5e",
@@ -3134,12 +3084,62 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 49.40365,
-      "calls": 11736,
+      "paid_usd": 50.03265,
+      "calls": 11987,
       "payers": null,
       "first": 1783082311,
-      "last": 1798361279,
+      "last": 1798380297,
       "attributable": false
+    },
+    {
+      "address": "0xca87adbcffdf6539a387783fef17a91dbabeef52",
+      "hosts": [
+        "api.signalfuse.co",
+        "signal-engine-production-d88d.up.railway.app"
+      ],
+      "capabilities": [
+        "pkg:signalfuse-mcp"
+      ],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 50.029,
+      "calls": 50029,
+      "payers": null,
+      "first": 1775613263,
+      "last": 1797749395,
+      "attributable": false
+    },
+    {
+      "address": "0x4053338c7cb38624c0bc23c900f78cf8470b4e38",
+      "hosts": [
+        "x402station.io"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 49.932,
+      "calls": 415,
+      "payers": null,
+      "first": 1777137065,
+      "last": 1796605864,
+      "attributable": false
+    },
+    {
+      "address": "0x973a31858f4d2125f48c880542da11a2796f12d6",
+      "hosts": [
+        "402.com.tr"
+      ],
+      "capabilities": [
+        "pkg:x402-bazaar-mcp"
+      ],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 49.871,
+      "calls": 1392,
+      "payers": null,
+      "first": 1782198027,
+      "last": 1798361404,
+      "attributable": true
     },
     {
       "address": "0x38c063312719220c676e988f0dee14b4ec0e44c8",
@@ -3164,11 +3164,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 48.44,
-      "calls": 2202,
+      "paid_usd": 48.45,
+      "calls": 2203,
       "payers": null,
       "first": 1779172909,
-      "last": 1798350882,
+      "last": 1798366059,
       "attributable": false
     },
     {
@@ -3324,11 +3324,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 44.245,
-      "calls": 3161,
+      "paid_usd": 44.255,
+      "calls": 3162,
       "payers": null,
       "first": 1771636745,
-      "last": 1798346070,
+      "last": 1798380297,
       "attributable": false
     },
     {
@@ -3464,11 +3464,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 39.4908,
-      "calls": 9228,
+      "paid_usd": 39.7138,
+      "calls": 9275,
       "payers": null,
       "first": 1780922707,
-      "last": 1798357009,
+      "last": 1798380075,
       "attributable": false
     },
     {
@@ -3479,11 +3479,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 39.405,
-      "calls": 4622,
+      "paid_usd": 39.47,
+      "calls": 4635,
       "payers": null,
       "first": 1768551181,
-      "last": 1798354763,
+      "last": 1798376383,
       "attributable": false
     },
     {
@@ -3534,6 +3534,21 @@
       "attributable": true
     },
     {
+      "address": "0x7697d53c3b8afa641794ac4cb56ed375798a0502",
+      "hosts": [
+        "api.mrscraper.com"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 36.804,
+      "calls": 36804,
+      "payers": null,
+      "first": 1794562611,
+      "last": 1798380340,
+      "attributable": false
+    },
+    {
       "address": "0xb40a687ca5483ebc02f870348f6e08971cae1308",
       "hosts": [
         "pqs.onchainintel.net",
@@ -3552,21 +3567,6 @@
       "attributable": false
     },
     {
-      "address": "0x7697d53c3b8afa641794ac4cb56ed375798a0502",
-      "hosts": [
-        "api.mrscraper.com"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 36.173,
-      "calls": 36173,
-      "payers": null,
-      "first": 1794562611,
-      "last": 1798361589,
-      "attributable": false
-    },
-    {
       "address": "0xefcd28bb1bf3a80c26c7195af15c47ff3b815669",
       "hosts": [
         "x402.orthogonal.com"
@@ -3574,11 +3574,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 36.13,
-      "calls": 944,
+      "paid_usd": 36.1545,
+      "calls": 945,
       "payers": null,
       "first": 1786256411,
-      "last": 1797418891,
+      "last": 1798370301,
       "attributable": false
     },
     {
@@ -3738,11 +3738,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 34.962,
-      "calls": 2591,
+      "paid_usd": 34.964,
+      "calls": 2592,
       "payers": null,
       "first": 1788613123,
-      "last": 1798341986,
+      "last": 1798369254,
       "attributable": false
     },
     {
@@ -3951,11 +3951,11 @@
       ],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 30.43,
-      "calls": 918,
+      "paid_usd": 30.45,
+      "calls": 919,
       "payers": null,
       "first": 1789189497,
-      "last": 1798280083,
+      "last": 1798365684,
       "attributable": true
     },
     {
@@ -4230,6 +4230,21 @@
       "attributable": false
     },
     {
+      "address": "0x97d558417c3d61f1074422ad843e1db1e565b952",
+      "hosts": [
+        "brain.usebrainchain.com"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 26.88,
+      "calls": 96,
+      "payers": null,
+      "first": 1794411158,
+      "last": 1798372822,
+      "attributable": false
+    },
+    {
       "address": "0x1e44fc9a16dc6c1aeee708ac50d07e1400548232",
       "hosts": [
         "api.apivend.dev",
@@ -4243,21 +4258,6 @@
       "payers": null,
       "first": 1795631058,
       "last": 1797972870,
-      "attributable": false
-    },
-    {
-      "address": "0x97d558417c3d61f1074422ad843e1db1e565b952",
-      "hosts": [
-        "brain.usebrainchain.com"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 26.63,
-      "calls": 95,
-      "payers": null,
-      "first": 1794411158,
-      "last": 1798329615,
       "attributable": false
     },
     {
@@ -4287,11 +4287,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 26.197,
-      "calls": 2906,
+      "paid_usd": 26.209,
+      "calls": 2908,
       "payers": null,
       "first": 1796817917,
-      "last": 1798360032,
+      "last": 1798379523,
       "attributable": false
     },
     {
@@ -4302,11 +4302,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 26.078893,
-      "calls": 948,
+      "paid_usd": 26.084893,
+      "calls": 954,
       "payers": null,
       "first": 1794144265,
-      "last": 1798351122,
+      "last": 1798379945,
       "attributable": false
     },
     {
@@ -4422,6 +4422,21 @@
       "attributable": false
     },
     {
+      "address": "0x29a57013bbf3fdbe2ccd6d3612fd45fd7ef27984",
+      "hosts": [
+        "api.vapinetwork.ai"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 24.287,
+      "calls": 24287,
+      "payers": null,
+      "first": 1795608393,
+      "last": 1798377560,
+      "attributable": false
+    },
+    {
       "address": "0xb2e03d4aaca935fe1fa512e483edbda012d0dbb0",
       "hosts": [
         "origin-mcp.fly.dev"
@@ -4444,11 +4459,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 24.122,
-      "calls": 7692,
+      "paid_usd": 24.132,
+      "calls": 7694,
       "payers": null,
       "first": 1783466537,
-      "last": 1798356438,
+      "last": 1798376782,
       "attributable": false
     },
     {
@@ -4503,21 +4518,6 @@
       "payers": null,
       "first": 1788563123,
       "last": 1797975342,
-      "attributable": false
-    },
-    {
-      "address": "0x29a57013bbf3fdbe2ccd6d3612fd45fd7ef27984",
-      "hosts": [
-        "api.vapinetwork.ai"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 23.85,
-      "calls": 23850,
-      "payers": null,
-      "first": 1795608393,
-      "last": 1798361586,
       "attributable": false
     },
     {
@@ -4592,11 +4592,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 22.84,
-      "calls": 52,
+      "paid_usd": 22.85,
+      "calls": 53,
       "payers": null,
       "first": 1795904573,
-      "last": 1798280746,
+      "last": 1798368796,
       "attributable": false
     },
     {
@@ -4729,11 +4729,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 21.615592,
-      "calls": 417,
+      "paid_usd": 21.633592,
+      "calls": 421,
       "payers": null,
       "first": 1797459557,
-      "last": 1798331465,
+      "last": 1798380206,
       "attributable": false
     },
     {
@@ -4782,6 +4782,21 @@
       "attributable": false
     },
     {
+      "address": "0x73fc43d426a89577c7b58f5fee50ec95d4396079",
+      "hosts": [
+        "relay402.georgespring.workers.dev"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 21.361,
+      "calls": 925,
+      "payers": null,
+      "first": 1783168271,
+      "last": 1798365678,
+      "attributable": false
+    },
+    {
       "address": "0x75f93f8ad9a437d415f277def4cc268a8bf1c45c",
       "hosts": [
         "centstream.versed-snow.workers.dev",
@@ -4813,21 +4828,6 @@
       "payers": null,
       "first": 1772173319,
       "last": 1794842343,
-      "attributable": false
-    },
-    {
-      "address": "0x73fc43d426a89577c7b58f5fee50ec95d4396079",
-      "hosts": [
-        "relay402.georgespring.workers.dev"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 21.26,
-      "calls": 923,
-      "payers": null,
-      "first": 1783168271,
-      "last": 1798308058,
       "attributable": false
     },
     {
@@ -4866,6 +4866,24 @@
       "attributable": false
     },
     {
+      "address": "0xcd673f7e1dad254347aeab6be0defe8b9c6b3a39",
+      "hosts": [
+        "api.duoleads.com",
+        "derivs.duoleads.com",
+        "keywords.duoleads.com",
+        "social.duoleads.com"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 20.119,
+      "calls": 656,
+      "payers": null,
+      "first": 1790638645,
+      "last": 1798362471,
+      "attributable": false
+    },
+    {
       "address": "0x6293ded2684f1a76e26becef87c137d691fbf800",
       "hosts": [
         "agent-data-tools.revmesh2074.workers.dev",
@@ -4882,29 +4900,11 @@
       ],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 20.046,
-      "calls": 3224,
+      "paid_usd": 20.048,
+      "calls": 3225,
       "payers": null,
       "first": 1794073293,
-      "last": 1798344345,
-      "attributable": false
-    },
-    {
-      "address": "0xcd673f7e1dad254347aeab6be0defe8b9c6b3a39",
-      "hosts": [
-        "api.duoleads.com",
-        "derivs.duoleads.com",
-        "keywords.duoleads.com",
-        "social.duoleads.com"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 19.919,
-      "calls": 651,
-      "payers": null,
-      "first": 1790638645,
-      "last": 1798282312,
+      "last": 1798373000,
       "attributable": false
     },
     {
@@ -4978,11 +4978,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 19.407,
-      "calls": 3731,
+      "paid_usd": 19.422,
+      "calls": 3734,
       "payers": null,
       "first": 1787668649,
-      "last": 1798329672,
+      "last": 1798372844,
       "attributable": false
     },
     {
@@ -5059,11 +5059,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 19.02,
-      "calls": 293,
+      "paid_usd": 19.04,
+      "calls": 294,
       "payers": null,
       "first": 1788652111,
-      "last": 1798280087,
+      "last": 1798365688,
       "attributable": false
     },
     {
@@ -5273,11 +5273,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 18.04,
-      "calls": 1804,
+      "paid_usd": 18.05,
+      "calls": 1805,
       "payers": null,
       "first": 1780460007,
-      "last": 1798014498,
+      "last": 1798365988,
       "attributable": false
     },
     {
@@ -5410,11 +5410,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 16.655,
-      "calls": 182,
+      "paid_usd": 16.665,
+      "calls": 183,
       "payers": null,
       "first": 1782709159,
-      "last": 1797214244,
+      "last": 1798376449,
       "attributable": false
     },
     {
@@ -5534,11 +5534,11 @@
       ],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 15.285,
-      "calls": 917,
+      "paid_usd": 15.33,
+      "calls": 920,
       "payers": null,
       "first": 1784274183,
-      "last": 1798338965,
+      "last": 1798374771,
       "attributable": true
     },
     {
@@ -5597,11 +5597,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 14.373055,
-      "calls": 571,
+      "paid_usd": 14.423055,
+      "calls": 572,
       "payers": null,
       "first": 1782033141,
-      "last": 1797498627,
+      "last": 1798370488,
       "attributable": false
     },
     {
@@ -5732,11 +5732,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 13.8,
-      "calls": 1199,
+      "paid_usd": 13.81,
+      "calls": 1200,
       "payers": null,
       "first": 1781935279,
-      "last": 1798343039,
+      "last": 1798369626,
       "attributable": false
     },
     {
@@ -5785,6 +5785,21 @@
       "attributable": false
     },
     {
+      "address": "0xcae8da283bad53d1e315261e5b787d043b3e20ee",
+      "hosts": [
+        "agentconcierge.biz"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 13.216397,
+      "calls": 773,
+      "payers": null,
+      "first": 1796185717,
+      "last": 1798363310,
+      "attributable": false
+    },
+    {
       "address": "0x058d0cc5cc97e61e8a9f38d6d6365bce525921b2",
       "hosts": [
         "canary.cyberwarex.com",
@@ -5820,8 +5835,8 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 13.202,
-      "calls": 12056,
+      "paid_usd": 13.203,
+      "calls": 12057,
       "payers": null,
       "first": 1761439811,
       "last": 1792576201,
@@ -5903,21 +5918,6 @@
       "payers": null,
       "first": 1776544067,
       "last": 1784701667,
-      "attributable": false
-    },
-    {
-      "address": "0xcae8da283bad53d1e315261e5b787d043b3e20ee",
-      "hosts": [
-        "agentconcierge.biz"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 12.881034,
-      "calls": 766,
-      "payers": null,
-      "first": 1796185717,
-      "last": 1798337618,
       "attributable": false
     },
     {
@@ -6010,6 +6010,21 @@
       "payers": null,
       "first": 1775691641,
       "last": 1789996609,
+      "attributable": false
+    },
+    {
+      "address": "0x6246eee0355dd7a93c888fe59e1151388a0cc5a1",
+      "hosts": [
+        "1gateway.dev"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 12.496,
+      "calls": 474,
+      "payers": null,
+      "first": 1791552421,
+      "last": 1798372402,
       "attributable": false
     },
     {
@@ -6239,11 +6254,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 11.578,
-      "calls": 4455,
+      "paid_usd": 11.583,
+      "calls": 4457,
       "payers": null,
       "first": 1791391681,
-      "last": 1798345843,
+      "last": 1798369392,
       "attributable": false
     },
     {
@@ -6546,21 +6561,6 @@
       "attributable": true
     },
     {
-      "address": "0x6246eee0355dd7a93c888fe59e1151388a0cc5a1",
-      "hosts": [
-        "1gateway.dev"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 10.496,
-      "calls": 472,
-      "payers": null,
-      "first": 1791552421,
-      "last": 1798280734,
-      "attributable": false
-    },
-    {
       "address": "0xd8b2797e90336721a69b5685d5f6a9ca52b6e8ef",
       "hosts": [
         "x402.orthogonal.com"
@@ -6613,11 +6613,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 10.226875,
-      "calls": 371,
+      "paid_usd": 10.231875,
+      "calls": 372,
       "payers": null,
       "first": 1784684287,
-      "last": 1798233477,
+      "last": 1798380208,
       "attributable": false
     },
     {
@@ -6710,36 +6710,6 @@
       "payers": null,
       "first": 1797620288,
       "last": 1798277207,
-      "attributable": false
-    },
-    {
-      "address": "0xf6a201e01c21a746cd6d5e2465b8a3e1e1ecd678",
-      "hosts": [
-        "402who.vercel.app"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 10.0,
-      "calls": 20,
-      "payers": null,
-      "first": 1761441297,
-      "last": 1793146669,
-      "attributable": false
-    },
-    {
-      "address": "0x5ab610b2c88438548b03511b943bebf4c324348e",
-      "hosts": [
-        "api.flashctx.xyz"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 9.995778,
-      "calls": 727,
-      "payers": null,
-      "first": 1794317246,
-      "last": 1797832913,
       "attributable": false
     },
     {
@@ -6910,11 +6880,56 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 9.968,
-      "calls": 442,
+      "paid_usd": 10.008,
+      "calls": 444,
       "payers": null,
       "first": 1787845375,
-      "last": 1798349437,
+      "last": 1798379432,
+      "attributable": false
+    },
+    {
+      "address": "0xf6a201e01c21a746cd6d5e2465b8a3e1e1ecd678",
+      "hosts": [
+        "402who.vercel.app"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 10.0,
+      "calls": 20,
+      "payers": null,
+      "first": 1761441297,
+      "last": 1793146669,
+      "attributable": false
+    },
+    {
+      "address": "0x5ab610b2c88438548b03511b943bebf4c324348e",
+      "hosts": [
+        "api.flashctx.xyz"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 9.995778,
+      "calls": 727,
+      "payers": null,
+      "first": 1794317246,
+      "last": 1797832913,
+      "attributable": false
+    },
+    {
+      "address": "0xb2291782df6e6ef830ac5fbf203e7f81180f89b9",
+      "hosts": [
+        "siroagent.com"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 9.995,
+      "calls": 89,
+      "payers": null,
+      "first": 1794782606,
+      "last": 1798379306,
       "attributable": false
     },
     {
@@ -6930,21 +6945,6 @@
       "payers": null,
       "first": 1790639113,
       "last": 1796669506,
-      "attributable": false
-    },
-    {
-      "address": "0xb2291782df6e6ef830ac5fbf203e7f81180f89b9",
-      "hosts": [
-        "siroagent.com"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 9.875,
-      "calls": 86,
-      "payers": null,
-      "first": 1794782606,
-      "last": 1798350810,
       "attributable": false
     },
     {
@@ -7079,6 +7079,21 @@
       "attributable": true
     },
     {
+      "address": "0xe82ebef57fa5af958b8ecb6843d4327d314f59e3",
+      "hosts": [
+        "api.tickersfeed.net"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 9.422,
+      "calls": 1944,
+      "payers": null,
+      "first": 1777837101,
+      "last": 1798372969,
+      "attributable": false
+    },
+    {
       "address": "0x2228275be2b48d1e0162a8db43672fd2089ae24c",
       "hosts": [
         "airnodes.api3.org"
@@ -7139,21 +7154,6 @@
       "payers": null,
       "first": 1795635742,
       "last": 1795643973,
-      "attributable": false
-    },
-    {
-      "address": "0xe82ebef57fa5af958b8ecb6843d4327d314f59e3",
-      "hosts": [
-        "api.tickersfeed.net"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 9.285,
-      "calls": 1937,
-      "payers": null,
-      "first": 1777837101,
-      "last": 1798286571,
       "attributable": false
     },
     {
@@ -7232,6 +7232,36 @@
       "attributable": false
     },
     {
+      "address": "0x1524a3cbe09a9a0fd9b2c4124a9d1c52ccd31a52",
+      "hosts": [
+        "mr-river5.makar52nn2016.workers.dev"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 9.03,
+      "calls": 93,
+      "payers": null,
+      "first": 1794270874,
+      "last": 1798369269,
+      "attributable": false
+    },
+    {
+      "address": "0x3eba927e5307d1a728e8f0086284a0970eecb31e",
+      "hosts": [
+        "mr-river4.makar52nn2016.workers.dev"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 9.03,
+      "calls": 93,
+      "payers": null,
+      "first": 1794270881,
+      "last": 1798369269,
+      "attributable": false
+    },
+    {
       "address": "0x9b442c40daac631f74de4094f2998e4ac016098a",
       "hosts": [
         "deploy.acu.run"
@@ -7280,9 +7310,9 @@
       "attributable": false
     },
     {
-      "address": "0x1524a3cbe09a9a0fd9b2c4124a9d1c52ccd31a52",
+      "address": "0x921fa3230eb85651e9554d8e5448459146a51165",
       "hosts": [
-        "mr-river5.makar52nn2016.workers.dev"
+        "mr-river6.makar52nn2016.workers.dev"
       ],
       "capabilities": [],
       "shared": false,
@@ -7290,23 +7320,8 @@
       "paid_usd": 8.93,
       "calls": 92,
       "payers": null,
-      "first": 1794270874,
-      "last": 1798347478,
-      "attributable": false
-    },
-    {
-      "address": "0x3eba927e5307d1a728e8f0086284a0970eecb31e",
-      "hosts": [
-        "mr-river4.makar52nn2016.workers.dev"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 8.93,
-      "calls": 92,
-      "payers": null,
-      "first": 1794270881,
-      "last": 1798347480,
+      "first": 1794270872,
+      "last": 1798369262,
       "attributable": false
     },
     {
@@ -7325,9 +7340,9 @@
       "attributable": false
     },
     {
-      "address": "0x921fa3230eb85651e9554d8e5448459146a51165",
+      "address": "0xbc8b996b5f04c8c7575ca9d92b2fbc495c8e084f",
       "hosts": [
-        "mr-river6.makar52nn2016.workers.dev"
+        "mr-river3.makar52nn2016.workers.dev"
       ],
       "capabilities": [],
       "shared": false,
@@ -7335,8 +7350,8 @@
       "paid_usd": 8.83,
       "calls": 91,
       "payers": null,
-      "first": 1794270872,
-      "last": 1798347473,
+      "first": 1794270883,
+      "last": 1798369271,
       "attributable": false
     },
     {
@@ -7393,11 +7408,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 8.749,
-      "calls": 471,
+      "paid_usd": 8.789,
+      "calls": 475,
       "payers": null,
       "first": 1793260479,
-      "last": 1798359484,
+      "last": 1798377495,
       "attributable": false
     },
     {
@@ -7413,21 +7428,6 @@
       "payers": null,
       "first": 1788078909,
       "last": 1796676366,
-      "attributable": false
-    },
-    {
-      "address": "0xbc8b996b5f04c8c7575ca9d92b2fbc495c8e084f",
-      "hosts": [
-        "mr-river3.makar52nn2016.workers.dev"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 8.73,
-      "calls": 90,
-      "payers": null,
-      "first": 1794270883,
-      "last": 1798347482,
       "attributable": false
     },
     {
@@ -7457,11 +7457,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 8.679,
-      "calls": 516,
+      "paid_usd": 8.709,
+      "calls": 522,
       "payers": null,
       "first": 1796867837,
-      "last": 1798359062,
+      "last": 1798377061,
       "attributable": false
     },
     {
@@ -7496,6 +7496,21 @@
       "attributable": false
     },
     {
+      "address": "0xdb427bb69f85392d682834cad6b901a9108a0b26",
+      "hosts": [
+        "mr-river7.makar52nn2016.workers.dev"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 8.62,
+      "calls": 88,
+      "payers": null,
+      "first": 1794270889,
+      "last": 1798369275,
+      "attributable": false
+    },
+    {
       "address": "0x970007590acc5c938cd51345b17af51b1b40d3ab",
       "hosts": [
         "api.oblique.markets"
@@ -7511,21 +7526,6 @@
       "attributable": false
     },
     {
-      "address": "0x6c57df777d63df392dd8c5f49441d5085ed940f3",
-      "hosts": [
-        "desk.mirage.fyi"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 8.576,
-      "calls": 188,
-      "payers": null,
-      "first": 1795562931,
-      "last": 1797246569,
-      "attributable": false
-    },
-    {
       "address": "0xd441d9f4c59cb26253e2f0a7a62ac9ce7823b4b4",
       "hosts": [
         "api.blockscout.com"
@@ -7533,11 +7533,26 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 8.566,
-      "calls": 4237,
+      "paid_usd": 8.594,
+      "calls": 4251,
       "payers": null,
       "first": 1784341293,
-      "last": 1798360604,
+      "last": 1798379071,
+      "attributable": false
+    },
+    {
+      "address": "0x6c57df777d63df392dd8c5f49441d5085ed940f3",
+      "hosts": [
+        "desk.mirage.fyi"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 8.581,
+      "calls": 189,
+      "payers": null,
+      "first": 1795562931,
+      "last": 1798377654,
       "attributable": false
     },
     {
@@ -7553,21 +7568,6 @@
       "payers": null,
       "first": 1761385903,
       "last": 1763191963,
-      "attributable": false
-    },
-    {
-      "address": "0xdb427bb69f85392d682834cad6b901a9108a0b26",
-      "hosts": [
-        "mr-river7.makar52nn2016.workers.dev"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 8.52,
-      "calls": 87,
-      "payers": null,
-      "first": 1794270889,
-      "last": 1798347483,
       "attributable": false
     },
     {
@@ -7604,6 +7604,24 @@
       "attributable": false
     },
     {
+      "address": "0xb3ff4e7358c5d3286f6f26cbcc38f08cb9df8c7d",
+      "hosts": [
+        "charter.mainnet.toonprotocol.dev",
+        "charterhome.dev"
+      ],
+      "capabilities": [
+        "pkg:charter-mcp"
+      ],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 8.397,
+      "calls": 577,
+      "payers": null,
+      "first": 1795477729,
+      "last": 1798374368,
+      "attributable": false
+    },
+    {
       "address": "0x6e8b64638b24c6d625b045dd353120d850064e2e",
       "hosts": [
         "gas-estimator-production-a95a.up.railway.app",
@@ -7620,24 +7638,6 @@
       "payers": null,
       "first": 1776086413,
       "last": 1789501035,
-      "attributable": false
-    },
-    {
-      "address": "0xb3ff4e7358c5d3286f6f26cbcc38f08cb9df8c7d",
-      "hosts": [
-        "charter.mainnet.toonprotocol.dev",
-        "charterhome.dev"
-      ],
-      "capabilities": [
-        "pkg:charter-mcp"
-      ],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 8.33,
-      "calls": 571,
-      "payers": null,
-      "first": 1795477729,
-      "last": 1798350324,
       "attributable": false
     },
     {
@@ -7681,6 +7681,21 @@
       "attributable": false
     },
     {
+      "address": "0xb9361cdf606abe89515214662bed5b143750e95b",
+      "hosts": [
+        "mr-river2.makar52nn2016.workers.dev"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 8.14,
+      "calls": 85,
+      "payers": null,
+      "first": 1794270891,
+      "last": 1798369276,
+      "attributable": false
+    },
+    {
       "address": "0x49b94275661e8d1c85624a48be0b8ae254774b46",
       "hosts": [
         "itchinsync.com"
@@ -7688,11 +7703,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 8.065,
-      "calls": 17,
+      "paid_usd": 8.115,
+      "calls": 18,
       "payers": null,
       "first": 1796152246,
-      "last": 1797253221,
+      "last": 1798376426,
       "attributable": false
     },
     {
@@ -7708,21 +7723,6 @@
       "payers": null,
       "first": 1772675345,
       "last": 1798295983,
-      "attributable": false
-    },
-    {
-      "address": "0xb9361cdf606abe89515214662bed5b143750e95b",
-      "hosts": [
-        "mr-river2.makar52nn2016.workers.dev"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 8.04,
-      "calls": 84,
-      "payers": null,
-      "first": 1794270891,
-      "last": 1798347488,
       "attributable": false
     },
     {
@@ -7800,11 +7800,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 7.694,
-      "calls": 1426,
+      "paid_usd": 7.695,
+      "calls": 1427,
       "payers": null,
       "first": 1790469101,
-      "last": 1798294414,
+      "last": 1798368063,
       "attributable": false
     },
     {
@@ -7832,11 +7832,11 @@
       ],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 7.51,
-      "calls": 602,
+      "paid_usd": 7.518,
+      "calls": 603,
       "payers": null,
       "first": 1775340463,
-      "last": 1797677263,
+      "last": 1798378871,
       "attributable": true
     },
     {
@@ -8015,11 +8015,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 7.068434,
-      "calls": 1018,
+      "paid_usd": 7.069434,
+      "calls": 1019,
       "payers": null,
       "first": 1760652765,
-      "last": 1798157005,
+      "last": 1798369421,
       "attributable": false
     },
     {
@@ -8364,6 +8364,21 @@
       "attributable": false
     },
     {
+      "address": "0x3d1fabda1cd175e7bf977562dc134bc8d89868d9",
+      "hosts": [
+        "agentpay.help"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 6.365,
+      "calls": 394,
+      "payers": null,
+      "first": 1789280523,
+      "last": 1798377361,
+      "attributable": false
+    },
+    {
       "address": "0x0550779cfbc832657a8bb46bac9f359a5ad038b8",
       "hosts": [
         "sat.ipintel.ai",
@@ -8377,21 +8392,6 @@
       "payers": null,
       "first": 1782068237,
       "last": 1797736896,
-      "attributable": false
-    },
-    {
-      "address": "0x3d1fabda1cd175e7bf977562dc134bc8d89868d9",
-      "hosts": [
-        "agentpay.help"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 6.302,
-      "calls": 390,
-      "payers": null,
-      "first": 1789280523,
-      "last": 1798330178,
       "attributable": false
     },
     {
@@ -8538,6 +8538,22 @@
       "attributable": true
     },
     {
+      "address": "0x40e5a6647803c2dd686049dcdc5f9c34817d7a7f",
+      "hosts": [
+        "mimirapi.com",
+        "mysticapi.com"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 6.009,
+      "calls": 351,
+      "payers": null,
+      "first": 1784420327,
+      "last": 1798375165,
+      "attributable": false
+    },
+    {
       "address": "0xa954852f41aabb6e8577eb661449531472aed775",
       "hosts": [
         "x402-mainnet.vercel.app"
@@ -8550,22 +8566,6 @@
       "payers": null,
       "first": 1761409451,
       "last": 1796862035,
-      "attributable": false
-    },
-    {
-      "address": "0x40e5a6647803c2dd686049dcdc5f9c34817d7a7f",
-      "hosts": [
-        "mimirapi.com",
-        "mysticapi.com"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 5.994,
-      "calls": 336,
-      "payers": null,
-      "first": 1784420327,
-      "last": 1798351352,
       "attributable": false
     },
     {
@@ -8625,11 +8625,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 5.925,
-      "calls": 336,
+      "paid_usd": 5.93,
+      "calls": 337,
       "payers": null,
       "first": 1796583827,
-      "last": 1798061790,
+      "last": 1798371380,
       "attributable": false
     },
     {
@@ -8818,6 +8818,23 @@
       "attributable": false
     },
     {
+      "address": "0xfdde13d4e1503ab8b559681509f9ab3cf5f1cf6a",
+      "hosts": [
+        "api.skdatalabs.com",
+        "polymarket-intel-x402.injured187.workers.dev",
+        "sk-global-kyb-b2b-x402.injured187.workers.dev"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 5.69,
+      "calls": 74,
+      "payers": null,
+      "first": 1796479896,
+      "last": 1798377917,
+      "attributable": false
+    },
+    {
       "address": "0xa2d72abf2c5e939fddca4156b74de482e03ca3ec",
       "hosts": [
         "ontarioprotocol.com"
@@ -8901,6 +8918,21 @@
       "attributable": false
     },
     {
+      "address": "0x4724711c9d43084f9fbae24d83a1bb4f21c5ec07",
+      "hosts": [
+        "api.chaink9.com"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 5.554,
+      "calls": 50,
+      "payers": null,
+      "first": 1792508757,
+      "last": 1798374214,
+      "attributable": false
+    },
+    {
       "address": "0xfa6f352e71c44d217df04ecad902c82b72d2378c",
       "hosts": [
         "agentforge-taupe.vercel.app"
@@ -8913,38 +8945,6 @@
       "payers": null,
       "first": 1773003629,
       "last": 1797619862,
-      "attributable": false
-    },
-    {
-      "address": "0x4724711c9d43084f9fbae24d83a1bb4f21c5ec07",
-      "hosts": [
-        "api.chaink9.com"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 5.534,
-      "calls": 49,
-      "payers": null,
-      "first": 1792508757,
-      "last": 1797166880,
-      "attributable": false
-    },
-    {
-      "address": "0xfdde13d4e1503ab8b559681509f9ab3cf5f1cf6a",
-      "hosts": [
-        "api.skdatalabs.com",
-        "polymarket-intel-x402.injured187.workers.dev",
-        "sk-global-kyb-b2b-x402.injured187.workers.dev"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 5.51,
-      "calls": 73,
-      "payers": null,
-      "first": 1796479896,
-      "last": 1798277201,
       "attributable": false
     },
     {
@@ -9258,6 +9258,21 @@
       "attributable": true
     },
     {
+      "address": "0xd6fce15298fc9d60f867d9455d497177da9bfb0a",
+      "hosts": [
+        "x402.tbs-digital.com"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 5.082,
+      "calls": 2688,
+      "payers": null,
+      "first": 1786109627,
+      "last": 1798378903,
+      "attributable": false
+    },
+    {
       "address": "0xed617f79201248df99909fbde4269b6eeaee39b6",
       "hosts": [
         "ip402.xyz"
@@ -9286,21 +9301,6 @@
       "payers": null,
       "first": 1793883057,
       "last": 1795688361,
-      "attributable": false
-    },
-    {
-      "address": "0xd6fce15298fc9d60f867d9455d497177da9bfb0a",
-      "hosts": [
-        "x402.tbs-digital.com"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 5.054,
-      "calls": 2674,
-      "payers": null,
-      "first": 1786109627,
-      "last": 1798356574,
       "attributable": false
     },
     {
@@ -9740,11 +9740,11 @@
       ],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 4.444056,
-      "calls": 687,
+      "paid_usd": 4.445056,
+      "calls": 688,
       "payers": null,
       "first": 1789637743,
-      "last": 1798354807,
+      "last": 1798379774,
       "attributable": true
     },
     {
@@ -9847,6 +9847,21 @@
       "attributable": false
     },
     {
+      "address": "0x160eb82d01495c0e5353d24c83a70b409af60285",
+      "hosts": [
+        "x402-crypto-price.x402-crypto-price.workers.dev"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 4.252,
+      "calls": 38,
+      "payers": null,
+      "first": 1796028905,
+      "last": 1798380006,
+      "attributable": false
+    },
+    {
       "address": "0x9b527bc9d84b3bb7fdcf5c75c43ae6ea51286a24",
       "hosts": [
         "compute.quantumatlas.xyz",
@@ -9941,6 +9956,21 @@
       "attributable": false
     },
     {
+      "address": "0xbf0df63a4a47e5a72a976ece1d78aefeccc773a0",
+      "hosts": [
+        "dicex402.vercel.app"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 4.212,
+      "calls": 199,
+      "payers": null,
+      "first": 1783898827,
+      "last": 1798369077,
+      "attributable": false
+    },
+    {
       "address": "0x812e2006e587c461a5bf327ef9fa869c78b26595",
       "hosts": [
         "receipt-sumcheck.ruo42-alert.workers.dev",
@@ -9980,6 +10010,21 @@
       "attributable": true
     },
     {
+      "address": "0x05a052ad548925306892681ecffc9964ba0b3009",
+      "hosts": [
+        "mr-river10.makar52nn2016.workers.dev"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 4.17,
+      "calls": 75,
+      "payers": null,
+      "first": 1794270891,
+      "last": 1798369278,
+      "attributable": false
+    },
+    {
       "address": "0x054469c7ed9560706148a37e75017fa9e08b3980",
       "hosts": [
         "rekt-ceo-brandification.onrender.com"
@@ -9992,21 +10037,6 @@
       "payers": null,
       "first": 1778848587,
       "last": 1793529271,
-      "attributable": false
-    },
-    {
-      "address": "0xbf0df63a4a47e5a72a976ece1d78aefeccc773a0",
-      "hosts": [
-        "dicex402.vercel.app"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 4.162,
-      "calls": 198,
-      "payers": null,
-      "first": 1783898827,
-      "last": 1798213035,
       "attributable": false
     },
     {
@@ -10087,6 +10117,21 @@
       "attributable": false
     },
     {
+      "address": "0x593857a4a4f619543ea12394137c3004ce841720",
+      "hosts": [
+        "tanod.dev"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 4.1065,
+      "calls": 535,
+      "payers": null,
+      "first": 1791338409,
+      "last": 1798378288,
+      "attributable": false
+    },
+    {
       "address": "0xd31ba7b698c9775cb27aecba00198bfda5cd227e",
       "hosts": [
         "agentgas.madebydevx.com"
@@ -10099,36 +10144,6 @@
       "payers": null,
       "first": 1793854925,
       "last": 1798022009,
-      "attributable": false
-    },
-    {
-      "address": "0x593857a4a4f619543ea12394137c3004ce841720",
-      "hosts": [
-        "tanod.dev"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 4.1055,
-      "calls": 534,
-      "payers": null,
-      "first": 1791338409,
-      "last": 1798291895,
-      "attributable": false
-    },
-    {
-      "address": "0x160eb82d01495c0e5353d24c83a70b409af60285",
-      "hosts": [
-        "x402-crypto-price.x402-crypto-price.workers.dev"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 4.093,
-      "calls": 32,
-      "payers": null,
-      "first": 1796028905,
-      "last": 1798360910,
       "attributable": false
     },
     {
@@ -10159,21 +10174,6 @@
       "payers": null,
       "first": 1774489551,
       "last": 1789617165,
-      "attributable": false
-    },
-    {
-      "address": "0x05a052ad548925306892681ecffc9964ba0b3009",
-      "hosts": [
-        "mr-river10.makar52nn2016.workers.dev"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 4.07,
-      "calls": 74,
-      "payers": null,
-      "first": 1794270891,
-      "last": 1798347489,
       "attributable": false
     },
     {
@@ -10477,6 +10477,21 @@
       "attributable": false
     },
     {
+      "address": "0x7f985b1764f79faa42a4622bb605b23c8eb5abea",
+      "hosts": [
+        "agents.smarterway.tech"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 3.74,
+      "calls": 77,
+      "payers": null,
+      "first": 1785696787,
+      "last": 1798369204,
+      "attributable": false
+    },
+    {
       "address": "0xc87e9a5f237eada767e57eee8fae67ab565225ae",
       "hosts": [
         "agentshield.live"
@@ -10505,21 +10520,6 @@
       "payers": null,
       "first": 1788657769,
       "last": 1795948618,
-      "attributable": false
-    },
-    {
-      "address": "0x7f985b1764f79faa42a4622bb605b23c8eb5abea",
-      "hosts": [
-        "agents.smarterway.tech"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 3.73,
-      "calls": 76,
-      "payers": null,
-      "first": 1785696787,
-      "last": 1798347606,
       "attributable": false
     },
     {
@@ -11538,6 +11538,43 @@
       "attributable": false
     },
     {
+      "address": "0xa0f3bab8f298766610005f2bccdef6964b40b5e6",
+      "hosts": [
+        "alpha.rdxdata.xyz",
+        "coffee.rdxdata.xyz",
+        "depin.rdxdata.xyz",
+        "deps.rdxdata.xyz",
+        "dex.rdxdata.xyz",
+        "doc-parse.rdxdata.xyz",
+        "domain-trust.rdxdata.xyz",
+        "domains.rdxdata.xyz",
+        "funding.rdxdata.xyz",
+        "gas.rdxdata.xyz",
+        "llm-router.rdxdata.xyz",
+        "predict.rdxdata.xyz",
+        "price-watch.rdxdata.xyz",
+        "pulse.rdxdata.xyz",
+        "reader.rdxdata.xyz",
+        "rwa.rdxdata.xyz",
+        "sandbox.rdxdata.xyz",
+        "security.rdxdata.xyz",
+        "securityshield.rdxdata.xyz",
+        "sentiment.rdxdata.xyz",
+        "travel.rdxdata.xyz",
+        "verify.rdxdata.xyz",
+        "wallet-intel.rdxdata.xyz"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 3.078,
+      "calls": 135,
+      "payers": null,
+      "first": 1793154867,
+      "last": 1798377648,
+      "attributable": false
+    },
+    {
       "address": "0xa82c8b6971a7379badb2fb96032d82af46eccc0a",
       "hosts": [
         "api.cueframe.ai"
@@ -11741,6 +11778,22 @@
       "attributable": false
     },
     {
+      "address": "0x8904df3de6dfee6a7c8cc38619d2f17806213cee",
+      "hosts": [
+        "agents.samedaydesk.com",
+        "x402-url-extractor-production.up.railway.app"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 2.948,
+      "calls": 180,
+      "payers": null,
+      "first": 1786221647,
+      "last": 1798380036,
+      "attributable": false
+    },
+    {
       "address": "0x175562431dfcb38ab3a1762b7fc1fbc08a93bbbb",
       "hosts": [
         "relayrace.info",
@@ -11769,59 +11822,6 @@
       "payers": null,
       "first": 1790634213,
       "last": 1798058258,
-      "attributable": false
-    },
-    {
-      "address": "0x8904df3de6dfee6a7c8cc38619d2f17806213cee",
-      "hosts": [
-        "agents.samedaydesk.com",
-        "x402-url-extractor-production.up.railway.app"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 2.921,
-      "calls": 153,
-      "payers": null,
-      "first": 1786221647,
-      "last": 1798347390,
-      "attributable": false
-    },
-    {
-      "address": "0xa0f3bab8f298766610005f2bccdef6964b40b5e6",
-      "hosts": [
-        "alpha.rdxdata.xyz",
-        "coffee.rdxdata.xyz",
-        "depin.rdxdata.xyz",
-        "deps.rdxdata.xyz",
-        "dex.rdxdata.xyz",
-        "doc-parse.rdxdata.xyz",
-        "domain-trust.rdxdata.xyz",
-        "domains.rdxdata.xyz",
-        "funding.rdxdata.xyz",
-        "gas.rdxdata.xyz",
-        "llm-router.rdxdata.xyz",
-        "predict.rdxdata.xyz",
-        "price-watch.rdxdata.xyz",
-        "pulse.rdxdata.xyz",
-        "reader.rdxdata.xyz",
-        "rwa.rdxdata.xyz",
-        "sandbox.rdxdata.xyz",
-        "security.rdxdata.xyz",
-        "securityshield.rdxdata.xyz",
-        "sentiment.rdxdata.xyz",
-        "travel.rdxdata.xyz",
-        "verify.rdxdata.xyz",
-        "wallet-intel.rdxdata.xyz"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 2.913,
-      "calls": 127,
-      "payers": null,
-      "first": 1793154867,
-      "last": 1798350587,
       "attributable": false
     },
     {
@@ -11885,6 +11885,22 @@
       "attributable": false
     },
     {
+      "address": "0xc0ccf68a8e61a4d25eecfcacd486e673e900de0a",
+      "hosts": [
+        "openwebninja-x402.vercel.app",
+        "stableninja.dev"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 2.85,
+      "calls": 285,
+      "payers": null,
+      "first": 1779980635,
+      "last": 1798377049,
+      "attributable": false
+    },
+    {
       "address": "0xd33906178569f35eff2e1665a14b06b455ff531f",
       "hosts": [
         "api.tag-per-track.cloud"
@@ -11916,22 +11932,6 @@
       "attributable": false
     },
     {
-      "address": "0xc0ccf68a8e61a4d25eecfcacd486e673e900de0a",
-      "hosts": [
-        "openwebninja-x402.vercel.app",
-        "stableninja.dev"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 2.84,
-      "calls": 284,
-      "payers": null,
-      "first": 1779980635,
-      "last": 1797975566,
-      "attributable": false
-    },
-    {
       "address": "0x982762f5116a85b63202d86f2342eb0af6e85af2",
       "hosts": [
         "weverlabs.com"
@@ -11959,6 +11959,21 @@
       "payers": null,
       "first": 1783644353,
       "last": 1793793731,
+      "attributable": false
+    },
+    {
+      "address": "0x730e616218a11a0ea3333c4ff366b04e192c7b2d",
+      "hosts": [
+        "ai-video-download.com"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 2.8,
+      "calls": 56,
+      "payers": null,
+      "first": 1796739518,
+      "last": 1798369265,
       "attributable": false
     },
     {
@@ -12068,21 +12083,6 @@
       "payers": null,
       "first": 1789931339,
       "last": 1798319172,
-      "attributable": false
-    },
-    {
-      "address": "0x730e616218a11a0ea3333c4ff366b04e192c7b2d",
-      "hosts": [
-        "ai-video-download.com"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 2.75,
-      "calls": 55,
-      "payers": null,
-      "first": 1796739518,
-      "last": 1798347476,
       "attributable": false
     },
     {
@@ -12258,11 +12258,26 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 2.64,
-      "calls": 92,
+      "paid_usd": 2.65,
+      "calls": 93,
       "payers": null,
       "first": 1779975481,
-      "last": 1797984556,
+      "last": 1798377052,
+      "attributable": false
+    },
+    {
+      "address": "0x081cc148f86c8682b8a6f638fdba88242e9c6052",
+      "hosts": [
+        "mr-river9.makar52nn2016.workers.dev"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 2.65,
+      "calls": 58,
+      "payers": null,
+      "first": 1795504442,
+      "last": 1798369280,
       "attributable": false
     },
     {
@@ -12342,21 +12357,6 @@
       "payers": null,
       "first": 1790059211,
       "last": 1798352856,
-      "attributable": false
-    },
-    {
-      "address": "0x081cc148f86c8682b8a6f638fdba88242e9c6052",
-      "hosts": [
-        "mr-river9.makar52nn2016.workers.dev"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 2.55,
-      "calls": 57,
-      "payers": null,
-      "first": 1795504442,
-      "last": 1798237474,
       "attributable": false
     },
     {
@@ -12931,6 +12931,21 @@
       "attributable": false
     },
     {
+      "address": "0x01dd8cf0cb24e8ab342f9b2de1f92874d82d6385",
+      "hosts": [
+        "api.depinfeed.com"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 2.26,
+      "calls": 106,
+      "payers": null,
+      "first": 1795704439,
+      "last": 1798376421,
+      "attributable": false
+    },
+    {
       "address": "0x6cb53f00a586f7704e1f7121c2e397b579eb3ed0",
       "hosts": [
         "quantum.xhagents.xyz",
@@ -12974,21 +12989,6 @@
       "payers": null,
       "first": 1791731839,
       "last": 1797984558,
-      "attributable": false
-    },
-    {
-      "address": "0x01dd8cf0cb24e8ab342f9b2de1f92874d82d6385",
-      "hosts": [
-        "api.depinfeed.com"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 2.24,
-      "calls": 105,
-      "payers": null,
-      "first": 1795704439,
-      "last": 1798354808,
       "attributable": false
     },
     {
@@ -13846,6 +13846,23 @@
       "attributable": false
     },
     {
+      "address": "0xe77e4cef49e7a9533f403a430c317ba8703590fa",
+      "hosts": [
+        "fiatdock.com"
+      ],
+      "capabilities": [
+        "pkg:fiatdock-mcp"
+      ],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 1.934,
+      "calls": 312,
+      "payers": null,
+      "first": 1797164225,
+      "last": 1798370321,
+      "attributable": true
+    },
+    {
       "address": "0x22c24daf579629a6d7418e09e9c71e6c8883f8e2",
       "hosts": [
         "globalrules-api.onrender.com"
@@ -13982,23 +13999,6 @@
       "first": 1781239795,
       "last": 1782018663,
       "attributable": false
-    },
-    {
-      "address": "0xe77e4cef49e7a9533f403a430c317ba8703590fa",
-      "hosts": [
-        "fiatdock.com"
-      ],
-      "capabilities": [
-        "pkg:fiatdock-mcp"
-      ],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 1.893,
-      "calls": 302,
-      "payers": null,
-      "first": 1797164225,
-      "last": 1798361271,
-      "attributable": true
     },
     {
       "address": "0xbc03df2d9f44cc552ebbff39860f2cc4fc751d0e",
@@ -14748,11 +14748,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 1.678,
-      "calls": 34,
+      "paid_usd": 1.688,
+      "calls": 35,
       "payers": null,
       "first": 1794345539,
-      "last": 1798028899,
+      "last": 1798366719,
       "attributable": false
     },
     {
@@ -14802,6 +14802,21 @@
       "attributable": false
     },
     {
+      "address": "0xb44df23e9d8477d7ea4b8a32d2f9ae6b5590c42c",
+      "hosts": [
+        "api.truthbear.co"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 1.645,
+      "calls": 18,
+      "payers": null,
+      "first": 1796094653,
+      "last": 1798377578,
+      "attributable": false
+    },
+    {
       "address": "0x1563cde0042d17f53b23d91fd9b73ace9da26a09",
       "hosts": [
         "x402.orthogonal.com"
@@ -14832,21 +14847,6 @@
       "first": 1790570253,
       "last": 1797255808,
       "attributable": true
-    },
-    {
-      "address": "0xb44df23e9d8477d7ea4b8a32d2f9ae6b5590c42c",
-      "hosts": [
-        "api.truthbear.co"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 1.64,
-      "calls": 17,
-      "payers": null,
-      "first": 1796094653,
-      "last": 1798104389,
-      "attributable": false
     },
     {
       "address": "0x487b28a4fbba8cf46eb6e1d72e6959202bb75e90",
@@ -15018,6 +15018,21 @@
       "attributable": false
     },
     {
+      "address": "0x2a65491e93ad0d484b74405401a38e2e0e5edd7e",
+      "hosts": [
+        "mpp.tracefast.xyz"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 1.58,
+      "calls": 34,
+      "payers": null,
+      "first": 1788450811,
+      "last": 1798378827,
+      "attributable": false
+    },
+    {
       "address": "0x8cb34360d7bb93d4386384d549d69ece30f1ab48",
       "hosts": [
         "longwatch.dev"
@@ -15030,21 +15045,6 @@
       "payers": null,
       "first": 1785686317,
       "last": 1797627481,
-      "attributable": false
-    },
-    {
-      "address": "0x2a65491e93ad0d484b74405401a38e2e0e5edd7e",
-      "hosts": [
-        "mpp.tracefast.xyz"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 1.57,
-      "calls": 33,
-      "payers": null,
-      "first": 1788450811,
-      "last": 1797584415,
       "attributable": false
     },
     {
@@ -15418,11 +15418,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 1.45,
-      "calls": 559,
+      "paid_usd": 1.455,
+      "calls": 562,
       "payers": null,
       "first": 1796461026,
-      "last": 1798313566,
+      "last": 1798377497,
       "attributable": false
     },
     {
@@ -15753,11 +15753,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 1.328,
-      "calls": 109,
+      "paid_usd": 1.332,
+      "calls": 110,
       "payers": null,
       "first": 1797572895,
-      "last": 1798359508,
+      "last": 1798363101,
       "attributable": false
     },
     {
@@ -16439,6 +16439,21 @@
       "attributable": false
     },
     {
+      "address": "0x5253666c40432f009ebd99908b9cd2a7fd1019cb",
+      "hosts": [
+        "quartermaster.surewhynot.app"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 1.181,
+      "calls": 409,
+      "payers": null,
+      "first": 1783820543,
+      "last": 1798378800,
+      "attributable": false
+    },
+    {
       "address": "0x7b53524d5c5d29efb8c1d128c56f62fe38cd9476",
       "hosts": [
         "coil.trade"
@@ -16451,21 +16466,6 @@
       "payers": null,
       "first": 1784408379,
       "last": 1798001033,
-      "attributable": false
-    },
-    {
-      "address": "0x5253666c40432f009ebd99908b9cd2a7fd1019cb",
-      "hosts": [
-        "quartermaster.surewhynot.app"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 1.18,
-      "calls": 408,
-      "payers": null,
-      "first": 1783820543,
-      "last": 1798256264,
       "attributable": false
     },
     {
@@ -16598,11 +16598,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 1.14,
-      "calls": 441,
+      "paid_usd": 1.146,
+      "calls": 443,
       "payers": null,
       "first": 1793156535,
-      "last": 1798203701,
+      "last": 1798379822,
       "attributable": false
     },
     {
@@ -16775,6 +16775,21 @@
       "attributable": false
     },
     {
+      "address": "0x8883a4955ae31b5e641080dd3bd7f4a04983a5e0",
+      "hosts": [
+        "api.koinelix.com"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 1.109,
+      "calls": 108,
+      "payers": null,
+      "first": 1793462891,
+      "last": 1798369756,
+      "attributable": false
+    },
+    {
       "address": "0xc1ced5060d3e427aab6ecbff4723d3ad32560f8d",
       "hosts": [
         "b2b-x402-gateway.lushha21.workers.dev"
@@ -16818,21 +16833,6 @@
       "payers": null,
       "first": 1774000903,
       "last": 1793384341,
-      "attributable": false
-    },
-    {
-      "address": "0x8883a4955ae31b5e641080dd3bd7f4a04983a5e0",
-      "hosts": [
-        "api.koinelix.com"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 1.099,
-      "calls": 107,
-      "payers": null,
-      "first": 1793462891,
-      "last": 1798286764,
       "attributable": false
     },
     {
@@ -17128,6 +17128,21 @@
       "attributable": false
     },
     {
+      "address": "0x9e008b8c7db5663046ceda673cf8d30dd6286ce1",
+      "hosts": [
+        "mcp.x-ray.me"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 1.044,
+      "calls": 230,
+      "payers": null,
+      "first": 1791816071,
+      "last": 1798380020,
+      "attributable": false
+    },
+    {
       "address": "0x9dc9a48611b53145bfaa3535dbc1d01df89159bd",
       "hosts": [
         "base-intel-api.jakemaxsigal.workers.dev"
@@ -17247,21 +17262,6 @@
       "payers": null,
       "first": 1786849017,
       "last": 1797997625,
-      "attributable": false
-    },
-    {
-      "address": "0x9e008b8c7db5663046ceda673cf8d30dd6286ce1",
-      "hosts": [
-        "mcp.x-ray.me"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 1.034,
-      "calls": 229,
-      "payers": null,
-      "first": 1791816071,
-      "last": 1797690429,
       "attributable": false
     },
     {
@@ -17922,11 +17922,11 @@
       ],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 0.966,
-      "calls": 44,
+      "paid_usd": 0.968,
+      "calls": 45,
       "payers": null,
       "first": 1791160545,
-      "last": 1798033439,
+      "last": 1798369074,
       "attributable": true
     },
     {
@@ -18496,6 +18496,28 @@
       "attributable": false
     },
     {
+      "address": "0x26abdbd6cfc29e49dae97643ea979677744a6866",
+      "hosts": [
+        "agent-research-docs.loudtzu.workers.dev",
+        "x402-deps-preflight.loudtzu.workers.dev",
+        "x402-launch-check.loudtzu.workers.dev",
+        "x402-payee-preflight.loudtzu.workers.dev",
+        "x402-public-data.loudtzu.workers.dev",
+        "x402-seller-reliability.loudtzu.workers.dev",
+        "x402-task-router.loudtzu.workers.dev",
+        "x402-token-cards.loudtzu.workers.dev"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 0.873,
+      "calls": 74,
+      "payers": null,
+      "first": 1795678740,
+      "last": 1798372951,
+      "attributable": false
+    },
+    {
       "address": "0x4e024e356bd01853654b7b5196f2b85f67cc39ec",
       "hosts": [
         "api.terradeed.co.uk"
@@ -18588,28 +18610,6 @@
       "payers": null,
       "first": 1782481231,
       "last": 1797983869,
-      "attributable": false
-    },
-    {
-      "address": "0x26abdbd6cfc29e49dae97643ea979677744a6866",
-      "hosts": [
-        "agent-research-docs.loudtzu.workers.dev",
-        "x402-deps-preflight.loudtzu.workers.dev",
-        "x402-launch-check.loudtzu.workers.dev",
-        "x402-payee-preflight.loudtzu.workers.dev",
-        "x402-public-data.loudtzu.workers.dev",
-        "x402-seller-reliability.loudtzu.workers.dev",
-        "x402-task-router.loudtzu.workers.dev",
-        "x402-token-cards.loudtzu.workers.dev"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 0.868,
-      "calls": 73,
-      "payers": null,
-      "first": 1795678740,
-      "last": 1798027334,
       "attributable": false
     },
     {
@@ -18983,6 +18983,22 @@
       "attributable": false
     },
     {
+      "address": "0x169313d28075a6ddb70e7e5190a1eddc0d105671",
+      "hosts": [
+        "aptu.dev",
+        "clouatre.ca"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 0.816,
+      "calls": 140,
+      "payers": null,
+      "first": 1793594577,
+      "last": 1798372844,
+      "attributable": false
+    },
+    {
       "address": "0xa75cc8545b169f0bef2f29c9ccf86bc686d039e8",
       "hosts": [
         "veriton-html-json-api.netlify.app",
@@ -18998,22 +19014,6 @@
       "payers": null,
       "first": 1788884385,
       "last": 1798280324,
-      "attributable": false
-    },
-    {
-      "address": "0x169313d28075a6ddb70e7e5190a1eddc0d105671",
-      "hosts": [
-        "aptu.dev",
-        "clouatre.ca"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 0.81,
-      "calls": 138,
-      "payers": null,
-      "first": 1793594577,
-      "last": 1798348545,
       "attributable": false
     },
     {
@@ -19984,6 +19984,21 @@
       "attributable": false
     },
     {
+      "address": "0xead5ee9125c8fd7224195f1e17bc628fd385d1d8",
+      "hosts": [
+        "api.kkuldogu.com"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.728,
+      "calls": 76,
+      "payers": null,
+      "first": 1794463337,
+      "last": 1798368117,
+      "attributable": false
+    },
+    {
       "address": "0x84a1827f1705c257e80771fdc2b152aea4a57a08",
       "hosts": [
         "x402.forgemesh.io"
@@ -19999,21 +20014,6 @@
       "first": 1784290165,
       "last": 1797007089,
       "attributable": true
-    },
-    {
-      "address": "0xead5ee9125c8fd7224195f1e17bc628fd385d1d8",
-      "hosts": [
-        "api.kkuldogu.com"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.725,
-      "calls": 75,
-      "payers": null,
-      "first": 1794463337,
-      "last": 1797503330,
-      "attributable": false
     },
     {
       "address": "0x1520ef5530aa71350049be2903cf078b38c40ae5",
@@ -21359,6 +21359,21 @@
       "attributable": false
     },
     {
+      "address": "0x899be41c39d88c97c264f91a95784707341047ec",
+      "hosts": [
+        "genesis.palsus2023.workers.dev"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.644,
+      "calls": 43,
+      "payers": null,
+      "first": 1787701975,
+      "last": 1798380041,
+      "attributable": false
+    },
+    {
       "address": "0x4d8d8d4f04512029172e0176744eec4ae5238309",
       "hosts": [
         "quantagentshop.com"
@@ -21386,21 +21401,6 @@
       "payers": null,
       "first": 1782748501,
       "last": 1791343167,
-      "attributable": false
-    },
-    {
-      "address": "0x899be41c39d88c97c264f91a95784707341047ec",
-      "hosts": [
-        "genesis.palsus2023.workers.dev"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.642,
-      "calls": 42,
-      "payers": null,
-      "first": 1787701975,
-      "last": 1797567491,
       "attributable": false
     },
     {
@@ -21599,6 +21599,22 @@
       "attributable": false
     },
     {
+      "address": "0xaf8e0a8a8a0a8f65831b2dd0ffe0c1b804698d70",
+      "hosts": [
+        "api.kit-rx.com",
+        "web.kit-rx.com"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 0.635,
+      "calls": 118,
+      "payers": null,
+      "first": 1794652030,
+      "last": 1798377493,
+      "attributable": false
+    },
+    {
       "address": "0x8d278149d304d817b56850aa84db21d8c7f7245d",
       "hosts": [
         "time-zone-api-22.cf3-330.workers.dev"
@@ -21780,6 +21796,21 @@
       "attributable": false
     },
     {
+      "address": "0xfd7bd29e1050932829c1fc080ea42d7394c42847",
+      "hosts": [
+        "satoshi-radar.satoshiradar.workers.dev"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.63,
+      "calls": 9,
+      "payers": null,
+      "first": 1796296026,
+      "last": 1798370763,
+      "attributable": false
+    },
+    {
       "address": "0x5a2ffcce9f83150c68eb6c944406b1bb5ab60041",
       "hosts": [
         "vault.paymentrequired.com"
@@ -21837,22 +21868,6 @@
       "payers": null,
       "first": 1779574487,
       "last": 1798046041,
-      "attributable": false
-    },
-    {
-      "address": "0xaf8e0a8a8a0a8f65831b2dd0ffe0c1b804698d70",
-      "hosts": [
-        "api.kit-rx.com",
-        "web.kit-rx.com"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 0.625,
-      "calls": 113,
-      "payers": null,
-      "first": 1794652030,
-      "last": 1798355481,
       "attributable": false
     },
     {
@@ -22061,6 +22076,23 @@
       "attributable": false
     },
     {
+      "address": "0xe55359021a6a22d8385b827405991c56075f56f8",
+      "hosts": [
+        "agenttoll.app"
+      ],
+      "capabilities": [
+        "pkg:@tevfikefenew/agenttoll-mcp"
+      ],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.609,
+      "calls": 169,
+      "payers": null,
+      "first": 1785505757,
+      "last": 1798377773,
+      "attributable": true
+    },
+    {
       "address": "0xe813d34c0525e0fbb1e6478b86d40b83603c2008",
       "hosts": [
         "jev-systemone.vercel.app",
@@ -22093,23 +22125,6 @@
       "attributable": false
     },
     {
-      "address": "0xe55359021a6a22d8385b827405991c56075f56f8",
-      "hosts": [
-        "agenttoll.app"
-      ],
-      "capabilities": [
-        "pkg:@tevfikefenew/agenttoll-mcp"
-      ],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.607,
-      "calls": 167,
-      "payers": null,
-      "first": 1785505757,
-      "last": 1798350418,
-      "attributable": true
-    },
-    {
       "address": "0x225dd9e58d5719ca8d3a5a37857fd733c69ddaad",
       "hosts": [
         "world-clock-cristi.jefriardi-88.workers.dev"
@@ -22122,6 +22137,21 @@
       "payers": null,
       "first": 1795123080,
       "last": 1796498946,
+      "attributable": false
+    },
+    {
+      "address": "0xa0c780b988c6df213b39346eeb6878970dc0fdf1",
+      "hosts": [
+        "finanz-seo-x402.vercel.app"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.604,
+      "calls": 97,
+      "payers": null,
+      "first": 1795347550,
+      "last": 1798378824,
       "attributable": false
     },
     {
@@ -22291,21 +22321,6 @@
       "payers": null,
       "first": 1779039103,
       "last": 1797774447,
-      "attributable": false
-    },
-    {
-      "address": "0xa0c780b988c6df213b39346eeb6878970dc0fdf1",
-      "hosts": [
-        "finanz-seo-x402.vercel.app"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.594,
-      "calls": 96,
-      "payers": null,
-      "first": 1795347550,
-      "last": 1798206746,
       "attributable": false
     },
     {
@@ -22827,6 +22842,22 @@
       "attributable": false
     },
     {
+      "address": "0x21f4a2da07bcce60878cab223358d11ad8f11a94",
+      "hosts": [
+        "degenscan-intel.onrender.com",
+        "intel.degenscan.io"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 0.568,
+      "calls": 340,
+      "payers": null,
+      "first": 1790522153,
+      "last": 1798373816,
+      "attributable": false
+    },
+    {
       "address": "0xa807d3992d5f6b6e51f7460c47c49058b7dc5126",
       "hosts": [
         "api.gethirepulse.xyz",
@@ -22856,22 +22887,6 @@
       "payers": null,
       "first": 1792543155,
       "last": 1794356358,
-      "attributable": false
-    },
-    {
-      "address": "0x21f4a2da07bcce60878cab223358d11ad8f11a94",
-      "hosts": [
-        "degenscan-intel.onrender.com",
-        "intel.degenscan.io"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 0.565,
-      "calls": 337,
-      "payers": null,
-      "first": 1790522153,
-      "last": 1798286532,
       "attributable": false
     },
     {
@@ -23613,11 +23628,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 0.524846,
-      "calls": 159,
+      "paid_usd": 0.527552,
+      "calls": 160,
       "payers": null,
       "first": 1773247465,
-      "last": 1798223403,
+      "last": 1798368044,
       "attributable": false
     },
     {
@@ -24561,6 +24576,21 @@
       "attributable": false
     },
     {
+      "address": "0xd275612bf0bb35638432c4d95eaa8d5d22346ca6",
+      "hosts": [
+        "api.node4all.com"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.477,
+      "calls": 79,
+      "payers": null,
+      "first": 1776886143,
+      "last": 1798367992,
+      "attributable": false
+    },
+    {
       "address": "0xda2286de70ec456d469572c3cc07c29005f5e6da",
       "hosts": [
         "world-clock-target10.cf3-330.workers.dev"
@@ -24618,21 +24648,6 @@
       "payers": null,
       "first": 1796547433,
       "last": 1796551645,
-      "attributable": false
-    },
-    {
-      "address": "0xd275612bf0bb35638432c4d95eaa8d5d22346ca6",
-      "hosts": [
-        "api.node4all.com"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.475,
-      "calls": 78,
-      "payers": null,
-      "first": 1776886143,
-      "last": 1798181006,
       "attributable": false
     },
     {
@@ -24736,11 +24751,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 0.47,
-      "calls": 213,
+      "paid_usd": 0.471,
+      "calls": 214,
       "payers": null,
       "first": 1794897985,
-      "last": 1798022020,
+      "last": 1798367638,
       "attributable": false
     },
     {
@@ -24853,6 +24868,21 @@
       "attributable": false
     },
     {
+      "address": "0x5d89060682fce50ecaa7600af6a5645bd2b107eb",
+      "hosts": [
+        "api.3route.io"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.466,
+      "calls": 458,
+      "payers": null,
+      "first": 1785446983,
+      "last": 1798379820,
+      "attributable": false
+    },
+    {
       "address": "0x712c78928080adb009e31315c0c3c7473da9648a",
       "hosts": [
         "deadchannel.vercel.app",
@@ -24899,21 +24929,6 @@
       "payers": null,
       "first": 1796547439,
       "last": 1796551740,
-      "attributable": false
-    },
-    {
-      "address": "0x5d89060682fce50ecaa7600af6a5645bd2b107eb",
-      "hosts": [
-        "api.3route.io"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.465,
-      "calls": 457,
-      "payers": null,
-      "first": 1785446983,
-      "last": 1798342325,
       "attributable": false
     },
     {
@@ -25325,6 +25340,21 @@
       "attributable": false
     },
     {
+      "address": "0xdf0ada8ab06e0111f10b6197b6f9e926b660f7b3",
+      "hosts": [
+        "ignoreo.com"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.447,
+      "calls": 95,
+      "payers": null,
+      "first": 1791379999,
+      "last": 1798368880,
+      "attributable": false
+    },
+    {
       "address": "0x65e3e64935ea709bdf1119e1fc991299c04c0154",
       "hosts": [
         "x402.fablerlabs.com"
@@ -25658,21 +25688,6 @@
       "attributable": false
     },
     {
-      "address": "0xfd7bd29e1050932829c1fc080ea42d7394c42847",
-      "hosts": [
-        "satoshi-radar.satoshiradar.workers.dev"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.42,
-      "calls": 6,
-      "payers": null,
-      "first": 1796296026,
-      "last": 1796297056,
-      "attributable": false
-    },
-    {
       "address": "0x966f7dd98bebc2d90a5e0f6e11c59e229435ed06",
       "hosts": [
         "api.financialreports.eu"
@@ -25977,21 +25992,6 @@
       "attributable": false
     },
     {
-      "address": "0xdf0ada8ab06e0111f10b6197b6f9e926b660f7b3",
-      "hosts": [
-        "ignoreo.com"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.4,
-      "calls": 87,
-      "payers": null,
-      "first": 1791379999,
-      "last": 1794550583,
-      "attributable": false
-    },
-    {
       "address": "0x2c8275bb465511f63da161c0a5e14d02d39e340d",
       "hosts": [
         "agent-briefs.walletstarter.workers.dev"
@@ -26239,11 +26239,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 0.398652,
-      "calls": 191,
+      "paid_usd": 0.399652,
+      "calls": 192,
       "payers": null,
       "first": 1793570473,
-      "last": 1798082422,
+      "last": 1798372544,
       "attributable": false
     },
     {
@@ -26938,6 +26938,22 @@
       "attributable": false
     },
     {
+      "address": "0xfb2db07c5d79af924e104057fb800931f9dcfc10",
+      "hosts": [
+        "api.koreaapi.dev",
+        "korea-toolkit-api.onrender.com"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 0.359,
+      "calls": 33,
+      "payers": null,
+      "first": 1797277893,
+      "last": 1798379459,
+      "attributable": false
+    },
+    {
       "address": "0xb48d918151311f982d542ef5c84cc1cd54cff7a9",
       "hosts": [
         "http--forest-gas-station-mainnet--lcjl27p8lmjs.code.run"
@@ -27118,6 +27134,23 @@
       "first": 1797243783,
       "last": 1797566525,
       "attributable": false
+    },
+    {
+      "address": "0x11efa031d56316bd63720d172f9d5c1448e9a21f",
+      "hosts": [
+        "poolproof.ru"
+      ],
+      "capabilities": [
+        "pkg:poolproof-mcp"
+      ],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.347,
+      "calls": 38,
+      "payers": null,
+      "first": 1785968799,
+      "last": 1798368333,
+      "attributable": true
     },
     {
       "address": "0x3fb1413adb2aadb1c84f34e762d9cacfd8b068c1",
@@ -27352,22 +27385,6 @@
       "attributable": false
     },
     {
-      "address": "0xfb2db07c5d79af924e104057fb800931f9dcfc10",
-      "hosts": [
-        "api.koreaapi.dev",
-        "korea-toolkit-api.onrender.com"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 0.339,
-      "calls": 32,
-      "payers": null,
-      "first": 1797277893,
-      "last": 1798329953,
-      "attributable": false
-    },
-    {
       "address": "0x73543bcf64851efddc18844e5c2cc773bf23ba52",
       "hosts": [
         "mr-river9.makar52nn2016.workers.dev"
@@ -27428,23 +27445,6 @@
       "first": 1791948747,
       "last": 1797875185,
       "attributable": false
-    },
-    {
-      "address": "0x11efa031d56316bd63720d172f9d5c1448e9a21f",
-      "hosts": [
-        "poolproof.ru"
-      ],
-      "capabilities": [
-        "pkg:poolproof-mcp"
-      ],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.333,
-      "calls": 35,
-      "payers": null,
-      "first": 1785968799,
-      "last": 1798305909,
-      "attributable": true
     },
     {
       "address": "0x949026a4c7c854c7bc9e0871a15002583e9736d6",
@@ -27990,6 +27990,21 @@
       "attributable": false
     },
     {
+      "address": "0x8fcd9422a8a5f9df641b9cf37663bbfb0b99490c",
+      "hosts": [
+        "api.store402.fr"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.3078,
+      "calls": 19,
+      "payers": null,
+      "first": 1795696490,
+      "last": 1798371740,
+      "attributable": false
+    },
+    {
       "address": "0xa3b3e856198727383c6eb6788fbc5d4fe3dd192d",
       "hosts": [
         "gankdat.com"
@@ -28125,6 +28140,33 @@
       "payers": null,
       "first": 1787603021,
       "last": 1787863973,
+      "attributable": false
+    },
+    {
+      "address": "0xa1caaece13804f600df4affd88455395422d5eac",
+      "hosts": [
+        "authority.amacunia.fr",
+        "carrier-history.amacunia.fr",
+        "catnat.amacunia.fr",
+        "clia.amacunia.fr",
+        "creances.amacunia.fr",
+        "disasters.amacunia.fr",
+        "filing-deadlines.amacunia.fr",
+        "mcs150.amacunia.fr",
+        "npdes.amacunia.fr",
+        "oppositions.amacunia.fr",
+        "phyto.amacunia.fr",
+        "revalidation.amacunia.fr",
+        "syndic.amacunia.fr"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 0.3,
+      "calls": 35,
+      "payers": null,
+      "first": 1794159275,
+      "last": 1798380041,
       "attributable": false
     },
     {
@@ -28384,6 +28426,21 @@
       "attributable": false
     },
     {
+      "address": "0x4829e60866aa0e8f3b099a3aa454c74d8198c446",
+      "hosts": [
+        "data.killbounce.app"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.2905,
+      "calls": 28,
+      "payers": null,
+      "first": 1794864208,
+      "last": 1798363215,
+      "attributable": false
+    },
+    {
       "address": "0x255cdb4e42afefc7120b0388eb78f96d996d387b",
       "hosts": [
         "riddlex402.vercel.app"
@@ -28411,33 +28468,6 @@
       "payers": null,
       "first": 1778852329,
       "last": 1798007780,
-      "attributable": false
-    },
-    {
-      "address": "0xa1caaece13804f600df4affd88455395422d5eac",
-      "hosts": [
-        "authority.amacunia.fr",
-        "carrier-history.amacunia.fr",
-        "catnat.amacunia.fr",
-        "clia.amacunia.fr",
-        "creances.amacunia.fr",
-        "disasters.amacunia.fr",
-        "filing-deadlines.amacunia.fr",
-        "mcs150.amacunia.fr",
-        "npdes.amacunia.fr",
-        "oppositions.amacunia.fr",
-        "phyto.amacunia.fr",
-        "revalidation.amacunia.fr",
-        "syndic.amacunia.fr"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 0.29,
-      "calls": 34,
-      "payers": null,
-      "first": 1794159275,
-      "last": 1798224705,
       "attributable": false
     },
     {
@@ -28488,6 +28518,22 @@
       "attributable": false
     },
     {
+      "address": "0xe2520f1497ee47645072a6214304807bc3340d58",
+      "hosts": [
+        "pathmint.edge.report",
+        "signals.edge.report"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 0.287,
+      "calls": 123,
+      "payers": null,
+      "first": 1786228171,
+      "last": 1798368120,
+      "attributable": false
+    },
+    {
       "address": "0x5d6a5a48d499b84af27c1844b632a6b8c23ab078",
       "hosts": [
         "opencompany-brief.opencompanybrief.workers.dev"
@@ -28500,22 +28546,6 @@
       "payers": null,
       "first": 1794902036,
       "last": 1797686298,
-      "attributable": false
-    },
-    {
-      "address": "0xe2520f1497ee47645072a6214304807bc3340d58",
-      "hosts": [
-        "pathmint.edge.report",
-        "signals.edge.report"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 0.286,
-      "calls": 122,
-      "payers": null,
-      "first": 1786228171,
-      "last": 1798285185,
       "attributable": false
     },
     {
@@ -28549,6 +28579,22 @@
       "first": 1795013899,
       "last": 1798272811,
       "attributable": true
+    },
+    {
+      "address": "0xf6177d80e8aab6e85fadfc1bc00dcfa2fe2eac33",
+      "hosts": [
+        "bcchildcare.getregisters.com",
+        "verpackung.getregisters.com"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 0.285,
+      "calls": 14,
+      "payers": null,
+      "first": 1790083831,
+      "last": 1798380040,
+      "attributable": false
     },
     {
       "address": "0x5be2be9f95549a2d69951d24a2b3901d1df1bc05",
@@ -28704,21 +28750,6 @@
       "payers": null,
       "first": 1797518087,
       "last": 1797520631,
-      "attributable": false
-    },
-    {
-      "address": "0x4829e60866aa0e8f3b099a3aa454c74d8198c446",
-      "hosts": [
-        "data.killbounce.app"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.2755,
-      "calls": 26,
-      "payers": null,
-      "first": 1794864208,
-      "last": 1797620977,
       "attributable": false
     },
     {
@@ -29156,22 +29187,6 @@
       "attributable": false
     },
     {
-      "address": "0xf6177d80e8aab6e85fadfc1bc00dcfa2fe2eac33",
-      "hosts": [
-        "bcchildcare.getregisters.com",
-        "verpackung.getregisters.com"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 0.26,
-      "calls": 13,
-      "payers": null,
-      "first": 1790083831,
-      "last": 1798066006,
-      "attributable": false
-    },
-    {
       "address": "0xeb0f642c1b71ec3b3594303de1d09ea2532b0f5e",
       "hosts": [
         "wallet-services-poc-clean-mainnet.3hz-services.workers.dev"
@@ -29269,21 +29284,6 @@
       "attributable": false
     },
     {
-      "address": "0x8fcd9422a8a5f9df641b9cf37663bbfb0b99490c",
-      "hosts": [
-        "api.store402.fr"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.252,
-      "calls": 17,
-      "payers": null,
-      "first": 1795696490,
-      "last": 1798287902,
-      "attributable": false
-    },
-    {
       "address": "0x93e4b468a88b1f084efc781ec7a1e2d195a40d22",
       "hosts": [
         "cryptofeed402.site"
@@ -29358,6 +29358,21 @@
       "payers": null,
       "first": 1796894278,
       "last": 1798294802,
+      "attributable": false
+    },
+    {
+      "address": "0x29960a04773979341c197180fd877bf05c039d43",
+      "hosts": [
+        "api.oxiconsultoria.com.br"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.25,
+      "calls": 25,
+      "payers": null,
+      "first": 1794097213,
+      "last": 1798380026,
       "attributable": false
     },
     {
@@ -30135,21 +30150,6 @@
       "attributable": false
     },
     {
-      "address": "0x29960a04773979341c197180fd877bf05c039d43",
-      "hosts": [
-        "api.oxiconsultoria.com.br"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.23,
-      "calls": 23,
-      "payers": null,
-      "first": 1794097213,
-      "last": 1797743439,
-      "attributable": false
-    },
-    {
       "address": "0x519c79c7eb7566f7353a324472a5ce4f05330c81",
       "hosts": [
         "k-data-x402-production.theblack1022.workers.dev"
@@ -30297,11 +30297,11 @@
       "capabilities": [],
       "shared": true,
       "paid_measured": true,
-      "paid_usd": 0.227,
-      "calls": 69,
+      "paid_usd": 0.228,
+      "calls": 70,
       "payers": null,
       "first": 1795527736,
-      "last": 1798212694,
+      "last": 1798367646,
       "attributable": false
     },
     {
@@ -30412,6 +30412,22 @@
       "payers": null,
       "first": 1786788719,
       "last": 1797916741,
+      "attributable": false
+    },
+    {
+      "address": "0xccbfdd01df834223b8812d2bc53a712555254033",
+      "hosts": [
+        "api.cryptoattention.com",
+        "api.globalattention.com"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 0.22,
+      "calls": 22,
+      "payers": null,
+      "first": 1794581279,
+      "last": 1798377049,
       "attributable": false
     },
     {
@@ -30640,10 +30656,10 @@
       "attributable": false
     },
     {
-      "address": "0xccbfdd01df834223b8812d2bc53a712555254033",
+      "address": "0x62cd0cc135c2cc46f8da33637a39f84cbb529e85",
       "hosts": [
-        "api.cryptoattention.com",
-        "api.globalattention.com"
+        "acp.ratehopper.ai",
+        "agent.ratehopper.ai"
       ],
       "capabilities": [],
       "shared": true,
@@ -30651,8 +30667,8 @@
       "paid_usd": 0.21,
       "calls": 21,
       "payers": null,
-      "first": 1794581279,
-      "last": 1797733850,
+      "first": 1796025373,
+      "last": 1798377052,
       "attributable": false
     },
     {
@@ -30770,11 +30786,11 @@
       "capabilities": [],
       "shared": false,
       "paid_measured": true,
-      "paid_usd": 0.206,
-      "calls": 59,
+      "paid_usd": 0.209,
+      "calls": 60,
       "payers": null,
       "first": 1797401950,
-      "last": 1798269487,
+      "last": 1798363081,
       "attributable": false
     },
     {
@@ -30961,6 +30977,21 @@
       "attributable": false
     },
     {
+      "address": "0xd5ea5d4240ef15730fa5c1621ffbec70d7256342",
+      "hosts": [
+        "bountyfeed-arb.run402.com"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.2,
+      "calls": 43,
+      "payers": null,
+      "first": 1797337286,
+      "last": 1798379173,
+      "attributable": false
+    },
+    {
       "address": "0xc4e484e62133dadac5be498ae3f311f5b8428cce",
       "hosts": [
         "agent-evidence-extractor.defcronyke.workers.dev"
@@ -31033,22 +31064,6 @@
       "payers": null,
       "first": 1790560097,
       "last": 1797323691,
-      "attributable": false
-    },
-    {
-      "address": "0x62cd0cc135c2cc46f8da33637a39f84cbb529e85",
-      "hosts": [
-        "acp.ratehopper.ai",
-        "agent.ratehopper.ai"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 0.2,
-      "calls": 20,
-      "payers": null,
-      "first": 1796025373,
-      "last": 1798214717,
       "attributable": false
     },
     {
@@ -31938,21 +31953,6 @@
       "attributable": false
     },
     {
-      "address": "0xd5ea5d4240ef15730fa5c1621ffbec70d7256342",
-      "hosts": [
-        "bountyfeed-arb.run402.com"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.185,
-      "calls": 40,
-      "payers": null,
-      "first": 1797337286,
-      "last": 1798294737,
-      "attributable": false
-    },
-    {
       "address": "0x714f69aef602c76543aded914ea4eb23fe9f8527",
       "hosts": [
         "fetch-meter.c67rr2r86y.workers.dev",
@@ -32491,6 +32491,22 @@
       "attributable": false
     },
     {
+      "address": "0x7b8bf45ac6acba6d4cfb626b57d3f5ff3c9c89f7",
+      "hosts": [
+        "forge-tools.dentreprise.workers.dev",
+        "x402-gateway.forge-x402.workers.dev"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 0.165,
+      "calls": 60,
+      "payers": null,
+      "first": 1793850991,
+      "last": 1798378255,
+      "attributable": false
+    },
+    {
       "address": "0xd7d28a47f673e6c2288b2c4a86a3d6c039673756",
       "hosts": [
         "legit.gonna.bond"
@@ -32928,22 +32944,6 @@
       "payers": null,
       "first": 1794969401,
       "last": 1798181167,
-      "attributable": false
-    },
-    {
-      "address": "0x7b8bf45ac6acba6d4cfb626b57d3f5ff3c9c89f7",
-      "hosts": [
-        "forge-tools.dentreprise.workers.dev",
-        "x402-gateway.forge-x402.workers.dev"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 0.155,
-      "calls": 59,
-      "payers": null,
-      "first": 1793850991,
-      "last": 1797447626,
       "attributable": false
     },
     {
@@ -33882,6 +33882,21 @@
       "attributable": false
     },
     {
+      "address": "0x2a991f1cf788ff7fb5df8f9d507cfc98b5b1bd4e",
+      "hosts": [
+        "api.agent-data.workers.dev"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.142,
+      "calls": 26,
+      "payers": null,
+      "first": 1793776717,
+      "last": 1798380034,
+      "attributable": false
+    },
+    {
       "address": "0xa5e6eb31868a85127b1ed82b8c760193356206ed",
       "hosts": [
         "x402-neural-solver.alfrexo95.workers.dev",
@@ -34723,6 +34738,21 @@
       "attributable": false
     },
     {
+      "address": "0xcd68b681d24ee2ac9a6c29b8b3226e640515c7bf",
+      "hosts": [
+        "neonforge-x402-node.onrender.com"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.128,
+      "calls": 31,
+      "payers": null,
+      "first": 1796720927,
+      "last": 1798373881,
+      "attributable": false
+    },
+    {
       "address": "0xc0a484b32798deefca38ced6c6aa780660c752a4",
       "hosts": [
         "dpe.bdatax.com"
@@ -34830,21 +34860,6 @@
       "attributable": false
     },
     {
-      "address": "0xcd68b681d24ee2ac9a6c29b8b3226e640515c7bf",
-      "hosts": [
-        "neonforge-x402-node.onrender.com"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.123,
-      "calls": 30,
-      "payers": null,
-      "first": 1796720927,
-      "last": 1798313587,
-      "attributable": false
-    },
-    {
       "address": "0x4ab4a98c723489848d26770f438831ddf4318cb3",
       "hosts": [
         "tidetrade.app"
@@ -34857,21 +34872,6 @@
       "payers": null,
       "first": 1795300665,
       "last": 1797765164,
-      "attributable": false
-    },
-    {
-      "address": "0x2a991f1cf788ff7fb5df8f9d507cfc98b5b1bd4e",
-      "hosts": [
-        "api.agent-data.workers.dev"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.122,
-      "calls": 24,
-      "payers": null,
-      "first": 1793776717,
-      "last": 1797664229,
       "attributable": false
     },
     {
@@ -35351,6 +35351,21 @@
       "attributable": false
     },
     {
+      "address": "0x788aa4a08da3025c5b5a68be80752ca244e73158",
+      "hosts": [
+        "fetchdelta.com"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.114,
+      "calls": 26,
+      "payers": null,
+      "first": 1774951695,
+      "last": 1798372935,
+      "attributable": false
+    },
+    {
       "address": "0xa80bbade17e6b2fbaece40c1e17c1d5c07f73e0d",
       "hosts": [
         "uk-company-check.fly.dev"
@@ -35443,21 +35458,6 @@
       "payers": null,
       "first": 1786012349,
       "last": 1797811350,
-      "attributable": false
-    },
-    {
-      "address": "0x788aa4a08da3025c5b5a68be80752ca244e73158",
-      "hosts": [
-        "fetchdelta.com"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.11,
-      "calls": 25,
-      "payers": null,
-      "first": 1774951695,
-      "last": 1798311756,
       "attributable": false
     },
     {
@@ -35844,6 +35844,21 @@
       "attributable": false
     },
     {
+      "address": "0x14c15a2c7e9ef9fa12ad447cf2ab0b64f91681bf",
+      "hosts": [
+        "api.jobpostingsapi.com"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.107,
+      "calls": 56,
+      "payers": null,
+      "first": 1795105425,
+      "last": 1798378429,
+      "attributable": false
+    },
+    {
       "address": "0x55ae5d177cdc9493391a632794fd048e8dba4e20",
       "hosts": [
         "toolvend.dev"
@@ -35985,6 +36000,22 @@
       "payers": null,
       "first": 1797159809,
       "last": 1798293780,
+      "attributable": false
+    },
+    {
+      "address": "0x7dc83a4a626459e0acb309c86dc0fee0cc5052fc",
+      "hosts": [
+        "pagemd-x402.m-zikriz.workers.dev",
+        "wallet-doctor-x402.m-zikriz.workers.dev"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 0.1046,
+      "calls": 34,
+      "payers": null,
+      "first": 1795264926,
+      "last": 1798378257,
       "attributable": false
     },
     {
@@ -37205,22 +37236,6 @@
       "attributable": false
     },
     {
-      "address": "0x7dc83a4a626459e0acb309c86dc0fee0cc5052fc",
-      "hosts": [
-        "pagemd-x402.m-zikriz.workers.dev",
-        "wallet-doctor-x402.m-zikriz.workers.dev"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 0.0996,
-      "calls": 33,
-      "payers": null,
-      "first": 1795264926,
-      "last": 1798005717,
-      "attributable": false
-    },
-    {
       "address": "0x4f0a582068729204d96827febd5c7d47b7874d5c",
       "hosts": [
         "x402-boj-macro-snapshot.vercel.app"
@@ -37281,21 +37296,6 @@
       "attributable": false
     },
     {
-      "address": "0x14c15a2c7e9ef9fa12ad447cf2ab0b64f91681bf",
-      "hosts": [
-        "api.jobpostingsapi.com"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.097,
-      "calls": 51,
-      "payers": null,
-      "first": 1795105425,
-      "last": 1798356768,
-      "attributable": false
-    },
-    {
       "address": "0x08994678157b56d9171d50d8edb1ab927673c08c",
       "hosts": [
         "pageguard.apexlabs-cloudflare.workers.dev",
@@ -37325,6 +37325,21 @@
       "payers": null,
       "first": 1793346987,
       "last": 1798315712,
+      "attributable": false
+    },
+    {
+      "address": "0x97909c29c73f373db97219b523137895e58bebb9",
+      "hosts": [
+        "neonlive.appwrite.network"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.097,
+      "calls": 19,
+      "payers": null,
+      "first": 1796633263,
+      "last": 1798366671,
       "attributable": false
     },
     {
@@ -37400,6 +37415,21 @@
       "payers": null,
       "first": 1794423588,
       "last": 1797927846,
+      "attributable": false
+    },
+    {
+      "address": "0x555379f9f4750eb34ffc8b3daf8eda2ea0f6d112",
+      "hosts": [
+        "payload402.edgebytenet.workers.dev"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.095,
+      "calls": 67,
+      "payers": null,
+      "first": 1788073403,
+      "last": 1798368116,
       "attributable": false
     },
     {
@@ -37511,21 +37541,6 @@
       "attributable": false
     },
     {
-      "address": "0x555379f9f4750eb34ffc8b3daf8eda2ea0f6d112",
-      "hosts": [
-        "payload402.edgebytenet.workers.dev"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.094,
-      "calls": 66,
-      "payers": null,
-      "first": 1788073403,
-      "last": 1797686027,
-      "attributable": false
-    },
-    {
       "address": "0x435afac555fe115f18e657e49960063c12c6aed0",
       "hosts": [
         "x402.charliemorrison.dev"
@@ -37553,21 +37568,6 @@
       "payers": null,
       "first": 1793873495,
       "last": 1798024844,
-      "attributable": false
-    },
-    {
-      "address": "0x97909c29c73f373db97219b523137895e58bebb9",
-      "hosts": [
-        "neonlive.appwrite.network"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.094,
-      "calls": 18,
-      "payers": null,
-      "first": 1796633263,
-      "last": 1797603501,
       "attributable": false
     },
     {
@@ -39682,6 +39682,22 @@
       "attributable": false
     },
     {
+      "address": "0x1ca5f9ab0ca720cc27b076cf9ac8b445654868a5",
+      "hosts": [
+        "daybook.celee.workers.dev",
+        "koreakit.celee.workers.dev"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 0.071,
+      "calls": 21,
+      "payers": null,
+      "first": 1794286802,
+      "last": 1798378827,
+      "attributable": false
+    },
+    {
       "address": "0x8312cb6a71b1c8a1e088f4e9c3e1bccfda689223",
       "hosts": [
         "rail.adelalfajji.workers.dev"
@@ -39694,6 +39710,37 @@
       "payers": null,
       "first": 1797172837,
       "last": 1797292803,
+      "attributable": false
+    },
+    {
+      "address": "0x7a20d99307172d8f6b80bf1e904bbf069c31c131",
+      "hosts": [
+        "developers.ethos.network"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.07,
+      "calls": 70,
+      "payers": null,
+      "first": 1793696425,
+      "last": 1798362025,
+      "attributable": false
+    },
+    {
+      "address": "0x91799aa29fb7e2d3e6dfa738c67693e5e83b9fa3",
+      "hosts": [
+        "penger-oracle.run402.com",
+        "verify-oracle.run402.com"
+      ],
+      "capabilities": [],
+      "shared": true,
+      "paid_measured": true,
+      "paid_usd": 0.07,
+      "calls": 69,
+      "payers": null,
+      "first": 1792660177,
+      "last": 1798376667,
       "attributable": false
     },
     {
@@ -40147,21 +40194,6 @@
       "attributable": false
     },
     {
-      "address": "0x7a20d99307172d8f6b80bf1e904bbf069c31c131",
-      "hosts": [
-        "developers.ethos.network"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.069,
-      "calls": 69,
-      "payers": null,
-      "first": 1793696425,
-      "last": 1798275658,
-      "attributable": false
-    },
-    {
       "address": "0x6ede3258bce2ef32f9bb614c781818b4efd0e765",
       "hosts": [
         "liquita-x402-edge.liquita.workers.dev"
@@ -40311,22 +40343,6 @@
       "payers": null,
       "first": 1778879899,
       "last": 1793046673,
-      "attributable": false
-    },
-    {
-      "address": "0x91799aa29fb7e2d3e6dfa738c67693e5e83b9fa3",
-      "hosts": [
-        "penger-oracle.run402.com",
-        "verify-oracle.run402.com"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 0.066,
-      "calls": 65,
-      "payers": null,
-      "first": 1792660177,
-      "last": 1798218490,
       "attributable": false
     },
     {
@@ -40645,22 +40661,6 @@
       "payers": null,
       "first": 1797520724,
       "last": 1798265913,
-      "attributable": false
-    },
-    {
-      "address": "0x1ca5f9ab0ca720cc27b076cf9ac8b445654868a5",
-      "hosts": [
-        "daybook.celee.workers.dev",
-        "koreakit.celee.workers.dev"
-      ],
-      "capabilities": [],
-      "shared": true,
-      "paid_measured": true,
-      "paid_usd": 0.061,
-      "calls": 20,
-      "payers": null,
-      "first": 1794286802,
-      "last": 1797927632,
       "attributable": false
     },
     {
@@ -42128,6 +42128,21 @@
       "payers": null,
       "first": 1790198429,
       "last": 1794989950,
+      "attributable": false
+    },
+    {
+      "address": "0x46f297e342bc0b44b9f9c427e53c56e9f83bb660",
+      "hosts": [
+        "api.clawinabox.xyz"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.05,
+      "calls": 5,
+      "payers": null,
+      "first": 1790564039,
+      "last": 1798372939,
       "attributable": false
     },
     {
@@ -43605,6 +43620,21 @@
       "attributable": false
     },
     {
+      "address": "0x9d305938253c491f7259d437eff064418b3fdfa0",
+      "hosts": [
+        "x402-gateway.ai"
+      ],
+      "capabilities": [],
+      "shared": false,
+      "paid_measured": true,
+      "paid_usd": 0.043,
+      "calls": 31,
+      "payers": null,
+      "first": 1788123099,
+      "last": 1798367668,
+      "attributable": false
+    },
+    {
       "address": "0x31f767855ee8f03fe313ab6a3929ebbf16eb42ab",
       "hosts": [
         "coinslot.dev"
@@ -43677,21 +43707,6 @@
       "payers": null,
       "first": 1777639897,
       "last": 1797510493,
-      "attributable": false
-    },
-    {
-      "address": "0x9d305938253c491f7259d437eff064418b3fdfa0",
-      "hosts": [
-        "x402-gateway.ai"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.042,
-      "calls": 30,
-      "payers": null,
-      "first": 1788123099,
-      "last": 1797765197,
       "attributable": false
     },
     {
@@ -44037,21 +44052,6 @@
       "payers": null,
       "first": 1789621815,
       "last": 1790164587,
-      "attributable": false
-    },
-    {
-      "address": "0x46f297e342bc0b44b9f9c427e53c56e9f83bb660",
-      "hosts": [
-        "api.clawinabox.xyz"
-      ],
-      "capabilities": [],
-      "shared": false,
-      "paid_measured": true,
-      "paid_usd": 0.04,
-      "calls": 4,
-      "payers": null,
-      "first": 1790564039,
-      "last": 1792798391,
       "attributable": false
     },
     {

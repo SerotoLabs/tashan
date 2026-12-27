@@ -61,7 +61,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Karma](https://tashan.sh/capability/plugin-show-karma-skills-karma.html) | 42 | 27 ★ | active |
 | 40 | [Eurostat](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 42 | 214/wk | active |
 
-Showing the top 40 of 193. The full ranked shelf is at https://tashan.sh/role/pm.html.
+Showing the top 40 of 195. The full ranked shelf is at https://tashan.sh/role/pm.html.
 
 ## What these numbers are not
 

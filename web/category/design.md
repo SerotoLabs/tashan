@@ -45,14 +45,14 @@ Ranked by the tashan score
 | 32 | [Igniteui Theming](https://tashan.sh/capability/pkg-igniteui-theming.html) | 73 | 13k/wk | active |
 | 33 | [Dembrandt](https://tashan.sh/capability/pkg-dembrandt.html) | 73 | 10k/wk | active |
 | 34 | [Debugger](https://tashan.sh/capability/pkg-debugmcp-mcp-debugger.html) | 73 | 8k/wk | active |
-| 35 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 73 | 8k/wk | active |
-| 36 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 73 | 8k/wk | active |
+| 35 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 73 | 8k/wk | active |
+| 36 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 73 | 6k/wk | active |
 | 37 | [Primeng](https://tashan.sh/capability/pkg-primeng-mcp.html) | 73 | 6k/wk | active |
 | 38 | [Vercel](https://tashan.sh/capability/plugin-vercel-labs-agent-skills-vercel.html) | 72 | 36k ★ | active |
-| 39 | [MCP for Adobe Premiere Pro](https://tashan.sh/capability/pkg-premiere-pro-mcp.html) | 72 | 7k/wk | active |
-| 40 | [Dialtone](https://tashan.sh/capability/pkg-dialpad-dialtone-mcp-server.html) | 72 | 1k/wk | active |
+| 39 | [MCP for Adobe Premiere Pro](https://tashan.sh/capability/pkg-premiere-pro-mcp.html) | 72 | 9k/wk | active |
+| 40 | [Inkmap Markdown Mindmap Markmap](https://tashan.sh/capability/pkg-inkmap-mcp.html) | 72 | 4k/wk | active |
 
-Showing the top 40 of 1,092. The full ranked shelf is at https://tashan.sh/category/design.html.
+Showing the top 40 of 1,095. The full ranked shelf is at https://tashan.sh/category/design.html.
 
 ## What these numbers are not
 

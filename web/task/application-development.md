@@ -25,7 +25,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Nanostack](https://tashan.sh/capability/plugin-garagon-nanostack-nanostack.html) | 36 | 204 ★ | stable |
 | 13 | [Dominion Flow](https://tashan.sh/capability/plugin-thierryn-fire-flow-dominion-flow.html) | 33 | 77 ★ | stable |
 | 14 | [Zoom Plugin](https://tashan.sh/capability/plugin-zoom-zoom-plugin-zoom-plugin.html) | 31 | 5 ★ | active |
-| 15 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 79 | 45k/wk | active |
+| 15 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 82 | 63k/wk | active |
 | 16 | [GraphQL Enhanced](https://tashan.sh/capability/pkg-letoribo-mcp-graphql-enhanced.html) | 77 | 62k/wk | active |
 | 17 | [Mdk](https://tashan.sh/capability/pkg-sap-mdk-mcp-server.html) | 71 | 5k/wk | active |
 | 18 | [Ponytail](https://tashan.sh/capability/plugin-dietrichgebert-ponytail-ponytail.html) | 69 | 90k ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Salesforce Metadata](https://tashan.sh/capability/pkg-salesforce-metadata-mcp.html) | 46 | 274/wk | active |
 | 40 | [Harness Kit](https://tashan.sh/capability/plugin-romabeckman-harness-kit-harness-kit.html) | 45 | 25 ★ | active |
 
-Showing the top 40 of 267. The full ranked shelf is at https://tashan.sh/task/application-development.html.
+Showing the top 40 of 264. The full ranked shelf is at https://tashan.sh/task/application-development.html.
 
 ## What these numbers are not
 

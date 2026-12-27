@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [SensAI · Google Search Console](https://tashan.sh/capability/pkg-sensaiio-gsc.html) | 61 | 541/wk | active |
 | 40 | [Rankcli](https://tashan.sh/capability/pkg-rankcli-mcp-server.html) | 61 | 393/wk | active |
 
-Showing the top 40 of 90. The full ranked shelf is at https://tashan.sh/task/seo.html.
+Showing the top 40 of 89. The full ranked shelf is at https://tashan.sh/task/seo.html.
 
 ## What these numbers are not
 

@@ -41,18 +41,18 @@ Ranked by the tashan score
 | 28 | [Aimock](https://tashan.sh/capability/pkg-copilotkit-aimock.html) | 77 | 646k/wk | active |
 | 29 | [Kubb](https://tashan.sh/capability/pkg-kubb-mcp.html) | 77 | 111k/wk | active |
 | 30 | [Microsoft 365](https://tashan.sh/capability/pkg-softeria-ms-365-mcp-server.html) | 77 | 92k/wk | active |
-| 31 | [Vibe](https://tashan.sh/capability/pkg-vibe-mcp.html) | 77 | 6k/wk | active |
+| 31 | [Flisk](https://tashan.sh/capability/pkg-flisk-sh-flisk.html) | 77 | 9k/wk | active |
 | 32 | [Avallon Labs](https://tashan.sh/capability/pkg-avallon-labs-mcp.html) | 77 | 6k/wk | active |
-| 33 | [Warmhub](https://tashan.sh/capability/pkg-warmhub-cli.html) | 77 | 5k/wk | active |
+| 33 | [Vibe](https://tashan.sh/capability/pkg-vibe-mcp.html) | 77 | 6k/wk | active |
 | 34 | [Jelou](https://tashan.sh/capability/pkg-jelou-cli.html) | 77 | 5k/wk | active |
 | 35 | [Digitalocean](https://tashan.sh/capability/pkg-digitalocean-mcp.html) | 77 | 5k/wk | active |
 | 36 | [Transloadit Media Processing](https://tashan.sh/capability/pkg-transloadit-mcp-server.html) | 77 | 3k/wk | active |
 | 37 | [Tauri](https://tashan.sh/capability/pkg-hypothesi-tauri-mcp-server.html) | 76 | 63k/wk | active |
-| 38 | [Flisk](https://tashan.sh/capability/pkg-flisk-sh-flisk.html) | 76 | 6k/wk | active |
+| 38 | [Ffmpeg Skill](https://tashan.sh/capability/pkg-ffmpeg-skill.html) | 76 | 23k/wk | active |
 | 39 | [Iterable](https://tashan.sh/capability/pkg-iterable-mcp.html) | 76 | 4k/wk | active |
-| 40 | [Docs · assistant-ui](https://tashan.sh/capability/pkg-assistant-ui-mcp-docs-server.html) | 76 | 2k/wk | active |
+| 40 | [Warmhub](https://tashan.sh/capability/pkg-warmhub-cli.html) | 76 | 3k/wk | active |
 
-Showing the top 40 of 4,777. The full ranked shelf is at https://tashan.sh/category/other.html.
+Showing the top 40 of 4,779. The full ranked shelf is at https://tashan.sh/category/other.html.
 
 ## What these numbers are not
 
