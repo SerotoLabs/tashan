@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync, writeFileSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { COMMENT_MARKER, countsOf, formatReport, shouldFail, runCli } from "./action_report.mjs";
+import { COMMENT_MARKER, countsOf, formatReport, shouldFail, runCli, parseAllowlist, applyAllowlist } from "./action_report.mjs";
 
 const sample = {
   index: { records: 12973, date: "2026-12-02" },
@@ -132,5 +132,40 @@ assert.equal(shouldFail(withCtx, "none", 5000), true);
 assert.equal(shouldFail(withCtx, "none", 8000), false);
 assert.ok(formatReport(withCtx).includes("Static context tax (o200k_base)"));
 assert.ok(formatReport(withCtx).includes("6,200 startup tokens"));
+assert.ok(formatReport(sample).includes("not transitive dependencies"), "report must state OSV package-only scope");
+
+// 7. Expiring allowlist: active entries suppress fail-on transparently; expired entries do not; permanent ignores rejected
+{
+  assert.throws(
+    () => parseAllowlist([{ id: "@modelcontextprotocol/server-github", reason: "forever" }], "2026-12-27"),
+    /expires/
+  );
+  const allow = parseAllowlist([
+    { id: "@modelcontextprotocol/server-github", expires: "2027-01-15", reason: "migrating to gh CLI" },
+    { id: "@wonderwhy-er/desktop-commander", expires: "2026-12-01", reason: "temporary trial" },
+  ], "2026-12-27");
+  const filtered = applyAllowlist(sample, allow);
+  assert.equal(countsOf(filtered).alerts, 0, "active allowlist suppresses alert gate");
+  assert.equal(countsOf(filtered).warnings, 1, "expired allowlist must NOT suppress warning");
+  assert.equal(shouldFail(filtered, "alert"), false);
+  assert.equal(shouldFail(filtered, "warn"), true);
+  const fmd = formatReport(filtered);
+  assert.ok(fmd.includes("allowlisted until 2027-01-15 (migrating to gh CLI)"));
+  assert.ok(fmd.includes("Expired allowlist entries") && fmd.includes("@wonderwhy-er/desktop-commander"));
+
+  const dir2 = mkdtempSync(join(tmpdir(), "tashan-allow-"));
+  try {
+    const jf = join(dir2, "doctor.json");
+    const af = join(dir2, "allow.json");
+    const mf = join(dir2, "report.md");
+    writeFileSync(jf, JSON.stringify(sample));
+    writeFileSync(af, JSON.stringify([{ id: "@modelcontextprotocol/server-github", expires: "2099-01-01", reason: "planned swap" }]));
+    const rc = runCli([jf, "--fail-on", "alert", "--allowlist", af, "--out", mf]);
+    assert.equal(rc, 0, "active allowlist should pass --fail-on alert");
+    assert.ok(readFileSync(mf, "utf8").includes("allowlisted until 2099-01-01"));
+  } finally {
+    rmSync(dir2, { recursive: true, force: true });
+  }
+}
 
 console.log("action_report.test.mjs: ALL PASS");

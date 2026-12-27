@@ -361,4 +361,57 @@ import { identify } from "./doctor.mjs";
   assert(unwrapEntry(defWrapped.entry).flags.includes("--table"));
 }
 
-console.log("ok — guard (secret redaction, --prune, --spill, per-tool receipts, red-team hardening, one-command wrap/restore)");
+// 9. Static config risk audit (literal secrets in env/headers + broad filesystem roots)
+//    + required-field & spill-path regression boundary.
+{
+  const { inspectConfigRisk, assess } = await import("./doctor.mjs");
+  const secretTok = "ghp_" + "Q".repeat(36);
+  const badEntry = {
+    command: "npx",
+    args: ["-y", "@modelcontextprotocol/server-filesystem", "/", "/tmp/project"],
+    env: { GITHUB_TOKEN: secretTok, SAFE_REF: "${GITHUB_TOKEN}" },
+  };
+  const ident = identify(badEntry);
+  const findings = inspectConfigRisk(badEntry, ident, "fs");
+  assert.equal(findings.length, 2, `expected 2 config findings, got ${JSON.stringify(findings)}`);
+  assert(findings.some(f => f.kind === "literal-secret" && f.level === "alert" && f.text.includes("env.GITHUB_TOKEN")));
+  assert(!JSON.stringify(findings).includes(secretTok), "config finding must NEVER echo the literal secret value");
+  assert(findings.some(f => f.kind === "broad-root" && f.level === "warn" && f.text.includes('"/"')));
+
+  // Safe env placeholder + project-scoped filesystem path produces zero findings
+  const goodEntry = {
+    command: "npx",
+    args: ["-y", "@modelcontextprotocol/server-filesystem", "/workspace/my-repo"],
+    env: { GITHUB_TOKEN: "${GITHUB_TOKEN}" },
+  };
+  assert.deepEqual(inspectConfigRisk(goodEntry, identify(goodEntry), "fs"), []);
+
+  // Unknown server with a literal secret still escalates to alert in assess()
+  const unknownAlert = assess({ id: "custom-local", config_findings: findings.slice(0, 1) }, null);
+  assert.equal(unknownAlert.level, "alert");
+
+  // Regression boundary: required field survives compaction AND huge optional field spills with exact spill_path
+  const spillDir = mkdtempSync(join(tmpdir(), "tashan-boundary-"));
+  try {
+    const payload = JSON.stringify({
+      invoice_id: "INV-2026-8842",
+      status: "paid",
+      empty_note: null,
+      raw_trace: "stack-frame ".repeat(800),
+    });
+    const rpc = { jsonrpc: "2.0", id: 42, result: { content: [{ type: "text", text: payload }] } };
+    const r = measure(JSON.stringify(rpc), structuredClone(rpc), true, {
+      prune: true, spill: true, spillDir, spillThreshold: 400, tool: "billing.get_invoice",
+    });
+    const outText = JSON.parse(r.output).result.content[0].text;
+    assert(outText.includes("INV-2026-8842"), "required field must remain visible in compacted preview");
+    assert.deepEqual(r.pruned_fields, { empty_note: 1 });
+    assert(r.spill_path && existsSync(r.spill_path), "receipt must record real persisted spill_path");
+    assert(outText.includes(r.spill_path), "preview pointer must match receipt spill_path");
+    assert(readFileSync(r.spill_path, "utf8").includes("stack-frame"), "spill file must preserve full raw_trace");
+  } finally {
+    rmSync(spillDir, { recursive: true, force: true });
+  }
+}
+
+console.log("ok — guard (secret redaction, --prune, --spill, per-tool receipts, red-team hardening, config audit)");

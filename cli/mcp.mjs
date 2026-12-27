@@ -524,14 +524,14 @@ async function callTool(name, args) {
     const sum = summarize(results);
     const L = [`${sum.total} capabilities installed · ${sum.alert} need attention · ${sum.warn} worth a look`, ""];
     for (const r of results) {
-      const notes = r.assessment.notes.map((n) => n.text);
+      const notes = r.assessment.notes.map((n) => (typeof n === "string" ? n : n?.text)).filter(Boolean);
       if (r.assessment.level === "ok" || !notes.length) continue;
-      L.push(`${r.assessment.level.toUpperCase()}  ${r.item.id}  (${r.item.client || r.item.kind})`);
+      L.push(`${r.assessment.level.toUpperCase()}  ${r.item.id || r.item.name}  (${r.item.client || r.item.kind})`);
       for (const n of notes) L.push(`    ${n}`);
     }
     if (sum.alert === 0 && sum.warn === 0) L.push("Nothing deprecated, archived or abandoned.");
     for (const p of problems) L.push(`could not read ${p.path}: ${p.error}`);
-    L.push("", "Read from local files only. Nothing was uploaded.");
+    L.push("", "Read from local files only. Nothing was uploaded. OSV checks each server's own package version only (not transitive dependencies).");
 
     // THE TREND, WHICH IS THE ONE THING THE LOCAL FILES CANNOT TELL YOU.
     //

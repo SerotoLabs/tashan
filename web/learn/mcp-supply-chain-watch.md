@@ -70,7 +70,7 @@ npx tashan-cli doctor
 Or drop the GitHub Action into CI to check `.mcp.json`, `.cursor/mcp.json` and `.claude/skills` on every pull request:
 
 ```
-- uses: SerotoLabs/tashan@main
+- uses: SerotoLabs/tashan@v0.4.4   # or pin to a full commit SHA
   with:
     fail-on: alert
     comment: true

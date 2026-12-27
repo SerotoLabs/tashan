@@ -182,7 +182,7 @@ def build_digest(caps, gen_date):
         "Or gate pull requests in 5 lines of GitHub Actions:",
         "",
         "```yaml",
-        "- uses: SerotoLabs/tashan@v0.4.2",
+        "- uses: SerotoLabs/tashan@v0.4.4",
         "  with:",
         "    fail-on: alert",
         "    comment: true",
@@ -470,7 +470,7 @@ def main():
         assert len(d["bluesky_text"]) <= 300
         assert "#MCP" in d["bluesky_text"] and "#ClaudeCode" in d["bluesky_text"]
         assert "50.0%" in d["body_markdown"]
-        assert "@v0.4.2" in d["body_markdown"]
+        assert "@v0.4.4" in d["body_markdown"]
         assert len(BSKY_BIO) <= 256
         for asset in ("apple-touch-icon.png", "og.png"):
             p = os.path.join(ASSETS_DIR, asset)

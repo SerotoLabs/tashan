@@ -469,7 +469,7 @@ def supply_chain_article(caps):
                      '<pre class="snip"><code>npx tashan-cli doctor</code></pre>'
                      '<p>Or drop the GitHub Action into CI to check <code>.mcp.json</code>, '
                      '<code>.cursor/mcp.json</code> and <code>.claude/skills</code> on every pull request:</p>'
-                     '<pre class="snip"><code>- uses: SerotoLabs/tashan@main\n'
+                     '<pre class="snip"><code>- uses: SerotoLabs/tashan@v0.4.4   # or pin to a full commit SHA\n'
                      '  with:\n'
                      '    fail-on: alert\n'
                      '    comment: true</code></pre>'
@@ -480,7 +480,7 @@ def supply_chain_article(caps):
             "Run npx tashan-cli doctor to inspect installed MCP servers locally without uploading configs.",
             "Review any package with a postinstall or preinstall script before using npx -y.",
             "Prefer packages with CI build provenance (dist.attestations) and pinned versions.",
-            "Add SerotoLabs/tashan@main to GitHub Actions to flag risky config edits in pull requests.",
+            "Add SerotoLabs/tashan@v0.4.4 (or a full commit SHA) to GitHub Actions to flag risky config edits in pull requests.",
         ],
         "faq": [
             ("Does missing CI provenance mean a package is malicious?",
@@ -658,8 +658,8 @@ def secret_redaction_ci_article(caps):
                  ".mcp.json, Cursor configs and Claude skills on every GitHub pull request."),
         "quick": ("Guard local MCP traffic against accidental secret leaks and supply-chain risks in two free steps: "
                   "run <code>npx tashan-cli guard --apply</code> to scrub high-confidence API keys and private keys locally "
-                  "(<code>--redact</code> is always free), and add <code>SerotoLabs/tashan@main</code> to GitHub Actions to audit "
-                  "<code>.mcp.json</code> and skills on every pull request."),
+                  "(<code>--redact</code> is always free), and add <code>SerotoLabs/tashan@v0.4.4</code> (or a full commit SHA) "
+                  "to GitHub Actions to audit <code>.mcp.json</code> and skills on every pull request."),
         "sections": [
             {"q": "Why do MCP servers leak secrets or pull in supply-chain risk?",
              "body": "<p>Local MCP servers read files, environment dumps, logs and shell output, then return raw text straight "
@@ -674,10 +674,13 @@ def secret_redaction_ci_article(caps):
                      "high-confidence credentials (OpenAI, Anthropic, AWS, GitHub, Stripe, Slack keys and PEM private keys) are "
                      "replaced locally with redacted placeholders. Secret redaction is always free.</p>"},
             {"q": "How do I audit local configs and block risky PRs in GitHub Actions?",
-             "body": "<p>Audit Claude Code, Cursor, VS Code, Windsurf and Claude skills locally without uploading configs:</p>"
+             "body": "<p>Audit Claude Code, Cursor, VS Code, Windsurf and Claude skills locally without uploading configs — "
+                     "including hardcoded literal secrets in <code>env</code>/<code>headers</code> and overly broad "
+                     "<code>filesystem</code> root paths (<code>/</code>, <code>~</code>, <code>$HOME</code>):</p>"
                      '<pre class="snip"><code>npx tashan-cli doctor</code></pre>'
-                     "<p>Add five lines to a workflow to post a pull-request audit summary and optionally fail on alerts:</p>"
-                     '<pre class="snip"><code>- uses: SerotoLabs/tashan@main\n'
+                     "<p>Add five lines to a workflow to post a pull-request audit summary and optionally fail on alerts "
+                     "(pin to a release tag or full commit SHA, and use an expiring <code>allowlist</code> JSON for temporary exceptions):</p>"
+                     '<pre class="snip"><code>- uses: SerotoLabs/tashan@v0.4.4   # or pin to a full commit SHA\n'
                      '  with:\n'
                      '    fail-on: alert\n'
                      '    comment: true</code></pre>'
@@ -685,15 +688,16 @@ def secret_redaction_ci_article(caps):
                      '<a class="link" href="/start.html#ci">full CI setup options</a>.</p>'},
             {"q": "What are the honest limits of these checks?",
              "body": "<p>Pattern-based redaction catches known high-confidence key formats, not arbitrary custom passwords or "
-                     "PII. Always scope MCP file permissions tightly in addition to redacting output.</p>"
+                     "PII. Output redaction happens before text enters your LLM context window, not inside an upstream server&rsquo;s "
+                     "own logs or disk output — always scope MCP file permissions tightly in addition to redacting output.</p>"
                      "<p>OSV advisory checks match the server&rsquo;s own npm package at its current version, not transitive "
-                     "dependencies, and tashan does not execute servers or perform manual source audits.</p>"},
+                     "dependencies (also stated directly in CI check output), and tashan does not execute servers or perform manual source audits.</p>"},
         ],
         "howto": [
-            "Run npx tashan-cli doctor locally to flag OSV advisories, deprecated servers and install scripts.",
+            "Run npx tashan-cli doctor locally to flag hardcoded env secrets, broad filesystem roots, OSV advisories, deprecated servers and install scripts.",
             "Run npx tashan-cli guard --apply to enable always-free local --redact secret scrubbing on stdio MCP servers.",
-            "Add SerotoLabs/tashan@main to GitHub Actions to audit .mcp.json, .cursor/mcp.json and .claude/skills in PRs.",
-            "Set fail-on: alert in CI if you want pull requests adding risky packages to block merge.",
+            "Add SerotoLabs/tashan@v0.4.4 (or a full commit SHA) to GitHub Actions to audit .mcp.json, .cursor/mcp.json and .claude/skills in PRs.",
+            "Set fail-on: alert (with an optional expiring allowlist) in CI if you want pull requests adding risky packages to block merge.",
         ],
         "faq": [
             ("Is secret redaction (--redact) free?",

@@ -13,8 +13,8 @@ npx tashan-cli doctor
 # 2. Install globally for ~100ms proxy startup, preview & guard local stdio MCP servers
 npm i -g tashan-cli
 tashan guard            # dry-run preview
-tashan guard --apply    # wraps with --prune --redact (saves *.tashan.bak)
-tashan daily            # inspect o200k_base tokens measured/removed & secrets redacted
+tashan guard --apply    # wraps with --prune --table --redact (saves *.tashan.bak)
+tashan daily            # inspect o200k_base tokens, per-tool rollup (--by-tool) & call receipts (--receipts)
 ```
 
 ## Measured token results (reproducible)
@@ -31,13 +31,14 @@ Lossless JSON compaction helps on multi-row and indented/nullable payloads, and 
 ## Audit pull requests in GitHub Actions
 
 ```yaml
-- uses: SerotoLabs/tashan@main
+- uses: SerotoLabs/tashan@v0.4.4   # or pin to a full commit SHA
   with:
     fail-on: alert   # none | alert | warn
     comment: true
+    # allowlist: .tashan-allowlist.json   # optional expiring exceptions (YYYY-MM-DD)
 ```
 
-Checks `.mcp.json`, `.cursor/mcp.json`, `.vscode/mcp.json` and `.claude/skills` locally on the runner. Only package identifiers are queried against the public index; env vars and secrets never leave the runner.
+Checks `.mcp.json`, `.cursor/mcp.json`, `.vscode/mcp.json` and `.claude/skills` locally on the runner — including hardcoded literal secrets in `env`, overly broad `filesystem` roots, OSV advisories (server package only, not transitive dependencies), install scripts and deprecation notices. Only package identifiers are queried against the public index; env vars and secrets never leave the runner.
 
 ## Free vs Pro
 
