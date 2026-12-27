@@ -23,7 +23,7 @@
 import { readFileSync, readdirSync, existsSync, statSync } from "node:fs";
 import { homedir } from "node:os";
 import { join, resolve as resolvePath } from "node:path";
-import { unwrapEntry } from "./guard.mjs";
+import { unwrapEntry, redactSecrets } from "./guard.mjs";
 
 function dedupeByPath(items, field) {
   const seen = new Set();
@@ -103,6 +103,62 @@ export function identify(entry) {
   return cmd ? { kind: "local", id: cmd, ...extra } : null;
 }
 
+const ENV_PLACEHOLDER_RE = /^\s*(?:\$\{[^}]+\}|\$[A-Za-z_][A-Za-z0-9_]*)\s*$/;
+const BROAD_FS_ROOTS = new Set(["/", "~", "~/", "$home", "${home}", "/users", "/home", "/root", "c:\\", "c:/", "\\"]);
+const FS_SERVER_RE = /(?:^|[\s@/_-])(?:filesystem|file-?system|server-fs|fs-mcp)(?:$|[\s/_-])/i;
+
+/** Static config-level security audit for one MCP server entry:
+ *  1. Literal hardcoded secrets in `env` or remote `headers` (never logs the secret value itself).
+ *  2. Overly broad filesystem roots (`/`, `~`, `$HOME`, `/Users`, `/home`, `C:\`) passed to filesystem servers. */
+export function inspectConfigRisk(entry, ident = null, name = "") {
+  const findings = [];
+  if (!entry || typeof entry !== "object") return findings;
+
+  const checkKv = (obj, prefix) => {
+    if (!obj || typeof obj !== "object") return;
+    for (const [k, raw] of Object.entries(obj)) {
+      if (typeof raw !== "string" || !raw.trim() || ENV_PLACEHOLDER_RE.test(raw)) continue;
+      const scrubbed = redactSecrets(raw);
+      if (scrubbed.count > 0) {
+        const keyLabel = String(k).replace(/[\x00-\x1f\x7f]/g, "").slice(0, 64);
+        findings.push({
+          level: "alert",
+          kind: "literal-secret",
+          text: `${prefix}.${keyLabel} contains a literal ${scrubbed.types.join("/")} — use an env reference instead of hardcoding secrets`,
+        });
+      }
+    }
+  };
+  checkKv(entry.env, "env");
+  checkKv(entry.headers, "header");
+
+  const unwrapped = unwrapEntry(entry);
+  const args = unwrapped.wrapped ? unwrapped.args : (Array.isArray(entry.args) ? entry.args : []);
+  const idStr = `${ident?.id || ""} ${name || ""}`;
+  if (FS_SERVER_RE.test(idStr) && args.length) {
+    // Skip command flags and the package specifier itself; inspect trailing path arguments.
+    let sawPkg = false;
+    for (const rawArg of args) {
+      if (typeof rawArg !== "string") continue;
+      const a = rawArg.trim();
+      if (!a || a.startsWith("-")) continue;
+      if (!sawPkg && (a === ident?.id || a.startsWith(`${ident?.id}@`) || /filesystem/i.test(a))) {
+        sawPkg = true;
+        continue;
+      }
+      const norm = a.replace(/\/+$/, "") || "/";
+      if (BROAD_FS_ROOTS.has(a.toLowerCase()) || BROAD_FS_ROOTS.has(norm.toLowerCase())) {
+        findings.push({
+          level: "warn",
+          kind: "broad-root",
+          text: `filesystem root "${a}" grants overly broad disk access — scope to a specific project directory`,
+        });
+      }
+    }
+  }
+  return findings;
+}
+
 /** Read every config we can find. Never throws on a malformed or unreadable file — a broken config is
  *  itself worth reporting, and a crash here would make the tool useless exactly when it is needed. */
 export function collect(locations, skillDirs, read = readFileSync, exists = existsSync, list = readdirSync) {
@@ -115,7 +171,12 @@ export function collect(locations, skillDirs, read = readFileSync, exists = exis
     const block = json[loc.key] || {};
     for (const [name, entry] of Object.entries(block)) {
       const ident = identify(entry);
-      found.push({ type: "server", client: loc.client, scope: loc.scope || "user", name, path: loc.path, ...(ident || {}) });
+      const cfgFindings = inspectConfigRisk(entry, ident, name);
+      found.push({
+        type: "server", client: loc.client, scope: loc.scope || "user", name, path: loc.path,
+        ...(ident || {}),
+        ...(cfgFindings.length ? { config_findings: cfgFindings } : {}),
+      });
     }
   }
   for (const s of skillDirs) {
@@ -207,8 +268,14 @@ export function resolve(item, lookup) {
 /** The verdicts. Deliberately conservative: we flag what the evidence supports and say "unknown"
  *  rather than guessing. An audit tool that cries wolf gets uninstalled. */
 export function assess(item, row) {
-  const notes = [];
-  if (!row) return { level: "unknown", notes: ["not in the tashan index — unmeasured, not necessarily bad"] };
+  const cfgNotes = Array.isArray(item?.config_findings) ? item.config_findings : [];
+  const notes = [...cfgNotes];
+  if (!row) {
+    if (!cfgNotes.length) return { level: "unknown", notes: ["not in the tashan index — unmeasured, not necessarily bad"] };
+    notes.push({ level: "note", text: "not in the tashan index — unmeasured, not necessarily bad" });
+    const level = cfgNotes.some((n) => n.level === "alert") ? "alert" : "warn";
+    return { level, notes };
+  }
   if (row.gh_archived) notes.push({ level: "alert", text: "source repository is archived" });
   if (row.npm_deprecated) notes.push({ level: "alert", text: "npm package is marked deprecated" });
   if (row.registry_status === "deprecated") notes.push({ level: "alert", text: "deprecated in the MCP registry" });

@@ -4,7 +4,7 @@ Canonical: https://tashan.sh/learn/stop-mcp-secret-leaks-and-audit-ci
 Measured: 2026-12-19
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** Guard local MCP traffic against accidental secret leaks and supply-chain risks in two free steps: run `npx tashan-cli guard --apply` to scrub high-confidence API keys and private keys locally (`--redact` is always free), and add `SerotoLabs/tashan@main` to GitHub Actions to audit `.mcp.json` and skills on every pull request.
+> **Quick answer.** Guard local MCP traffic against accidental secret leaks and supply-chain risks in two free steps: run `npx tashan-cli guard --apply` to scrub high-confidence API keys and private keys locally (`--redact` is always free), and add `SerotoLabs/tashan@v0.4.4` (or a full commit SHA) to GitHub Actions to audit `.mcp.json` and skills on every pull request.
 
 ## Why do MCP servers leak secrets or pull in supply-chain risk?
 
@@ -24,16 +24,16 @@ npx tashan-cli guard --apply
 
 ## How do I audit local configs and block risky PRs in GitHub Actions?
 
-Audit Claude Code, Cursor, VS Code, Windsurf and Claude skills locally without uploading configs:
+Audit Claude Code, Cursor, VS Code, Windsurf and Claude skills locally without uploading configs — including hardcoded literal secrets in `env`/`headers` and overly broad `filesystem` root paths (`/`, `~`, `$HOME`):
 
 ```
 npx tashan-cli doctor
 ```
 
-Add five lines to a workflow to post a pull-request audit summary and optionally fail on alerts:
+Add five lines to a workflow to post a pull-request audit summary and optionally fail on alerts (pin to a release tag or full commit SHA, and use an expiring `allowlist` JSON for temporary exceptions):
 
 ```
-- uses: SerotoLabs/tashan@main
+- uses: SerotoLabs/tashan@v0.4.4   # or pin to a full commit SHA
   with:
     fail-on: alert
     comment: true
@@ -43,9 +43,9 @@ You can also [paste a config in the browser](https://tashan.sh/audit) or read [f
 
 ## What are the honest limits of these checks?
 
-Pattern-based redaction catches known high-confidence key formats, not arbitrary custom passwords or PII. Always scope MCP file permissions tightly in addition to redacting output.
+Pattern-based redaction catches known high-confidence key formats, not arbitrary custom passwords or PII. Output redaction happens before text enters your LLM context window, not inside an upstream server’s own logs or disk output — always scope MCP file permissions tightly in addition to redacting output.
 
-OSV advisory checks match the server’s own npm package at its current version, not transitive dependencies, and tashan does not execute servers or perform manual source audits.
+OSV advisory checks match the server’s own npm package at its current version, not transitive dependencies (also stated directly in CI check output), and tashan does not execute servers or perform manual source audits.
 
 ## FAQ
 

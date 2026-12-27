@@ -8,14 +8,78 @@ import { fileURLToPath } from "node:url";
 export const COMMENT_MARKER = "<!-- tashan-audit-report -->";
 const SITE = "https://tashan.sh";
 
-const LEVEL_RANK = { alert: 0, warn: 1, unrated: 2, unknown: 3, ok: 4 };
+const LEVEL_RANK = { alert: 0, warn: 1, unrated: 2, unknown: 3, allowlisted: 4, ok: 5 };
 const LEVEL_LABEL = {
   alert: "**ALERT**",
   warn: "WARN",
   unrated: "unrated",
   unknown: "unknown",
+  allowlisted: "allowlisted",
   ok: "ok",
 };
+
+const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
+
+/** Parse an expiring allowlist JSON file. Every entry MUST declare `id` and `expires` (YYYY-MM-DD);
+ *  permanent ignores are refused so temporary exceptions cannot silently rot into blind spots. */
+export function parseAllowlist(raw, today = new Date().toISOString().slice(0, 10)) {
+  const list = Array.isArray(raw) ? raw : (Array.isArray(raw?.allowlist) ? raw.allowlist : null);
+  if (!list) throw new Error("Allowlist JSON must be an array (or { allowlist: [...] })");
+  const active = new Map();
+  const expired = [];
+  for (let i = 0; i < list.length; i++) {
+    const e = list[i];
+    const id = typeof e?.id === "string" ? e.id.trim().toLowerCase() : "";
+    const expires = typeof e?.expires === "string" ? e.expires.trim() : "";
+    if (!id) throw new Error(`Allowlist entry #${i + 1} is missing a non-empty "id"`);
+    if (!ISO_DATE.test(expires)) {
+      throw new Error(`Allowlist entry "${e.id}" must declare an expiry date "expires": "YYYY-MM-DD" (permanent ignores are not supported)`);
+    }
+    const item = { id: e.id.trim(), expires, reason: typeof e.reason === "string" ? e.reason.trim() : "" };
+    if (expires < today) expired.push(item);
+    else active.set(id, item);
+  }
+  return { active, expired };
+}
+
+export function applyAllowlist(data, allowlist) {
+  if (!allowlist || (!allowlist.active.size && !allowlist.expired.length)) return { ...data, allowlist_expired: [] };
+  const results = (Array.isArray(data?.results) ? data.results : []).map((r) => {
+    const level = r?.assessment?.level;
+    if (level !== "alert" && level !== "warn") return r;
+    const keys = [r?.item?.id, r?.row?.id, r?.row?.slug, r?.item?.name]
+      .filter((k) => typeof k === "string" && k.trim())
+      .map((k) => k.trim().toLowerCase());
+    let hit = null;
+    for (const k of keys) {
+      if (allowlist.active.has(k)) { hit = allowlist.active.get(k); break; }
+    }
+    if (!hit) return r;
+    const reason = hit.reason ? ` (${hit.reason})` : "";
+    const prevNotes = Array.isArray(r?.assessment?.notes) ? r.assessment.notes : [];
+    return {
+      ...r,
+      assessment: {
+        ...r.assessment,
+        level: "allowlisted",
+        original_level: level,
+        notes: [
+          { level: "note", text: `allowlisted until ${hit.expires}${reason}` },
+          ...prevNotes,
+        ],
+      },
+    };
+  });
+  const summary = {
+    ...(data?.summary || {}),
+    total: results.length,
+    alert: results.filter((r) => r?.assessment?.level === "alert").length,
+    warn: results.filter((r) => r?.assessment?.level === "warn").length,
+    ok: results.filter((r) => r?.assessment?.level === "ok").length,
+    allowlisted: results.filter((r) => r?.assessment?.level === "allowlisted").length,
+  };
+  return { ...data, summary, results, allowlist_expired: allowlist.expired };
+}
 
 function escCell(value) {
   return String(value ?? "")
@@ -91,6 +155,7 @@ export function formatReport(data) {
   const c = countsOf(data);
   const results = Array.isArray(data?.results) ? data.results : [];
   const problems = Array.isArray(data?.problems) ? data.problems : [];
+  const expired = Array.isArray(data?.allowlist_expired) ? data.allowlist_expired : [];
   const index = data?.index;
 
   const lines = [COMMENT_MARKER, "### tashan · MCP & skill audit", ""];
@@ -105,6 +170,14 @@ export function formatReport(data) {
     lines.push("**Config parse errors**", "");
     for (const p of problems) {
       lines.push(`- \`${escCell(p.path || "config")}\`: ${escCell(p.error || "unreadable")}`);
+    }
+    lines.push("");
+  }
+
+  if (expired.length) {
+    lines.push("**Expired allowlist entries** (no longer suppressing findings — remove or renew)", "");
+    for (const e of expired) {
+      lines.push(`- \`${escCell(e.id)}\` expired ${escCell(e.expires)}${e.reason ? ` — ${escCell(e.reason)}` : ""}`);
     }
     lines.push("");
   }
@@ -153,18 +226,19 @@ export function formatReport(data) {
   }
 
   lines.push(
-    `_Checked locally against public npm, GitHub, OSV and MCP registry evidence · nothing uploaded · [Add to your repo](${SITE}/start#ci) · [Supply-Chain Watch](${SITE}/learn/mcp-supply-chain-watch)_`,
+    `_Checked locally against public npm, GitHub, OSV and MCP registry evidence · OSV checks each server's own package version only (not transitive dependencies) · nothing uploaded · [Add to your repo](${SITE}/start#ci) · [Supply-Chain Watch](${SITE}/learn/mcp-supply-chain-watch)_`,
     ""
   );
   return lines.join("\n");
 }
 
 function parseCli(argv) {
-  const opts = { file: null, failOn: "none", maxStartupTokens: "", out: null, summary: null, githubOutput: null };
+  const opts = { file: null, failOn: "none", maxStartupTokens: "", allowlist: "", out: null, summary: null, githubOutput: null };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--fail-on") opts.failOn = argv[++i] || "none";
     else if (a === "--max-startup-tokens") opts.maxStartupTokens = argv[++i] || "";
+    else if (a === "--allowlist") opts.allowlist = argv[++i] || "";
     else if (a === "--out") opts.out = argv[++i] || null;
     else if (a === "--summary") opts.summary = argv[++i] || null;
     else if (a === "--github-output") opts.githubOutput = argv[++i] || null;
@@ -176,10 +250,14 @@ function parseCli(argv) {
 export function runCli(argv) {
   const opts = parseCli(argv);
   if (!opts.file) {
-    process.stderr.write("Usage: node tools/action_report.mjs <doctor.json> [--fail-on none|alert|warn] [--max-startup-tokens N] [--out file.md] [--summary file] [--github-output file]\n");
+    process.stderr.write("Usage: node tools/action_report.mjs <doctor.json> [--fail-on none|alert|warn] [--max-startup-tokens N] [--allowlist file.json] [--out file.md] [--summary file] [--github-output file]\n");
     return 1;
   }
-  const data = JSON.parse(readFileSync(opts.file, "utf8"));
+  let data = JSON.parse(readFileSync(opts.file, "utf8"));
+  if (opts.allowlist) {
+    const allow = parseAllowlist(JSON.parse(readFileSync(opts.allowlist, "utf8")));
+    data = applyAllowlist(data, allow);
+  }
   const md = formatReport(data);
   const c = countsOf(data);
   const startupTokens = Number(data?.context?.startup_tokens || 0);

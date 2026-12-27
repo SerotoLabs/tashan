@@ -20,7 +20,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, chmodSync, realpathSync
 import { homedir, hostname, platform } from "node:os";
 import { join, dirname, basename, resolve as absolutePath } from "node:path";
 import { configLocations, skillLocations, collect, match, resolve, assess, summarize, trend, withTrend,
-         suggest, tokenFrequency, isDying, identify } from "./doctor.mjs";
+         suggest, tokenFrequency, isDying, identify, inspectConfigRisk } from "./doctor.mjs";
 import { scan, loadLedger, saveLedger, reconcile, usage, usageOf } from "./inventory.mjs";
 import { measureContext, renderContextSummary } from "./context.mjs";
 
@@ -1331,8 +1331,11 @@ export async function main(argv) {
     if (s) {
       for (const sv of s.servers) {
         if (sv.scope !== "project" || sv.fromProjectFile) continue; // top-level and cwd project files are already in `found`
+        const ident = identify(sv.entry);
+        const cfgFindings = inspectConfigRisk(sv.entry, ident, sv.name);
         found.push({ type: "server", client: "Claude Code", scope: basename(sv.project || "") || "project",
-                     name: sv.name, path: join(homedir(), ".claude.json"), ...(identify(sv.entry) || {}) });
+                     name: sv.name, path: join(homedir(), ".claude.json"), ...(ident || {}),
+                     ...(cfgFindings.length ? { config_findings: cfgFindings } : {}) });
       }
       for (const p of s.plugins) {
         found.push({ type: "plugin", client: "Claude Code", scope: p.marketplace || "local", name: p.name,

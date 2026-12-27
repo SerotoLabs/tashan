@@ -1744,6 +1744,8 @@ def export(con):
                 return fixed
         return d
 
+    MAX_EXPORT_DESC = 1200
+
     def clean_desc(d):
         d = demojibake(d)
         if not d:
@@ -1752,6 +1754,13 @@ def export(con):
         d = MD_LINK.sub(r"\1", d)             # keep link text, drop the URL
         d = re.sub(r"[`*_#>]+", "", d)        # inline emphasis / heading marks
         d = re.sub(r"\s+", " ", d).strip()
+        if len(d) > MAX_EXPORT_DESC:
+            cut = d.rfind(". ", 0, MAX_EXPORT_DESC)
+            if cut < MAX_EXPORT_DESC * 0.5:
+                cut = d.rfind(" ", 0, MAX_EXPORT_DESC)
+            if cut <= 0:
+                cut = MAX_EXPORT_DESC
+            d = d[:cut].rstrip(" ,;:—-") + "…"
         return d or None
 
     # `name` is whatever KEY a person typed in their config JSON, and a lot of people just type "mcp".
