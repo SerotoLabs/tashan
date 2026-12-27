@@ -1130,6 +1130,7 @@ def bake_hero(caps, total, gen=""):
         except (OSError, ValueError):
             live = {}
     scanned = live.get("risk_scanned") or 0
+    graded = live.get("expertise_graded") or 0
     jobbed = live.get("job_mapped") or 0
     paid_short = "\u2014"
     paid_note = ", not read yet"          # reads as a clause after "settled agent payments"
@@ -1144,11 +1145,13 @@ def bake_hero(caps, total, gen=""):
                      (r'(<dt class="stat__n mono" id="sCaps">)[^<]*(</dt>)', f"{len(caps):,}"),
                      (r'(<span\s+id="sRepos">)[^<]*(</span>)', f"{total:,}"),
                      (r'(<dt class="stat__n mono" id="sScanned">)[^<]*(</dt>)', f"{scanned:,}"),
+                     (r'(<dt class="stat__n mono" id="sGraded">)[^<]*(</dt>)', f"{graded:,}"),
                      (r'(<dt class="stat__n mono" id="sJobs">)[^<]*(</dt>)', f"{jobbed:,}"),
                      (r'(<a class="link" href="/paid\.html" id="sPaid">)[^<]*(</a>)', paid_short),
                      (r'(id="sPaidNote">)[^<]*(</span>)', paid_note),
                      (r'(<span id="sDate">)[^<]*(</span>)', when)):
         html = re.sub(pat, lambda m: m.group(1) + val + m.group(2), html, count=1)
+    html = bake_curated(html, caps)
     html = bake_board(html, caps)
     open(idx, "w", encoding="utf-8").write(html)
     print(f"hero: baked {len(caps):,} measured / {total:,} tracked / {when} "
@@ -1222,6 +1225,121 @@ BOARD_BAKE_N = int(os.environ.get("BOARD_BAKE_N", "10"))
 # the client anyway, so a drift here shows for one paint and never contradicts the live board.
 KIND_LABEL = {"npm": "npm", "pkg": "npm-pkg", "docker": "docker", "python": "python",
               "remote": "remote", "skill": "skill", "plugin": "plugin"}
+
+
+CURATED_STACKS = [
+    {
+        "kicker": "01 · Coding",
+        "title": "Claude Code & Cursor essentials",
+        "sub": "Live library docs, scoped files, reasoning and workspace context.",
+        "href": "/category/docs.html",
+        "link": "Browse docs & coding",
+        "cats": {"docs", "files", "ai", "devtools"},
+        "seeds": [
+            "pkg:@upstash/context7-mcp",
+            "pkg:@modelcontextprotocol/server-filesystem",
+            "pkg:@modelcontextprotocol/server-sequential-thinking",
+            "pkg:@notionhq/notion-mcp-server",
+        ],
+    },
+    {
+        "kicker": "02 · Browser & Web",
+        "title": "Live browsing, scraping & search",
+        "sub": "Clean page extraction, DevTools inspection, E2E and grounded search.",
+        "href": "/category/browser.html",
+        "link": "Browse browser & web",
+        "cats": {"browser", "search"},
+        "seeds": [
+            "pkg:firecrawl-mcp",
+            "pkg:chrome-devtools-mcp",
+            "pkg:@playwright/mcp",
+            "pkg:@perplexity-ai/mcp-server",
+        ],
+    },
+    {
+        "kicker": "03 · Data & Infra",
+        "title": "Databases, cloud & design",
+        "sub": "Postgres, multi-DB SQL, Kubernetes clusters and design systems.",
+        "href": "/category/database.html",
+        "link": "Browse databases",
+        "cats": {"database", "cloud", "design"},
+        "seeds": [
+            "pkg:@supabase/mcp-server-supabase",
+            "pkg:@bytebase/dbhub",
+            "pkg:kubernetes-mcp-server",
+            "pkg:figma-console-mcp",
+        ],
+    },
+]
+
+
+def _curated_qualifies(c):
+    if c is None or c.get("vitality") != "active" or (c.get("tashan_score") or 0) < 80:
+        return False
+    if not (c.get("sec_scanned_at") or c.get("sec_advisory_count") is not None):
+        return False
+    if (c.get("sec_advisory_count") or 0) > 0:
+        return False
+    adv = c.get("sec_advisories")
+    if adv and adv not in ("[]", "null"):
+        return False
+    if c.get("sec_install_script"):
+        return False
+    return True
+
+
+def bake_curated(html, caps):
+    """Render the homepage Curated Stacks from live measured rows passing strict safety gates."""
+    if "<!--CURATED-->" not in html:
+        return html
+    by_id = {c["id"]: c for c in caps}
+    used = set()
+    cards = []
+    for stack in CURATED_STACKS:
+        picks = []
+        for cid in stack["seeds"]:
+            c = by_id.get(cid)
+            if _curated_qualifies(c) and cid not in used:
+                picks.append(c)
+                used.add(cid)
+        if len(picks) < 4:
+            pool = [
+                c for c in caps
+                if c["id"] not in used
+                and c.get("category") in stack["cats"]
+                and _curated_qualifies(c)
+            ]
+            for c in pool:
+                if len(picks) >= 4:
+                    break
+                picks.append(c)
+                used.add(c["id"])
+        rows = []
+        for c in picks:
+            href = "/capability/" + (c.get("slug") or slugify(c["id"])) + ".html"
+            sc = int(round(c["tashan_score"]))
+            tag = ""
+            if c.get("expertise_verdict") in ("deep", "solid"):
+                tag = f'<span class="currow__tag">{esc(c["expertise_verdict"])}</span>'
+            elif c.get("sec_provenance"):
+                tag = '<span class="currow__tag">provenance</span>'
+            rows.append(
+                f'<li><a class="currow" href="{esc(href)}">'
+                f'<span class="currow__l"><span class="currow__name">{esc(disp(c))}</span>{tag}</span>'
+                f'<span class="currow__r">{sc}<span class="currow__arr" aria-hidden="true">&rsaquo;</span></span>'
+                f'</a></li>'
+            )
+        cards.append(
+            '<article class="curcard">'
+            f'<p class="curcard__k mono">{esc(stack["kicker"])}</p>'
+            f'<h3 class="curcard__h">{esc(stack["title"])}</h3>'
+            f'<p class="curcard__sub">{esc(stack["sub"])}</p>'
+            f'<ul class="curlist">{"".join(rows)}</ul>'
+            f'<div class="curcard__ft"><a class="link" href="{esc(stack["href"])}">{esc(stack["link"])} &rsaquo;</a></div>'
+            '</article>'
+        )
+    block = '<!--CURATED--><div class="curgrid">' + "".join(cards) + "</div><!--/CURATED-->"
+    return re.sub(r"<!--CURATED-->.*?<!--/CURATED-->", lambda _m: block, html, count=1, flags=re.S)
 
 
 def bake_board(html, caps):
@@ -1903,12 +2021,31 @@ def main():
     print("prerendered %d capability pages -> %s" % (len(caps), OUT))
     print("sitemap: %d capability URLs + core pages" % len(caps))
 
+def _selfcheck_curated():
+    sample = [
+        {"id": "pkg:@upstash/context7-mcp", "name": "Context7", "slug": "pkg-upstash-context7-mcp",
+         "category": "docs", "vitality": "active", "tashan_score": 98, "sec_advisory_count": 0,
+         "sec_install_script": None, "expertise_verdict": "deep"},
+        {"id": "pkg:@modelcontextprotocol/server-filesystem", "name": "Filesystem",
+         "slug": "pkg-modelcontextprotocol-server-filesystem", "category": "files", "vitality": "active",
+         "tashan_score": 96, "sec_advisory_count": 1, "sec_install_script": None},
+        {"id": "pkg:clean-docs-fallback", "name": "Clean Fallback", "slug": "pkg-clean-docs-fallback",
+         "category": "docs", "vitality": "active", "tashan_score": 85, "sec_advisory_count": 0,
+         "sec_install_script": None, "sec_provenance": 1},
+    ]
+    out = bake_curated("<!--CURATED--><!--/CURATED-->", sample)
+    assert "Context7" in out, "clean seed should render"
+    assert "Filesystem" not in out, "package with advisory must be excluded from curated stack"
+    assert "Clean Fallback" in out, "clean fallback should promote when seed fails gate"
+    print("ok — curated stacks exclude flagged packages and promote clean fallbacks")
+
+
 if __name__ == "__main__":
     # --selftest runs the pure-logic checks (description clipping + the markdown dossier) with no
     # filesystem or export needed. _selfcheck() existed for weeks and was called from NOWHERE — a
     # check that never runs is not a check. tests/run.sh invokes this.
     if "--selftest" in sys.argv:
-        _selfcheck(); _selfcheck_markdown(); _selfcheck_co_used()
+        _selfcheck(); _selfcheck_markdown(); _selfcheck_co_used(); _selfcheck_curated()
     elif "--sitemap-only" in sys.argv:
         d = json.load(open(DATA))
         caps = d["capabilities"]
