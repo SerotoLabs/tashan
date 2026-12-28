@@ -1,0 +1,43 @@
+# Daily agentic growth radar: surfaces real Bluesky/HN/GitHub pain points & rising MCP badge candidates.
+# Updates one single rolling issue labeled `radar` (never spams duplicate issues).
+name: growth radar
+
+on:
+  schedule:
+    - cron: "0 15 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Selftest radar
+        run: python3 pipeline/radar.py --selftest
+      - name: Run daily growth radar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+        run: |
+          python3 pipeline/radar.py --markdown > /tmp/radar.md
+          cat /tmp/radar.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Update single rolling radar issue
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh label create radar --description "Daily agentic outreach & ecosystem signal radar" --color "34e0a0" --force || true
+          NUM=$(gh issue list --label radar --state open --limit 1 --json number --jq '.[0].number // ""')
+          if [ -n "$NUM" ]; then
+            gh issue edit "$NUM" --body-file /tmp/radar.md
+            echo "Updated rolling radar issue #$NUM"
+          else
+            gh issue create --title "[radar] Daily agentic outreach & rescue opportunities" --label radar --body-file /tmp/radar.md
+          fi

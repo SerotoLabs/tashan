@@ -53,6 +53,8 @@ Checks `.mcp.json`, `.cursor/mcp.json`, `.vscode/mcp.json` and `.claude/skills` 
 | Search ranked capabilities (free) | `GET https://tashan.sh/v0.1/search?q=database&limit=5` |
 | Audit a config or request a task shortlist | `POST /v0.1/audit`, `POST /v0.1/kit` |
 | Local stdio MCP server | `npx -y tashan-cli mcp` |
+| Install as Agent Skill | `npx skills add SerotoLabs/tashan` |
+| Install as Claude Code Plugin | `/plugin marketplace add SerotoLabs/tashan` → `/plugin install tashan@tashan` |
 | Machine discovery & plain-markdown twins | [`/llms.txt`](https://tashan.sh/llms.txt), [`/openapi.json`](https://tashan.sh/openapi.json), [`/.well-known/x402`](https://tashan.sh/.well-known/x402), `/capability/<slug>.md`, `/learn/<slug>.md` |
 
 The CLI, stdio MCP server and Claude plugin ship under MIT. Published measurements carry CC BY 4.0. See [LICENSE](LICENSE).
