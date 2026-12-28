@@ -142,6 +142,90 @@ def link_facets(text):
     return facets
 
 
+def pick_bluesky_post(caps, gen_date, n_scan, pct_no_prov, n_install, n_dead_off, week_slot=None):
+    """Rotate Bluesky weekly posts across 4 factual angles (curated picks, census, tokens, security)."""
+    if week_slot is None:
+        try:
+            dt = datetime.strptime(gen_date[:10], "%Y-%m-%d")
+            week_slot = dt.isocalendar().week % 4
+        except ValueError:
+            week_slot = 0
+    slot = week_slot % 4
+
+    if slot == 0:
+        clean = [
+            c for c in caps
+            if c.get("vitality") == "active"
+            and (c.get("tashan_score") or 0) >= 85
+            and c.get("sec_provenance")
+            and not (c.get("sec_advisory_count") or 0)
+            and not c.get("sec_install_script")
+            and c.get("npm_pkg")
+        ]
+        clean.sort(key=lambda c: (-(c.get("tashan_score") or 0), -(c.get("npm_downloads") or 0)))
+        top3 = ", ".join(f"{c.get('name', c['npm_pkg'])} ({int(round(c['tashan_score']))})" for c in clean[:3])
+        if top3:
+            uri = f"{BASE}/#curated"
+            text = (
+                f"Clean MCP picks ({gen_date}): active, OSV-clear, zero install scripts, signed CI provenance — "
+                f"top scored: {top3}.\n\n"
+                f"Install skill: npx skills add SerotoLabs/tashan\n"
+                f"{uri}\n\n#MCP #ClaudeCode"
+            )
+            if len(text) <= 300:
+                return {
+                    "text": text,
+                    "uri": uri,
+                    "title": f"tashan Curated Stacks ({gen_date})",
+                    "description": "Active MCP servers passing strict public-evidence gates: score >= 80, zero OSV advisories, zero install scripts.",
+                }
+        slot = 1
+
+    if slot == 2:
+        uri = f"{BASE}/learn/reduce-mcp-tool-output-cost"
+        text = (
+            "MCP JSON responses burn context fast. Measured lossless compaction cuts a 60-row result by 26.9% "
+            "and 3-turn agent spend by 23.6% with identical answers — with per-tool receipts.\n\n"
+            f"Try locally: npx tashan-cli guard --apply\n{uri}\n\n#MCP #ClaudeCode"
+        )
+        return {
+            "text": text,
+            "uri": uri,
+            "title": "Cut MCP Tool Output Cost Without Summarization",
+            "description": "Measured o200k_base token savings (-26.9%) and end-to-end agent spend (-23.6%) with inspectable per-tool receipts.",
+        }
+
+    if slot == 3:
+        uri = f"{BASE}/learn/stop-mcp-secret-leaks-and-audit-ci"
+        text = (
+            "Before adding another MCP server: check .mcp.json for hardcoded env keys, broad / or ~ filesystem roots, "
+            "OSV advisories, and install scripts — locally, zero uploads.\n\n"
+            f"Run free: npx tashan-cli doctor\n{uri}\n\n#MCP #ClaudeCode"
+        )
+        return {
+            "text": text,
+            "uri": uri,
+            "title": "Stop MCP Secret Leaks & Audit mcp.json in CI",
+            "description": "Free local secret redaction (--redact), config audit for hardcoded keys & broad roots, and expiring CI allowlists.",
+        }
+
+    uri = f"{BASE}/learn/mcp-supply-chain-watch"
+    text = (
+        f"MCP supply-chain census ({gen_date}): across {n_scan:,} scanned npm packages, "
+        f"{pct_no_prov:.1f}% lack CI provenance, {n_install:,} run install scripts, and "
+        f"{n_dead_off} official reference servers are deprecated.\n\n"
+        f"Check locally: npx tashan-cli doctor\n"
+        f"{uri}\n\n"
+        f"#MCP #ClaudeCode"
+    )
+    return {
+        "text": text,
+        "uri": uri,
+        "title": f"MCP Supply-Chain & Deprecation Census ({gen_date})",
+        "description": f"Live measurements across {n_scan:,} scanned npm MCP packages: provenance, install scripts, and deprecated official servers.",
+    }
+
+
 def build_digest(caps, gen_date):
     scanned = [c for c in caps if c.get("sec_scanned_at") or c.get("sec_advisory_count") is not None]
     n_scan = len(scanned)
@@ -191,24 +275,18 @@ def build_digest(caps, gen_date):
         f"Full methodology and known scope limits: [{BASE}/methodology]({BASE}/methodology).",
     ])
 
-    bsky_text = (
-        f"MCP supply-chain census ({gen_date}): across {n_scan:,} scanned npm packages, "
-        f"{pct_no_prov:.1f}% lack CI provenance, {n_install:,} run install scripts, and "
-        f"{len(dead_off)} official reference servers are deprecated.\n\n"
-        f"Check locally: npx tashan-cli doctor\n"
-        f"{canonical}\n\n"
-        f"#MCP #ClaudeCode"
-    )
-    assert len(bsky_text) <= 300, f"Bluesky post too long: {len(bsky_text)} chars"
+    bsky = pick_bluesky_post(caps, gen_date, n_scan, pct_no_prov, n_install, len(dead_off))
+    assert len(bsky["text"]) <= 300, f"Bluesky post too long: {len(bsky['text'])} chars"
 
     return {
         "date": gen_date,
         "title": title,
         "canonical_url": canonical,
-        "card_description": f"Live measurements across {n_scan:,} scanned npm MCP packages: provenance, install scripts, and deprecated official servers.",
+        "card_description": bsky["description"],
         "tags": ["mcp", "ai", "security", "devtools"],
         "body_markdown": body_md,
-        "bluesky_text": bsky_text,
+        "bluesky_text": bsky["text"],
+        "bluesky_post": bsky,
     }
 
 
@@ -480,10 +558,11 @@ def post_bluesky(digest, dry=False):
         }
         if facets:
             record["facets"] = facets
+        bp = digest.get("bluesky_post") or {}
         external = {
-            "uri": digest["canonical_url"],
-            "title": digest["title"],
-            "description": digest.get("card_description", digest["title"]),
+            "uri": bp.get("uri") or digest["canonical_url"],
+            "title": bp.get("title") or digest["title"],
+            "description": bp.get("description") or digest.get("card_description", digest["title"]),
         }
         thumb = _bsky_upload_blob(sess, os.path.join(ASSETS_DIR, "og.png"))
         if thumb:
@@ -518,6 +597,11 @@ def main():
         assert d["canonical_url"] == "https://tashan.sh/learn/mcp-supply-chain-watch"
         assert len(d["bluesky_text"]) <= 300
         assert "#MCP" in d["bluesky_text"] and "#ClaudeCode" in d["bluesky_text"]
+        for slot in range(4):
+            bp = pick_bluesky_post(sample, "2026-12-28", 2, 50.0, 1, 1, week_slot=slot)
+            assert len(bp["text"]) <= 300, f"slot {slot} too long: {len(bp['text'])}"
+            assert "#MCP" in bp["text"] and "#ClaudeCode" in bp["text"]
+            assert bp["uri"].startswith(BASE)
         assert "50.0%" in d["body_markdown"]
         assert "@v0.4.4" in d["body_markdown"]
         assert len(BSKY_BIO) <= 256

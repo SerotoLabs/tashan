@@ -53,14 +53,19 @@ ranked corpus. `https://tashan.sh/v0.1/servers` (~5.6 MB) is registry-shaped, by
 `registry.modelcontextprotocol.io`, with measurement under `_meta["sh.tashan/measurement"]`. Do not
 fetch either to answer one question — that is what `lookup` is for.
 
-## Auditing a whole config
+## Auditing a whole config & cutting MCP token bloat
 
-```
-npx tashan-cli doctor
+```sh
+npx tashan-cli doctor           # local audit: OSV, install scripts, hardcoded env secrets, broad fs roots, CLAUDE.md token tax
+npx tashan-cli guard --apply    # wrap stdio MCP servers with always-free --redact + --prune --table compaction (*.tashan.bak backup)
+npx tashan-cli daily --receipts # inspect per-tool before/after o200k_base tokens, pruned keys, and spill paths
 ```
 
-Reads local Claude Code / Cursor / Desktop configs and flags what is deprecated, archived, abandoned,
-malicious, or shadowing an official package. Local only; nothing is uploaded.
+Reads local Claude Code, Cursor, VS Code, Windsurf and Claude Desktop configs and flags what is
+deprecated, archived, abandoned, malicious, shadowing an official package, hardcoding literal
+secrets in `env`/`headers`, or mounting overly broad `filesystem` roots (`/` or `~`). Local only;
+nothing is uploaded. `--redact` scrubs high-confidence API keys before model context (it does not
+rewrite upstream server logs or client session transcripts on disk).
 
 ## How to read the number, and what it is NOT
 
