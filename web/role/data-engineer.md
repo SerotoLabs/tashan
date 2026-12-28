@@ -15,7 +15,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [DuckDB Skills](https://tashan.sh/capability/plugin-duckdb-duckdb-skills-duckdb-skills.html) | 56 | 523 ★ | stable |
 | 3 | [Oe](https://tashan.sh/capability/pkg-openenthrium-oe-mcp.html) | 48 | 301/wk | active |
 | 4 | [Cockroachdb](https://tashan.sh/capability/plugin-cockroachdb-claude-plugin-cockroachdb.html) | 41 | 3 ★ | active |
-| 5 | [Orchestra](https://tashan.sh/capability/plugin-orchestra-hq-orchestra-skills-orchestra.html) | 39 | 9 ★ | active |
+| 5 | [Orchestra](https://tashan.sh/capability/plugin-orchestra-hq-orchestra-skills-orchestra.html) | 38 | 9 ★ | active |
 | 6 | [Whodb](https://tashan.sh/capability/plugin-clidey-whodb-whodb.html) | 61 | 5k ★ | active |
 | 7 | [ClickHouse Best Practices](https://tashan.sh/capability/plugin-clickhouse-agent-skills-clickhouse-best-practices.html) | 57 | 498 ★ | active |
 | 8 | [Databricks](https://tashan.sh/capability/plugin-databricks-databricks-agent-skills-databricks.html) | 55 | 228 ★ | active |
@@ -29,9 +29,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [BigQuery Data Analytics](https://tashan.sh/capability/plugin-gemini-cli-extensions-bigquery-data-analytics-bigquery-data-analytics.html) | 48 | 47 ★ | active |
 | 17 | [Datahub Skills](https://tashan.sh/capability/plugin-datahub-project-datahub-skills-datahub-skills.html) | 47 | 34 ★ | active |
 | 18 | [Snowflake Cortex Code](https://tashan.sh/capability/plugin-snowflake-labs-snowflake-ai-kit-snowflake-cortex-code.html) | 47 | 32 ★ | active |
-| 19 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 47 | 22 ★ | active |
-| 20 | [Cloud SQL PostgreSQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-postgresql-cloud-sql-postgresql.html) | 47 | 41 ★ | active |
-| 21 | [Fiftyone](https://tashan.sh/capability/plugin-voxel51-fiftyone-skills-fiftyone.html) | 47 | 37 ★ | active |
+| 19 | [Cloud SQL PostgreSQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-postgresql-cloud-sql-postgresql.html) | 47 | 41 ★ | active |
+| 20 | [Fiftyone](https://tashan.sh/capability/plugin-voxel51-fiftyone-skills-fiftyone.html) | 47 | 37 ★ | active |
+| 21 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 46 | 22 ★ | active |
 | 22 | [Sentio AI Kit](https://tashan.sh/capability/plugin-sentioxyz-sentio-ai-kit-sentio-ai-kit.html) | 45 | 100 ★ | active |
 | 23 | [Cloud SQL MySQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-mysql-cloud-sql-mysql.html) | 43 | 11 ★ | active |
 | 24 | [Cloud SQL Sqlserver](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-sqlserver-cloud-sql-sqlserver.html) | 42 | 7 ★ | active |

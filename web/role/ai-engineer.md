@@ -27,9 +27,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Inkbox](https://tashan.sh/capability/plugin-inkbox-ai-inkbox-inkbox.html) | 43 | 33 ★ | active |
 | 8 | [Cxpak](https://tashan.sh/capability/plugin-barnett-studios-cxpak-cxpak.html) | 42 | 19 ★ | active |
 | 9 | [Statsclaw](https://tashan.sh/capability/plugin-statsclaw-statsclaw-statsclaw.html) | 40 | 87 ★ | active |
-| 10 | [Claude Relay](https://tashan.sh/capability/plugin-innestic-claude-relay-claude-relay.html) | 38 | 62 ★ | active |
-| 11 | [Twining](https://tashan.sh/capability/plugin-daveangulo-twining-mcp-twining.html) | 38 | 7 ★ | active |
-| 12 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 38 | 7 ★ | active |
+| 10 | [Twining](https://tashan.sh/capability/plugin-daveangulo-twining-mcp-twining.html) | 38 | 7 ★ | active |
+| 11 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 38 | 7 ★ | active |
+| 12 | [Claude Relay](https://tashan.sh/capability/plugin-innestic-claude-relay-claude-relay.html) | 37 | 62 ★ | active |
 | 13 | [Writ](https://tashan.sh/capability/plugin-infinri-writ-writ.html) | 36 | 163 ★ | active |
 | 14 | [Mistral](https://tashan.sh/capability/plugin-swih-mistral-mcp-mistral-mcp.html) | 35 | 14 ★ | active |
 | 15 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 34 | 12 ★ | active |
@@ -45,7 +45,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 25 | [Caveman](https://tashan.sh/capability/plugin-juliusbrussee-caveman-caveman.html) | 68 | 93k ★ | active |
 | 26 | [Deepeval](https://tashan.sh/capability/plugin-confident-ai-deepeval-deepeval.html) | 68 | 17k ★ | active |
 | 27 | [Atomic Agents](https://tashan.sh/capability/plugin-brainblend-ai-atomic-agents-atomic-agents.html) | 66 | 6k ★ | active |
-| 28 | [Harness](https://tashan.sh/capability/plugin-revfactory-harness-harness.html) | 65 | 9k ★ | active |
+| 28 | [Harness](https://tashan.sh/capability/plugin-revfactory-harness-harness.html) | 64 | 9k ★ | active |
 | 29 | [Parser](https://tashan.sh/capability/pkg-mcp-parser.html) | 61 | 3k/wk | active |
 | 30 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 56 | 426 ★ | active |
 | 31 | [Prjct CLI](https://tashan.sh/capability/pkg-prjct-cli.html) | 56 | 4k/wk | active |
@@ -59,7 +59,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Airweave MCP Search](https://tashan.sh/capability/pkg-airweave-mcp-search.html) | 48 | 1k/wk | abandoned |
 | 40 | [Prompt Improver](https://tashan.sh/capability/plugin-severity1-claude-code-prompt-improver-prompt-improver.html) | 48 | 2k ★ | stable |
 
-Showing the top 40 of 731. The full ranked shelf is at https://tashan.sh/role/ai-engineer.html.
+Showing the top 40 of 727. The full ranked shelf is at https://tashan.sh/role/ai-engineer.html.
 
 ## What these numbers are not
 

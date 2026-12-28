@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Comfyui](https://tashan.sh/capability/pkg-comfyui-mcp.html) | 79 | 70k/wk | active |
+| 1 | [Comfyui](https://tashan.sh/capability/pkg-comfyui-mcp.html) | 78 | 70k/wk | active |
 | 2 | [Webmotion](https://tashan.sh/capability/plugin-superhq-ai-webmotion-webmotion.html) | 37 | 5 ★ | active |
 | 3 | [Sanzaru](https://tashan.sh/capability/plugin-tjc-lp-sanzaru-sanzaru.html) | 27 | 6 ★ | active |
 | 4 | [Touchdesigner](https://tashan.sh/capability/pkg-touchdesigner-mcp-server.html) | 69 | 3k/wk | active |
@@ -24,9 +24,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Animated Sketch Diagram](https://tashan.sh/capability/plugin-oldyade-animated-sketch-diagram-animated-sketch-diagram.html) | 28 | 11 ★ | active |
 | 12 | [Gemini](https://tashan.sh/capability/pkg-chrischall-gemini-mcp.html) | 67 | 1k/wk | active |
 | 13 | [Raven](https://tashan.sh/capability/pkg-raven-mcp.html) | 53 | 184/wk | active |
-| 14 | [Agent Canvas](https://tashan.sh/capability/pkg-modellix-agent-canvas.html) | 43 | 276/wk | active |
+| 14 | [Agent Canvas](https://tashan.sh/capability/pkg-modellix-agent-canvas.html) | 42 | 276/wk | active |
 | 15 | [Rendobar](https://tashan.sh/capability/pkg-rendobar-mcp.html) | 42 | 197/wk | active |
-| 16 | [Image](https://tashan.sh/capability/pkg-mcp-image.html) | 70 | 3k/wk | active |
+| 16 | [Image](https://tashan.sh/capability/pkg-mcp-image.html) | 69 | 3k/wk | active |
 | 17 | [Runapi](https://tashan.sh/capability/pkg-runapi-ai-mcp.html) | 64 | 622/wk | active |
 | 18 | [Runware](https://tashan.sh/capability/pkg-runware-mcp.html) | 52 | 305/wk | active |
 | 19 | [Vaaya](https://tashan.sh/capability/pkg-vaaya-mcp.html) | 50 | 197/wk | active |
@@ -40,19 +40,19 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 27 | [Gpt 4o Image](https://tashan.sh/capability/pkg-runapi-ai-gpt-4o-image-mcp.html) | 39 | 213/wk | active |
 | 28 | [Gpt Image 2](https://tashan.sh/capability/pkg-runapi-ai-gpt-image-2-mcp.html) | 39 | 210/wk | active |
 | 29 | [Pixel Plugin](https://tashan.sh/capability/plugin-willibrandon-pixel-plugin-pixel-plugin.html) | 36 | 291 ★ | stable |
-| 30 | [Codesign](https://tashan.sh/capability/pkg-imgly-codesign-mcp.html) | 83 | 75k/wk | active |
+| 30 | [Codesign](https://tashan.sh/capability/pkg-imgly-codesign-mcp.html) | 82 | 75k/wk | active |
 | 31 | [Kolbo](https://tashan.sh/capability/pkg-kolbo-mcp.html) | 74 | 13k/wk | active |
 | 32 | [Diffusers](https://tashan.sh/capability/plugin-huggingface-diffusers-diffusers.html) | 71 | 35k ★ | active |
-| 33 | [Pixeldojo](https://tashan.sh/capability/pkg-pixeldojo-mcp.html) | 68 | 1k/wk | active |
-| 34 | [AI Image Gen](https://tashan.sh/capability/pkg-ai-image-gen-mcp.html) | 67 | 1k/wk | active |
+| 33 | [PinePaper Studio](https://tashan.sh/capability/pkg-pinepaper-studio-mcp-server.html) | 68 | 1k/wk | active |
+| 34 | [Pixeldojo](https://tashan.sh/capability/pkg-pixeldojo-mcp.html) | 68 | 1k/wk | active |
 | 35 | [Cutpro](https://tashan.sh/capability/pkg-cutpro-mcp.html) | 67 | 1k/wk | active |
-| 36 | [Drawmate](https://tashan.sh/capability/pkg-drawmate.html) | 66 | 1k/wk | active |
-| 37 | [Open UI for AI agents](https://tashan.sh/capability/pkg-open-ui-mcp.html) | 65 | 1k/wk | active |
-| 38 | [Nudg](https://tashan.sh/capability/pkg-nudg-core.html) | 65 | 559/wk | active |
-| 39 | [Aseprite Studio](https://tashan.sh/capability/pkg-aseprite-studio-mcp.html) | 64 | 1k/wk | active |
-| 40 | [Pixgen — Pixel Art & Sprites](https://tashan.sh/capability/pkg-pixgen.html) | 64 | 882/wk | active |
+| 36 | [Keyform](https://tashan.sh/capability/pkg-keyform-mcp.html) | 67 | 1k/wk | active |
+| 37 | [Drawmate](https://tashan.sh/capability/pkg-drawmate.html) | 66 | 1k/wk | active |
+| 38 | [AI Image Gen](https://tashan.sh/capability/pkg-ai-image-gen-mcp.html) | 66 | 1k/wk | active |
+| 39 | [Open UI for AI agents](https://tashan.sh/capability/pkg-open-ui-mcp.html) | 65 | 1k/wk | active |
+| 40 | [Nudg](https://tashan.sh/capability/pkg-nudg-core.html) | 65 | 559/wk | active |
 
-Showing the top 40 of 99. The full ranked shelf is at https://tashan.sh/task/animation.html.
+Showing the top 40 of 103. The full ranked shelf is at https://tashan.sh/task/animation.html.
 
 ## What these numbers are not
 

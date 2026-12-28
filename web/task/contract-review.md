@@ -14,11 +14,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Bengo Toolkit](https://tashan.sh/capability/plugin-llamadrive-bengo-toolkit-bengo-toolkit.html) | 38 | 4 ★ | active |
 | 2 | [Legalrabbit Docx](https://tashan.sh/capability/plugin-legalrabbit-ai-legalrabbit-docx-claude-plugin-legalrabbit-docx.html) | 37 | 46 ★ | active |
 | 3 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 43 | 37 ★ | active |
-| 4 | [Bettercallclaude](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-bettercallclaude.html) | 46 | 33 ★ | active |
+| 4 | [Bettercallclaude](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-bettercallclaude.html) | 45 | 33 ★ | active |
 | 5 | [Bettercallclaude Italia](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-italia-bettercallclaude-italia.html) | 38 | 41 ★ | active |
 | 6 | [FinePrint AI Legal Risk & Contract Audit](https://tashan.sh/capability/pkg-ritualdev-lab-fineprint.html) | 60 | 579/wk | active |
 | 7 | [Crypto Token Contract Checker](https://tashan.sh/capability/pkg-mcp-crypto-token-check.html) | 58 | 402/wk | active |
-| 8 | [Luaward](https://tashan.sh/capability/pkg-luaward-mcp.html) | 58 | 227/wk | active |
+| 8 | [Luaward](https://tashan.sh/capability/pkg-luaward-mcp.html) | 57 | 227/wk | active |
 | 9 | [Contracko](https://tashan.sh/capability/pkg-contracko-mcp.html) | 55 | 327/wk | active |
 | 10 | [Proposals](https://tashan.sh/capability/pkg-temporevenue-mcp.html) | 55 | 174/wk | active |
 | 11 | [ClauseGuard Contract Review](https://tashan.sh/capability/pkg-clauseguard-mcp-server.html) | 52 | 131/wk | active |

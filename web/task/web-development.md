@@ -30,10 +30,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Claude2figma](https://tashan.sh/capability/plugin-senlindesign-claude2figma-claude2figma.html) | 35 | 180 ★ | stable |
 | 18 | [Build With WordPress](https://tashan.sh/capability/plugin-automattic-claude-code-wordpress-com-build-with-wordpress.html) | 33 | 38 ★ | abandoned |
 | 19 | [The Design Library](https://tashan.sh/capability/plugin-zeta92-design-library-plugin-the-design-library.html) | 33 | 10 ★ | stable |
-| 20 | [Get Design Done](https://tashan.sh/capability/plugin-hegemonart-get-design-done-get-design-done.html) | 32 | 4 ★ | active |
-| 21 | [Anglesite](https://tashan.sh/capability/plugin-anglesite-anglesite-skills-anglesite.html) | 32 | 4 ★ | active |
-| 22 | [Agentic Commerce](https://tashan.sh/capability/plugin-orcaqubits-agentic-commerce-claude-plugins-agentic-commerce.html) | 31 | 35 ★ | abandoned |
-| 23 | [Buildable](https://tashan.sh/capability/plugin-suntay44-buildable-plugin-skills-buildable.html) | 30 | 52 ★ | active |
+| 20 | [Buildable](https://tashan.sh/capability/plugin-suntay44-buildable-plugin-skills-buildable.html) | 32 | 52 ★ | stable |
+| 21 | [Get Design Done](https://tashan.sh/capability/plugin-hegemonart-get-design-done-get-design-done.html) | 32 | 4 ★ | active |
+| 22 | [Anglesite](https://tashan.sh/capability/plugin-anglesite-anglesite-skills-anglesite.html) | 32 | 4 ★ | active |
+| 23 | [Agentic Commerce](https://tashan.sh/capability/plugin-orcaqubits-agentic-commerce-claude-plugins-agentic-commerce.html) | 31 | 35 ★ | abandoned |
 | 24 | [Brilliant Directories · brilliantdirectories](https://tashan.sh/capability/plugin-brilliantdirectories-brilliant-directories-mcp-brilliant-directories.html) | 30 | 17 ★ | active |
 | 25 | [Respira WordPress](https://tashan.sh/capability/pkg-respira-wordpress-mcp-server.html) | 73 | 6k/wk | active |
 | 26 | [Primevue](https://tashan.sh/capability/pkg-primevue-mcp.html) | 71 | 3k/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Sapui5](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sapui5.html) | 42 | 1 marketplaces | — |
 | 40 | [Sapui5 CLI](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sapui5-cli.html) | 42 | 1 marketplaces | — |
 
-Showing the top 40 of 117. The full ranked shelf is at https://tashan.sh/task/web-development.html.
+Showing the top 40 of 116. The full ranked shelf is at https://tashan.sh/task/web-development.html.
 
 ## What these numbers are not
 

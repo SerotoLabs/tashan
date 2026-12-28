@@ -37,13 +37,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Actual](https://tashan.sh/capability/pkg-actual-mcp-server.html) | 69 | 2k/wk | active |
 | 20 | [Nsauditor AI](https://tashan.sh/capability/pkg-nsauditor-ai.html) | 67 | 1k/wk | active |
 | 21 | [Q402](https://tashan.sh/capability/pkg-quackai-q402-mcp.html) | 64 | 719/wk | active |
-| 22 | [Lunchmoney](https://tashan.sh/capability/pkg-akutishevsky-lunchmoney-mcp.html) | 56 | 378/wk | active |
+| 22 | [Lunchmoney](https://tashan.sh/capability/pkg-akutishevsky-lunchmoney-mcp.html) | 55 | 378/wk | active |
 | 23 | [Yahoo Finance](https://tashan.sh/capability/pkg-yahoo-finance-mcp-server.html) | 40 | 262/wk | active |
 | 24 | [Chron](https://tashan.sh/capability/pkg-chron-mcp.html) | 47 | 242/wk | active |
 | 25 | [E Arveldaja](https://tashan.sh/capability/pkg-e-arveldaja-mcp.html) | 45 | 189/wk | active |
-| 26 | [Bastion](https://tashan.sh/capability/pkg-mcp-bastion.html) | 42 | 328/wk | active |
-| 27 | [Tebra](https://tashan.sh/capability/pkg-tebra-mcp-server.html) | 42 | 266/wk | active |
-| 28 | [Nexus Agents](https://tashan.sh/capability/pkg-nexus-agents.html) | 41 | 194/wk | active |
+| 26 | [Tebra](https://tashan.sh/capability/pkg-tebra-mcp-server.html) | 42 | 266/wk | active |
+| 27 | [Bastion](https://tashan.sh/capability/pkg-mcp-bastion.html) | 41 | 328/wk | active |
+| 28 | [Nexus Agents · nexus-substrate](https://tashan.sh/capability/pkg-nexus-agents.html) | 40 | 194/wk | active |
 | 29 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 40 | 302/wk | active |
 | 30 | [Trustcard](https://tashan.sh/capability/pkg-mcp-trustcard.html) | 39 | 177/wk | active |
 | 31 | [Pdfops](https://tashan.sh/capability/pkg-pdfops-mcp.html) | 39 | 353/wk | active |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Next Finance](https://tashan.sh/capability/pkg-next-finance-mcp.html) | 69 | 2k/wk | active |
 | 40 | [Kikori](https://tashan.sh/capability/pkg-kikori.html) | 68 | 2k/wk | active |
 
-Showing the top 40 of 248. The full ranked shelf is at https://tashan.sh/role/finance.html.
+Showing the top 40 of 249. The full ranked shelf is at https://tashan.sh/role/finance.html.
 
 ## What these numbers are not
 

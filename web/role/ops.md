@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 - **Knowledge management** — [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) · tashan score 74
 - **Messaging and email** — [Agentmail](https://tashan.sh/capability/pkg-agentmail-mcp.html) · tashan score 67
 - **Browser automation** — [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) · tashan score 89
-- **Document production** — [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) · tashan score 69
+- **Document production** — [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) · tashan score 71
 - **Project management** — [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) · tashan score 84
 - **Web research** — [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) · tashan score 86
 
@@ -26,9 +26,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Trusty Squire](https://tashan.sh/capability/pkg-trusty-squire-mcp.html) | 77 | 5k/wk | active |
 | 5 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 74 | 8k/wk | active |
 | 6 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 73 | 5k/wk | active |
-| 7 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 70 | 2k/wk | active |
-| 8 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 70 | 4k/wk | active |
-| 9 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 65 | 3k/wk | active |
+| 7 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 69 | 2k/wk | active |
+| 8 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 69 | 4k/wk | active |
+| 9 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 64 | 3k/wk | active |
 | 10 | [Minutes](https://tashan.sh/capability/plugin-silverstein-minutes-minutes.html) | 56 | 1k ★ | active |
 | 11 | [Safety Net](https://tashan.sh/capability/plugin-kenryu42-claude-code-safety-net-safety-net.html) | 56 | 1k ★ | active |
 | 12 | [Remember](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 53 | 143 ★ | active |
@@ -43,9 +43,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [Obsidian Visual Skills](https://tashan.sh/capability/plugin-axtonliu-axton-obsidian-visual-skills-obsidian-visual-skills.html) | 43 | 3k ★ | stable |
 | 22 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 43 | 191 ★ | active |
 | 23 | [Redditapis](https://tashan.sh/capability/pkg-redditapis-mcp.html) | 43 | 228/wk | active |
-| 24 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 42 | 32 ★ | active |
-| 25 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 42 | 381 ★ | active |
-| 26 | [Total Recall](https://tashan.sh/capability/plugin-strvmarv-total-recall-total-recall.html) | 41 | 11 ★ | active |
+| 24 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 42 | 381 ★ | active |
+| 25 | [Total Recall](https://tashan.sh/capability/plugin-strvmarv-total-recall-total-recall.html) | 41 | 11 ★ | active |
+| 26 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 41 | 32 ★ | active |
 | 27 | [Imessage · linq-team](https://tashan.sh/capability/plugin-linq-team-claude-code-imessage-channel-imessage.html) | 41 | 24 ★ | active |
 | 28 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 39 | 10 ★ | active |
 | 29 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 38 | 7 ★ | active |
@@ -61,7 +61,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 32 | 28 ★ | active |
 | 40 | [Astravue](https://tashan.sh/capability/plugin-astravueorg-astravue-mcp-server-astravue.html) | 31 | 12 ★ | abandoned |
 
-Showing the top 40 of 1,023. The full ranked shelf is at https://tashan.sh/role/ops.html.
+Showing the top 40 of 1,020. The full ranked shelf is at https://tashan.sh/role/ops.html.
 
 ## What these numbers are not
 

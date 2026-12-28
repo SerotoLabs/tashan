@@ -12,7 +12,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Self-Hosted Auth0](https://tashan.sh/capability/pkg-auth0-auth0-mcp-server.html) | 80 | 12k/wk | active |
-| 2 | [Argocd](https://tashan.sh/capability/pkg-argocd-mcp.html) | 68 | 15k/wk | active |
+| 2 | [Argocd](https://tashan.sh/capability/pkg-argocd-mcp.html) | 66 | 8k/wk | active |
 | 3 | [Vercel · vercel](https://tashan.sh/capability/plugin-vercel-vercel-plugin-vercel.html) | 56 | 246 ★ | active |
 | 4 | [Zscaler](https://tashan.sh/capability/plugin-zscaler-zscaler-mcp-server-zscaler.html) | 48 | 41 ★ | active |
 | 5 | [Cockroachdb](https://tashan.sh/capability/plugin-cockroachdb-claude-plugin-cockroachdb.html) | 41 | 3 ★ | active |
@@ -27,8 +27,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 14 | [Neon](https://tashan.sh/capability/plugin-neondatabase-agent-skills-neon.html) | 51 | 81 ★ | active |
 | 15 | [Teamcity CLI](https://tashan.sh/capability/plugin-jetbrains-teamcity-cli-teamcity-cli.html) | 51 | 119 ★ | active |
 | 16 | [Defang](https://tashan.sh/capability/plugin-defanglabs-defang-defang.html) | 49 | 163 ★ | active |
-| 17 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 47 | 22 ★ | active |
-| 18 | [Cloud SQL PostgreSQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-postgresql-cloud-sql-postgresql.html) | 47 | 41 ★ | active |
+| 17 | [Cloud SQL PostgreSQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-postgresql-cloud-sql-postgresql.html) | 47 | 41 ★ | active |
+| 18 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 46 | 22 ★ | active |
 | 19 | [Insforge · insforge](https://tashan.sh/capability/plugin-insforge-insforge-skills-insforge.html) | 46 | 33 ★ | active |
 | 20 | [Autocode](https://tashan.sh/capability/plugin-ilang-ai-autocode-autocode.html) | 44 | 85 ★ | active |
 | 21 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 43 | 21 ★ | active |
@@ -46,13 +46,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 33 | [Cloudbase](https://tashan.sh/capability/pkg-cloudbase-cloudbase-mcp.html) | 85 | 19k/wk | active |
 | 34 | [Azure](https://tashan.sh/capability/pkg-azure-mcp.html) | 84 | 226k/wk | active |
 | 35 | [Ohmyhost](https://tashan.sh/capability/pkg-amerged-ohmyhost-mcp.html) | 69 | 1k/wk | active |
-| 36 | [Otakit](https://tashan.sh/capability/pkg-otakit-cli.html) | 64 | 3k/wk | active |
+| 36 | [Otakit](https://tashan.sh/capability/pkg-otakit-cli.html) | 58 | 919/wk | active |
 | 37 | [Praxis Engineering](https://tashan.sh/capability/plugin-borghei-claude-skills-praxis-engineering.html) | 51 | 413 ★ | active |
 | 38 | [AWS Agents](https://tashan.sh/capability/plugin-aws-agent-toolkit-for-aws-aws-agents.html) | 48 | 3 marketplaces | — |
 | 39 | [AWS Core](https://tashan.sh/capability/plugin-aws-agent-toolkit-for-aws-aws-core.html) | 48 | 3 marketplaces | — |
 | 40 | [AWS Startup Advisor](https://tashan.sh/capability/plugin-awslabs-startups-aws-startup-advisor.html) | 48 | 3 marketplaces | — |
 
-Showing the top 40 of 216. The full ranked shelf is at https://tashan.sh/task/infrastructure-and-deployment.html.
+Showing the top 40 of 217. The full ranked shelf is at https://tashan.sh/task/infrastructure-and-deployment.html.
 
 ## What these numbers are not
 

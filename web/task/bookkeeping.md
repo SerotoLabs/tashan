@@ -29,25 +29,25 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Nirium](https://tashan.sh/capability/pkg-nirium-mcp.html) | 68 | 463/wk | active |
 | 17 | [Paydlux](https://tashan.sh/capability/pkg-paydlux-agent.html) | 67 | 1k/wk | active |
 | 18 | [Reseeko verification](https://tashan.sh/capability/pkg-reseeko-mcp.html) | 65 | 1k/wk | active |
-| 19 | [Conto Finance](https://tashan.sh/capability/pkg-conto-finance-mcp-server.html) | 65 | 476/wk | active |
-| 20 | [Earmark](https://tashan.sh/capability/pkg-earmark-chat-mcp.html) | 63 | 1k/wk | active |
-| 21 | [Pay](https://tashan.sh/capability/pkg-bitlade-mcp.html) | 63 | 867/wk | active |
-| 22 | [Duplicate Invoice & Expense Report · InvoSift](https://tashan.sh/capability/pkg-invoice-duplicate-expense-report-invosift-mcp.html) | 62 | 816/wk | active |
-| 23 | [Gogcli MCP Adsense](https://tashan.sh/capability/pkg-gogcli-mcp-adsense.html) | 62 | 771/wk | active |
-| 24 | [Stables](https://tashan.sh/capability/pkg-stables-mcp-server.html) | 62 | 501/wk | active |
-| 25 | [Accord](https://tashan.sh/capability/pkg-getaccord-mcp.html) | 62 | 420/wk | active |
+| 19 | [Conto Finance](https://tashan.sh/capability/pkg-conto-finance-mcp-server.html) | 64 | 476/wk | active |
+| 20 | [Pay](https://tashan.sh/capability/pkg-bitlade-mcp.html) | 63 | 867/wk | active |
+| 21 | [Earmark](https://tashan.sh/capability/pkg-earmark-chat-mcp.html) | 62 | 1k/wk | active |
+| 22 | [Gogcli MCP Adsense](https://tashan.sh/capability/pkg-gogcli-mcp-adsense.html) | 62 | 771/wk | active |
+| 23 | [Stables](https://tashan.sh/capability/pkg-stables-mcp-server.html) | 62 | 501/wk | active |
+| 24 | [Accord](https://tashan.sh/capability/pkg-getaccord-mcp.html) | 62 | 420/wk | active |
+| 25 | [Duplicate Invoice & Expense Report · InvoSift](https://tashan.sh/capability/pkg-invoice-duplicate-expense-report-invosift-mcp.html) | 61 | 816/wk | active |
 | 26 | [Paymos](https://tashan.sh/capability/pkg-paymos-mcp.html) | 61 | 590/wk | active |
 | 27 | [Heleket invoice archive — improved USDT invoice](https://tashan.sh/capability/pkg-mcp-heleket-invoice-archive.html) | 60 | 670/wk | active |
 | 28 | [EdgeRail](https://tashan.sh/capability/pkg-edgerailmcp.html) | 60 | 669/wk | active |
 | 29 | [Japan Corporate Number & Invoice Check](https://tashan.sh/capability/pkg-sugukuru-mcp-houjin-bangou.html) | 60 | 440/wk | active |
-| 30 | [Plata wallet](https://tashan.sh/capability/pkg-plata-mcp.html) | 58 | 301/wk | active |
+| 30 | [Plata wallet](https://tashan.sh/capability/pkg-plata-mcp.html) | 57 | 301/wk | active |
 | 31 | [SAGA C. (Romanian accounting)](https://tashan.sh/capability/pkg-saga-c-mcp.html) | 56 | 539/wk | active |
 | 32 | [Sgpaynowqr](https://tashan.sh/capability/pkg-alexhalfborg-sgpaynowqr-mcp.html) | 56 | 265/wk | active |
 | 33 | [Askell](https://tashan.sh/capability/pkg-askell-mcp.html) | 55 | 185/wk | active |
 | 34 | [bookkeeping guide Guide](https://tashan.sh/capability/pkg-mrfentmen-bookkeeping-guide-mcp.html) | 54 | 465/wk | active |
 | 35 | [bango-mcp](https://tashan.sh/capability/pkg-bango-mcp.html) | 54 | 374/wk | active |
-| 36 | [sevdesk (unofficial)](https://tashan.sh/capability/pkg-altipard-sevdesk-mcp.html) | 54 | 214/wk | active |
-| 37 | [Agent Wallet · keyban](https://tashan.sh/capability/pkg-keyban-agent-wallet-mcp.html) | 53 | 284/wk | active |
+| 36 | [Agent Wallet · keyban](https://tashan.sh/capability/pkg-keyban-agent-wallet-mcp.html) | 53 | 284/wk | active |
+| 37 | [sevdesk (unofficial)](https://tashan.sh/capability/pkg-altipard-sevdesk-mcp.html) | 53 | 214/wk | active |
 | 38 | [Tex402](https://tashan.sh/capability/pkg-tex402-mcp.html) | 52 | 200/wk | active |
 | 39 | [Agentcash](https://tashan.sh/capability/pkg-agentcash.html) | 51 | 5k/wk | active |
 | 40 | [Cigalpay](https://tashan.sh/capability/pkg-cigalpay-mcp.html) | 51 | 108/wk | active |

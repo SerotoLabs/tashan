@@ -11,17 +11,17 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Trackly](https://tashan.sh/capability/pkg-trackly-cli.html) | 61 | 684/wk | active |
-| 2 | [JobAppAgent](https://tashan.sh/capability/pkg-job-application-agent.html) | 72 | 4k/wk | active |
-| 3 | [Cvtailor](https://tashan.sh/capability/pkg-resume-optimizer-jd-match-cvtailor-mcp.html) | 71 | 3k/wk | active |
+| 1 | [Trackly](https://tashan.sh/capability/pkg-trackly-cli.html) | 60 | 684/wk | active |
+| 2 | [Cvtailor](https://tashan.sh/capability/pkg-resume-optimizer-jd-match-cvtailor-mcp.html) | 70 | 3k/wk | active |
+| 3 | [JobAppAgent](https://tashan.sh/capability/pkg-job-application-agent.html) | 69 | 1k/wk | active |
 | 4 | [Getmattered](https://tashan.sh/capability/pkg-getmattered-mcp.html) | 66 | 997/wk | active |
 | 5 | [Remote Job Research](https://tashan.sh/capability/pkg-openanysi-remote-job-research-mcp.html) | 66 | 783/wk | active |
-| 6 | [Job Tracker Student](https://tashan.sh/capability/pkg-job-tracker-student-mcp.html) | 61 | 504/wk | active |
-| 7 | [Jobs](https://tashan.sh/capability/pkg-remotefirstjobs-mcp.html) | 60 | 617/wk | active |
-| 8 | [oneflico-career](https://tashan.sh/capability/pkg-oneflico-career.html) | 60 | 567/wk | active |
-| 9 | [Coach](https://tashan.sh/capability/pkg-coachfed-mcp.html) | 59 | 624/wk | active |
-| 10 | [Resume](https://tashan.sh/capability/pkg-xavismith-resume-mcp.html) | 59 | 527/wk | active |
-| 11 | [Azerbaijan Jobs](https://tashan.sh/capability/pkg-az-jobs-mcp.html) | 59 | 500/wk | active |
+| 6 | [oneflico-career](https://tashan.sh/capability/pkg-oneflico-career.html) | 60 | 567/wk | active |
+| 7 | [Job Tracker Student](https://tashan.sh/capability/pkg-job-tracker-student-mcp.html) | 60 | 504/wk | active |
+| 8 | [Jobs](https://tashan.sh/capability/pkg-remotefirstjobs-mcp.html) | 59 | 617/wk | active |
+| 9 | [Resume](https://tashan.sh/capability/pkg-xavismith-resume-mcp.html) | 59 | 527/wk | active |
+| 10 | [Azerbaijan Jobs](https://tashan.sh/capability/pkg-az-jobs-mcp.html) | 59 | 500/wk | active |
+| 11 | [Coach](https://tashan.sh/capability/pkg-coachfed-mcp.html) | 58 | 624/wk | active |
 | 12 | [Usajobs](https://tashan.sh/capability/pkg-cyanheads-usajobs-mcp-server.html) | 58 | 335/wk | active |
 | 13 | [MNC Review Copilot](https://tashan.sh/capability/pkg-mnc-review-mcp-server.html) | 57 | 428/wk | active |
 | 14 | [Himalayas Remote Jobs](https://tashan.sh/capability/pkg-himalayas-mcp.html) | 56 | 335/wk | active |
@@ -30,11 +30,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Remote Jobs](https://tashan.sh/capability/pkg-at-jobicy-mcp.html) | 52 | 154/wk | active |
 | 18 | [Indeed](https://tashan.sh/capability/pkg-hasdata-indeed-mcp.html) | 51 | 155/wk | active |
 | 19 | [resume screen compare Compare](https://tashan.sh/capability/pkg-mrfentmen-resume-screen-compare-mcp.html) | 48 | 100/wk | active |
-| 20 | [resume screen audit Audit](https://tashan.sh/capability/pkg-mrfentmen-resume-screen-audit-mcp.html) | 48 | 90/wk | active |
-| 21 | [resume screen guide Guide](https://tashan.sh/capability/pkg-mrfentmen-resume-screen-guide-mcp.html) | 47 | 73/wk | active |
-| 22 | [resume screen tracker Tracker](https://tashan.sh/capability/pkg-mrfentmen-resume-screen-tracker-mcp.html) | 47 | 66/wk | active |
-| 23 | [Jd Intel](https://tashan.sh/capability/pkg-jd-intel-mcp.html) | 46 | 120/wk | active |
-| 24 | [Glassdoor](https://tashan.sh/capability/pkg-hasdata-glassdoor-mcp.html) | 46 | 109/wk | active |
+| 20 | [resume screen audit Audit](https://tashan.sh/capability/pkg-mrfentmen-resume-screen-audit-mcp.html) | 47 | 90/wk | active |
+| 21 | [Jd Intel](https://tashan.sh/capability/pkg-jd-intel-mcp.html) | 46 | 120/wk | active |
+| 22 | [Glassdoor](https://tashan.sh/capability/pkg-hasdata-glassdoor-mcp.html) | 46 | 109/wk | active |
+| 23 | [resume screen guide Guide](https://tashan.sh/capability/pkg-mrfentmen-resume-screen-guide-mcp.html) | 46 | 73/wk | active |
+| 24 | [resume screen tracker Tracker](https://tashan.sh/capability/pkg-mrfentmen-resume-screen-tracker-mcp.html) | 46 | 66/wk | active |
 | 25 | [Dreamworkhq](https://tashan.sh/capability/pkg-dreamworkhq-mcp.html) | 44 | 84/wk | active |
 | 26 | [Aiapplyd](https://tashan.sh/capability/pkg-aiapplyd-mcp.html) | 43 | 275/wk | active |
 | 27 | [Staff Resume](https://tashan.sh/capability/plugin-smykla-skalski-sai-staff-resume.html) | 42 | 1 marketplaces | — |

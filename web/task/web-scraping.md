@@ -39,16 +39,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [Scavio](https://tashan.sh/capability/pkg-scavio-mcp-server.html) | 41 | 133/wk | active |
 | 27 | [One Search](https://tashan.sh/capability/pkg-one-search-mcp.html) | 40 | 189/wk | active |
 | 28 | [SEO Audit Console](https://tashan.sh/capability/pkg-houtini-seo-audit-console.html) | 39 | 355/wk | active |
-| 29 | [Fetch](https://tashan.sh/capability/pkg-mcp-fetch-server.html) | 75 | 22k/wk | active |
-| 30 | [Tavily](https://tashan.sh/capability/pkg-tavily-mcp.html) | 72 | 20k/wk | active |
-| 31 | [Crw](https://tashan.sh/capability/pkg-crw-mcp.html) | 71 | 2k/wk | active |
+| 29 | [Tavily](https://tashan.sh/capability/pkg-tavily-mcp.html) | 72 | 20k/wk | active |
+| 30 | [Fetch](https://tashan.sh/capability/pkg-mcp-fetch-server.html) | 72 | 7k/wk | active |
+| 31 | [Crw](https://tashan.sh/capability/pkg-crw-mcp.html) | 70 | 2k/wk | active |
 | 32 | [Anakin IO](https://tashan.sh/capability/pkg-anakin-io-mcp.html) | 45 | 253/wk | active |
-| 33 | [Search1api](https://tashan.sh/capability/pkg-search1api-mcp.html) | 45 | 241/wk | active |
-| 34 | [True402 Dev](https://tashan.sh/capability/pkg-true402-dev-mcp-server.html) | 44 | 351/wk | active |
+| 33 | [True402 Dev](https://tashan.sh/capability/pkg-true402-dev-mcp-server.html) | 44 | 351/wk | active |
+| 34 | [Search1api](https://tashan.sh/capability/pkg-search1api-mcp.html) | 44 | 241/wk | active |
 | 35 | [Auxiliar](https://tashan.sh/capability/pkg-auxiliar-mcp.html) | 43 | 158/wk | active |
 | 36 | [Octen](https://tashan.sh/capability/pkg-octen-mcp.html) | 41 | 288/wk | active |
 | 37 | [Vaaya CLI](https://tashan.sh/capability/pkg-vaaya-cli.html) | 41 | 164/wk | active |
-| 38 | [Gate402](https://tashan.sh/capability/pkg-gate402-mcp.html) | 40 | 234/wk | active |
+| 38 | [Gate402](https://tashan.sh/capability/pkg-gate402-mcp.html) | 39 | 234/wk | active |
 | 39 | [Ainative Browser](https://tashan.sh/capability/pkg-ainative-browser-mcp.html) | 38 | 219/wk | active |
 | 40 | [Scrapeunblocker](https://tashan.sh/capability/pkg-scrapeunblocker-mcp.html) | 38 | 205/wk | active |
 

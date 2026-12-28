@@ -24,11 +24,11 @@ Ranked by the tashan score
 | 11 | [Mcpvault](https://tashan.sh/capability/pkg-bitbonsai-mcpvault.html) | 76 | 30k/wk | active |
 | 12 | [Xopc](https://tashan.sh/capability/pkg-xopcai-xopc.html) | 76 | 25k/wk | active |
 | 13 | [Agents CLI](https://tashan.sh/capability/pkg-phnx-labs-agents-cli.html) | 76 | 8k/wk | active |
-| 14 | [Agentic Flow](https://tashan.sh/capability/pkg-agentic-flow.html) | 75 | 93k/wk | active |
-| 15 | [Codebase Memory](https://tashan.sh/capability/pkg-codebase-memory-mcp.html) | 74 | 23k/wk | active |
-| 16 | [Agentmemory](https://tashan.sh/capability/pkg-agentmemory-mcp.html) | 74 | 18k/wk | active |
-| 17 | [Claude Flow · ruvnet](https://tashan.sh/capability/pkg-claude-flow.html) | 74 | 13k/wk | active |
-| 18 | [CLI Core](https://tashan.sh/capability/pkg-claude-flow-cli-core.html) | 73 | 58k/wk | active |
+| 14 | [Agentic Flow](https://tashan.sh/capability/pkg-agentic-flow.html) | 74 | 93k/wk | active |
+| 15 | [Agentmemory](https://tashan.sh/capability/pkg-agentmemory-mcp.html) | 74 | 18k/wk | active |
+| 16 | [Claude Flow · ruvnet](https://tashan.sh/capability/pkg-claude-flow.html) | 74 | 13k/wk | active |
+| 17 | [CLI Core](https://tashan.sh/capability/pkg-claude-flow-cli-core.html) | 73 | 58k/wk | active |
+| 18 | [Codebase Memory](https://tashan.sh/capability/pkg-codebase-memory-mcp.html) | 73 | 23k/wk | active |
 | 19 | [Z AI](https://tashan.sh/capability/pkg-z-ai-mcp-server.html) | 73 | 7k/wk | active |
 | 20 | [Hippo Memory](https://tashan.sh/capability/pkg-hippo-memory.html) | 73 | 5k/wk | active |
 | 21 | [Agentmemory · rohitg00](https://tashan.sh/capability/plugin-rohitg00-agentmemory-agentmemory.html) | 72 | 29k ★ | active |
@@ -49,10 +49,10 @@ Ranked by the tashan score
 | 36 | [Skypilot](https://tashan.sh/capability/plugin-skypilot-org-skypilot-skypilot.html) | 70 | 11k ★ | active |
 | 37 | [Wenlan](https://tashan.sh/capability/plugin-7xuanlu-wenlan-wenlan.html) | 70 | 502 ★ | active |
 | 38 | [opencode subagents](https://tashan.sh/capability/pkg-opencode-subagent-mcp.html) | 70 | 7k/wk | active |
-| 39 | [Grix Connector](https://tashan.sh/capability/pkg-grix-connector.html) | 70 | 4k/wk | active |
-| 40 | [Inference Gateway](https://tashan.sh/capability/pkg-inference-gateway-cli.html) | 70 | 3k/wk | active |
+| 39 | [Inference Gateway](https://tashan.sh/capability/pkg-inference-gateway-cli.html) | 70 | 3k/wk | active |
+| 40 | [Graphflow](https://tashan.sh/capability/pkg-roarpeng-graphflow.html) | 70 | 3k/wk | active |
 
-Showing the top 40 of 591. The full ranked shelf is at https://tashan.sh/category/ai.html.
+Showing the top 40 of 594. The full ranked shelf is at https://tashan.sh/category/ai.html.
 
 ## What these numbers are not
 

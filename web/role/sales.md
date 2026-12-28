@@ -27,7 +27,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 14 | [Conduyt CRM](https://tashan.sh/capability/pkg-conduyt-mcp.html) | 70 | 2k/wk | active |
 | 15 | [Plugforms](https://tashan.sh/capability/pkg-plugforms-mcp.html) | 60 | 726/wk | active |
 | 16 | [Ballast](https://tashan.sh/capability/pkg-useballast-mcp.html) | 60 | 594/wk | active |
-| 17 | [Hnbcrm](https://tashan.sh/capability/pkg-hnbcrm-mcp.html) | 59 | 348/wk | active |
+| 17 | [Hnbcrm](https://tashan.sh/capability/pkg-hnbcrm-mcp.html) | 58 | 348/wk | active |
 | 18 | [Revnu](https://tashan.sh/capability/pkg-revnu-cli.html) | 58 | 303/wk | active |
 | 19 | [PipeDM - Ban-Safe Social DM CRM & 24/7 AI Draft Queue](https://tashan.sh/capability/pkg-pipedm-mcp.html) | 57 | 334/wk | active |
 | 20 | [GhostPaw Affinity](https://tashan.sh/capability/pkg-ghostpaw-affinity.html) | 56 | 228/wk | active |
@@ -37,8 +37,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 24 | [Crmincloud](https://tashan.sh/capability/pkg-memori-ai-mcp-crmincloud.html) | 49 | 374/wk | active |
 | 25 | [Opstoolkit](https://tashan.sh/capability/pkg-opstoolkit-mcp.html) | 49 | 85/wk | active |
 | 26 | [Skills · vruum](https://tashan.sh/capability/pkg-vruum-skills.html) | 48 | 284/wk | active |
-| 27 | [sales tax tracker Tracker](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-tracker-mcp.html) | 47 | 71/wk | active |
-| 28 | [sales tax audit Audit](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-audit-mcp.html) | 47 | 68/wk | active |
+| 27 | [sales tax tracker Tracker](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-tracker-mcp.html) | 46 | 71/wk | active |
+| 28 | [sales tax audit Audit](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-audit-mcp.html) | 46 | 68/wk | active |
 | 29 | [sales tax guide Guide](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-guide-mcp.html) | 46 | 65/wk | active |
 | 30 | [B2bleads](https://tashan.sh/capability/pkg-b2bleads-mcp.html) | 44 | 90/wk | active |
 | 31 | [Gambot WhatsApp Business API](https://tashan.sh/capability/pkg-gambot-mcp.html) | 43 | 236/wk | active |
@@ -48,7 +48,6 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Outbound Infrastructure Fingerprint](https://tashan.sh/capability/pkg-mambalabsdev-mcp-outbound-infrastructure-fingerprint.html) | 39 | 341/wk | active |
 | 36 | [Salesforce Cloud](https://tashan.sh/capability/pkg-aaronsb-salesforce-cloud-mcp.html) | 39 | 60/wk | active |
 | 37 | [Misarreach](https://tashan.sh/capability/pkg-misarreach-mcp.html) | 39 | 44/wk | active |
-| 38 | [Livespace CRM](https://tashan.sh/capability/pkg-livespace-crm-mcp.html) | 38 | 313/wk | active |
 
 ## What these numbers are not
 

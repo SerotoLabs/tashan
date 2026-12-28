@@ -13,8 +13,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 |---|---|---|---|---|
 | 1 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 74 | 8k/wk | active |
 | 2 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 73 | 5k/wk | active |
-| 3 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 70 | 2k/wk | active |
-| 4 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 65 | 3k/wk | active |
+| 3 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 69 | 2k/wk | active |
+| 4 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 64 | 3k/wk | active |
 | 5 | [Minutes](https://tashan.sh/capability/plugin-silverstein-minutes-minutes.html) | 56 | 1k ★ | active |
 | 6 | [Remember](https://tashan.sh/capability/plugin-digital-process-tools-claude-remember-remember.html) | 53 | 143 ★ | active |
 | 7 | [NotebookLM](https://tashan.sh/capability/pkg-roomi-fields-notebooklm-mcp.html) | 46 | 367/wk | active |
@@ -48,11 +48,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [LLM Wiki Compiler](https://tashan.sh/capability/plugin-ussumant-llm-wiki-compiler-llm-wiki-compiler.html) | 43 | 303 ★ | active |
 | 36 | [Box · box](https://tashan.sh/capability/plugin-box-box-for-ai-box.html) | 42 | 5 ★ | active |
 | 37 | [Oh My Obsidian](https://tashan.sh/capability/plugin-hongdangmoo49-oh-my-obsidian-oh-my-obsidian.html) | 42 | 27 ★ | stable |
-| 38 | [Dark Memory](https://tashan.sh/capability/pkg-opitacode-dark-memory-mcp.html) | 41 | 119/wk | active |
+| 38 | [Dark Memory](https://tashan.sh/capability/pkg-opitacode-dark-memory-mcp.html) | 40 | 119/wk | active |
 | 39 | [Bedrock](https://tashan.sh/capability/plugin-iurykrieger-claude-bedrock-bedrock.html) | 39 | 86 ★ | stable |
 | 40 | [Loreconvo](https://tashan.sh/capability/plugin-labyrinth-analytics-loreconvo-loreconvo.html) | 39 | 10 ★ | active |
 
-Showing the top 40 of 301. The full ranked shelf is at https://tashan.sh/task/knowledge-management.html.
+Showing the top 40 of 300. The full ranked shelf is at https://tashan.sh/task/knowledge-management.html.
 
 ## What these numbers are not
 

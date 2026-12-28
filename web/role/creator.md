@@ -9,14 +9,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 ## The short answer
 
-- **Animation and generated imagery** — [Comfyui](https://tashan.sh/capability/pkg-comfyui-mcp.html) · tashan score 79
+- **Animation and generated imagery** — [Comfyui](https://tashan.sh/capability/pkg-comfyui-mcp.html) · tashan score 78
 - **Video editing** — [Davinci Resolve](https://tashan.sh/capability/pkg-davinci-resolve-mcp.html) · tashan score 76
 
 ## Ranked
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Comfyui](https://tashan.sh/capability/pkg-comfyui-mcp.html) | 79 | 70k/wk | active |
+| 1 | [Comfyui](https://tashan.sh/capability/pkg-comfyui-mcp.html) | 78 | 70k/wk | active |
 | 2 | [Watch](https://tashan.sh/capability/plugin-bradautomates-claude-video-watch.html) | 43 | 11k ★ | active |
 | 3 | [Webmotion](https://tashan.sh/capability/plugin-superhq-ai-webmotion-webmotion.html) | 37 | 5 ★ | active |
 | 4 | [Phantom · fadelabs](https://tashan.sh/capability/plugin-fadelabs-phantom-phantom.html) | 37 | 21 ★ | active |
@@ -26,8 +26,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 8 | [Inference Sh](https://tashan.sh/capability/plugin-inference-sh-skills-inference-sh.html) | 40 | 660 ★ | active |
 | 9 | [Peepshow](https://tashan.sh/capability/plugin-t0mtaylor-peepshow-peepshow.html) | 39 | 65 ★ | stable |
 | 10 | [Hamel Tools](https://tashan.sh/capability/plugin-hamelsmu-hamel-hamel-tools.html) | 38 | 58 ★ | stable |
-| 11 | [Twelvelabs](https://tashan.sh/capability/plugin-twelvelabs-io-twelve-labs-claude-code-plugin-twelvelabs.html) | 36 | 20 ★ | abandoned |
-| 12 | [Letmewatch](https://tashan.sh/capability/plugin-binyamineden-letmewatch-letmewatch.html) | 36 | 9 ★ | abandoned |
+| 11 | [Twelvelabs](https://tashan.sh/capability/plugin-twelvelabs-io-twelve-labs-claude-code-plugin-twelvelabs.html) | 35 | 20 ★ | abandoned |
+| 12 | [Letmewatch](https://tashan.sh/capability/plugin-binyamineden-letmewatch-letmewatch.html) | 35 | 9 ★ | abandoned |
 | 13 | [Gpt Image 2 Prompts](https://tashan.sh/capability/plugin-youmind-openlab-gpt-image-2-prompts-search-gpt-image-2-prompts.html) | 33 | 6 ★ | active |
 | 14 | [Davinci Resolve](https://tashan.sh/capability/pkg-davinci-resolve-mcp.html) | 76 | 21k/wk | active |
 | 15 | [Next AI Drawio · DayuanJiang](https://tashan.sh/capability/plugin-dayuanjiang-next-ai-draw-io-next-ai-drawio.html) | 66 | 34k ★ | active |
@@ -37,10 +37,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Gemini](https://tashan.sh/capability/pkg-chrischall-gemini-mcp.html) | 67 | 1k/wk | active |
 | 20 | [Claude Video Vision](https://tashan.sh/capability/pkg-claude-video-vision.html) | 56 | 3k/wk | active |
 | 21 | [Raven](https://tashan.sh/capability/pkg-raven-mcp.html) | 53 | 184/wk | active |
-| 22 | [Agent Canvas](https://tashan.sh/capability/pkg-modellix-agent-canvas.html) | 43 | 276/wk | active |
+| 22 | [Agent Canvas](https://tashan.sh/capability/pkg-modellix-agent-canvas.html) | 42 | 276/wk | active |
 | 23 | [Rendobar](https://tashan.sh/capability/pkg-rendobar-mcp.html) | 42 | 197/wk | active |
-| 24 | [Image](https://tashan.sh/capability/pkg-mcp-image.html) | 70 | 3k/wk | active |
-| 25 | [Video Analyzer](https://tashan.sh/capability/pkg-mcp-video-analyzer.html) | 65 | 1k/wk | active |
+| 24 | [Image](https://tashan.sh/capability/pkg-mcp-image.html) | 69 | 3k/wk | active |
+| 25 | [Video Analyzer](https://tashan.sh/capability/pkg-mcp-video-analyzer.html) | 66 | 2k/wk | active |
 | 26 | [Runapi](https://tashan.sh/capability/pkg-runapi-ai-mcp.html) | 64 | 622/wk | active |
 | 27 | [Runware](https://tashan.sh/capability/pkg-runware-mcp.html) | 52 | 305/wk | active |
 | 28 | [Oh My Cassette](https://tashan.sh/capability/plugin-cassette-editor-oh-my-cassette-oh-my-cassette.html) | 51 | 138 ★ | active |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Gpt Image 2](https://tashan.sh/capability/pkg-runapi-ai-gpt-image-2-mcp.html) | 39 | 210/wk | active |
 | 40 | [Goldbean](https://tashan.sh/capability/pkg-goldbean-mcp.html) | 39 | 130/wk | active |
 
-Showing the top 40 of 225. The full ranked shelf is at https://tashan.sh/role/creator.html.
+Showing the top 40 of 231. The full ranked shelf is at https://tashan.sh/role/creator.html.
 
 ## What these numbers are not
 

@@ -1,7 +1,7 @@
 # Best MCP servers for Claude Code (2026)
 
 Canonical: https://tashan.sh/learn/best-mcp-servers-for-claude-code
-Measured: 2026-12-27
+Measured: 2026-12-28
 Source: tashan (https://tashan.sh)
 
 > **Quick answer.** The most widely adopted and actively maintained MCP servers for Claude Code right now, by measured tashan score (upkeep + freshness, gated by real adoption): **context7**, **chrome-devtools**, and **filesystem** lead. The full ranked list below updates from public evidence — not stars, not sponsorships.
@@ -21,9 +21,9 @@ Ranked by tashan's tashan score — computed from npm downloads, release cadence
 | 7 | sequential-thinking | 92.0 | — | 177k/wk |
 | 8 | @notionhq/notion-mcp-server | 91.0 | deep | 410k/wk |
 | 9 | chrome-devtools | 89.0 | deep | 3.7M/wk |
-| 10 | @bytebase/dbhub | 87.0 | solid | 1.0M/wk |
-| 11 | kubernetes-mcp-server | 86.0 | solid | 59k/wk |
-| 12 | figma-console | 86.0 | deep | 39k/wk |
+| 10 | kubernetes-mcp-server | 87.0 | solid | 62k/wk |
+| 11 | figma-console | 86.0 | deep | 39k/wk |
+| 12 | exa-mcp-server | 86.0 | deep | 24k/wk |
 
 ## Why rank by tashan score instead of GitHub stars?
 

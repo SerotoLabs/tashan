@@ -11,12 +11,12 @@ Ranked by the tashan score
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Agentia MCP Server by Copado](https://tashan.sh/capability/pkg-copado-agentia-cli.html) | 78 | 5k/wk | active |
-| 2 | [B2c Dx](https://tashan.sh/capability/pkg-salesforce-b2c-dx-mcp.html) | 78 | 5k/wk | active |
-| 3 | [SEO Skill](https://tashan.sh/capability/pkg-seo.html) | 75 | 15k/wk | active |
-| 4 | [Mailgun](https://tashan.sh/capability/pkg-mailgun-mcp-server.html) | 74 | 5k/wk | active |
-| 5 | [Pipeshub AI](https://tashan.sh/capability/pkg-pipeshub-ai-mcp.html) | 73 | 9k/wk | active |
-| 6 | [Hermoso: Google Ads, Meta, Instagram, TikTok, YouTube and LinkedIn](https://tashan.sh/capability/pkg-hermoso.html) | 73 | 8k/wk | active |
+| 1 | [Agentia MCP Server by Copado](https://tashan.sh/capability/pkg-copado-agentia-cli.html) | 77 | 5k/wk | active |
+| 2 | [B2c Dx](https://tashan.sh/capability/pkg-salesforce-b2c-dx-mcp.html) | 77 | 5k/wk | active |
+| 3 | [Hermoso: Google Ads, Meta, Instagram, TikTok, YouTube and LinkedIn](https://tashan.sh/capability/pkg-hermoso.html) | 75 | 12k/wk | active |
+| 4 | [SEO Skill](https://tashan.sh/capability/pkg-seo.html) | 74 | 15k/wk | active |
+| 5 | [Mailgun](https://tashan.sh/capability/pkg-mailgun-mcp-server.html) | 74 | 5k/wk | active |
+| 6 | [Pipeshub AI](https://tashan.sh/capability/pkg-pipeshub-ai-mcp.html) | 73 | 9k/wk | active |
 | 7 | [Meegle](https://tashan.sh/capability/pkg-lark-project-meegle.html) | 73 | 3k/wk | active |
 | 8 | [Fire Your SEO Agency](https://tashan.sh/capability/plugin-leopard627-fire-your-seo-agency-fire-your-seo-agency.html) | 72 | 1k ★ | active |
 | 9 | [Apple Mail](https://tashan.sh/capability/pkg-apple-mail-mcp.html) | 72 | 3k/wk | active |
@@ -34,25 +34,25 @@ Ranked by the tashan score
 | 21 | [Sandforge](https://tashan.sh/capability/pkg-sandforge.html) | 69 | 1k/wk | active |
 | 22 | [Earnrate](https://tashan.sh/capability/pkg-earnrate.html) | 69 | 1k/wk | active |
 | 23 | [Rankrush](https://tashan.sh/capability/pkg-rankrush-ai-mcp.html) | 69 | 852/wk | active |
-| 24 | [Google Workspace · taylorwilsdon](https://tashan.sh/capability/plugin-taylorwilsdon-google-workspace-mcp-google-workspace-mcp.html) | 68 | 3k ★ | active |
-| 25 | [Google Calendar](https://tashan.sh/capability/pkg-cocal-google-calendar-mcp.html) | 68 | 8k/wk | active |
-| 26 | [Discord](https://tashan.sh/capability/pkg-pasympa-discord-mcp.html) | 68 | 2k/wk | active |
-| 27 | [Etere.AI](https://tashan.sh/capability/pkg-etere-cli.html) | 68 | 2k/wk | active |
-| 28 | [WireCat slack](https://tashan.sh/capability/pkg-wirecat-slack-cli.html) | 68 | 1k/wk | active |
-| 29 | [Iris](https://tashan.sh/capability/pkg-jclvsh-iris.html) | 68 | 1k/wk | active |
-| 30 | [WireCat WhatsApp](https://tashan.sh/capability/pkg-wirecat-whatsapp-cli.html) | 68 | 1k/wk | active |
-| 31 | [Notfair](https://tashan.sh/capability/plugin-nowork-studio-notfair-plugin-notfair.html) | 67 | 4k ★ | active |
-| 32 | [Social Media Skills](https://tashan.sh/capability/plugin-charlie947-social-media-skills-social-media-skills.html) | 67 | 4k ★ | active |
+| 24 | [Google Calendar](https://tashan.sh/capability/pkg-cocal-google-calendar-mcp.html) | 68 | 8k/wk | active |
+| 25 | [Discord](https://tashan.sh/capability/pkg-pasympa-discord-mcp.html) | 68 | 2k/wk | active |
+| 26 | [Botifiy API (WhatsApp)](https://tashan.sh/capability/pkg-botifiy-mcp.html) | 68 | 2k/wk | active |
+| 27 | [WireCat slack](https://tashan.sh/capability/pkg-wirecat-slack-cli.html) | 68 | 1k/wk | active |
+| 28 | [Iris](https://tashan.sh/capability/pkg-jclvsh-iris.html) | 68 | 1k/wk | active |
+| 29 | [WireCat WhatsApp](https://tashan.sh/capability/pkg-wirecat-whatsapp-cli.html) | 68 | 1k/wk | active |
+| 30 | [Notfair](https://tashan.sh/capability/plugin-nowork-studio-notfair-plugin-notfair.html) | 67 | 4k ★ | active |
+| 31 | [Social Media Skills](https://tashan.sh/capability/plugin-charlie947-social-media-skills-social-media-skills.html) | 67 | 4k ★ | active |
+| 32 | [Google Workspace · taylorwilsdon](https://tashan.sh/capability/plugin-taylorwilsdon-google-workspace-mcp-google-workspace-mcp.html) | 67 | 3k ★ | active |
 | 33 | [Screencast](https://tashan.sh/capability/pkg-tmhs-screencast-mcp.html) | 67 | 2k/wk | active |
 | 34 | [Carry](https://tashan.sh/capability/pkg-heyvamz-carry.html) | 67 | 1k/wk | active |
 | 35 | [Groundmail](https://tashan.sh/capability/pkg-groundmail-mcp.html) | 67 | 1k/wk | active |
-| 36 | [Office Outlook](https://tashan.sh/capability/pkg-chrischall-office-outlook-mcp.html) | 67 | 1k/wk | active |
-| 37 | [Parseapi](https://tashan.sh/capability/pkg-parseapi-mcp.html) | 67 | 1k/wk | active |
-| 38 | [Funplay Cocos](https://tashan.sh/capability/pkg-funplay-cocos-mcp.html) | 67 | 835/wk | active |
-| 39 | [Workiq](https://tashan.sh/capability/pkg-microsoft-workiq.html) | 66 | 10k/wk | active |
+| 36 | [Parseapi](https://tashan.sh/capability/pkg-parseapi-mcp.html) | 67 | 1k/wk | active |
+| 37 | [Funplay Cocos](https://tashan.sh/capability/pkg-funplay-cocos-mcp.html) | 67 | 835/wk | active |
+| 38 | [Workiq](https://tashan.sh/capability/pkg-microsoft-workiq.html) | 66 | 10k/wk | active |
+| 39 | [Samarth Gtm](https://tashan.sh/capability/pkg-samarth-gtm-mcp.html) | 66 | 3k/wk | active |
 | 40 | [Suganthan Gsc](https://tashan.sh/capability/pkg-suganthan-gsc-mcp.html) | 66 | 2k/wk | active |
 
-Showing the top 40 of 479. The full ranked shelf is at https://tashan.sh/category/comms.html.
+Showing the top 40 of 477. The full ranked shelf is at https://tashan.sh/category/comms.html.
 
 ## What these numbers are not
 

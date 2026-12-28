@@ -23,7 +23,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Hluaguo Learn Faster Kit](https://tashan.sh/capability/plugin-hluaguo-learn-faster-kit-hluaguo-learn-faster-kit.html) | 53 | 411 ★ | active |
 | 11 | [Hexacore Agent](https://tashan.sh/capability/pkg-hexacore-agent.html) | 53 | 204/wk | active |
 | 12 | [onboarding plan guide Guide](https://tashan.sh/capability/pkg-mrfentmen-onboarding-plan-guide-mcp.html) | 48 | 97/wk | active |
-| 13 | [onboarding plan audit Audit](https://tashan.sh/capability/pkg-mrfentmen-onboarding-plan-audit-mcp.html) | 47 | 74/wk | active |
+| 13 | [onboarding plan audit Audit](https://tashan.sh/capability/pkg-mrfentmen-onboarding-plan-audit-mcp.html) | 46 | 74/wk | active |
 | 14 | [Sage](https://tashan.sh/capability/plugin-0-bscode-sage-sage.html) | 42 | 3 ★ | active |
 | 15 | [Coding Cs Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-coding-cs-bundle.html) | 41 | 1 marketplaces | active |
 | 16 | [Language Learning Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-language-learning-bundle.html) | 41 | 1 marketplaces | active |

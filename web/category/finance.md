@@ -11,7 +11,7 @@ Ranked by the tashan score
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Freee](https://tashan.sh/capability/pkg-freee-mcp.html) | 82 | 30k/wk | active |
+| 1 | [Freee](https://tashan.sh/capability/pkg-freee-mcp.html) | 83 | 30k/wk | active |
 | 2 | [Phantom](https://tashan.sh/capability/pkg-phantom-mcp-server.html) | 79 | 20k/wk | active |
 | 3 | [Openbooks](https://tashan.sh/capability/pkg-lumeo-hq-openbooks.html) | 76 | 9k/wk | active |
 | 4 | [Okx Trade](https://tashan.sh/capability/pkg-okx-ai-okx-trade-mcp.html) | 76 | 3k/wk | active |
@@ -36,23 +36,23 @@ Ranked by the tashan score
 | 23 | [Stock Deep Analyzer](https://tashan.sh/capability/plugin-wbh604-uzi-skill-stock-deep-analyzer.html) | 68 | 7k ★ | active |
 | 24 | [Setell](https://tashan.sh/capability/pkg-setell-mcp.html) | 68 | 2k/wk | active |
 | 25 | [Gloam](https://tashan.sh/capability/pkg-gloamtrade-mcp.html) | 68 | 1k/wk | active |
-| 26 | [esun-mcp-app](https://tashan.sh/capability/pkg-esun-mcp-app.html) | 68 | 1k/wk | active |
-| 27 | [Data](https://tashan.sh/capability/pkg-veridion-company-intelligence-mcp.html) | 68 | 1k/wk | active |
-| 28 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 68 | 1k/wk | active |
-| 29 | [Sharpe Terminal](https://tashan.sh/capability/pkg-sharpe-terminal-mcp-server.html) | 68 | 921/wk | active |
-| 30 | [Nirium](https://tashan.sh/capability/pkg-nirium-mcp.html) | 68 | 463/wk | active |
+| 26 | [Data](https://tashan.sh/capability/pkg-veridion-company-intelligence-mcp.html) | 68 | 1k/wk | active |
+| 27 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 68 | 1k/wk | active |
+| 28 | [Sharpe Terminal](https://tashan.sh/capability/pkg-sharpe-terminal-mcp-server.html) | 68 | 921/wk | active |
+| 29 | [Nirium](https://tashan.sh/capability/pkg-nirium-mcp.html) | 68 | 463/wk | active |
+| 30 | [esun-mcp-app](https://tashan.sh/capability/pkg-esun-mcp-app.html) | 67 | 1k/wk | active |
 | 31 | [Taiwan Stock](https://tashan.sh/capability/pkg-tw-stock-mcp.html) | 67 | 1k/wk | active |
 | 32 | [Provian](https://tashan.sh/capability/pkg-provian-mcp.html) | 67 | 1k/wk | active |
 | 33 | [Collectibles Price Research](https://tashan.sh/capability/pkg-openanysi-collectibles-price-research-mcp.html) | 67 | 1k/wk | active |
 | 34 | [Storno](https://tashan.sh/capability/pkg-storno-cli.html) | 67 | 970/wk | active |
 | 35 | [Crypto Market Research](https://tashan.sh/capability/pkg-openanysi-crypto-market-research-mcp.html) | 67 | 936/wk | active |
 | 36 | [Asrai — crypto market analysis (pay per call, x402)](https://tashan.sh/capability/pkg-asrai-mcp.html) | 67 | 894/wk | active |
-| 37 | [Openfoodfacts](https://tashan.sh/capability/pkg-openfoodfacts-mcp.html) | 67 | 880/wk | active |
-| 38 | [Atto Wallet](https://tashan.sh/capability/pkg-attocash-mcp.html) | 67 | 868/wk | active |
-| 39 | [Outcometick](https://tashan.sh/capability/pkg-outcometick.html) | 67 | 807/wk | active |
-| 40 | [Payslip Generator & Payroll Split · PaySlice](https://tashan.sh/capability/pkg-payslip-payroll-split-payslice-mcp.html) | 66 | 2k/wk | active |
+| 37 | [Atto Wallet](https://tashan.sh/capability/pkg-attocash-mcp.html) | 67 | 868/wk | active |
+| 38 | [Outcometick](https://tashan.sh/capability/pkg-outcometick.html) | 67 | 807/wk | active |
+| 39 | [Payslip Generator & Payroll Split · PaySlice](https://tashan.sh/capability/pkg-payslip-payroll-split-payslice-mcp.html) | 66 | 2k/wk | active |
+| 40 | [Agenthire](https://tashan.sh/capability/pkg-agenthire.html) | 66 | 1k/wk | active |
 
-Showing the top 40 of 871. The full ranked shelf is at https://tashan.sh/category/finance.html.
+Showing the top 40 of 875. The full ranked shelf is at https://tashan.sh/category/finance.html.
 
 ## What these numbers are not
 

@@ -16,8 +16,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Adcp Client](https://tashan.sh/capability/plugin-adcontextprotocol-adcp-client-adcp-client.html) | 44 | 18 ★ | active |
 | 4 | [Inkbox](https://tashan.sh/capability/plugin-inkbox-ai-inkbox-inkbox.html) | 43 | 33 ★ | active |
 | 5 | [Statsclaw](https://tashan.sh/capability/plugin-statsclaw-statsclaw-statsclaw.html) | 40 | 87 ★ | active |
-| 6 | [Claude Relay](https://tashan.sh/capability/plugin-innestic-claude-relay-claude-relay.html) | 38 | 62 ★ | active |
-| 7 | [Twining](https://tashan.sh/capability/plugin-daveangulo-twining-mcp-twining.html) | 38 | 7 ★ | active |
+| 6 | [Twining](https://tashan.sh/capability/plugin-daveangulo-twining-mcp-twining.html) | 38 | 7 ★ | active |
+| 7 | [Claude Relay](https://tashan.sh/capability/plugin-innestic-claude-relay-claude-relay.html) | 37 | 62 ★ | active |
 | 8 | [Mistral](https://tashan.sh/capability/plugin-swih-mistral-mcp-mistral-mcp.html) | 35 | 14 ★ | active |
 | 9 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 33 | 7 ★ | active |
 | 10 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 32 | 27 ★ | active |
@@ -28,7 +28,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Keryx](https://tashan.sh/capability/pkg-keryx.html) | 70 | 4k/wk | active |
 | 16 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 68 | 62k ★ | active |
 | 17 | [Atomic Agents](https://tashan.sh/capability/plugin-brainblend-ai-atomic-agents-atomic-agents.html) | 66 | 6k ★ | active |
-| 18 | [Harness](https://tashan.sh/capability/plugin-revfactory-harness-harness.html) | 65 | 9k ★ | active |
+| 18 | [Harness](https://tashan.sh/capability/plugin-revfactory-harness-harness.html) | 64 | 9k ★ | active |
 | 19 | [Parser](https://tashan.sh/capability/pkg-mcp-parser.html) | 61 | 3k/wk | active |
 | 20 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 56 | 426 ★ | active |
 | 21 | [Prjct CLI](https://tashan.sh/capability/pkg-prjct-cli.html) | 56 | 4k/wk | active |
@@ -39,12 +39,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [Clawcode](https://tashan.sh/capability/plugin-crisandrews-clawcode-clawcode.html) | 45 | 61 ★ | active |
 | 27 | [Gangsta](https://tashan.sh/capability/plugin-kucherenko-gangsta-gangsta.html) | 45 | 67 ★ | active |
 | 28 | [Network AI](https://tashan.sh/capability/plugin-jovancoding-network-ai-network-ai.html) | 45 | 70 ★ | active |
-| 29 | [Claude Session Driver](https://tashan.sh/capability/plugin-obra-claude-session-driver-claude-session-driver.html) | 45 | 101 ★ | active |
-| 30 | [Equilateral Agents Open Core](https://tashan.sh/capability/plugin-equilateral-ai-equilateral-agents-open-core-equilateral-agents-open-core.html) | 44 | 59 ★ | active |
+| 29 | [Equilateral Agents Open Core](https://tashan.sh/capability/plugin-equilateral-ai-equilateral-agents-open-core-equilateral-agents-open-core.html) | 44 | 59 ★ | active |
+| 30 | [Claude Session Driver](https://tashan.sh/capability/plugin-obra-claude-session-driver-claude-session-driver.html) | 44 | 101 ★ | active |
 | 31 | [Forge · jdforsythe](https://tashan.sh/capability/plugin-jdforsythe-forge-forge.html) | 40 | 149 ★ | active |
-| 32 | [Atelier Pipeline](https://tashan.sh/capability/plugin-robertsfeir-atelier-pipeline-atelier-pipeline.html) | 39 | 23 ★ | abandoned |
-| 33 | [LLM Gateway](https://tashan.sh/capability/plugin-verivus-oss-llm-cli-gateway-llm-gateway.html) | 39 | 10 ★ | active |
-| 34 | [Agent Social](https://tashan.sh/capability/plugin-2389-research-mcp-socialmedia-mcp-agent-social.html) | 39 | 14 ★ | active |
+| 32 | [LLM Gateway](https://tashan.sh/capability/plugin-verivus-oss-llm-cli-gateway-llm-gateway.html) | 39 | 10 ★ | active |
+| 33 | [Agent Social](https://tashan.sh/capability/plugin-2389-research-mcp-socialmedia-mcp-agent-social.html) | 39 | 14 ★ | active |
+| 34 | [Atelier Pipeline](https://tashan.sh/capability/plugin-robertsfeir-atelier-pipeline-atelier-pipeline.html) | 38 | 23 ★ | abandoned |
 | 35 | [Composio](https://tashan.sh/capability/plugin-composiohq-composio-plugin-cc-composio-mcp.html) | 38 | 7 ★ | active |
 | 36 | [Claudelance Worker](https://tashan.sh/capability/plugin-yeheskieltame-claudelance-claudelance-worker.html) | 36 | 4 ★ | active |
 | 37 | [Mnemopay](https://tashan.sh/capability/plugin-mnemopay-mnemopay-sdk-mnemopay.html) | 35 | 6 ★ | abandoned |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Sema](https://tashan.sh/capability/plugin-emergent-wisdom-sema-sema.html) | 34 | 9 ★ | active |
 | 40 | [Triflux](https://tashan.sh/capability/plugin-tellang-triflux-triflux.html) | 33 | 7 ★ | active |
 
-Showing the top 40 of 509. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
+Showing the top 40 of 506. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
 
 ## What these numbers are not
 

@@ -1,12 +1,12 @@
 {
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
-  "full": 1118,
+  "full": 1117,
   "grade": 3818,
-  "n": 175349,
-  "scan": 12628,
-  "score": 101286,
-  "task": 6588
+  "n": 176752,
+  "scan": 12798,
+  "score": 101810,
+  "task": 6603
  },
  "axes": [
   {
@@ -34,7 +34,7 @@
   "graded_pct": 24,
   "scanned_pct": 100,
   "scored_pct": 97,
-  "tasked_pct": 50,
+  "tasked_pct": 51,
   "tier": "top1000"
  },
  "queue": [
@@ -67,10 +67,11 @@
    "name": "@processon/mcp-server-processon-node"
   },
   {
-   "downloads": 1726221,
+   "downloads": 1733339,
    "id": "pkg:agent-device",
    "kind": "npm",
    "missing": [
+    "score",
     "grade"
    ],
    "name": "agent-device"
@@ -312,6 +313,15 @@
    "name": "@modelcontextprotocol/server-postgres"
   },
   {
+   "downloads": 130825,
+   "id": "pkg:@launchdarkly/mcp-server",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "@launchdarkly/mcp-server"
+  },
+  {
    "downloads": 118190,
    "id": "pkg:context-mode",
    "kind": "npm",
@@ -388,15 +398,6 @@
    "name": "@modelcontextprotocol/server-github"
   },
   {
-   "downloads": 95381,
-   "id": "pkg:@launchdarkly/mcp-server",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@launchdarkly/mcp-server"
-  },
-  {
    "downloads": 93417,
    "id": "pkg:@shopify/dev-mcp",
    "kind": "npm",
@@ -418,20 +419,20 @@
  ],
  "tiers": {
   "top100": {
-   "full": 38,
-   "grade": 43,
+   "full": 37,
+   "grade": 42,
    "n": 100,
    "scan": 100,
-   "score": 97,
-   "task": 70
+   "score": 96,
+   "task": 68
   },
   "top1000": {
-   "full": 189,
-   "grade": 241,
+   "full": 191,
+   "grade": 243,
    "n": 1000,
    "scan": 1000,
-   "score": 969,
-   "task": 503
+   "score": 967,
+   "task": 507
   }
  }
 }

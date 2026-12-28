@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 40 | 13 ★ | active |
+| 1 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 39 | 13 ★ | active |
 | 2 | [Ideonomy](https://tashan.sh/capability/plugin-latentwill-ideonomy-skill-ideonomy.html) | 39 | 39 ★ | abandoned |
 | 3 | [AI Adoption Playbook](https://tashan.sh/capability/plugin-adimango-ai-adoption-playbook-ai-adoption-playbook.html) | 42 | 20 ★ | active |
 | 4 | [Product Discovery](https://tashan.sh/capability/plugin-lenar-amirov-product-pipeline-public-product-discovery.html) | 40 | 13 ★ | active |
@@ -19,9 +19,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Product Org OS](https://tashan.sh/capability/plugin-yohayetsion-product-org-os-product-org-os.html) | 30 | 4 ★ | active |
 | 7 | [Guided AI Product Management](https://tashan.sh/capability/plugin-tarunccet-pm-skills-guided-ai-product-management.html) | 37 | 5 ★ | active |
 | 8 | [Pm AI Partner Framework](https://tashan.sh/capability/plugin-ahmedkhaledmohamed-pm-ai-partner-framework-pm-ai-partner-framework.html) | 32 | 5 ★ | active |
-| 9 | [Pm Skills](https://tashan.sh/capability/plugin-product-on-purpose-pm-skills-pm-skills.html) | 55 | 504 ★ | active |
+| 9 | [Pm Skills](https://tashan.sh/capability/plugin-product-on-purpose-pm-skills-pm-skills.html) | 54 | 504 ★ | active |
 | 10 | [Amplitude](https://tashan.sh/capability/plugin-amplitude-mcp-marketplace-amplitude.html) | 47 | 30 ★ | active |
-| 11 | [Roadraven](https://tashan.sh/capability/pkg-roadraven-mcp.html) | 50 | 157/wk | active |
+| 11 | [Roadraven](https://tashan.sh/capability/pkg-roadraven-mcp.html) | 49 | 157/wk | active |
 | 12 | [product shelf guide Guide](https://tashan.sh/capability/pkg-mrfentmen-product-shelf-guide-mcp.html) | 46 | 61/wk | active |
 
 ## What these numbers are not

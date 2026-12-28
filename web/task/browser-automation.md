@@ -15,9 +15,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Trusty Squire](https://tashan.sh/capability/pkg-trusty-squire-mcp.html) | 77 | 5k/wk | active |
 | 3 | [Superpowers Chrome](https://tashan.sh/capability/plugin-obra-superpowers-chrome-superpowers-chrome.html) | 50 | 335 ★ | stable |
 | 4 | [Playwright](https://tashan.sh/capability/pkg-at-playwright-mcp.html) | 85 | 13.1m/wk | active |
-| 5 | [Chrome DevTools Axi](https://tashan.sh/capability/pkg-chrome-devtools-axi.html) | 69 | 12k/wk | active |
+| 5 | [Chrome DevTools Axi](https://tashan.sh/capability/pkg-chrome-devtools-axi.html) | 70 | 20k/wk | active |
 | 6 | [Browser Harness](https://tashan.sh/capability/plugin-browser-use-browser-harness-browser-harness.html) | 65 | 16k ★ | active |
-| 7 | [Subtext](https://tashan.sh/capability/plugin-fullstorydev-subtext-subtext.html) | 46 | 64 ★ | active |
+| 7 | [Subtext](https://tashan.sh/capability/plugin-fullstorydev-subtext-subtext.html) | 45 | 64 ★ | active |
 | 8 | [Tap · @taprun](https://tashan.sh/capability/pkg-taprun-cli.html) | 43 | 282/wk | active |
 | 9 | [Browser Use](https://tashan.sh/capability/plugin-browser-use-plugins-browser-use.html) | 36 | 7 ★ | active |
 | 10 | [Jobpilot](https://tashan.sh/capability/plugin-suxrobgm-jobpilot-jobpilot.html) | 32 | 38 ★ | active |
@@ -35,7 +35,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 22 | [Cypress · cypress-io](https://tashan.sh/capability/plugin-cypress-io-ai-toolkit-cypress.html) | 42 | 37 ★ | active |
 | 23 | [Browser Act](https://tashan.sh/capability/plugin-browser-act-claude-code-browser-act-browser-act.html) | 35 | 21 ★ | active |
 | 24 | [Bowmark](https://tashan.sh/capability/pkg-bowmark-mcp.html) | not scored | 82/wk | abandoned |
-| 25 | [Accessibility Scanner](https://tashan.sh/capability/pkg-mcp-accessibility-scanner.html) | 72 | 6k/wk | active |
+| 25 | [Accessibility Scanner](https://tashan.sh/capability/pkg-mcp-accessibility-scanner.html) | 71 | 4k/wk | active |
 | 26 | [Safari](https://tashan.sh/capability/pkg-safari-mcp.html) | 69 | 2k/wk | active |
 | 27 | [Desktop Touch](https://tashan.sh/capability/pkg-harusame64-desktop-touch-mcp.html) | 46 | 286/wk | active |
 | 28 | [Machine Bridge](https://tashan.sh/capability/pkg-machine-bridge-mcp.html) | 44 | 592/wk | active |
@@ -47,8 +47,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 34 | [Stock SDK](https://tashan.sh/capability/pkg-stock-sdk.html) | 69 | 3k/wk | active |
 | 35 | [Vibium](https://tashan.sh/capability/pkg-vibium.html) | 64 | 2k/wk | active |
 | 36 | [Camofox Browser](https://tashan.sh/capability/pkg-camofox-browser.html) | 45 | 298/wk | active |
-| 37 | [Mcpbrowser](https://tashan.sh/capability/pkg-mcpbrowser.html) | 45 | 297/wk | active |
-| 38 | [Cloakbrowser](https://tashan.sh/capability/pkg-cloakbrowser-mcp.html) | 45 | 231/wk | active |
+| 37 | [Cloakbrowser](https://tashan.sh/capability/pkg-cloakbrowser-mcp.html) | 45 | 231/wk | active |
+| 38 | [Mcpbrowser](https://tashan.sh/capability/pkg-mcpbrowser.html) | 44 | 297/wk | active |
 | 39 | [Cbrowser](https://tashan.sh/capability/pkg-cbrowser.html) | 44 | 265/wk | active |
 | 40 | [Truepane](https://tashan.sh/capability/pkg-truepane-mcp.html) | 42 | 375/wk | active |
 

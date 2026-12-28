@@ -24,12 +24,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Promptfoo Evals](https://tashan.sh/capability/plugin-promptfoo-promptfoo-promptfoo-evals.html) | 66 | 24k ★ | active |
 | 12 | [Agent Eval Harness · redhat-global-engineering](https://tashan.sh/capability/plugin-redhat-global-engineering-ge-public-skills-agent-eval-harness.html) | 37 | 5 ★ | active |
 | 13 | [Setup · alirezarezvani](https://tashan.sh/capability/skill-alirezarezvani-setup.html) | not scored | 15 repos | active |
-| 14 | [Skill Creator · anthropics](https://tashan.sh/capability/skill-anthropics-skill-creator.html) | not scored | 10 repos | active |
+| 14 | [Skill Creator · anthropics](https://tashan.sh/capability/skill-anthropics-skill-creator.html) | not scored | 7 repos | active |
 | 15 | [Langfuse](https://tashan.sh/capability/plugin-langfuse-skills-langfuse.html) | 56 | 218 ★ | active |
-| 16 | [Nexus Agents · williamzujkowski](https://tashan.sh/capability/plugin-williamzujkowski-nexus-agents-nexus-agents.html) | 41 | 16 ★ | active |
+| 16 | [Nexus Agents](https://tashan.sh/capability/plugin-williamzujkowski-nexus-agents-nexus-agents.html) | 41 | 16 ★ | active |
 | 17 | [Auxiliar](https://tashan.sh/capability/pkg-auxiliar-mcp.html) | 43 | 158/wk | active |
-| 18 | [player eval guide Guide](https://tashan.sh/capability/pkg-mrfentmen-player-eval-guide-mcp.html) | 48 | 87/wk | active |
-| 19 | [My Pi](https://tashan.sh/capability/pkg-my-pi.html) | 47 | 216/wk | active |
+| 18 | [My Pi](https://tashan.sh/capability/pkg-my-pi.html) | 47 | 216/wk | active |
+| 19 | [player eval guide Guide](https://tashan.sh/capability/pkg-mrfentmen-player-eval-guide-mcp.html) | 47 | 87/wk | active |
 | 20 | [agent eval compare Compare](https://tashan.sh/capability/pkg-mrfentmen-agent-eval-compare-mcp.html) | 46 | 67/wk | active |
 | 21 | [agent eval audit Audit](https://tashan.sh/capability/pkg-mrfentmen-agent-eval-audit-mcp.html) | 46 | 66/wk | active |
 | 22 | [model eval guide Guide](https://tashan.sh/capability/pkg-mrfentmen-model-eval-guide-mcp.html) | 46 | 64/wk | active |

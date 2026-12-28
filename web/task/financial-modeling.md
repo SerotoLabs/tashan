@@ -24,13 +24,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Sap Sac Planning](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-sac-planning.html) | 42 | 1 marketplaces | — |
 | 12 | [Savvly](https://tashan.sh/capability/pkg-savvly-mcp-server.html) | 57 | 339/wk | active |
 | 13 | [Actual](https://tashan.sh/capability/pkg-actual-mcp-server.html) | 69 | 2k/wk | active |
-| 14 | [Lunchmoney](https://tashan.sh/capability/pkg-akutishevsky-lunchmoney-mcp.html) | 56 | 378/wk | active |
+| 14 | [Lunchmoney](https://tashan.sh/capability/pkg-akutishevsky-lunchmoney-mcp.html) | 55 | 378/wk | active |
 | 15 | [Yahoo Finance](https://tashan.sh/capability/pkg-yahoo-finance-mcp-server.html) | 40 | 262/wk | active |
 | 16 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 40 | 302/wk | active |
 | 17 | [Crypto Price](https://tashan.sh/capability/pkg-mcp-crypto-price.html) | 39 | 205/wk | active |
 | 18 | [Postgresai](https://tashan.sh/capability/pkg-postgresai.html) | 70 | 2k/wk | active |
 | 19 | [Next Finance](https://tashan.sh/capability/pkg-next-finance-mcp.html) | 69 | 2k/wk | active |
-| 20 | [Token Cost Estimate & Budget Limit · TokenLid](https://tashan.sh/capability/pkg-token-cost-budget-limit-tokenlid-mcp.html) | 67 | 2k/wk | active |
+| 20 | [Token Cost Estimate & Budget Limit · TokenLid](https://tashan.sh/capability/pkg-token-cost-budget-limit-tokenlid-mcp.html) | 66 | 2k/wk | active |
 | 21 | [NYC Budget](https://tashan.sh/capability/pkg-betanyc-nyc-budget-mcp.html) | 63 | 405/wk | active |
 | 22 | [Actual Budget](https://tashan.sh/capability/pkg-ellamaxine-actual-budget-mcp.html) | 59 | 793/wk | active |
 | 23 | [Folio Review](https://tashan.sh/capability/pkg-folio-review-mcp.html) | 59 | 415/wk | active |
@@ -45,9 +45,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 32 | [Rail](https://tashan.sh/capability/pkg-rail-mcp.html) | 44 | 331/wk | active |
 | 33 | [Fireflyiii](https://tashan.sh/capability/pkg-daften-fireflyiii-mcp.html) | 44 | 301/wk | active |
 | 34 | [Ephemeris Time-Series Forecasting](https://tashan.sh/capability/pkg-ephemeris-mcp.html) | 44 | 262/wk | active |
-| 35 | [Actual Budget · henfrydls](https://tashan.sh/capability/pkg-actual-budget-mcp.html) | 44 | 100/wk | active |
-| 36 | [Fdic Banks](https://tashan.sh/capability/pkg-cyanheads-fdic-banks-mcp-server.html) | 43 | 317/wk | active |
-| 37 | [Sanction](https://tashan.sh/capability/pkg-sanction-mcp.html) | 43 | 209/wk | active |
+| 35 | [Fdic Banks](https://tashan.sh/capability/pkg-cyanheads-fdic-banks-mcp-server.html) | 43 | 317/wk | active |
+| 36 | [Sanction](https://tashan.sh/capability/pkg-sanction-mcp.html) | 43 | 209/wk | active |
+| 37 | [Actual Budget · henfrydls](https://tashan.sh/capability/pkg-actual-budget-mcp.html) | 43 | 100/wk | active |
 | 38 | [SatGate – Economic Firewall for AI Agents](https://tashan.sh/capability/pkg-satgate-mcp-bridge.html) | 42 | 100/wk | active |
 | 39 | [Agentpay](https://tashan.sh/capability/pkg-agentpay-gateway.html) | 41 | 171/wk | active |
 | 40 | [Financial Data · mrfentmen](https://tashan.sh/capability/pkg-financial-data-mcp.html) | 39 | 127/wk | active |

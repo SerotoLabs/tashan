@@ -18,12 +18,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Cybersecurity Skills](https://tashan.sh/capability/plugin-mukul975-anthropic-cybersecurity-skills-cybersecurity-skills.html) | 70 | 33k ★ | active |
 | 6 | [Ifixai](https://tashan.sh/capability/plugin-ifixai-ai-ifixai-ifixai.html) | 69 | 13k ★ | active |
 | 7 | [Chinese Company Due Diligence & Supplier Risk Screening](https://tashan.sh/capability/pkg-openanysi-china-company-risk-mcp.html) | 63 | 415/wk | active |
-| 8 | [PR Risk Score (opendrs)](https://tashan.sh/capability/pkg-error-path-opendrs.html) | 58 | 379/wk | active |
+| 8 | [PR Risk Score (opendrs)](https://tashan.sh/capability/pkg-error-path-opendrs.html) | 57 | 379/wk | active |
 | 9 | [Risk Calculation](https://tashan.sh/capability/pkg-risk-calculation-mcp.html) | 56 | 432/wk | active |
 | 10 | [Coss](https://tashan.sh/capability/pkg-coss-mcp.html) | 53 | 131/wk | active |
 | 11 | [ClauseGuard Contract Review](https://tashan.sh/capability/pkg-clauseguard-mcp-server.html) | 52 | 131/wk | active |
 | 12 | [Grc](https://tashan.sh/capability/pkg-nozomtechs-grc-mcp.html) | 48 | 239/wk | active |
-| 13 | [bridge risk guide Guide](https://tashan.sh/capability/pkg-mrfentmen-bridge-risk-guide-mcp.html) | 47 | 66/wk | active |
+| 13 | [bridge risk guide Guide](https://tashan.sh/capability/pkg-mrfentmen-bridge-risk-guide-mcp.html) | 46 | 66/wk | active |
 | 14 | [Reins](https://tashan.sh/capability/pkg-r2rlabs-reins.html) | 44 | 105/wk | active |
 | 15 | [Chainward](https://tashan.sh/capability/pkg-chainward-mcp-server.html) | 42 | 196/wk | active |
 | 16 | [Deadchannel](https://tashan.sh/capability/pkg-deadchannel-mcp.html) | 41 | 353/wk | active |

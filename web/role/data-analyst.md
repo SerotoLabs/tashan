@@ -22,7 +22,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 45 | 14 ★ | active |
 | 5 | [Statsclaw](https://tashan.sh/capability/plugin-statsclaw-statsclaw-statsclaw.html) | 40 | 87 ★ | active |
 | 6 | [Supabase](https://tashan.sh/capability/pkg-supabase-mcp-server-supabase.html) | 99 | 190k/wk | active |
-| 7 | [Dbhub](https://tashan.sh/capability/pkg-bytebase-dbhub.html) | 87 | 1m/wk | active |
+| 7 | [Dbhub](https://tashan.sh/capability/pkg-bytebase-dbhub.html) | 86 | 1m/wk | active |
 | 8 | [Power BI Authoring MCP Server (Local)](https://tashan.sh/capability/pkg-microsoft-powerbi-modeling-mcp.html) | 71 | 10k/wk | active |
 | 9 | [Geosql](https://tashan.sh/capability/plugin-dekart-xyz-geosql-geosql.html) | 53 | 558 ★ | active |
 | 10 | [Posthog](https://tashan.sh/capability/plugin-posthog-ai-plugin-posthog.html) | 50 | 64 ★ | active |
@@ -32,12 +32,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 14 | [Sentio AI Kit](https://tashan.sh/capability/plugin-sentioxyz-sentio-ai-kit-sentio-ai-kit.html) | 45 | 100 ★ | active |
 | 15 | [Probabl Skills](https://tashan.sh/capability/plugin-probabl-ai-skills-probabl-skills.html) | 45 | 74 ★ | active |
 | 16 | [Microcharts](https://tashan.sh/capability/pkg-microcharts-mcp.html) | 44 | 315/wk | active |
-| 17 | [Census · cyanheads](https://tashan.sh/capability/pkg-cyanheads-census-mcp-server.html) | 41 | 104/wk | active |
+| 17 | [Census · cyanheads](https://tashan.sh/capability/pkg-cyanheads-census-mcp-server.html) | 40 | 104/wk | active |
 | 18 | [Altertable](https://tashan.sh/capability/plugin-altertable-ai-skills-altertable.html) | 38 | 7 ★ | active |
 | 19 | [Pigment](https://tashan.sh/capability/plugin-gopigment-ai-plugins-pigment.html) | 38 | 12 ★ | active |
 | 20 | [Alation](https://tashan.sh/capability/plugin-alation-alation-plugins-alation.html) | 37 | 6 ★ | active |
 | 21 | [Qmt Skills](https://tashan.sh/capability/plugin-dfkai-xtquantai-qmt-skills.html) | 35 | 151 ★ | stable |
-| 22 | [Everyday Causal Skills](https://tashan.sh/capability/plugin-robsontigre-everyday-causal-skills-everyday-causal-skills.html) | 33 | 59 ★ | active |
+| 22 | [Everyday Causal Skills](https://tashan.sh/capability/plugin-robsontigre-everyday-causal-skills-everyday-causal-skills.html) | 32 | 59 ★ | active |
 | 23 | [Dbx App](https://tashan.sh/capability/pkg-dbx-app-mcp-server.html) | 74 | 11k/wk | active |
 | 24 | [Qsv Data Wrangling](https://tashan.sh/capability/plugin-dathere-qsv-qsv-data-wrangling.html) | 60 | 4k ★ | active |
 | 25 | [Monday CRM](https://tashan.sh/capability/plugin-mondaycom-mcp-monday-crm.html) | 56 | 417 ★ | active |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Looker](https://tashan.sh/capability/plugin-gemini-cli-extensions-looker-looker.html) | 48 | 52 ★ | active |
 | 40 | [Amplitude](https://tashan.sh/capability/plugin-amplitude-mcp-marketplace-amplitude.html) | 47 | 30 ★ | active |
 
-Showing the top 40 of 208. The full ranked shelf is at https://tashan.sh/role/data-analyst.html.
+Showing the top 40 of 207. The full ranked shelf is at https://tashan.sh/role/data-analyst.html.
 
 ## What these numbers are not
 

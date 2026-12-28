@@ -15,7 +15,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Reolink CLI](https://tashan.sh/capability/plugin-reolink-reolink-cli-reolink-cli.html) | 48 | 80 ★ | active |
 | 3 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 42 | 381 ★ | active |
 | 4 | [Imessage · linq-team](https://tashan.sh/capability/plugin-linq-team-claude-code-imessage-channel-imessage.html) | 41 | 24 ★ | active |
-| 5 | [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) | 86 | 1.1m/wk | active |
+| 5 | [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) | 85 | 1.1m/wk | active |
 | 6 | [N8n](https://tashan.sh/capability/pkg-n8n-mcp.html) | 75 | 40k/wk | active |
 | 7 | [Bunqueue](https://tashan.sh/capability/pkg-bunqueue.html) | 73 | 8k/wk | active |
 | 8 | [Open Computer Use](https://tashan.sh/capability/pkg-open-computer-use.html) | 72 | 9k/wk | active |
@@ -45,7 +45,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 32 | [Sap Btp Job Scheduling](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-btp-job-scheduling.html) | 42 | 1 marketplaces | — |
 | 33 | [Wu Whatsapp](https://tashan.sh/capability/plugin-ibrahimhajjaj-wu-cli-wu-whatsapp.html) | 29 | 14 ★ | active |
 | 34 | [Zapier](https://tashan.sh/capability/plugin-zapier-zapier-mcp-zapier.html) | 56 | 363 ★ | active |
-| 35 | [Servicenow SDK](https://tashan.sh/capability/plugin-servicenow-sdk-servicenow-sdk.html) | 53 | 104 ★ | active |
+| 35 | [Servicenow SDK](https://tashan.sh/capability/plugin-servicenow-sdk-servicenow-sdk.html) | 52 | 104 ★ | active |
 | 36 | [Agenticmail](https://tashan.sh/capability/plugin-agenticmail-agenticmail-agenticmail.html) | 49 | 180 ★ | active |
 | 37 | [Airtable · airtable](https://tashan.sh/capability/plugin-airtable-skills-airtable.html) | 48 | 38 ★ | active |
 | 38 | [Rk Skills](https://tashan.sh/capability/plugin-richkuo-rk-skills-rk-skills.html) | 44 | 43 ★ | active |
