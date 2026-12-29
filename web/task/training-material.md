@@ -16,7 +16,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Claude English Buddy](https://tashan.sh/capability/plugin-xiaolai-claude-english-buddy-for-claude-claude-english-buddy.html) | 34 | 26 ★ | abandoned |
 | 4 | [Gogcli MCP Classroom](https://tashan.sh/capability/pkg-gogcli-mcp-classroom.html) | 47 | 226/wk | active |
 | 5 | [Learning Output Style](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-learning-output-style.html) | 46 | 2 marketplaces | — |
-| 6 | [Claude Education Skills Library](https://tashan.sh/capability/plugin-garethmanning-claude-education-skills-claude-education-skills-library.html) | 45 | 471 ★ | active |
+| 6 | [Claude Education Skills Library](https://tashan.sh/capability/plugin-garethmanning-claude-education-skills-claude-education-skills-library.html) | 44 | 471 ★ | active |
 | 7 | [Learn API](https://tashan.sh/capability/pkg-foreverlearning-learn-mcp.html) | 65 | 1k/wk | active |
 | 8 | [SyncEdge Education Syllabus](https://tashan.sh/capability/pkg-syncedge-education-mcp.html) | 63 | 850/wk | active |
 | 9 | [Anton](https://tashan.sh/capability/pkg-udondan-anton.html) | 59 | 341/wk | active |

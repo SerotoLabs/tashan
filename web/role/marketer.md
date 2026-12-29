@@ -20,9 +20,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Humanize Korean](https://tashan.sh/capability/plugin-epoko77-ai-im-not-ai-humanize-korean.html) | 59 | 4k ★ | active |
 | 2 | [Save To Spotify](https://tashan.sh/capability/plugin-spotify-save-to-spotify-save-to-spotify.html) | 56 | 388 ★ | active |
 | 3 | [SEO Skills](https://tashan.sh/capability/plugin-seranking-seo-skills-seo-skills.html) | 46 | 100 ★ | stable |
-| 4 | [Website Auditor](https://tashan.sh/capability/pkg-website-auditor-mcp.html) | 45 | 180/wk | active |
-| 5 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 45 | 14 ★ | active |
-| 6 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 42 | 381 ★ | active |
+| 4 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 45 | 14 ★ | active |
+| 5 | [Website Auditor](https://tashan.sh/capability/pkg-website-auditor-mcp.html) | 44 | 180/wk | active |
+| 6 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 41 | 381 ★ | active |
 | 7 | [Kiwoom Securities](https://tashan.sh/capability/pkg-kiwoom-mcp-server.html) | 41 | 92/wk | active |
 | 8 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 39 | 13 ★ | active |
 | 9 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 37 | 6 ★ | active |
@@ -39,7 +39,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 20 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 46 | 18 ★ | active |
 | 21 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 44 | 238 ★ | active |
 | 22 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 44 | 256/wk | active |
-| 23 | [Eurostat](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 42 | 214/wk | active |
+| 23 | [Eurostat · cyanheads](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 41 | 214/wk | active |
 | 24 | [Llamaventures](https://tashan.sh/capability/pkg-llamaventures-cli.html) | 41 | 125/wk | active |
 | 25 | [Sui Analytics](https://tashan.sh/capability/pkg-sui-analytics-mcp.html) | 40 | 220/wk | active |
 | 26 | [Akii SEO AI Search Optimizer](https://tashan.sh/capability/plugin-akii-technologies-ltd-akii-seo-ai-search-optimizer-akii-seo-ai-search-optimizer.html) | 39 | 73 ★ | stable |
@@ -58,7 +58,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Xrpl Utilities](https://tashan.sh/capability/pkg-xrpl-utilities-mcp.html) | 42 | 73/wk | active |
 | 40 | [Claude Scholar](https://tashan.sh/capability/plugin-galaxy-dawn-claude-scholar-claude-scholar.html) | 59 | 5k ★ | active |
 
-Showing the top 40 of 178. The full ranked shelf is at https://tashan.sh/role/marketer.html.
+Showing the top 40 of 181. The full ranked shelf is at https://tashan.sh/role/marketer.html.
 
 ## What these numbers are not
 

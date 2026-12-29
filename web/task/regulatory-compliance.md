@@ -19,7 +19,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Labor Law](https://tashan.sh/capability/pkg-labor-law-mcp.html) | 66 | 3k/wk | active |
 | 7 | [Scf](https://tashan.sh/capability/pkg-mcp-server-scf.html) | 57 | 283/wk | active |
 | 8 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 44 | 284 ★ | active |
-| 9 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 43 | 27 ★ | active |
+| 9 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 42 | 27 ★ | active |
 | 10 | [Akf](https://tashan.sh/capability/plugin-hmakt99-akf-akf.html) | 39 | 13 ★ | active |
 | 11 | [Fort](https://tashan.sh/capability/plugin-djadmin-fort-fort.html) | 32 | 73 ★ | active |
 | 12 | [Secure Sdlc Agents](https://tashan.sh/capability/plugin-kaademos-secure-sdlc-agents-secure-sdlc-agents.html) | 29 | 12 ★ | active |
@@ -28,7 +28,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Langguard Scope](https://tashan.sh/capability/plugin-langguard-ai-scope-mcp-langguard-scope-mcp.html) | 32 | 5 ★ | active |
 | 16 | [Governance SDK](https://tashan.sh/capability/pkg-governance-sdk.html) | 48 | 811/wk | active |
 | 17 | [Agent Passport System — Cryptographic Identity for AI Agents](https://tashan.sh/capability/pkg-agent-passport-system-mcp.html) | 43 | 325/wk | active |
-| 18 | [SWT3 AI Witness](https://tashan.sh/capability/pkg-tenova-swt3-mcp.html) | 41 | 241/wk | active |
+| 18 | [SWT3 AI Witness](https://tashan.sh/capability/pkg-tenova-swt3-mcp.html) | 40 | 241/wk | active |
 | 19 | [Nexus Agents · nexus-substrate](https://tashan.sh/capability/pkg-nexus-agents.html) | 40 | 194/wk | active |
 | 20 | [PiQrypt Audit Trail](https://tashan.sh/capability/pkg-piqrypt-mcp-server.html) | not scored | 91/wk | abandoned |
 | 21 | [Company Gi](https://tashan.sh/capability/pkg-company-gi-mcp.html) | not scored | 55/wk | abandoned |
@@ -48,9 +48,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [EU & UK Regulatory Compliance](https://tashan.sh/capability/pkg-eu-uk-compliance-mcp.html) | 46 | 67/wk | active |
 | 36 | [Ges](https://tashan.sh/capability/pkg-greenarmor-ges-mcp-server.html) | 44 | 225/wk | active |
 | 37 | [Solana X402 Compliance](https://tashan.sh/capability/pkg-msantagiulianab-x402-mcp-server.html) | 44 | 141/wk | active |
-| 38 | [H1veframework](https://tashan.sh/capability/pkg-h1veframework-cli.html) | 43 | 73/wk | active |
-| 39 | [Moodle Dev](https://tashan.sh/capability/plugin-saadrahman01-claude-moodle-dev-moodle-dev.html) | 42 | 31 ★ | stable |
-| 40 | [Consent Proof Record Lint](https://tashan.sh/capability/pkg-readystack-consent-proof-record-lint.html) | 42 | 336/wk | active |
+| 38 | [Moodle Dev](https://tashan.sh/capability/plugin-saadrahman01-claude-moodle-dev-moodle-dev.html) | 42 | 31 ★ | stable |
+| 39 | [Consent Proof Record Lint](https://tashan.sh/capability/pkg-readystack-consent-proof-record-lint.html) | 42 | 336/wk | active |
+| 40 | [H1veframework](https://tashan.sh/capability/pkg-h1veframework-cli.html) | 42 | 73/wk | active |
 
 Showing the top 40 of 48. The full ranked shelf is at https://tashan.sh/task/regulatory-compliance.html.
 

@@ -14,12 +14,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Swiftui Expert](https://tashan.sh/capability/plugin-avdlee-swiftui-agent-skill-swiftui-expert.html) | 61 | 3k ★ | active |
 | 2 | [Swift Patterns](https://tashan.sh/capability/plugin-efremidze-swift-patterns-skill-swift-patterns.html) | 24 | 8 ★ | abandoned |
 | 3 | [Webperf Snippets](https://tashan.sh/capability/pkg-webperf-snippets.html) | 67 | 1k/wk | active |
-| 4 | [Proof Pr](https://tashan.sh/capability/pkg-montbaga-proof-pr.html) | 63 | 901/wk | active |
-| 5 | [Lighthouse](https://tashan.sh/capability/pkg-lighthouse-mcp.html) | 62 | 1k/wk | active |
+| 4 | [Lighthouse](https://tashan.sh/capability/pkg-lighthouse-mcp.html) | 63 | 2k/wk | active |
+| 5 | [Proof Pr](https://tashan.sh/capability/pkg-montbaga-proof-pr.html) | 63 | 901/wk | active |
 | 6 | [Javaperf](https://tashan.sh/capability/pkg-javaperf.html) | 52 | 120/wk | active |
 | 7 | [Lighthouse · danielsogl](https://tashan.sh/capability/pkg-danielsogl-lighthouse-mcp.html) | 51 | 2k/wk | active |
 | 8 | [Jprofiler](https://tashan.sh/capability/pkg-ej-technologies-jprofiler-mcp.html) | 47 | 234/wk | active |
-| 9 | [Prodcheck · FarzamHabibi](https://tashan.sh/capability/pkg-prodcheck.html) | 46 | 282/wk | active |
+| 9 | [Prodcheck · FarzamHabibi](https://tashan.sh/capability/pkg-prodcheck.html) | 45 | 282/wk | active |
 | 10 | [Perfonext Profiler](https://tashan.sh/capability/pkg-perfonext-profiler-mcp.html) | 45 | 275/wk | active |
 | 11 | [Perfonext Build](https://tashan.sh/capability/pkg-perfonext-build-mcp.html) | 45 | 257/wk | active |
 | 12 | [latency bench guide Guide](https://tashan.sh/capability/pkg-mrfentmen-latency-bench-guide-mcp.html) | 45 | 52/wk | active |

@@ -15,44 +15,44 @@ Ranked by the tashan score
 | 2 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 84 | 2.1m/wk | active |
 | 3 | [Cline](https://tashan.sh/capability/pkg-cline.html) | 84 | 77k/wk | active |
 | 4 | [Neurolink](https://tashan.sh/capability/pkg-juspay-neurolink.html) | 83 | 26k/wk | active |
-| 5 | [Instar](https://tashan.sh/capability/pkg-instar.html) | 79 | 78k/wk | active |
+| 5 | [Instar](https://tashan.sh/capability/pkg-instar.html) | 80 | 225k/wk | active |
 | 6 | [Vanguard Frontier Agentic](https://tashan.sh/capability/pkg-raishin-vanguard-frontier-agentic.html) | 78 | 307k/wk | active |
-| 7 | [Claude Mem](https://tashan.sh/capability/pkg-claude-mem.html) | 78 | 180k/wk | active |
-| 8 | [Ruflo](https://tashan.sh/capability/pkg-ruflo.html) | 78 | 51k/wk | active |
+| 7 | [Claude Mem](https://tashan.sh/capability/pkg-claude-mem.html) | 77 | 180k/wk | active |
+| 8 | [Ruflo](https://tashan.sh/capability/pkg-ruflo.html) | 77 | 51k/wk | active |
 | 9 | [Clawdi](https://tashan.sh/capability/pkg-clawdi.html) | 77 | 5k/wk | active |
 | 10 | [Claude Flow](https://tashan.sh/capability/pkg-claude-flow-cli.html) | 76 | 117k/wk | active |
 | 11 | [Mcpvault](https://tashan.sh/capability/pkg-bitbonsai-mcpvault.html) | 76 | 30k/wk | active |
 | 12 | [Xopc](https://tashan.sh/capability/pkg-xopcai-xopc.html) | 76 | 25k/wk | active |
 | 13 | [Agents CLI](https://tashan.sh/capability/pkg-phnx-labs-agents-cli.html) | 76 | 8k/wk | active |
-| 14 | [Agentic Flow](https://tashan.sh/capability/pkg-agentic-flow.html) | 74 | 93k/wk | active |
-| 15 | [Agentmemory](https://tashan.sh/capability/pkg-agentmemory-mcp.html) | 74 | 18k/wk | active |
-| 16 | [Claude Flow · ruvnet](https://tashan.sh/capability/pkg-claude-flow.html) | 74 | 13k/wk | active |
-| 17 | [CLI Core](https://tashan.sh/capability/pkg-claude-flow-cli-core.html) | 73 | 58k/wk | active |
-| 18 | [Codebase Memory](https://tashan.sh/capability/pkg-codebase-memory-mcp.html) | 73 | 23k/wk | active |
-| 19 | [Z AI](https://tashan.sh/capability/pkg-z-ai-mcp-server.html) | 73 | 7k/wk | active |
-| 20 | [Hippo Memory](https://tashan.sh/capability/pkg-hippo-memory.html) | 73 | 5k/wk | active |
-| 21 | [Agentmemory · rohitg00](https://tashan.sh/capability/plugin-rohitg00-agentmemory-agentmemory.html) | 72 | 29k ★ | active |
+| 14 | [Takt](https://tashan.sh/capability/pkg-takt.html) | 75 | 12k/wk | active |
+| 15 | [Agentic Flow](https://tashan.sh/capability/pkg-agentic-flow.html) | 74 | 93k/wk | active |
+| 16 | [Agentmemory](https://tashan.sh/capability/pkg-agentmemory-mcp.html) | 74 | 18k/wk | active |
+| 17 | [Claude Flow · ruvnet](https://tashan.sh/capability/pkg-claude-flow.html) | 74 | 13k/wk | active |
+| 18 | [CLI Core](https://tashan.sh/capability/pkg-claude-flow-cli-core.html) | 73 | 58k/wk | active |
+| 19 | [Codebase Memory](https://tashan.sh/capability/pkg-codebase-memory-mcp.html) | 73 | 23k/wk | active |
+| 20 | [Z AI](https://tashan.sh/capability/pkg-z-ai-mcp-server.html) | 73 | 7k/wk | active |
+| 21 | [Hippo Memory](https://tashan.sh/capability/pkg-hippo-memory.html) | 73 | 5k/wk | active |
 | 22 | [Lingshu Memory](https://tashan.sh/capability/plugin-furongjun-1999-dsh-memory-lingshu-memory.html) | 72 | 790 ★ | active |
-| 23 | [Takt](https://tashan.sh/capability/pkg-takt.html) | 72 | 11k/wk | active |
-| 24 | [Gentle Engram](https://tashan.sh/capability/pkg-gentle-engram.html) | 72 | 5k/wk | active |
+| 23 | [Gentle Engram](https://tashan.sh/capability/pkg-gentle-engram.html) | 72 | 5k/wk | active |
+| 24 | [Ampup Memory](https://tashan.sh/capability/pkg-ampup-memory.html) | 72 | 4k/wk | active |
 | 25 | [Skills](https://tashan.sh/capability/pkg-acedatacloud-skills.html) | 72 | 4k/wk | active |
 | 26 | [Ecc](https://tashan.sh/capability/plugin-affaan-m-ecc-ecc.html) | 71 | 261k ★ | active |
 | 27 | [Mlflow Tracing](https://tashan.sh/capability/plugin-mlflow-mlflow-mlflow-tracing.html) | 71 | 28k ★ | active |
 | 28 | [Diffusers](https://tashan.sh/capability/plugin-huggingface-diffusers-diffusers.html) | 71 | 35k ★ | active |
-| 29 | [Codeman](https://tashan.sh/capability/pkg-aicodeman.html) | 71 | 4k/wk | active |
-| 30 | [Faf CLI](https://tashan.sh/capability/pkg-faf-cli.html) | 71 | 3k/wk | active |
-| 31 | [Moflo](https://tashan.sh/capability/pkg-moflo.html) | 71 | 3k/wk | active |
-| 32 | [Agent Memory](https://tashan.sh/capability/pkg-presidio-dev-agent-memory.html) | 71 | 2k/wk | active |
-| 33 | [Elefante](https://tashan.sh/capability/pkg-elefante-mcp.html) | 71 | 1k/wk | active |
-| 34 | [Openviking Memory](https://tashan.sh/capability/plugin-volcengine-openviking-openviking-memory.html) | 70 | 34k ★ | active |
-| 35 | [Prompts Chat](https://tashan.sh/capability/plugin-f-prompts-chat-prompts-chat.html) | 70 | 171k ★ | active |
-| 36 | [Skypilot](https://tashan.sh/capability/plugin-skypilot-org-skypilot-skypilot.html) | 70 | 11k ★ | active |
-| 37 | [Wenlan](https://tashan.sh/capability/plugin-7xuanlu-wenlan-wenlan.html) | 70 | 502 ★ | active |
-| 38 | [opencode subagents](https://tashan.sh/capability/pkg-opencode-subagent-mcp.html) | 70 | 7k/wk | active |
-| 39 | [Inference Gateway](https://tashan.sh/capability/pkg-inference-gateway-cli.html) | 70 | 3k/wk | active |
-| 40 | [Graphflow](https://tashan.sh/capability/pkg-roarpeng-graphflow.html) | 70 | 3k/wk | active |
+| 29 | [Agentmemory · rohitg00](https://tashan.sh/capability/plugin-rohitg00-agentmemory-agentmemory.html) | 71 | 29k ★ | active |
+| 30 | [Codeman](https://tashan.sh/capability/pkg-aicodeman.html) | 71 | 4k/wk | active |
+| 31 | [Faf CLI](https://tashan.sh/capability/pkg-faf-cli.html) | 71 | 3k/wk | active |
+| 32 | [Moflo](https://tashan.sh/capability/pkg-moflo.html) | 71 | 3k/wk | active |
+| 33 | [Agent Memory](https://tashan.sh/capability/pkg-presidio-dev-agent-memory.html) | 71 | 2k/wk | active |
+| 34 | [Elefante](https://tashan.sh/capability/pkg-elefante-mcp.html) | 71 | 1k/wk | active |
+| 35 | [Openviking Memory](https://tashan.sh/capability/plugin-volcengine-openviking-openviking-memory.html) | 70 | 34k ★ | active |
+| 36 | [Prompts Chat](https://tashan.sh/capability/plugin-f-prompts-chat-prompts-chat.html) | 70 | 171k ★ | active |
+| 37 | [Skypilot](https://tashan.sh/capability/plugin-skypilot-org-skypilot-skypilot.html) | 70 | 11k ★ | active |
+| 38 | [Wenlan](https://tashan.sh/capability/plugin-7xuanlu-wenlan-wenlan.html) | 70 | 502 ★ | active |
+| 39 | [opencode subagents](https://tashan.sh/capability/pkg-opencode-subagent-mcp.html) | 70 | 7k/wk | active |
+| 40 | [Inference Gateway](https://tashan.sh/capability/pkg-inference-gateway-cli.html) | 70 | 3k/wk | active |
 
-Showing the top 40 of 594. The full ranked shelf is at https://tashan.sh/category/ai.html.
+Showing the top 40 of 595. The full ranked shelf is at https://tashan.sh/category/ai.html.
 
 ## What these numbers are not
 

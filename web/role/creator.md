@@ -21,7 +21,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Webmotion](https://tashan.sh/capability/plugin-superhq-ai-webmotion-webmotion.html) | 37 | 5 ★ | active |
 | 4 | [Phantom · fadelabs](https://tashan.sh/capability/plugin-fadelabs-phantom-phantom.html) | 37 | 21 ★ | active |
 | 5 | [Sanzaru](https://tashan.sh/capability/plugin-tjc-lp-sanzaru-sanzaru.html) | 27 | 6 ★ | active |
-| 6 | [Touchdesigner](https://tashan.sh/capability/pkg-touchdesigner-mcp-server.html) | 69 | 3k/wk | active |
+| 6 | [Touchdesigner](https://tashan.sh/capability/pkg-touchdesigner-mcp-server.html) | 68 | 3k/wk | active |
 | 7 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 48 | 137 ★ | active |
 | 8 | [Inference Sh](https://tashan.sh/capability/plugin-inference-sh-skills-inference-sh.html) | 40 | 660 ★ | active |
 | 9 | [Peepshow](https://tashan.sh/capability/plugin-t0mtaylor-peepshow-peepshow.html) | 39 | 65 ★ | stable |
@@ -38,7 +38,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 20 | [Claude Video Vision](https://tashan.sh/capability/pkg-claude-video-vision.html) | 56 | 3k/wk | active |
 | 21 | [Raven](https://tashan.sh/capability/pkg-raven-mcp.html) | 53 | 184/wk | active |
 | 22 | [Agent Canvas](https://tashan.sh/capability/pkg-modellix-agent-canvas.html) | 42 | 276/wk | active |
-| 23 | [Rendobar](https://tashan.sh/capability/pkg-rendobar-mcp.html) | 42 | 197/wk | active |
+| 23 | [Rendobar](https://tashan.sh/capability/pkg-rendobar-mcp.html) | 41 | 197/wk | active |
 | 24 | [Image](https://tashan.sh/capability/pkg-mcp-image.html) | 69 | 3k/wk | active |
 | 25 | [Video Analyzer](https://tashan.sh/capability/pkg-mcp-video-analyzer.html) | 66 | 2k/wk | active |
 | 26 | [Runapi](https://tashan.sh/capability/pkg-runapi-ai-mcp.html) | 64 | 622/wk | active |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Gpt Image 2](https://tashan.sh/capability/pkg-runapi-ai-gpt-image-2-mcp.html) | 39 | 210/wk | active |
 | 40 | [Goldbean](https://tashan.sh/capability/pkg-goldbean-mcp.html) | 39 | 130/wk | active |
 
-Showing the top 40 of 231. The full ranked shelf is at https://tashan.sh/role/creator.html.
+Showing the top 40 of 234. The full ranked shelf is at https://tashan.sh/role/creator.html.
 
 ## What these numbers are not
 

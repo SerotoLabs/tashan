@@ -19,8 +19,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Gyoshu](https://tashan.sh/capability/plugin-yeachan-heo-my-jogyo-gyoshu.html) | 49 | 240 ★ | stable |
 | 7 | [Sciverse](https://tashan.sh/capability/plugin-opendatalab-sciverse-agent-tools-sciverse.html) | 48 | 78 ★ | active |
 | 8 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 48 | 23 ★ | active |
-| 9 | [Probabl Skills](https://tashan.sh/capability/plugin-probabl-ai-skills-probabl-skills.html) | 45 | 74 ★ | active |
-| 10 | [Openephemeris](https://tashan.sh/capability/pkg-openephemeris-mcp-server.html) | 43 | 197/wk | active |
+| 9 | [Probabl Skills](https://tashan.sh/capability/plugin-probabl-ai-skills-probabl-skills.html) | 44 | 74 ★ | active |
+| 10 | [Openephemeris](https://tashan.sh/capability/pkg-openephemeris-mcp-server.html) | 42 | 197/wk | active |
 | 11 | [Boltz](https://tashan.sh/capability/plugin-boltz-bio-boltz-api-skills-boltz.html) | 41 | 4 ★ | active |
 | 12 | [Flexcompute](https://tashan.sh/capability/plugin-flexcompute-plugin-marketplace-flexcompute.html) | 36 | 5 ★ | active |
 | 13 | [Qmt Skills](https://tashan.sh/capability/plugin-dfkai-xtquantai-qmt-skills.html) | 35 | 151 ★ | stable |
@@ -31,7 +31,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 18 | [Sap Hana Cloud Data Intelligence](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-hana-cloud-data-intelligence.html) | 42 | 1 marketplaces | — |
 | 19 | [Sap Hana Ml](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-hana-ml.html) | 42 | 1 marketplaces | — |
 | 20 | [Supply Chain Skills](https://tashan.sh/capability/plugin-kishorkukreja-awesome-supply-chain-supply-chain-skills.html) | 44 | 51 ★ | stable |
-| 21 | [K Dense AI Scientific Agent Skills](https://tashan.sh/capability/plugin-k-dense-ai-scientific-agent-skills-k-dense-ai-scientific-agent-skills.html) | 71 | 45k ★ | active |
+| 21 | [K Dense AI Scientific Agent Skills](https://tashan.sh/capability/plugin-k-dense-ai-scientific-agent-skills-k-dense-ai-scientific-agent-skills.html) | 70 | 45k ★ | active |
 | 22 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 59 | 442/wk | active |
 | 23 | [Biodata](https://tashan.sh/capability/pkg-biodata-mcp.html) | 49 | 109/wk | active |
 | 24 | [science fair audit Audit](https://tashan.sh/capability/pkg-mrfentmen-science-fair-audit-mcp.html) | 47 | 84/wk | active |

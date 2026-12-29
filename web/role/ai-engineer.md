@@ -21,7 +21,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 98 | 1.2m/wk | active |
 | 2 | [Loki Mode](https://tashan.sh/capability/pkg-loki-mode.html) | 78 | 45k/wk | active |
 | 3 | [Agent Afk](https://tashan.sh/capability/pkg-agent-afk.html) | 73 | 7k/wk | active |
-| 4 | [Genshijin](https://tashan.sh/capability/plugin-interfacex-co-jp-genshijin-genshijin.html) | 51 | 287 ★ | active |
+| 4 | [Genshijin](https://tashan.sh/capability/plugin-interfacex-co-jp-genshijin-genshijin.html) | 50 | 287 ★ | active |
 | 5 | [Reprompter](https://tashan.sh/capability/plugin-aytuncyildizli-reprompter-reprompter.html) | 48 | 111 ★ | active |
 | 6 | [Adcp Client](https://tashan.sh/capability/plugin-adcontextprotocol-adcp-client-adcp-client.html) | 44 | 18 ★ | active |
 | 7 | [Inkbox](https://tashan.sh/capability/plugin-inkbox-ai-inkbox-inkbox.html) | 43 | 33 ★ | active |
@@ -38,13 +38,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 18 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 32 | 28 ★ | active |
 | 19 | [Handler](https://tashan.sh/capability/pkg-mcp-handler.html) | 85 | 2m/wk | active |
 | 20 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 84 | 2.1m/wk | active |
-| 21 | [Use](https://tashan.sh/capability/pkg-mcp-use.html) | 84 | 48k/wk | active |
-| 22 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 76 | 34k/wk | active |
+| 21 | [Use · mcp-use](https://tashan.sh/capability/pkg-mcp-use.html) | 84 | 48k/wk | active |
+| 22 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 75 | 34k/wk | active |
 | 23 | [Keryx](https://tashan.sh/capability/pkg-keryx.html) | 70 | 4k/wk | active |
-| 24 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 68 | 62k ★ | active |
-| 25 | [Caveman](https://tashan.sh/capability/plugin-juliusbrussee-caveman-caveman.html) | 68 | 93k ★ | active |
-| 26 | [Deepeval](https://tashan.sh/capability/plugin-confident-ai-deepeval-deepeval.html) | 68 | 17k ★ | active |
-| 27 | [Atomic Agents](https://tashan.sh/capability/plugin-brainblend-ai-atomic-agents-atomic-agents.html) | 66 | 6k ★ | active |
+| 24 | [Caveman](https://tashan.sh/capability/plugin-juliusbrussee-caveman-caveman.html) | 68 | 93k ★ | active |
+| 25 | [Deepeval](https://tashan.sh/capability/plugin-confident-ai-deepeval-deepeval.html) | 68 | 17k ★ | active |
+| 26 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 67 | 62k ★ | active |
+| 27 | [Atomic Agents](https://tashan.sh/capability/plugin-brainblend-ai-atomic-agents-atomic-agents.html) | 65 | 6k ★ | active |
 | 28 | [Harness](https://tashan.sh/capability/plugin-revfactory-harness-harness.html) | 64 | 9k ★ | active |
 | 29 | [Parser](https://tashan.sh/capability/pkg-mcp-parser.html) | 61 | 3k/wk | active |
 | 30 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 56 | 426 ★ | active |
@@ -59,7 +59,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Airweave MCP Search](https://tashan.sh/capability/pkg-airweave-mcp-search.html) | 48 | 1k/wk | abandoned |
 | 40 | [Prompt Improver](https://tashan.sh/capability/plugin-severity1-claude-code-prompt-improver-prompt-improver.html) | 48 | 2k ★ | stable |
 
-Showing the top 40 of 727. The full ranked shelf is at https://tashan.sh/role/ai-engineer.html.
+Showing the top 40 of 725. The full ranked shelf is at https://tashan.sh/role/ai-engineer.html.
 
 ## What these numbers are not
 

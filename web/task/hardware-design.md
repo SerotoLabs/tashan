@@ -17,7 +17,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Cwc Makers](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-cwc-makers.html) | 46 | 2 marketplaces | — |
 | 5 | [Easyeda MCP Pro](https://tashan.sh/capability/pkg-easyeda-mcp-pro.html) | 69 | 2k/wk | active |
 | 6 | [Kicad MCP Pro](https://tashan.sh/capability/pkg-kicad-mcp-pro.html) | 71 | 3k/wk | active |
-| 7 | [Universal Netlist](https://tashan.sh/capability/pkg-intelligentelectron-universal-netlist.html) | 68 | 933/wk | active |
+| 7 | [Universal Netlist](https://tashan.sh/capability/pkg-intelligentelectron-universal-netlist.html) | 67 | 933/wk | active |
 | 8 | [Ohmstead](https://tashan.sh/capability/pkg-ohmstead.html) | 64 | 619/wk | active |
 | 9 | [Impedora Board check](https://tashan.sh/capability/pkg-impedora.html) | 64 | 604/wk | active |
 | 10 | [Consumer Electronics Research](https://tashan.sh/capability/pkg-openanysi-consumer-electronics-research-mcp.html) | 62 | 361/wk | active |

@@ -14,7 +14,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Save To Spotify](https://tashan.sh/capability/plugin-spotify-save-to-spotify-save-to-spotify.html) | 56 | 388 ★ | active |
 | 2 | [SEO Skills](https://tashan.sh/capability/plugin-seranking-seo-skills-seo-skills.html) | 46 | 100 ★ | stable |
 | 3 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 45 | 14 ★ | active |
-| 4 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 42 | 381 ★ | active |
+| 4 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 41 | 381 ★ | active |
 | 5 | [Sanity](https://tashan.sh/capability/plugin-sanity-io-agent-toolkit-sanity.html) | 53 | 168 ★ | active |
 | 6 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 48 | 137 ★ | active |
 | 7 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 44 | 238 ★ | active |
@@ -25,15 +25,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Resend](https://tashan.sh/capability/plugin-resend-resend-skills-resend.html) | 48 | 3 marketplaces | — |
 | 13 | [Botboard Biz](https://tashan.sh/capability/plugin-2389-research-claude-plugins-botboard-biz.html) | 42 | 1 marketplaces | — |
 | 14 | [Reddit](https://tashan.sh/capability/pkg-reddit-mcp-server.html) | 66 | 2k/wk | active |
-| 15 | [Socialneuron](https://tashan.sh/capability/pkg-socialneuron-mcp-server.html) | 66 | 941/wk | active |
+| 15 | [Socialneuron](https://tashan.sh/capability/pkg-socialneuron-mcp-server.html) | 65 | 941/wk | active |
 | 16 | [Postfast · peturgeorgievv-factory](https://tashan.sh/capability/pkg-postfast-mcp.html) | 39 | 103/wk | active |
 | 17 | [Opedd — Licensed Content for AI](https://tashan.sh/capability/pkg-opedd-mcp.html) | 44 | 122/wk | active |
-| 18 | [Socialclaw](https://tashan.sh/capability/pkg-socialclaw.html) | 42 | 242/wk | active |
+| 18 | [Socialclaw](https://tashan.sh/capability/pkg-socialclaw.html) | 41 | 242/wk | active |
 | 19 | [Makers Page](https://tashan.sh/capability/pkg-makers-page-mcp.html) | not scored | 0/wk | abandoned |
 | 20 | [Marketing Skills](https://tashan.sh/capability/plugin-coreyhaines31-marketingskills-marketing-skills.html) | 70 | 51k ★ | active |
 | 21 | [Feima Design](https://tashan.sh/capability/pkg-feimacode-open-design-agent-kit-mcp.html) | 70 | 3k/wk | active |
-| 22 | [Apinoa](https://tashan.sh/capability/pkg-apinoa-mcp.html) | 69 | 1k/wk | active |
-| 23 | [Posttab](https://tashan.sh/capability/pkg-posttab-mcp.html) | 67 | 1k/wk | active |
+| 22 | [Apinoa](https://tashan.sh/capability/pkg-apinoa-mcp.html) | 68 | 1k/wk | active |
+| 23 | [Posttab](https://tashan.sh/capability/pkg-posttab-mcp.html) | 66 | 1k/wk | active |
 | 24 | [Bundlesocial](https://tashan.sh/capability/pkg-bundlesocial-mcp.html) | 66 | 1k/wk | active |
 | 25 | [Fetch · kazuph](https://tashan.sh/capability/pkg-kazuph-mcp-fetch.html) | 64 | 1k/wk | active |
 | 26 | [Postfast](https://tashan.sh/capability/pkg-postfast.html) | 63 | 794/wk | active |
@@ -41,8 +41,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 28 | [Transcript1](https://tashan.sh/capability/pkg-transcript1-mcp.html) | 63 | 399/wk | active |
 | 29 | [Hexmind](https://tashan.sh/capability/pkg-hexmind-mcp.html) | 61 | 713/wk | active |
 | 30 | [Dingcard](https://tashan.sh/capability/pkg-dingcard-mcp.html) | 61 | 584/wk | active |
-| 31 | [Creator Tools](https://tashan.sh/capability/pkg-prismposter-creator-tools.html) | 61 | 369/wk | active |
-| 32 | [Socialgummy](https://tashan.sh/capability/pkg-socialgummy-mcp.html) | 60 | 759/wk | active |
+| 31 | [Socialgummy](https://tashan.sh/capability/pkg-socialgummy-mcp.html) | 60 | 759/wk | active |
+| 32 | [Creator Tools](https://tashan.sh/capability/pkg-prismposter-creator-tools.html) | 60 | 369/wk | active |
 | 33 | [Telegram Channel Messages](https://tashan.sh/capability/pkg-mambalabsdev-mcp-telegram-channel-messages.html) | 59 | 420/wk | active |
 | 34 | [Aaron Marketing](https://tashan.sh/capability/plugin-aaron-he-zhu-aaron-marketing-skills-aaron-marketing.html) | 53 | 3k ★ | active |
 | 35 | [Ocoya Com](https://tashan.sh/capability/pkg-ocoya-com-mcp.html) | 52 | 151/wk | active |

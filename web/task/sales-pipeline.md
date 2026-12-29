@@ -20,23 +20,23 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Lusha](https://tashan.sh/capability/plugin-lusha-oss-lusha-mcp-plugin-lusha.html) | 39 | 3 ★ | active |
 | 8 | [Hubspot Admin](https://tashan.sh/capability/plugin-tomgranot-hubspot-admin-skills-hubspot-admin.html) | 38 | 56 ★ | active |
 | 9 | [Monday CRM](https://tashan.sh/capability/plugin-mondaycom-mcp-monday-crm.html) | 56 | 417 ★ | active |
-| 10 | [Boondmanager](https://tashan.sh/capability/pkg-boondmanager-mcp-server.html) | 47 | 152/wk | active |
+| 10 | [Boondmanager](https://tashan.sh/capability/pkg-boondmanager-mcp-server.html) | 46 | 152/wk | active |
 | 11 | [Leadbay](https://tashan.sh/capability/pkg-leadbay-mcp.html) | 56 | 535/wk | active |
 | 12 | [Nevent](https://tashan.sh/capability/pkg-mcp-nevent.html) | 39 | 210/wk | active |
-| 13 | [Cargo](https://tashan.sh/capability/pkg-cargo-ai-cli.html) | 79 | 207k/wk | active |
-| 14 | [Conduyt CRM](https://tashan.sh/capability/pkg-conduyt-mcp.html) | 70 | 2k/wk | active |
+| 13 | [Cargo](https://tashan.sh/capability/pkg-cargo-ai-cli.html) | 78 | 207k/wk | active |
+| 14 | [Conduyt CRM](https://tashan.sh/capability/pkg-conduyt-mcp.html) | 71 | 3k/wk | active |
 | 15 | [Plugforms](https://tashan.sh/capability/pkg-plugforms-mcp.html) | 60 | 726/wk | active |
 | 16 | [Ballast](https://tashan.sh/capability/pkg-useballast-mcp.html) | 60 | 594/wk | active |
 | 17 | [Hnbcrm](https://tashan.sh/capability/pkg-hnbcrm-mcp.html) | 58 | 348/wk | active |
 | 18 | [Revnu](https://tashan.sh/capability/pkg-revnu-cli.html) | 58 | 303/wk | active |
-| 19 | [PipeDM - Ban-Safe Social DM CRM & 24/7 AI Draft Queue](https://tashan.sh/capability/pkg-pipedm-mcp.html) | 57 | 334/wk | active |
+| 19 | [PipeDM - Ban-Safe Social DM CRM & 24/7 AI Draft Queue](https://tashan.sh/capability/pkg-pipedm-mcp.html) | 56 | 334/wk | active |
 | 20 | [GhostPaw Affinity](https://tashan.sh/capability/pkg-ghostpaw-affinity.html) | 56 | 228/wk | active |
 | 21 | [Alter HubSpot CRM](https://tashan.sh/capability/pkg-alter-ai-hubspot-mcp.html) | 54 | 113/wk | active |
 | 22 | [Affinity](https://tashan.sh/capability/pkg-alludium-affinity-mcp-server.html) | 52 | 364/wk | active |
 | 23 | [Lagueco](https://tashan.sh/capability/pkg-altiusanalytics-lagueco-mcp.html) | 51 | 129/wk | active |
 | 24 | [Crmincloud](https://tashan.sh/capability/pkg-memori-ai-mcp-crmincloud.html) | 49 | 374/wk | active |
-| 25 | [Opstoolkit](https://tashan.sh/capability/pkg-opstoolkit-mcp.html) | 49 | 85/wk | active |
-| 26 | [Skills · vruum](https://tashan.sh/capability/pkg-vruum-skills.html) | 48 | 284/wk | active |
+| 25 | [Skills · vruum](https://tashan.sh/capability/pkg-vruum-skills.html) | 48 | 284/wk | active |
+| 26 | [Opstoolkit](https://tashan.sh/capability/pkg-opstoolkit-mcp.html) | 48 | 85/wk | active |
 | 27 | [sales tax tracker Tracker](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-tracker-mcp.html) | 46 | 71/wk | active |
 | 28 | [sales tax audit Audit](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-audit-mcp.html) | 46 | 68/wk | active |
 | 29 | [sales tax guide Guide](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-guide-mcp.html) | 46 | 65/wk | active |
@@ -44,7 +44,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 31 | [Gambot WhatsApp Business API](https://tashan.sh/capability/pkg-gambot-mcp.html) | 43 | 236/wk | active |
 | 32 | [Free AI Ops](https://tashan.sh/capability/pkg-miraigent-free-ai-ops-mcp.html) | 42 | 115/wk | active |
 | 33 | [Luca](https://tashan.sh/capability/pkg-setluca-mcp.html) | 41 | 346/wk | active |
-| 34 | [Holded](https://tashan.sh/capability/pkg-t4dhg-mcp-holded.html) | 41 | 156/wk | active |
+| 34 | [Holded](https://tashan.sh/capability/pkg-t4dhg-mcp-holded.html) | 40 | 156/wk | active |
 | 35 | [Outbound Infrastructure Fingerprint](https://tashan.sh/capability/pkg-mambalabsdev-mcp-outbound-infrastructure-fingerprint.html) | 39 | 341/wk | active |
 | 36 | [Salesforce Cloud](https://tashan.sh/capability/pkg-aaronsb-salesforce-cloud-mcp.html) | 39 | 60/wk | active |
 | 37 | [Misarreach](https://tashan.sh/capability/pkg-misarreach-mcp.html) | 39 | 44/wk | active |

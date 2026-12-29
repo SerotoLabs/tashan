@@ -19,7 +19,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 66 | 54k ★ | active |
 | 7 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 46 | 18 ★ | active |
 | 8 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 44 | 256/wk | active |
-| 9 | [Eurostat](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 42 | 214/wk | active |
+| 9 | [Eurostat · cyanheads](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 41 | 214/wk | active |
 | 10 | [Llamaventures](https://tashan.sh/capability/pkg-llamaventures-cli.html) | 41 | 125/wk | active |
 | 11 | [Sui Analytics](https://tashan.sh/capability/pkg-sui-analytics-mcp.html) | 40 | 220/wk | active |
 | 12 | [Deepmiro](https://tashan.sh/capability/plugin-kakarot-dev-deepmiro-deepmiro.html) | 33 | 7 ★ | abandoned |

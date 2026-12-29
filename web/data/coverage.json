@@ -1,12 +1,12 @@
 {
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
-  "full": 1117,
+  "full": 1116,
   "grade": 3818,
-  "n": 176752,
-  "scan": 12798,
-  "score": 101810,
-  "task": 6603
+  "n": 177977,
+  "scan": 12987,
+  "score": 102386,
+  "task": 6640
  },
  "axes": [
   {
@@ -125,13 +125,23 @@
    "name": "@modelcontextprotocol/inspector"
   },
   {
-   "downloads": 645806,
+   "downloads": 646783,
    "id": "pkg:@copilotkit/aimock",
    "kind": "npm",
    "missing": [
     "grade"
    ],
    "name": "@copilotkit/aimock"
+  },
+  {
+   "downloads": 612733,
+   "id": "pkg:@swmansion/argent",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@swmansion/argent"
   },
   {
    "downloads": 456391,
@@ -188,16 +198,6 @@
    "name": "@raishin/vanguard-frontier-agentic"
   },
   {
-   "downloads": 264285,
-   "id": "pkg:@swmansion/argent",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@swmansion/argent"
-  },
-  {
    "downloads": 243328,
    "id": "pkg:@sentry/mcp-server",
    "kind": "npm",
@@ -227,6 +227,15 @@
    "name": "azure"
   },
   {
+   "downloads": 225380,
+   "id": "pkg:instar",
+   "kind": "npm",
+   "missing": [
+    "task"
+   ],
+   "name": "instar"
+  },
+  {
    "downloads": 207023,
    "id": "pkg:@cargo-ai/cli",
    "kind": "npm",
@@ -243,6 +252,15 @@
     "grade"
    ],
    "name": "repomix"
+  },
+  {
+   "downloads": 189290,
+   "id": "pkg:momentic",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "momentic-web"
   },
   {
    "downloads": 185550,
@@ -378,6 +396,16 @@
    "name": "nx-mcp"
   },
   {
+   "downloads": 105768,
+   "id": "pkg:@softeria/ms-365-mcp-server",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@softeria/ms-365-mcp-server"
+  },
+  {
    "downloads": 100667,
    "id": "pkg:@capgo/cli",
    "kind": "npm",
@@ -386,41 +414,12 @@
     "task"
    ],
    "name": "cli"
-  },
-  {
-   "downloads": 100423,
-   "id": "pkg:@modelcontextprotocol/server-github",
-   "kind": "npm",
-   "missing": [
-    "score",
-    "grade"
-   ],
-   "name": "@modelcontextprotocol/server-github"
-  },
-  {
-   "downloads": 93417,
-   "id": "pkg:@shopify/dev-mcp",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@shopify/dev-mcp"
-  },
-  {
-   "downloads": 92963,
-   "id": "pkg:agentic-flow",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "agentic-flow"
   }
  ],
  "tiers": {
   "top100": {
-   "full": 37,
-   "grade": 42,
+   "full": 36,
+   "grade": 41,
    "n": 100,
    "scan": 100,
    "score": 96,
@@ -428,11 +427,11 @@
   },
   "top1000": {
    "full": 191,
-   "grade": 243,
+   "grade": 242,
    "n": 1000,
    "scan": 1000,
    "score": 967,
-   "task": 507
+   "task": 510
   }
  }
 }

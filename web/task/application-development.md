@@ -25,8 +25,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Nanostack](https://tashan.sh/capability/plugin-garagon-nanostack-nanostack.html) | 36 | 204 ★ | stable |
 | 13 | [Dominion Flow](https://tashan.sh/capability/plugin-thierryn-fire-flow-dominion-flow.html) | 33 | 77 ★ | stable |
 | 14 | [Zoom Plugin](https://tashan.sh/capability/plugin-zoom-zoom-plugin-zoom-plugin.html) | 31 | 5 ★ | active |
-| 15 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 82 | 63k/wk | active |
-| 16 | [GraphQL Enhanced](https://tashan.sh/capability/pkg-letoribo-mcp-graphql-enhanced.html) | 77 | 62k/wk | active |
+| 15 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 81 | 63k/wk | active |
+| 16 | [GraphQL Enhanced](https://tashan.sh/capability/pkg-letoribo-mcp-graphql-enhanced.html) | 76 | 35k/wk | active |
 | 17 | [Mdk](https://tashan.sh/capability/pkg-sap-mdk-mcp-server.html) | 71 | 5k/wk | active |
 | 18 | [Ponytail](https://tashan.sh/capability/plugin-dietrichgebert-ponytail-ponytail.html) | 69 | 90k ★ | active |
 | 19 | [Expo](https://tashan.sh/capability/plugin-expo-skills-expo.html) | 64 | 2k ★ | active |
@@ -40,15 +40,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 27 | [Godot Prompter](https://tashan.sh/capability/plugin-jame581-godotprompter-godot-prompter.html) | 53 | 485 ★ | active |
 | 28 | [Apollo Skills](https://tashan.sh/capability/plugin-apollographql-skills-apollo-skills.html) | 52 | 100 ★ | active |
 | 29 | [Laravel API Tool Kit](https://tashan.sh/capability/plugin-ahmedesa-laravel-api-tool-kit-laravel-api-tool-kit.html) | 52 | 532 ★ | stable |
-| 30 | [Auth0](https://tashan.sh/capability/plugin-auth0-agent-skills-auth0.html) | 50 | 40 ★ | active |
+| 30 | [Auth0](https://tashan.sh/capability/plugin-auth0-agent-skills-auth0.html) | 49 | 40 ★ | active |
 | 31 | [Quarkus Agent](https://tashan.sh/capability/plugin-quarkusio-quarkus-agent-mcp-quarkus-agent.html) | 48 | 45 ★ | active |
 | 32 | [Workos](https://tashan.sh/capability/plugin-workos-skills-workos.html) | 48 | 43 ★ | active |
-| 33 | [Twilio Developer Kit](https://tashan.sh/capability/plugin-twilio-ai-twilio-developer-kit.html) | 47 | 26 ★ | active |
-| 34 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 47 | 22 ★ | active |
-| 35 | [Mercadopago](https://tashan.sh/capability/plugin-mercadopago-mercadopago-claude-marketplace-mercadopago.html) | 47 | 24 ★ | active |
-| 36 | [Postman · postman-devrel](https://tashan.sh/capability/plugin-postman-devrel-postman-claude-code-plugin-postman.html) | 47 | 34 ★ | active |
-| 37 | [Insforge · insforge](https://tashan.sh/capability/plugin-insforge-insforge-skills-insforge.html) | 46 | 33 ★ | active |
-| 38 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 46 | 167 ★ | active |
+| 33 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 48 | 167 ★ | stable |
+| 34 | [Twilio Developer Kit](https://tashan.sh/capability/plugin-twilio-ai-twilio-developer-kit.html) | 47 | 26 ★ | active |
+| 35 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 47 | 22 ★ | active |
+| 36 | [Mercadopago](https://tashan.sh/capability/plugin-mercadopago-mercadopago-claude-marketplace-mercadopago.html) | 47 | 24 ★ | active |
+| 37 | [Postman · postman-devrel](https://tashan.sh/capability/plugin-postman-devrel-postman-claude-code-plugin-postman.html) | 47 | 34 ★ | active |
+| 38 | [Insforge · insforge](https://tashan.sh/capability/plugin-insforge-insforge-skills-insforge.html) | 46 | 33 ★ | active |
 | 39 | [Salesforce Metadata](https://tashan.sh/capability/pkg-salesforce-metadata-mcp.html) | 46 | 274/wk | active |
 | 40 | [Harness Kit](https://tashan.sh/capability/plugin-romabeckman-harness-kit-harness-kit.html) | 45 | 25 ★ | active |
 

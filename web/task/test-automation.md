@@ -14,8 +14,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [MCP Appium - Mobile Development and Automation Server](https://tashan.sh/capability/pkg-appium-mcp.html) | 84 | 36k/wk | active |
 | 2 | [Ios Simulator](https://tashan.sh/capability/pkg-ios-simulator-mcp.html) | 67 | 5k/wk | active |
 | 3 | [Adcp Client](https://tashan.sh/capability/plugin-adcontextprotocol-adcp-client-adcp-client.html) | 44 | 18 ★ | active |
-| 4 | [Playwright](https://tashan.sh/capability/pkg-at-playwright-mcp.html) | 85 | 13.1m/wk | active |
-| 5 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 82 | 63k/wk | active |
+| 4 | [Playwright](https://tashan.sh/capability/pkg-at-playwright-mcp.html) | 84 | 13.1m/wk | active |
+| 5 | [Mobile](https://tashan.sh/capability/pkg-mobilenext-mobile-mcp.html) | 81 | 63k/wk | active |
 | 6 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 80 | 15k/wk | active |
 | 7 | [Postman](https://tashan.sh/capability/pkg-postman-postman-mcp-server.html) | 73 | 6k/wk | active |
 | 8 | [Superpowers](https://tashan.sh/capability/plugin-obra-superpowers-superpowers.html) | 71 | 269k ★ | active |
@@ -33,11 +33,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 20 | [Dx Aem](https://tashan.sh/capability/plugin-easingthemes-dx-aem-flow-dx-aem.html) | 40 | 6 ★ | active |
 | 21 | [Testing · kobiton](https://tashan.sh/capability/plugin-kobiton-automate-testing.html) | 39 | 12 ★ | active |
 | 22 | [AI Craftsman Superpowers](https://tashan.sh/capability/plugin-buldee-ai-craftsman-superpowers-ai-craftsman-superpowers.html) | 38 | 35 ★ | active |
-| 23 | [Groundwork](https://tashan.sh/capability/plugin-etr-groundwork-groundwork.html) | 38 | 41 ★ | active |
+| 23 | [Groundwork](https://tashan.sh/capability/plugin-etr-groundwork-groundwork.html) | 37 | 41 ★ | active |
 | 24 | [Tailtest](https://tashan.sh/capability/plugin-avansaber-tailtest-tailtest.html) | 33 | 9 ★ | stable |
 | 25 | [Super Ralph](https://tashan.sh/capability/plugin-aezizhu-super-ralph-super-ralph.html) | 32 | 9 ★ | active |
-| 26 | [Three Pillars](https://tashan.sh/capability/plugin-curtisthe-three-pillars-plugin-three-pillars.html) | 32 | 4 ★ | active |
-| 27 | [Axe](https://tashan.sh/capability/pkg-axe-mcp-server.html) | 77 | 36k/wk | active |
+| 26 | [Three Pillars](https://tashan.sh/capability/plugin-curtisthe-three-pillars-plugin-three-pillars.html) | 31 | 4 ★ | active |
+| 27 | [Axe](https://tashan.sh/capability/pkg-axe-mcp-server.html) | 76 | 40k/wk | active |
 | 28 | [Playwright Pro](https://tashan.sh/capability/plugin-alirezarezvani-claude-skills-playwright-pro.html) | 64 | 23k ★ | active |
 | 29 | [Fastpilot](https://tashan.sh/capability/pkg-fastpilot.html) | 62 | 698/wk | active |
 | 30 | [Aldc Spec Tdd Development Framework For Al](https://tashan.sh/capability/plugin-javiarmesto-aldc-al-development-collection-aldc-spec-tdd-development-framework-for-al.html) | 45 | 96 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Dotnet Skills](https://tashan.sh/capability/plugin-aaronontheweb-dotnet-skills-dotnet-skills.html) | 52 | 1k ★ | active |
 | 40 | [Cypress · cypress-io](https://tashan.sh/capability/plugin-cypress-io-ai-toolkit-cypress.html) | 42 | 37 ★ | active |
 
-Showing the top 40 of 135. The full ranked shelf is at https://tashan.sh/task/test-automation.html.
+Showing the top 40 of 136. The full ranked shelf is at https://tashan.sh/task/test-automation.html.
 
 ## What these numbers are not
 

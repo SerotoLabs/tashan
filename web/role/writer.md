@@ -9,7 +9,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 ## The short answer
 
-- **Document production** — [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) · tashan score 71
+- **Document production** — [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) · tashan score 70
 - **Technical documentation** — [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) · tashan score 98
 
 ## Ranked
@@ -22,18 +22,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Codedna](https://tashan.sh/capability/plugin-larens94-codedna-codedna.html) | 47 | 143 ★ | active |
 | 5 | [SEO Skills](https://tashan.sh/capability/plugin-seranking-seo-skills-seo-skills.html) | 46 | 100 ★ | stable |
 | 6 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 45 | 14 ★ | active |
-| 7 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 42 | 381 ★ | active |
+| 7 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 41 | 381 ★ | active |
 | 8 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 41 | 32 ★ | active |
 | 9 | [Ru Text](https://tashan.sh/capability/plugin-talkstream-ru-text-ru-text.html) | 38 | 169 ★ | active |
 | 10 | [Natural Japanese](https://tashan.sh/capability/plugin-coji-natural-japanese-natural-japanese.html) | 35 | 123 ★ | active |
-| 11 | [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) | 71 | 2k/wk | active |
+| 11 | [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) | 70 | 2k/wk | active |
 | 12 | [Docusaurus Plugin](https://tashan.sh/capability/pkg-docusaurus-plugin-mcp-server.html) | 68 | 9k/wk | active |
 | 13 | [Imqueue](https://tashan.sh/capability/pkg-imqueue-mcp.html) | 54 | 315/wk | active |
 | 14 | [Sanity](https://tashan.sh/capability/plugin-sanity-io-agent-toolkit-sanity.html) | 53 | 168 ★ | active |
 | 15 | [Claude Blog](https://tashan.sh/capability/plugin-agricidaniel-claude-blog-claude-blog.html) | 49 | 1k ★ | active |
 | 16 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 48 | 137 ★ | active |
-| 17 | [Gogcli MCP Sheets](https://tashan.sh/capability/pkg-gogcli-mcp-sheets.html) | 47 | 212/wk | active |
-| 18 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 46 | 167 ★ | active |
+| 17 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 48 | 167 ★ | stable |
+| 18 | [Gogcli MCP Sheets](https://tashan.sh/capability/pkg-gogcli-mcp-sheets.html) | 47 | 212/wk | active |
 | 19 | [Officecli](https://tashan.sh/capability/plugin-officecli-officecli-skills-officecli.html) | 45 | 72 ★ | stable |
 | 20 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 44 | 238 ★ | active |
 | 21 | [Vibe Replay](https://tashan.sh/capability/plugin-tuo-lei-vibe-replay-vibe-replay.html) | 42 | 33 ★ | active |
@@ -53,11 +53,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Kroki Diagrams](https://tashan.sh/capability/plugin-smoldrago-kroki-diagrams-kroki-diagrams.html) | 26 | 5 ★ | active |
 | 36 | [Deepwiki](https://tashan.sh/capability/pkg-mcp-deepwiki.html) | not scored | 2k/wk | abandoned |
 | 37 | [Docs](https://tashan.sh/capability/pkg-mastra-mcp-docs-server.html) | 85 | 117k/wk | active |
-| 38 | [Fallow](https://tashan.sh/capability/pkg-fallow.html) | 79 | 3.2m/wk | active |
+| 38 | [Fallow](https://tashan.sh/capability/pkg-fallow.html) | 78 | 3.2m/wk | active |
 | 39 | [Repomix](https://tashan.sh/capability/pkg-repomix.html) | 74 | 194k/wk | active |
 | 40 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 73 | 8k/wk | active |
 
-Showing the top 40 of 243. The full ranked shelf is at https://tashan.sh/role/writer.html.
+Showing the top 40 of 245. The full ranked shelf is at https://tashan.sh/role/writer.html.
 
 ## What these numbers are not
 

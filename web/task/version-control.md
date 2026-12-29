@@ -30,13 +30,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Avcs](https://tashan.sh/capability/pkg-izagood-avcs.html) | 48 | 389/wk | active |
 | 18 | [Komnet](https://tashan.sh/capability/pkg-komnet.html) | 48 | 347/wk | active |
 | 19 | [Gitwand](https://tashan.sh/capability/pkg-gitwand-mcp.html) | 48 | 214/wk | active |
-| 20 | [Git Reflog Archaeologist](https://tashan.sh/capability/pkg-git-reflog-archaeologist-mcp.html) | 44 | 267/wk | active |
-| 21 | [Git History](https://tashan.sh/capability/pkg-mcp-server-git-history.html) | 43 | 67/wk | active |
-| 22 | [General](https://tashan.sh/capability/plugin-kingstinct-github-general.html) | 42 | 1 marketplaces | — |
-| 23 | [Dryrun Pr Review](https://tashan.sh/capability/plugin-dryrunsecurity-external-plugin-marketplace-dryrun-pr-review.html) | 42 | 1 marketplaces | — |
-| 24 | [Git Clean Gone](https://tashan.sh/capability/plugin-smykla-skalski-sai-git-clean-gone.html) | 42 | 1 marketplaces | — |
-| 25 | [Git Stage Hunk](https://tashan.sh/capability/plugin-smykla-skalski-sai-git-stage-hunk.html) | 42 | 1 marketplaces | — |
-| 26 | [Evidence Diff](https://tashan.sh/capability/pkg-evidence-diff-mcp.html) | 42 | 244/wk | active |
+| 20 | [Git Reflog Archaeologist](https://tashan.sh/capability/pkg-git-reflog-archaeologist-mcp.html) | 43 | 267/wk | active |
+| 21 | [General](https://tashan.sh/capability/plugin-kingstinct-github-general.html) | 42 | 1 marketplaces | — |
+| 22 | [Dryrun Pr Review](https://tashan.sh/capability/plugin-dryrunsecurity-external-plugin-marketplace-dryrun-pr-review.html) | 42 | 1 marketplaces | — |
+| 23 | [Git Clean Gone](https://tashan.sh/capability/plugin-smykla-skalski-sai-git-clean-gone.html) | 42 | 1 marketplaces | — |
+| 24 | [Git Stage Hunk](https://tashan.sh/capability/plugin-smykla-skalski-sai-git-stage-hunk.html) | 42 | 1 marketplaces | — |
+| 25 | [Evidence Diff](https://tashan.sh/capability/pkg-evidence-diff-mcp.html) | 42 | 244/wk | active |
+| 26 | [Git History](https://tashan.sh/capability/pkg-mcp-server-git-history.html) | 42 | 67/wk | active |
 | 27 | [Git Why](https://tashan.sh/capability/pkg-alliecatowo-git-why.html) | 41 | 85/wk | active |
 | 28 | [Repo Forensics · mrfentmen](https://tashan.sh/capability/pkg-repo-forensics-mcp.html) | 40 | 203/wk | active |
 | 29 | [Git · paretools](https://tashan.sh/capability/pkg-paretools-git.html) | 40 | 171/wk | active |

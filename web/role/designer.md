@@ -24,18 +24,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Webmotion](https://tashan.sh/capability/plugin-superhq-ai-webmotion-webmotion.html) | 37 | 5 ★ | active |
 | 5 | [Sanzaru](https://tashan.sh/capability/plugin-tjc-lp-sanzaru-sanzaru.html) | 27 | 6 ★ | active |
 | 6 | [Shadcn UI](https://tashan.sh/capability/pkg-jpisnice-shadcn-ui-mcp-server.html) | 75 | 10k/wk | active |
-| 7 | [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) | 71 | 2k/wk | active |
+| 7 | [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) | 70 | 2k/wk | active |
 | 8 | [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) | 69 | 51k ★ | active |
-| 9 | [Touchdesigner](https://tashan.sh/capability/pkg-touchdesigner-mcp-server.html) | 69 | 3k/wk | active |
+| 9 | [Touchdesigner](https://tashan.sh/capability/pkg-touchdesigner-mcp-server.html) | 68 | 3k/wk | active |
 | 10 | [Frog](https://tashan.sh/capability/pkg-frog.html) | 66 | 30k/wk | active |
 | 11 | [Figma](https://tashan.sh/capability/plugin-figma-mcp-server-guide-figma.html) | 61 | 2k ★ | active |
 | 12 | [Cookiy](https://tashan.sh/capability/plugin-cookiy-ai-user-research-skill-cookiy.html) | 55 | 1k ★ | active |
 | 13 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 48 | 137 ★ | active |
-| 14 | [Canva](https://tashan.sh/capability/plugin-canva-sdks-canva-skills-canva.html) | 47 | 53 ★ | active |
+| 14 | [Canva](https://tashan.sh/capability/plugin-canva-sdks-canva-skills-canva.html) | 46 | 53 ★ | active |
 | 15 | [Microcharts](https://tashan.sh/capability/pkg-microcharts-mcp.html) | 44 | 315/wk | active |
 | 16 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 43 | 28 ★ | active |
-| 17 | [Naksha Studio](https://tashan.sh/capability/plugin-adityaraj0421-naksha-studio-naksha-studio.html) | 42 | 302 ★ | active |
-| 18 | [Bridge Ds](https://tashan.sh/capability/plugin-noemuch-bridge-bridge-ds.html) | 41 | 155 ★ | stable |
+| 17 | [Bridge Ds](https://tashan.sh/capability/plugin-noemuch-bridge-bridge-ds.html) | 41 | 155 ★ | stable |
+| 18 | [Naksha Studio](https://tashan.sh/capability/plugin-adityaraj0421-naksha-studio-naksha-studio.html) | 41 | 302 ★ | active |
 | 19 | [Openhop](https://tashan.sh/capability/plugin-naorsabag-openhop-openhop.html) | 40 | 40 ★ | active |
 | 20 | [Inference Sh](https://tashan.sh/capability/plugin-inference-sh-skills-inference-sh.html) | 40 | 660 ★ | active |
 | 21 | [Pencil Dev Skill](https://tashan.sh/capability/plugin-nisus74-pencil-skill-pencil-dev-skill.html) | 38 | 15 ★ | active |
@@ -55,11 +55,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Playground](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-playground.html) | 46 | 2 marketplaces | — |
 | 36 | [Css Development](https://tashan.sh/capability/plugin-2389-research-claude-plugins-css-development.html) | 42 | 1 marketplaces | — |
 | 37 | [Quickdesign](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-quickdesign.html) | 42 | 1 marketplaces | — |
-| 38 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 38 | 9 ★ | active |
-| 39 | [Brand Guidelines](https://tashan.sh/capability/skill-anthropics-brand-guidelines.html) | not scored | 4 repos | active |
-| 40 | [Pm Skills](https://tashan.sh/capability/plugin-product-on-purpose-pm-skills-pm-skills.html) | 54 | 504 ★ | active |
+| 38 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 37 | 9 ★ | active |
+| 39 | [Pm Skills](https://tashan.sh/capability/plugin-product-on-purpose-pm-skills-pm-skills.html) | 54 | 504 ★ | active |
+| 40 | [Magicpath](https://tashan.sh/capability/plugin-magicpathai-agent-skills-magicpath.html) | 45 | 84 ★ | active |
 
-Showing the top 40 of 220. The full ranked shelf is at https://tashan.sh/role/designer.html.
+Showing the top 40 of 216. The full ranked shelf is at https://tashan.sh/role/designer.html.
 
 ## What these numbers are not
 

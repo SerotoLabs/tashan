@@ -24,7 +24,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 47 | 22 ★ | active |
 | 12 | [Armorclaude](https://tashan.sh/capability/plugin-armoriq-armorclaude-armorclaude.html) | 46 | 44 ★ | active |
 | 13 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 43 | 21 ★ | active |
-| 14 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 43 | 27 ★ | active |
+| 14 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 42 | 27 ★ | active |
 | 15 | [Nist Nvd](https://tashan.sh/capability/pkg-cyanheads-nist-nvd-mcp-server.html) | 42 | 139/wk | active |
 | 16 | [Malchela](https://tashan.sh/capability/plugin-dwmetz-malchela-malchela.html) | 41 | 114 ★ | active |
 | 17 | [Descope Skills](https://tashan.sh/capability/plugin-descope-skills-descope-skills.html) | 38 | 12 ★ | active |
@@ -48,11 +48,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Semgrep](https://tashan.sh/capability/plugin-semgrep-mcp-marketplace-semgrep.html) | 43 | 10 ★ | active |
 | 36 | [Openzeppelin Skills](https://tashan.sh/capability/plugin-openzeppelin-openzeppelin-skills-openzeppelin-skills.html) | 42 | 202 ★ | active |
 | 37 | [Wooyun Legacy](https://tashan.sh/capability/plugin-tanweai-wooyun-legacy-wooyun-legacy.html) | not scored | 2k ★ | abandoned |
-| 38 | [Nsauditor AI](https://tashan.sh/capability/pkg-nsauditor-ai.html) | 67 | 1k/wk | active |
+| 38 | [Nsauditor AI](https://tashan.sh/capability/pkg-nsauditor-ai.html) | 66 | 1k/wk | active |
 | 39 | [Observatory](https://tashan.sh/capability/pkg-kryptosai-mcp-observatory.html) | 47 | 335/wk | active |
 | 40 | [Guardvibe](https://tashan.sh/capability/pkg-guardvibe.html) | 42 | 251/wk | active |
 
-Showing the top 40 of 125. The full ranked shelf is at https://tashan.sh/task/security-review.html.
+Showing the top 40 of 129. The full ranked shelf is at https://tashan.sh/task/security-review.html.
 
 ## What these numbers are not
 

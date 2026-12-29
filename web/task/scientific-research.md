@@ -16,13 +16,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Sciagent Skills](https://tashan.sh/capability/plugin-jaechang-hits-sciagent-skills-sciagent-skills.html) | 50 | 284 ★ | active |
 | 4 | [Gyoshu](https://tashan.sh/capability/plugin-yeachan-heo-my-jogyo-gyoshu.html) | 49 | 240 ★ | stable |
 | 5 | [Sciverse](https://tashan.sh/capability/plugin-opendatalab-sciverse-agent-tools-sciverse.html) | 48 | 78 ★ | active |
-| 6 | [Openephemeris](https://tashan.sh/capability/pkg-openephemeris-mcp-server.html) | 43 | 197/wk | active |
+| 6 | [Openephemeris](https://tashan.sh/capability/pkg-openephemeris-mcp-server.html) | 42 | 197/wk | active |
 | 7 | [Boltz](https://tashan.sh/capability/plugin-boltz-bio-boltz-api-skills-boltz.html) | 41 | 4 ★ | active |
 | 8 | [Flexcompute](https://tashan.sh/capability/plugin-flexcompute-plugin-marketplace-flexcompute.html) | 36 | 5 ★ | active |
 | 9 | [Research Co Pilot](https://tashan.sh/capability/plugin-marazii-research-co-pilot-research-co-pilot.html) | 33 | 5 ★ | abandoned |
 | 10 | [Nnsight](https://tashan.sh/capability/plugin-ndif-team-skills-nnsight.html) | 32 | 9 ★ | active |
 | 11 | [Math Olympiad](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-math-olympiad.html) | 46 | 2 marketplaces | — |
-| 12 | [K Dense AI Scientific Agent Skills](https://tashan.sh/capability/plugin-k-dense-ai-scientific-agent-skills-k-dense-ai-scientific-agent-skills.html) | 71 | 45k ★ | active |
+| 12 | [K Dense AI Scientific Agent Skills](https://tashan.sh/capability/plugin-k-dense-ai-scientific-agent-skills-k-dense-ai-scientific-agent-skills.html) | 70 | 45k ★ | active |
 | 13 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 59 | 442/wk | active |
 | 14 | [Biodata](https://tashan.sh/capability/pkg-biodata-mcp.html) | 49 | 109/wk | active |
 | 15 | [science fair audit Audit](https://tashan.sh/capability/pkg-mrfentmen-science-fair-audit-mcp.html) | 47 | 84/wk | active |

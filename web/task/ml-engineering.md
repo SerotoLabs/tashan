@@ -26,7 +26,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 13 | [Grim](https://tashan.sh/capability/pkg-grim-mcp.html) | 44 | 120/wk | active |
 | 14 | [Inference](https://tashan.sh/capability/pkg-bsvkey-inference-mcp.html) | 42 | 173/wk | active |
 | 15 | [Neurarch](https://tashan.sh/capability/pkg-neurarch-mcp.html) | 41 | 94/wk | active |
-| 16 | [Ultralytics Platform](https://tashan.sh/capability/pkg-ultralytics-mcp.html) | 41 | 37/wk | active |
+| 16 | [Ultralytics Platform](https://tashan.sh/capability/pkg-ultralytics-mcp.html) | 40 | 37/wk | active |
 | 17 | [Overfit](https://tashan.sh/capability/plugin-devonbike-overfit-overfit.html) | 35 | 15 ★ | active |
 
 ## What these numbers are not

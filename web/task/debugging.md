@@ -35,9 +35,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 22 | [G9browseragent](https://tashan.sh/capability/pkg-g9browseragent.html) | 56 | 377/wk | active |
 | 23 | [Source Map Debugger](https://tashan.sh/capability/pkg-srcmap-mcp.html) | 53 | 328/wk | active |
 | 24 | [Metro](https://tashan.sh/capability/pkg-metro-mcp.html) | 47 | 338/wk | active |
-| 25 | [Dev Error Explainers](https://tashan.sh/capability/pkg-dev-error-explainers.html) | 46 | 103/wk | active |
-| 26 | [Zotero Dev](https://tashan.sh/capability/pkg-introfini-mcp-server-zotero-dev.html) | 43 | 300/wk | active |
-| 27 | [Service Mesh Debug](https://tashan.sh/capability/plugin-smykla-skalski-sai-service-mesh-debug.html) | 42 | 1 marketplaces | — |
+| 25 | [Dev Error Explainers](https://tashan.sh/capability/pkg-dev-error-explainers.html) | 45 | 103/wk | active |
+| 26 | [Service Mesh Debug](https://tashan.sh/capability/plugin-smykla-skalski-sai-service-mesh-debug.html) | 42 | 1 marketplaces | — |
+| 27 | [Zotero Dev](https://tashan.sh/capability/pkg-introfini-mcp-server-zotero-dev.html) | 42 | 300/wk | active |
 | 28 | [Cdp Tools](https://tashan.sh/capability/pkg-cdp-tools-mcp.html) | not scored | 188/wk | abandoned |
 
 ## What these numbers are not

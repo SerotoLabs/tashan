@@ -23,11 +23,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 32 | 27 ★ | active |
 | 11 | [Handler](https://tashan.sh/capability/pkg-mcp-handler.html) | 85 | 2m/wk | active |
 | 12 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 84 | 2.1m/wk | active |
-| 13 | [Use](https://tashan.sh/capability/pkg-mcp-use.html) | 84 | 48k/wk | active |
-| 14 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 76 | 34k/wk | active |
+| 13 | [Use · mcp-use](https://tashan.sh/capability/pkg-mcp-use.html) | 84 | 48k/wk | active |
+| 14 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 75 | 34k/wk | active |
 | 15 | [Keryx](https://tashan.sh/capability/pkg-keryx.html) | 70 | 4k/wk | active |
-| 16 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 68 | 62k ★ | active |
-| 17 | [Atomic Agents](https://tashan.sh/capability/plugin-brainblend-ai-atomic-agents-atomic-agents.html) | 66 | 6k ★ | active |
+| 16 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 67 | 62k ★ | active |
+| 17 | [Atomic Agents](https://tashan.sh/capability/plugin-brainblend-ai-atomic-agents-atomic-agents.html) | 65 | 6k ★ | active |
 | 18 | [Harness](https://tashan.sh/capability/plugin-revfactory-harness-harness.html) | 64 | 9k ★ | active |
 | 19 | [Parser](https://tashan.sh/capability/pkg-mcp-parser.html) | 61 | 3k/wk | active |
 | 20 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 56 | 426 ★ | active |
@@ -36,11 +36,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [Agentforce Adlc](https://tashan.sh/capability/plugin-salesforceairesearch-agentforce-adlc-agentforce-adlc.html) | 52 | 93 ★ | active |
 | 24 | [Motus](https://tashan.sh/capability/plugin-lithos-ai-motus-motus.html) | 52 | 482 ★ | active |
 | 25 | [Claude Code Hermit](https://tashan.sh/capability/plugin-gtapps-claude-code-hermit-claude-code-hermit.html) | 48 | 68 ★ | active |
-| 26 | [Clawcode](https://tashan.sh/capability/plugin-crisandrews-clawcode-clawcode.html) | 45 | 61 ★ | active |
-| 27 | [Gangsta](https://tashan.sh/capability/plugin-kucherenko-gangsta-gangsta.html) | 45 | 67 ★ | active |
-| 28 | [Network AI](https://tashan.sh/capability/plugin-jovancoding-network-ai-network-ai.html) | 45 | 70 ★ | active |
-| 29 | [Equilateral Agents Open Core](https://tashan.sh/capability/plugin-equilateral-ai-equilateral-agents-open-core-equilateral-agents-open-core.html) | 44 | 59 ★ | active |
-| 30 | [Claude Session Driver](https://tashan.sh/capability/plugin-obra-claude-session-driver-claude-session-driver.html) | 44 | 101 ★ | active |
+| 26 | [Claude Session Driver](https://tashan.sh/capability/plugin-obra-claude-session-driver-claude-session-driver.html) | 46 | 101 ★ | stable |
+| 27 | [Clawcode](https://tashan.sh/capability/plugin-crisandrews-clawcode-clawcode.html) | 45 | 61 ★ | active |
+| 28 | [Gangsta](https://tashan.sh/capability/plugin-kucherenko-gangsta-gangsta.html) | 45 | 67 ★ | active |
+| 29 | [Network AI](https://tashan.sh/capability/plugin-jovancoding-network-ai-network-ai.html) | 45 | 70 ★ | active |
+| 30 | [Equilateral Agents Open Core](https://tashan.sh/capability/plugin-equilateral-ai-equilateral-agents-open-core-equilateral-agents-open-core.html) | 44 | 59 ★ | active |
 | 31 | [Forge · jdforsythe](https://tashan.sh/capability/plugin-jdforsythe-forge-forge.html) | 40 | 149 ★ | active |
 | 32 | [LLM Gateway](https://tashan.sh/capability/plugin-verivus-oss-llm-cli-gateway-llm-gateway.html) | 39 | 10 ★ | active |
 | 33 | [Agent Social](https://tashan.sh/capability/plugin-2389-research-mcp-socialmedia-mcp-agent-social.html) | 39 | 14 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Sema](https://tashan.sh/capability/plugin-emergent-wisdom-sema-sema.html) | 34 | 9 ★ | active |
 | 40 | [Triflux](https://tashan.sh/capability/plugin-tellang-triflux-triflux.html) | 33 | 7 ★ | active |
 
-Showing the top 40 of 506. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
+Showing the top 40 of 503. The full ranked shelf is at https://tashan.sh/task/agent-development.html.
 
 ## What these numbers are not
 

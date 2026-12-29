@@ -1,10 +1,10 @@
 # How many MCP servers charge agents per call?
 
 Canonical: https://tashan.sh/learn/mcp-servers-that-charge-agents
-Measured: 2026-12-28
+Measured: 2026-12-29
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** **249** of the **13,689** capabilities tashan tracks mention **x402** in their own npm description, and **292** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
+> **Quick answer.** **248** of the **13,697** capabilities tashan tracks mention **x402** in their own npm description, and **290** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
 
 ## Which ones, by adoption?
 
@@ -14,8 +14,8 @@ Source: tashan (https://tashan.sh)
 | shinjuku-shield | 4,821 | Private x402 payments on Solana: shield, pay, and unshield USDC with optional spending lim | measured |
 | agentcash | 4,540 | Generic MCP server for calling x402-protected APIs with automatic payment handling | measured |
 | mcp-server-feraterra | 3,876 | 32-tool Polymarket, Kalshi & Hyperliquid L2 arb, UMA traps, macro hedge & whale MCP ($0.01 | measured |
+| x402-tools | 3,594 | Patric's x402 Tools: AI agents pay cents of Base USDC for crypto data APIs. | measured |
 | agent402-mcp | 3,152 | Agentic Finance: your AI acts on live pages, market data, images and voice, paid by card o | measured |
-| skdatalabs-b2b-mcp | 3,124 | 46 B2B lead registries, FMCSA/Form D CSVs & 9-chain USDT/IBAN/OFAC KYB ($0.01 x402, $5 500 | measured |
 | @paystage/preflight | 2,942 | x402 payment safety: agent spend policy enforced before the wallet signs. | measured |
 | agentwallet-mcp | 2,337 | Wallet infrastructure for Ai agents. EVM + Solana. x402 payments. No KYC. | measured |
 | moni-watch-cli | 1,626 | Free DevOps MCP + in-band x402 Pro: Mock JSON APIs, webhook bin, URL-to-Markdown, HTTP/DNS | measured |

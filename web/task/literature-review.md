@@ -22,7 +22,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [Claude Scholar](https://tashan.sh/capability/plugin-galaxy-dawn-claude-scholar-claude-scholar.html) | 59 | 5k ★ | active |
 | 10 | [Bettercallclaude](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-bettercallclaude.html) | 45 | 33 ★ | active |
 | 11 | [Bettercallclaude Italia](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-italia-bettercallclaude-italia.html) | 38 | 41 ★ | active |
-| 12 | [Pubcrawl](https://tashan.sh/capability/pkg-pharmatools-pubcrawl.html) | 40 | 334/wk | active |
+| 12 | [Pubcrawl](https://tashan.sh/capability/pkg-pharmatools-pubcrawl.html) | 39 | 334/wk | active |
 | 13 | [Academic Paper Research](https://tashan.sh/capability/pkg-openanysi-academic-paper-research-mcp.html) | 62 | 383/wk | active |
 | 14 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 59 | 442/wk | active |
 | 15 | [Europepmc](https://tashan.sh/capability/pkg-europepmc-mcp.html) | 42 | 251/wk | active |

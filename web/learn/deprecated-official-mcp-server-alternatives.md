@@ -1,7 +1,7 @@
 # Alternatives to deprecated official MCP servers
 
 Canonical: https://tashan.sh/learn/deprecated-official-mcp-server-alternatives
-Measured: 2026-12-28
+Measured: 2026-12-29
 Source: tashan (https://tashan.sh)
 
 > **Quick answer.** npm currently marks **5** official reference packages (`@modelcontextprotocol/server-brave-search`, `@modelcontextprotocol/server-gdrive`, `@modelcontextprotocol/server-github`, `@modelcontextprotocol/server-postgres`, `@modelcontextprotocol/server-puppeteer`) as unsupported. Below are actively maintained replacements from tashan’s nightly index, ranked by public adoption, upkeep and clean advisory scans — never sponsorships.
@@ -11,8 +11,8 @@ Source: tashan (https://tashan.sh)
 | Workload | Top active servers (tashan score) |
 | --- | --- |
 | Database (replaces server-postgres / server-sqlite) | @supabase/mcp-server-supabase (99), @bytebase/dbhub (86), mongodb-mcp-server (85) |
-| Dev Tools & CI (replaces server-github / server-gitlab) | everything (93), fiori-mcp-server (86), handler (85) |
-| Web Search (replaces server-brave-search) | exa-mcp-server (86), @perplexity-ai/mcp-server (83), @openbnb/mcp-server-airbnb (80) |
+| Dev Tools & CI (replaces server-github / server-gitlab) | everything (93), @swmansion/argent (86), fiori-mcp-server (86) |
+| Web Search (replaces server-brave-search) | exa-mcp-server (85), @perplexity-ai/mcp-server (83), @openbnb/mcp-server-airbnb (80) |
 
 Every row above excludes deprecated, archived and OSV-malicious packages and updates nightly. See the full [deprecated list](https://tashan.sh/learn/official-mcp-servers-deprecated).
 
