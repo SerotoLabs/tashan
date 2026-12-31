@@ -15,7 +15,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 48 | 363/wk | active |
 | 3 | [Openstates](https://tashan.sh/capability/pkg-cyanheads-openstates-mcp-server.html) | 45 | 317/wk | active |
 | 4 | [Courtlistener · cyanheads](https://tashan.sh/capability/pkg-cyanheads-courtlistener-mcp-server.html) | 40 | 157/wk | active |
-| 5 | [Tax Law](https://tashan.sh/capability/pkg-tax-law-mcp.html) | 70 | 4k/wk | active |
+| 5 | [Tax Law](https://tashan.sh/capability/pkg-tax-law-mcp.html) | 70 | 2k/wk | active |
 | 6 | [Labor Law](https://tashan.sh/capability/pkg-labor-law-mcp.html) | 66 | 3k/wk | active |
 | 7 | [Scf](https://tashan.sh/capability/pkg-mcp-server-scf.html) | 57 | 283/wk | active |
 | 8 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 44 | 284 ★ | active |
@@ -26,33 +26,33 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 13 | [Vanta MCP Plugin](https://tashan.sh/capability/plugin-vantainc-vanta-mcp-plugin-vanta-mcp-plugin.html) | 50 | 4 marketplaces | — |
 | 14 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 43 | 37 ★ | active |
 | 15 | [Langguard Scope](https://tashan.sh/capability/plugin-langguard-ai-scope-mcp-langguard-scope-mcp.html) | 32 | 5 ★ | active |
-| 16 | [Governance SDK](https://tashan.sh/capability/pkg-governance-sdk.html) | 48 | 811/wk | active |
+| 16 | [Governance SDK](https://tashan.sh/capability/pkg-governance-sdk.html) | 47 | 811/wk | active |
 | 17 | [Agent Passport System — Cryptographic Identity for AI Agents](https://tashan.sh/capability/pkg-agent-passport-system-mcp.html) | 43 | 325/wk | active |
 | 18 | [SWT3 AI Witness](https://tashan.sh/capability/pkg-tenova-swt3-mcp.html) | 40 | 241/wk | active |
-| 19 | [Nexus Agents · nexus-substrate](https://tashan.sh/capability/pkg-nexus-agents.html) | 40 | 194/wk | active |
+| 19 | [Nexus Agents](https://tashan.sh/capability/pkg-nexus-agents.html) | 40 | 194/wk | active |
 | 20 | [PiQrypt Audit Trail](https://tashan.sh/capability/pkg-piqrypt-mcp-server.html) | not scored | 91/wk | abandoned |
 | 21 | [Company Gi](https://tashan.sh/capability/pkg-company-gi-mcp.html) | not scored | 55/wk | abandoned |
 | 22 | [Prowler](https://tashan.sh/capability/plugin-prowler-cloud-prowler-prowler.html) | 70 | 15k ★ | active |
-| 23 | [Agt Governance](https://tashan.sh/capability/plugin-microsoft-agent-governance-toolkit-agt-governance.html) | 69 | 6k ★ | active |
-| 24 | [Airlock](https://tashan.sh/capability/pkg-mcp-airlock.html) | 67 | 675/wk | active |
+| 23 | [Agt Governance](https://tashan.sh/capability/plugin-microsoft-agent-governance-toolkit-agt-governance.html) | 68 | 6k ★ | active |
+| 24 | [Airlock](https://tashan.sh/capability/pkg-mcp-airlock.html) | 66 | 675/wk | active |
 | 25 | [Intelation Nexis](https://tashan.sh/capability/pkg-intelation-nexis-mcp.html) | 65 | 408/wk | active |
 | 26 | [Seges Farm](https://tashan.sh/capability/pkg-engineering-science-seges-ai.html) | 64 | 1k/wk | active |
-| 27 | [Compliance Checker](https://tashan.sh/capability/pkg-guardbee-mcp-compliance-checker.html) | 64 | 575/wk | active |
+| 27 | [Compliance Checker](https://tashan.sh/capability/pkg-guardbee-mcp-compliance-checker.html) | 63 | 575/wk | active |
 | 28 | [Tagmaps](https://tashan.sh/capability/pkg-tagmaps-mcp.html) | 62 | 701/wk | active |
-| 29 | [Arkwarden](https://tashan.sh/capability/pkg-arkwarden-mcp.html) | 60 | 819/wk | active |
+| 29 | [Arkwarden](https://tashan.sh/capability/pkg-arkwarden-mcp.html) | 59 | 819/wk | active |
 | 30 | [Obscurify](https://tashan.sh/capability/pkg-obscurify-mcp.html) | 59 | 535/wk | active |
-| 31 | [Lintsure](https://tashan.sh/capability/pkg-lintsure-mcp.html) | 58 | 243/wk | active |
-| 32 | [Dbmcp](https://tashan.sh/capability/pkg-haymon-ai-dbmcp.html) | 56 | 377/wk | active |
-| 33 | [Compliance](https://tashan.sh/capability/pkg-yawlabs-mcp-compliance.html) | 49 | 369/wk | active |
-| 34 | [Liebreich B2B Enrich & EU Compliance](https://tashan.sh/capability/pkg-liebreich-mcp-compliance.html) | 49 | 94/wk | active |
-| 35 | [EU & UK Regulatory Compliance](https://tashan.sh/capability/pkg-eu-uk-compliance-mcp.html) | 46 | 67/wk | active |
-| 36 | [Ges](https://tashan.sh/capability/pkg-greenarmor-ges-mcp-server.html) | 44 | 225/wk | active |
-| 37 | [Solana X402 Compliance](https://tashan.sh/capability/pkg-msantagiulianab-x402-mcp-server.html) | 44 | 141/wk | active |
-| 38 | [Moodle Dev](https://tashan.sh/capability/plugin-saadrahman01-claude-moodle-dev-moodle-dev.html) | 42 | 31 ★ | stable |
-| 39 | [Consent Proof Record Lint](https://tashan.sh/capability/pkg-readystack-consent-proof-record-lint.html) | 42 | 336/wk | active |
-| 40 | [H1veframework](https://tashan.sh/capability/pkg-h1veframework-cli.html) | 42 | 73/wk | active |
+| 31 | [Signetroom](https://tashan.sh/capability/pkg-signetroom-mcp.html) | 58 | 369/wk | active |
+| 32 | [Lintsure](https://tashan.sh/capability/pkg-lintsure-mcp.html) | 58 | 243/wk | active |
+| 33 | [Dbmcp](https://tashan.sh/capability/pkg-haymon-ai-dbmcp.html) | 55 | 377/wk | active |
+| 34 | [Prooflight](https://tashan.sh/capability/pkg-mfiler-prooflight.html) | 53 | 151/wk | active |
+| 35 | [Liebreich B2B Enrich & EU Compliance](https://tashan.sh/capability/pkg-liebreich-mcp-compliance.html) | 49 | 94/wk | active |
+| 36 | [Compliance](https://tashan.sh/capability/pkg-yawlabs-mcp-compliance.html) | 48 | 369/wk | active |
+| 37 | [EU & UK Regulatory Compliance](https://tashan.sh/capability/pkg-eu-uk-compliance-mcp.html) | 46 | 67/wk | active |
+| 38 | [Ges](https://tashan.sh/capability/pkg-greenarmor-ges-mcp-server.html) | 44 | 225/wk | active |
+| 39 | [Solana X402 Compliance](https://tashan.sh/capability/pkg-msantagiulianab-x402-mcp-server.html) | 44 | 141/wk | active |
+| 40 | [Moodle Dev](https://tashan.sh/capability/plugin-saadrahman01-claude-moodle-dev-moodle-dev.html) | 42 | 31 ★ | stable |
 
-Showing the top 40 of 48. The full ranked shelf is at https://tashan.sh/task/regulatory-compliance.html.
+Showing the top 40 of 49. The full ranked shelf is at https://tashan.sh/task/regulatory-compliance.html.
 
 ## What these numbers are not
 

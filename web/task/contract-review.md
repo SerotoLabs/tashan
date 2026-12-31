@@ -12,18 +12,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Bengo Toolkit](https://tashan.sh/capability/plugin-llamadrive-bengo-toolkit-bengo-toolkit.html) | 38 | 4 ★ | active |
-| 2 | [Legalrabbit Docx](https://tashan.sh/capability/plugin-legalrabbit-ai-legalrabbit-docx-claude-plugin-legalrabbit-docx.html) | 37 | 46 ★ | active |
+| 2 | [Legalrabbit Docx](https://tashan.sh/capability/plugin-legalrabbit-ai-legalrabbit-docx-claude-plugin-legalrabbit-docx.html) | 36 | 46 ★ | active |
 | 3 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 43 | 37 ★ | active |
 | 4 | [Bettercallclaude](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-bettercallclaude.html) | 45 | 33 ★ | active |
-| 5 | [Bettercallclaude Italia](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-italia-bettercallclaude-italia.html) | 38 | 41 ★ | active |
+| 5 | [Bettercallclaude Italia](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-italia-bettercallclaude-italia.html) | 37 | 41 ★ | active |
 | 6 | [FinePrint AI Legal Risk & Contract Audit](https://tashan.sh/capability/pkg-ritualdev-lab-fineprint.html) | 60 | 579/wk | active |
 | 7 | [Crypto Token Contract Checker](https://tashan.sh/capability/pkg-mcp-crypto-token-check.html) | 58 | 402/wk | active |
 | 8 | [Luaward](https://tashan.sh/capability/pkg-luaward-mcp.html) | 57 | 227/wk | active |
 | 9 | [Contracko](https://tashan.sh/capability/pkg-contracko-mcp.html) | 54 | 327/wk | active |
 | 10 | [Proposals](https://tashan.sh/capability/pkg-temporevenue-mcp.html) | 54 | 174/wk | active |
-| 11 | [ClauseGuard Contract Review](https://tashan.sh/capability/pkg-clauseguard-mcp-server.html) | 52 | 131/wk | active |
+| 11 | [ClauseGuard Contract Review](https://tashan.sh/capability/pkg-clauseguard-mcp-server.html) | 51 | 131/wk | active |
 | 12 | [Licers: software license keys](https://tashan.sh/capability/pkg-licers-mcp.html) | 48 | 106/wk | active |
-| 13 | [data contract guide Guide](https://tashan.sh/capability/pkg-mrfentmen-data-contract-guide-mcp.html) | 46 | 61/wk | active |
+| 13 | [data contract guide Guide](https://tashan.sh/capability/pkg-mrfentmen-data-contract-guide-mcp.html) | 45 | 61/wk | active |
 | 14 | [Contract Diff](https://tashan.sh/capability/pkg-contract-diff-mcp.html) | 42 | 278/wk | active |
 
 ## What these numbers are not

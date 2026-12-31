@@ -1,10 +1,10 @@
 # How many MCP servers charge agents per call?
 
 Canonical: https://tashan.sh/learn/mcp-servers-that-charge-agents
-Measured: 2026-12-29
+Measured: 2026-12-31
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** **248** of the **13,697** capabilities tashan tracks mention **x402** in their own npm description, and **290** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
+> **Quick answer.** **252** of the **13,704** capabilities tashan tracks mention **x402** in their own npm description, and **296** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
 
 ## Which ones, by adoption?
 
@@ -18,13 +18,13 @@ Source: tashan (https://tashan.sh)
 | agent402-mcp | 3,152 | Agentic Finance: your AI acts on live pages, market data, images and voice, paid by card o | measured |
 | @paystage/preflight | 2,942 | x402 payment safety: agent spend policy enforced before the wallet signs. | measured |
 | agentwallet-mcp | 2,337 | Wallet infrastructure for Ai agents. EVM + Solana. x402 payments. No KYC. | measured |
-| moni-watch-cli | 1,626 | Free DevOps MCP + in-band x402 Pro: Mock JSON APIs, webhook bin, URL-to-Markdown, HTTP/DNS | measured |
+| oikonomia-gate | 2,234 | Stateless MCP 2026-07-28 safety, M2M clearing (x402), Zero-PHI clinical & 336-rail hardwar | measured |
 | @paystage/mcp | 1,535 | x402 payment safety: judge a payment against your policy before signing. No keys, never si | measured |
 | @aqb-foundation/trade-mcp | 1,249 | Quantum-safe Base MCP: x402 USDC audit, QuoterV2 live quotes, honeypot sim & ML-DSA-65. | measured |
 | aegis-swap-mcp | 1,074 | Zero-custody DeFi rug scanner, KKT split router, MEV shield & local calldata firewall via | measured |
-| rpc402-mcp | 1,009 | RPC402: composed on-chain reads (balances, chain status, tx, logs) - $0.002 USDC per call | measured |
-| @gattycheng/gatty-agent-mcp | 949 | x402 Base USDC ($0.005+): HK SFC crypto check, HKEX filings, WeChat scraper & scanned PDF | measured |
-| x402apis-mcp | 945 | Find pay-per-call x402 APIs by task, compare prices and health, and get payment details. | measured |
+| pennybrain-mcp | 1,063 | Web fetch, batch fetch and 27 AI brain tools for AI agents. x402 USDC on Base, no API key. | measured |
+| @checksmith/safecheck-mcp | 1,060 | Base ERC-20 honeypot/tax sim, tx pre-flight, Safe CREATE2 & EIP-7702 auditor ($0.01 USDC v | measured |
+| doodlos-mcp | 1,015 | AI video generator: text-to-video, 3D motion design, voice-over; pay-per-call x402 (USDC o | measured |
 
 ## Why does the distinction between 'says' and 'does' matter here?
 

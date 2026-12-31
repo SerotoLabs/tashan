@@ -12,8 +12,8 @@ Ranked by the tashan score
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
 | 1 | [Mapbox](https://tashan.sh/capability/pkg-mapbox-mcp-server.html) | 79 | 7k/wk | active |
-| 2 | [Power BI Authoring MCP Server (Local)](https://tashan.sh/capability/pkg-microsoft-powerbi-modeling-mcp.html) | 78 | 24k/wk | active |
-| 3 | [Sentry](https://tashan.sh/capability/pkg-sentry-mcp-server.html) | 77 | 243k/wk | active |
+| 2 | [Sentry](https://tashan.sh/capability/pkg-sentry-mcp-server.html) | 77 | 243k/wk | active |
+| 3 | [Power BI Authoring MCP Server (Local)](https://tashan.sh/capability/pkg-microsoft-powerbi-modeling-mcp.html) | 77 | 24k/wk | active |
 | 4 | [Powerbi Modeling MCP Linux X64](https://tashan.sh/capability/pkg-microsoft-powerbi-modeling-mcp-linux-x64.html) | 75 | 7k/wk | active |
 | 5 | [Todos](https://tashan.sh/capability/pkg-hasna-todos.html) | 73 | 85k/wk | active |
 | 6 | [hypequery ClickHouse](https://tashan.sh/capability/pkg-hypequery-mcp.html) | 73 | 8k/wk | active |
@@ -30,29 +30,29 @@ Ranked by the tashan score
 | 17 | [MCP for Snapchat Ads](https://tashan.sh/capability/pkg-ads-mcp-for-snapchat.html) | 69 | 2k/wk | active |
 | 18 | [AI Site Check](https://tashan.sh/capability/pkg-ai-site-check.html) | 69 | 2k/wk | active |
 | 19 | [DC Hub: Data Center, Colocation, Energy, Power Grid, Gas, Fiber & Site Selection Intelligence](https://tashan.sh/capability/pkg-dchub-mcp-server.html) | 69 | 2k/wk | active |
-| 20 | [Claude SEO](https://tashan.sh/capability/plugin-agricidaniel-claude-seo-claude-seo.html) | 68 | 12k ★ | active |
-| 21 | [Openrag](https://tashan.sh/capability/plugin-langflow-ai-openrag-openrag.html) | 68 | 5k ★ | active |
-| 22 | [Health Plus](https://tashan.sh/capability/pkg-health-plus-mcp.html) | 68 | 2k/wk | active |
-| 23 | [xlsx Spreadsheet Workspace (TUI, CLI & MCP)](https://tashan.sh/capability/pkg-bitefoundry-xlsx.html) | 68 | 1k/wk | active |
-| 24 | [Sheetxl](https://tashan.sh/capability/pkg-sheetxl-mcp.html) | 68 | 618/wk | active |
-| 25 | [Yt Intel](https://tashan.sh/capability/pkg-yt-intel-mcp.html) | 67 | 1k/wk | active |
-| 26 | [Email and Phone Validation](https://tashan.sh/capability/pkg-openanysi-contact-hygiene-mcp.html) | 67 | 1k/wk | active |
-| 27 | [Energy Data Research](https://tashan.sh/capability/pkg-openanysi-energy-data-research-mcp.html) | 67 | 1k/wk | active |
-| 28 | [Walmart Product Research](https://tashan.sh/capability/pkg-openanysi-walmart-product-research-mcp.html) | 67 | 1k/wk | active |
-| 29 | [Chess Game Research](https://tashan.sh/capability/pkg-openanysi-chess-game-research-mcp.html) | 67 | 1k/wk | active |
-| 30 | [Website Quality Audit](https://tashan.sh/capability/pkg-openanysi-website-quality-audit-mcp.html) | 67 | 968/wk | active |
-| 31 | [Openhaat](https://tashan.sh/capability/pkg-openhaat-mcp.html) | 66 | 2k/wk | active |
-| 32 | [Sheepit](https://tashan.sh/capability/pkg-sheepit-ai-mcp.html) | 66 | 1k/wk | active |
-| 33 | [Shopify Intel](https://tashan.sh/capability/pkg-shopify-intel-mcp.html) | 65 | 1k/wk | active |
-| 34 | [Ashlr Plugin](https://tashan.sh/capability/pkg-ashlr-plugin.html) | 65 | 1k/wk | active |
-| 35 | [D365 F&O X++](https://tashan.sh/capability/pkg-d365fo-mcp.html) | 65 | 1k/wk | active |
-| 36 | [Agenteval](https://tashan.sh/capability/pkg-agenteval-core.html) | 65 | 856/wk | active |
-| 37 | [Shopify Store Research](https://tashan.sh/capability/pkg-openanysi-shopify-store-research-mcp.html) | 65 | 762/wk | active |
-| 38 | [SK Data Labs & SKVerity - 46 B2B Registries & 9-Chain KYB Firewall](https://tashan.sh/capability/pkg-skdatalabs-b2b-mcp.html) | 65 | 641/wk | active |
-| 39 | [Dutch Data](https://tashan.sh/capability/plugin-j3lte-dutch-data-dutch-data.html) | 64 | 140 ★ | active |
-| 40 | [U.S. Government Public Data](https://tashan.sh/capability/pkg-us-gov-public-data.html) | 64 | 1k/wk | active |
+| 20 | [Openrag](https://tashan.sh/capability/plugin-langflow-ai-openrag-openrag.html) | 68 | 5k ★ | active |
+| 21 | [xlsx Spreadsheet Workspace (TUI, CLI & MCP)](https://tashan.sh/capability/pkg-bitefoundry-xlsx.html) | 68 | 1k/wk | active |
+| 22 | [Rybbit](https://tashan.sh/capability/pkg-nks-hub-rybbit-mcp.html) | 68 | 992/wk | active |
+| 23 | [Sheetxl](https://tashan.sh/capability/pkg-sheetxl-mcp.html) | 68 | 618/wk | active |
+| 24 | [Claude SEO](https://tashan.sh/capability/plugin-agricidaniel-claude-seo-claude-seo.html) | 67 | 12k ★ | active |
+| 25 | [Health Plus](https://tashan.sh/capability/pkg-health-plus-mcp.html) | 67 | 2k/wk | active |
+| 26 | [Yt Intel](https://tashan.sh/capability/pkg-yt-intel-mcp.html) | 67 | 1k/wk | active |
+| 27 | [Hiai Observe](https://tashan.sh/capability/pkg-hiai-gg-hiai-observe.html) | 67 | 1k/wk | active |
+| 28 | [Nyc Checkbook](https://tashan.sh/capability/pkg-betanyc-nyc-checkbook-mcp.html) | 67 | 902/wk | active |
+| 29 | [Email and Phone Validation](https://tashan.sh/capability/pkg-openanysi-contact-hygiene-mcp.html) | 66 | 1k/wk | active |
+| 30 | [Energy Data Research](https://tashan.sh/capability/pkg-openanysi-energy-data-research-mcp.html) | 66 | 1k/wk | active |
+| 31 | [Walmart Product Research](https://tashan.sh/capability/pkg-openanysi-walmart-product-research-mcp.html) | 66 | 1k/wk | active |
+| 32 | [Chess Game Research](https://tashan.sh/capability/pkg-openanysi-chess-game-research-mcp.html) | 66 | 1k/wk | active |
+| 33 | [Website Quality Audit](https://tashan.sh/capability/pkg-openanysi-website-quality-audit-mcp.html) | 66 | 968/wk | active |
+| 34 | [Openhaat](https://tashan.sh/capability/pkg-openhaat-mcp.html) | 65 | 2k/wk | active |
+| 35 | [Zhongheng History](https://tashan.sh/capability/pkg-zhongheng-history-mcp.html) | 65 | 1k/wk | active |
+| 36 | [Shopify Intel](https://tashan.sh/capability/pkg-shopify-intel-mcp.html) | 65 | 1k/wk | active |
+| 37 | [Ashlr Plugin](https://tashan.sh/capability/pkg-ashlr-plugin.html) | 65 | 1k/wk | active |
+| 38 | [D365 F&O X++](https://tashan.sh/capability/pkg-d365fo-mcp.html) | 65 | 1k/wk | active |
+| 39 | [Sheepit](https://tashan.sh/capability/pkg-sheepit-ai-mcp.html) | 65 | 1k/wk | active |
+| 40 | [Shopify Store Research](https://tashan.sh/capability/pkg-openanysi-shopify-store-research-mcp.html) | 65 | 762/wk | active |
 
-Showing the top 40 of 605. The full ranked shelf is at https://tashan.sh/category/data.html.
+Showing the top 40 of 596. The full ranked shelf is at https://tashan.sh/category/data.html.
 
 ## What these numbers are not
 

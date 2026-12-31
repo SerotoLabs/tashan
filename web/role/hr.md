@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Anki](https://tashan.sh/capability/pkg-ankimcp-anki-mcp-server.html) | 79 | 2k/wk | active |
+| 1 | [Anki](https://tashan.sh/capability/pkg-ankimcp-anki-mcp-server.html) | 78 | 2k/wk | active |
 | 2 | [Guide · OriNachum](https://tashan.sh/capability/plugin-orinachum-onboarding-claude-code-guide.html) | 47 | 117 ★ | stable |
 | 3 | [Claude English Buddy](https://tashan.sh/capability/plugin-xiaolai-claude-english-buddy-for-claude-claude-english-buddy.html) | 34 | 26 ★ | abandoned |
 | 4 | [Gogcli MCP Classroom](https://tashan.sh/capability/pkg-gogcli-mcp-classroom.html) | 47 | 226/wk | active |
@@ -20,39 +20,39 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Trackly](https://tashan.sh/capability/pkg-trackly-cli.html) | 60 | 684/wk | active |
 | 8 | [Cvx](https://tashan.sh/capability/pkg-hrtips-cvx.html) | 44 | 349/wk | active |
 | 9 | [Cvtailor](https://tashan.sh/capability/pkg-resume-optimizer-jd-match-cvtailor-mcp.html) | 70 | 3k/wk | active |
-| 10 | [JobAppAgent](https://tashan.sh/capability/pkg-job-application-agent.html) | 69 | 1k/wk | active |
+| 10 | [JobAppAgent](https://tashan.sh/capability/pkg-job-application-agent.html) | 68 | 1k/wk | active |
 | 11 | [Lioapply](https://tashan.sh/capability/pkg-lioapply.html) | 66 | 1k/wk | active |
-| 12 | [Getmattered](https://tashan.sh/capability/pkg-getmattered-mcp.html) | 66 | 997/wk | active |
-| 13 | [Remote Job Research](https://tashan.sh/capability/pkg-openanysi-remote-job-research-mcp.html) | 66 | 783/wk | active |
-| 14 | [Weavenly Jobs](https://tashan.sh/capability/pkg-weavenly-mcp.html) | 65 | 1k/wk | active |
-| 15 | [Learn API](https://tashan.sh/capability/pkg-foreverlearning-learn-mcp.html) | 65 | 1k/wk | active |
-| 16 | [SyncEdge Education Syllabus](https://tashan.sh/capability/pkg-syncedge-education-mcp.html) | 63 | 850/wk | active |
+| 12 | [Weavenly Jobs](https://tashan.sh/capability/pkg-weavenly-mcp.html) | 65 | 1k/wk | active |
+| 13 | [Getmattered](https://tashan.sh/capability/pkg-getmattered-mcp.html) | 65 | 997/wk | active |
+| 14 | [Remote Job Research](https://tashan.sh/capability/pkg-openanysi-remote-job-research-mcp.html) | 65 | 783/wk | active |
+| 15 | [Learn API](https://tashan.sh/capability/pkg-foreverlearning-learn-mcp.html) | 64 | 1k/wk | active |
+| 16 | [Spain Daily](https://tashan.sh/capability/pkg-spain-daily-mcp.html) | 63 | 761/wk | active |
 | 17 | [AI Layoffs](https://tashan.sh/capability/pkg-ailayoffs-mcp-server.html) | 62 | 893/wk | active |
-| 18 | [oneflico-career](https://tashan.sh/capability/pkg-oneflico-career.html) | 60 | 567/wk | active |
-| 19 | [Job Tracker Student](https://tashan.sh/capability/pkg-job-tracker-student-mcp.html) | 60 | 504/wk | active |
-| 20 | [Hn Who Is Hiring Jobs](https://tashan.sh/capability/pkg-mambalabsdev-mcp-hn-who-is-hiring-jobs.html) | 60 | 1k/wk | active |
-| 21 | [Jobs](https://tashan.sh/capability/pkg-remotefirstjobs-mcp.html) | 59 | 617/wk | active |
-| 22 | [Resume](https://tashan.sh/capability/pkg-xavismith-resume-mcp.html) | 59 | 527/wk | active |
-| 23 | [Azerbaijan Jobs](https://tashan.sh/capability/pkg-az-jobs-mcp.html) | 59 | 500/wk | active |
-| 24 | [Employed by Guaq AI](https://tashan.sh/capability/pkg-employed-mcp.html) | 59 | 501/wk | active |
-| 25 | [Anton](https://tashan.sh/capability/pkg-udondan-anton.html) | 59 | 341/wk | active |
-| 26 | [Coach](https://tashan.sh/capability/pkg-coachfed-mcp.html) | 58 | 624/wk | active |
-| 27 | [Usajobs](https://tashan.sh/capability/pkg-cyanheads-usajobs-mcp-server.html) | 58 | 335/wk | active |
-| 28 | [Cutshort Jobs Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-cutshort-jobs-scraper.html) | 58 | 379/wk | active |
-| 29 | [Sanctions List Screening](https://tashan.sh/capability/pkg-mambalabsdev-mcp-sanctions-list-screening.html) | 58 | 346/wk | active |
-| 30 | [MNC Review Copilot](https://tashan.sh/capability/pkg-mnc-review-mcp-server.html) | 57 | 428/wk | active |
-| 31 | [Unified B2B ATS Jobs Scraper & MCP (Greenhouse, Workday, Lever, Ashby) | RevClamp TalentPulse](https://tashan.sh/capability/pkg-revclamp-unified-ats-jobs-mcp.html) | 57 | 196/wk | active |
-| 32 | [Highr](https://tashan.sh/capability/pkg-highr.html) | 56 | 333/wk | active |
-| 33 | [Remote Job Boards Feed](https://tashan.sh/capability/pkg-mambalabsdev-mcp-remote-job-boards-feed.html) | 56 | 440/wk | active |
-| 34 | [Himalayas Remote Jobs](https://tashan.sh/capability/pkg-himalayas-mcp.html) | 55 | 335/wk | active |
-| 35 | [Xing Jobs Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-xing-jobs-scraper.html) | 54 | 171/wk | active |
-| 36 | [Interview Star Prep Tracker](https://tashan.sh/capability/pkg-mrfentmen-interview-star-prep-mcp.html) | 53 | 377/wk | active |
-| 37 | [Hluaguo Learn Faster Kit](https://tashan.sh/capability/plugin-hluaguo-learn-faster-kit-hluaguo-learn-faster-kit.html) | 53 | 411 ★ | active |
-| 38 | [Hexacore Agent](https://tashan.sh/capability/pkg-hexacore-agent.html) | 53 | 204/wk | active |
-| 39 | [Tex402](https://tashan.sh/capability/pkg-tex402-mcp.html) | 52 | 200/wk | active |
-| 40 | [Remote Jobs](https://tashan.sh/capability/pkg-at-jobicy-mcp.html) | 52 | 154/wk | active |
+| 18 | [SyncEdge Education Syllabus](https://tashan.sh/capability/pkg-syncedge-education-mcp.html) | 62 | 850/wk | active |
+| 19 | [Us Restricted Parties](https://tashan.sh/capability/pkg-us-restricted-parties.html) | 61 | 689/wk | active |
+| 20 | [oneflico-career](https://tashan.sh/capability/pkg-oneflico-career.html) | 60 | 567/wk | active |
+| 21 | [Job Tracker Student](https://tashan.sh/capability/pkg-job-tracker-student-mcp.html) | 60 | 504/wk | active |
+| 22 | [Hn Who Is Hiring Jobs](https://tashan.sh/capability/pkg-mambalabsdev-mcp-hn-who-is-hiring-jobs.html) | 60 | 1k/wk | active |
+| 23 | [Resume](https://tashan.sh/capability/pkg-xavismith-resume-mcp.html) | 59 | 527/wk | active |
+| 24 | [Azerbaijan Jobs](https://tashan.sh/capability/pkg-az-jobs-mcp.html) | 59 | 500/wk | active |
+| 25 | [Employed by Guaq AI](https://tashan.sh/capability/pkg-employed-mcp.html) | 59 | 501/wk | active |
+| 26 | [Anton](https://tashan.sh/capability/pkg-udondan-anton.html) | 59 | 341/wk | active |
+| 27 | [Coach](https://tashan.sh/capability/pkg-coachfed-mcp.html) | 58 | 624/wk | active |
+| 28 | [Jobs](https://tashan.sh/capability/pkg-remotefirstjobs-mcp.html) | 58 | 617/wk | active |
+| 29 | [Cutshort Jobs Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-cutshort-jobs-scraper.html) | 58 | 379/wk | active |
+| 30 | [Sanctions List Screening](https://tashan.sh/capability/pkg-mambalabsdev-mcp-sanctions-list-screening.html) | 58 | 346/wk | active |
+| 31 | [Usajobs](https://tashan.sh/capability/pkg-cyanheads-usajobs-mcp-server.html) | 57 | 335/wk | active |
+| 32 | [MNC Review Copilot](https://tashan.sh/capability/pkg-mnc-review-mcp-server.html) | 56 | 428/wk | active |
+| 33 | [Highr](https://tashan.sh/capability/pkg-highr.html) | 56 | 333/wk | active |
+| 34 | [Unified B2B ATS Jobs Scraper & MCP (Greenhouse, Workday, Lever, Ashby) | RevClamp TalentPulse](https://tashan.sh/capability/pkg-revclamp-unified-ats-jobs-mcp.html) | 56 | 196/wk | active |
+| 35 | [Himalayas Remote Jobs](https://tashan.sh/capability/pkg-himalayas-mcp.html) | 55 | 335/wk | active |
+| 36 | [Remote Job Boards Feed](https://tashan.sh/capability/pkg-mambalabsdev-mcp-remote-job-boards-feed.html) | 55 | 440/wk | active |
+| 37 | [Xing Jobs Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-xing-jobs-scraper.html) | 54 | 171/wk | active |
+| 38 | [Hluaguo Learn Faster Kit](https://tashan.sh/capability/plugin-hluaguo-learn-faster-kit-hluaguo-learn-faster-kit.html) | 53 | 411 ★ | active |
+| 39 | [Hexacore Agent](https://tashan.sh/capability/pkg-hexacore-agent.html) | 53 | 204/wk | active |
+| 40 | [Tex402](https://tashan.sh/capability/pkg-tex402-mcp.html) | 52 | 200/wk | active |
 
-Showing the top 40 of 79. The full ranked shelf is at https://tashan.sh/role/hr.html.
+Showing the top 40 of 80. The full ranked shelf is at https://tashan.sh/role/hr.html.
 
 ## What these numbers are not
 

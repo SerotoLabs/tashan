@@ -14,18 +14,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Humanize Korean](https://tashan.sh/capability/plugin-epoko77-ai-im-not-ai-humanize-korean.html) | 59 | 4k ★ | active |
 | 2 | [Natural Japanese](https://tashan.sh/capability/plugin-coji-natural-japanese-natural-japanese.html) | 35 | 123 ★ | active |
 | 3 | [Claude Blog](https://tashan.sh/capability/plugin-agricidaniel-claude-blog-claude-blog.html) | 49 | 1k ★ | active |
-| 4 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 44 | 238 ★ | active |
+| 4 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 43 | 238 ★ | active |
 | 5 | [Idiolect](https://tashan.sh/capability/plugin-nagisanzenin-idiolect-idiolect.html) | 29 | 19 ★ | active |
 | 6 | [Claude Scholar](https://tashan.sh/capability/plugin-galaxy-dawn-claude-scholar-claude-scholar.html) | 59 | 5k ★ | active |
 | 7 | [Maliang De-AI (5-Domain Scanner & Fact-Lock v2)](https://tashan.sh/capability/pkg-maliangwriter-deai-mcp.html) | 59 | 541/wk | active |
-| 8 | [Omnis Humanizer](https://tashan.sh/capability/pkg-fortitude-omnis-humanizer-mcp.html) | 59 | 534/wk | active |
+| 8 | [Omnis Humanizer](https://tashan.sh/capability/pkg-fortitude-omnis-humanizer-mcp.html) | 58 | 534/wk | active |
 | 9 | [Humanize · smykla-skalski](https://tashan.sh/capability/plugin-smykla-skalski-sai-humanize.html) | 42 | 1 marketplaces | — |
 | 10 | [Humanifyme](https://tashan.sh/capability/pkg-humanifyme.html) | 42 | 208/wk | active |
-| 11 | [Etincel Nonfiction](https://tashan.sh/capability/pkg-etincel.html) | 41 | 209/wk | active |
+| 11 | [Etincel Nonfiction](https://tashan.sh/capability/pkg-etincel.html) | 40 | 209/wk | active |
 | 12 | [Velocms](https://tashan.sh/capability/pkg-velocms-mcp.html) | 40 | 67/wk | active |
 | 13 | [Overgrow](https://tashan.sh/capability/plugin-zhizdev-overgrow-overgrow.html) | 27 | 7 ★ | abandoned |
 | 14 | [Cmskite](https://tashan.sh/capability/pkg-cmskite-mcp.html) | not scored | 58/wk | abandoned |
-| 15 | [Misarblog](https://tashan.sh/capability/pkg-misarblog-mcp.html) | 46 | 161/wk | active |
+| 15 | [Misarblog](https://tashan.sh/capability/pkg-misarblog-mcp.html) | 45 | 161/wk | active |
 
 ## What these numbers are not
 

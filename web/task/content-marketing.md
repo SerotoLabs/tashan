@@ -11,20 +11,20 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Save To Spotify](https://tashan.sh/capability/plugin-spotify-save-to-spotify-save-to-spotify.html) | 56 | 388 ★ | active |
+| 1 | [Save To Spotify](https://tashan.sh/capability/plugin-spotify-save-to-spotify-save-to-spotify.html) | 55 | 388 ★ | active |
 | 2 | [SEO Skills](https://tashan.sh/capability/plugin-seranking-seo-skills-seo-skills.html) | 46 | 100 ★ | stable |
-| 3 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 45 | 14 ★ | active |
+| 3 | [Spotify Ads API](https://tashan.sh/capability/plugin-spotify-ads-claude-plugin-spotify-ads-api.html) | 44 | 14 ★ | active |
 | 4 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 41 | 381 ★ | active |
 | 5 | [Sanity](https://tashan.sh/capability/plugin-sanity-io-agent-toolkit-sanity.html) | 53 | 168 ★ | active |
 | 6 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 48 | 137 ★ | active |
-| 7 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 44 | 238 ★ | active |
+| 7 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 43 | 238 ★ | active |
 | 8 | [Akii SEO AI Search Optimizer](https://tashan.sh/capability/plugin-akii-technologies-ltd-akii-seo-ai-search-optimizer-akii-seo-ai-search-optimizer.html) | 39 | 73 ★ | stable |
-| 9 | [Socials](https://tashan.sh/capability/plugin-brainrot-creations-socials-claude-code-plugin-socials.html) | 29 | 22 ★ | abandoned |
-| 10 | [Idiolect](https://tashan.sh/capability/plugin-nagisanzenin-idiolect-idiolect.html) | 29 | 19 ★ | active |
-| 11 | [Post Bridge](https://tashan.sh/capability/plugin-post-bridge-hq-agent-mode-post-bridge.html) | 29 | 13 ★ | active |
+| 9 | [Idiolect](https://tashan.sh/capability/plugin-nagisanzenin-idiolect-idiolect.html) | 29 | 19 ★ | active |
+| 10 | [Post Bridge](https://tashan.sh/capability/plugin-post-bridge-hq-agent-mode-post-bridge.html) | 29 | 13 ★ | active |
+| 11 | [Socials](https://tashan.sh/capability/plugin-brainrot-creations-socials-claude-code-plugin-socials.html) | 28 | 22 ★ | abandoned |
 | 12 | [Resend](https://tashan.sh/capability/plugin-resend-resend-skills-resend.html) | 48 | 3 marketplaces | — |
 | 13 | [Botboard Biz](https://tashan.sh/capability/plugin-2389-research-claude-plugins-botboard-biz.html) | 42 | 1 marketplaces | — |
-| 14 | [Reddit](https://tashan.sh/capability/pkg-reddit-mcp-server.html) | 66 | 2k/wk | active |
+| 14 | [Reddit](https://tashan.sh/capability/pkg-reddit-mcp-server.html) | 73 | 5k/wk | active |
 | 15 | [Socialneuron](https://tashan.sh/capability/pkg-socialneuron-mcp-server.html) | 65 | 941/wk | active |
 | 16 | [Postfast · peturgeorgievv-factory](https://tashan.sh/capability/pkg-postfast-mcp.html) | 39 | 103/wk | active |
 | 17 | [Opedd — Licensed Content for AI](https://tashan.sh/capability/pkg-opedd-mcp.html) | 44 | 122/wk | active |
@@ -34,14 +34,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [Feima Design](https://tashan.sh/capability/pkg-feimacode-open-design-agent-kit-mcp.html) | 70 | 3k/wk | active |
 | 22 | [Apinoa](https://tashan.sh/capability/pkg-apinoa-mcp.html) | 68 | 1k/wk | active |
 | 23 | [Posttab](https://tashan.sh/capability/pkg-posttab-mcp.html) | 66 | 1k/wk | active |
-| 24 | [Bundlesocial](https://tashan.sh/capability/pkg-bundlesocial-mcp.html) | 66 | 1k/wk | active |
-| 25 | [Fetch · kazuph](https://tashan.sh/capability/pkg-kazuph-mcp-fetch.html) | 64 | 1k/wk | active |
-| 26 | [Postfast](https://tashan.sh/capability/pkg-postfast.html) | 63 | 794/wk | active |
-| 27 | [Sociavault](https://tashan.sh/capability/pkg-sociavault-mcp.html) | 63 | 702/wk | active |
-| 28 | [Transcript1](https://tashan.sh/capability/pkg-transcript1-mcp.html) | 63 | 399/wk | active |
-| 29 | [Hexmind](https://tashan.sh/capability/pkg-hexmind-mcp.html) | 61 | 713/wk | active |
-| 30 | [Dingcard](https://tashan.sh/capability/pkg-dingcard-mcp.html) | 61 | 584/wk | active |
-| 31 | [Socialgummy](https://tashan.sh/capability/pkg-socialgummy-mcp.html) | 60 | 759/wk | active |
+| 24 | [Bundlesocial](https://tashan.sh/capability/pkg-bundlesocial-mcp.html) | 65 | 1k/wk | active |
+| 25 | [Fetch · kazuph](https://tashan.sh/capability/pkg-kazuph-mcp-fetch.html) | 63 | 1k/wk | active |
+| 26 | [Transcript1](https://tashan.sh/capability/pkg-transcript1-mcp.html) | 63 | 399/wk | active |
+| 27 | [Postfast](https://tashan.sh/capability/pkg-postfast.html) | 62 | 794/wk | active |
+| 28 | [Sociavault](https://tashan.sh/capability/pkg-sociavault-mcp.html) | 62 | 702/wk | active |
+| 29 | [Socialgummy](https://tashan.sh/capability/pkg-socialgummy-mcp.html) | 60 | 759/wk | active |
+| 30 | [Hexmind](https://tashan.sh/capability/pkg-hexmind-mcp.html) | 60 | 713/wk | active |
+| 31 | [Dingcard](https://tashan.sh/capability/pkg-dingcard-mcp.html) | 60 | 584/wk | active |
 | 32 | [Creator Tools](https://tashan.sh/capability/pkg-prismposter-creator-tools.html) | 60 | 369/wk | active |
 | 33 | [Telegram Channel Messages](https://tashan.sh/capability/pkg-mambalabsdev-mcp-telegram-channel-messages.html) | 59 | 420/wk | active |
 | 34 | [Aaron Marketing](https://tashan.sh/capability/plugin-aaron-he-zhu-aaron-marketing-skills-aaron-marketing.html) | 53 | 3k ★ | active |

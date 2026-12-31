@@ -1,12 +1,12 @@
 {
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
-  "full": 1116,
+  "full": 1119,
   "grade": 3818,
-  "n": 177977,
-  "scan": 12987,
-  "score": 102386,
-  "task": 6640
+  "n": 180482,
+  "scan": 13190,
+  "score": 103480,
+  "task": 6706
  },
  "axes": [
   {
@@ -95,7 +95,7 @@
    "name": "@modelcontextprotocol/server-filesystem"
   },
   {
-   "downloads": 855564,
+   "downloads": 889048,
    "id": "pkg:@lovable.dev/mcp-js",
    "kind": "npm",
    "missing": [
@@ -153,6 +153,15 @@
    "name": "@modelcontextprotocol/conformance"
   },
   {
+   "downloads": 454759,
+   "id": "pkg:@tanstack/ai-mcp",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "@tanstack/ai-mcp"
+  },
+  {
    "downloads": 441781,
    "id": "pkg:@oh-my-pi/pi-mnemopi",
    "kind": "npm",
@@ -171,15 +180,6 @@
    "name": "mcporter"
   },
   {
-   "downloads": 339913,
-   "id": "pkg:@tanstack/ai-mcp",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@tanstack/ai-mcp"
-  },
-  {
    "downloads": 308811,
    "id": "pkg:@modelcontextprotocol/server-everything",
    "kind": "npm",
@@ -196,6 +196,15 @@
     "grade"
    ],
    "name": "@raishin/vanguard-frontier-agentic"
+  },
+  {
+   "downloads": 277721,
+   "id": "pkg:repomix",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "repomix"
   },
   {
    "downloads": 243328,
@@ -218,15 +227,6 @@
    "name": "@pandacss/mcp"
   },
   {
-   "downloads": 225785,
-   "id": "pkg:@azure/mcp",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "azure"
-  },
-  {
    "downloads": 225380,
    "id": "pkg:instar",
    "kind": "npm",
@@ -236,6 +236,16 @@
    "name": "instar"
   },
   {
+   "downloads": 224954,
+   "id": "pkg:@hypothesi/tauri-mcp-server",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "@hypothesi/tauri-mcp-server"
+  },
+  {
    "downloads": 207023,
    "id": "pkg:@cargo-ai/cli",
    "kind": "npm",
@@ -243,15 +253,6 @@
     "grade"
    ],
    "name": "cargo"
-  },
-  {
-   "downloads": 194155,
-   "id": "pkg:repomix",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "repomix"
   },
   {
    "downloads": 189290,
@@ -358,15 +359,6 @@
    "name": "@mastra/mcp-docs-server"
   },
   {
-   "downloads": 116688,
-   "id": "pkg:@claude-flow/cli",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@claude-flow/cli"
-  },
-  {
    "downloads": 112979,
    "id": "pkg:agentation-mcp",
    "kind": "npm",
@@ -385,6 +377,15 @@
     "task"
    ],
    "name": "@kubb/mcp"
+  },
+  {
+   "downloads": 107428,
+   "id": "pkg:@azure/mcp",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "azure"
   },
   {
    "downloads": 106351,
@@ -406,14 +407,13 @@
    "name": "@softeria/ms-365-mcp-server"
   },
   {
-   "downloads": 100667,
-   "id": "pkg:@capgo/cli",
+   "downloads": 104008,
+   "id": "pkg:@claude-flow/cli",
    "kind": "npm",
    "missing": [
-    "grade",
-    "task"
+    "grade"
    ],
-   "name": "cli"
+   "name": "@claude-flow/cli"
   }
  ],
  "tiers": {
@@ -423,15 +423,15 @@
    "n": 100,
    "scan": 100,
    "score": 96,
-   "task": 68
+   "task": 69
   },
   "top1000": {
-   "full": 191,
-   "grade": 242,
+   "full": 190,
+   "grade": 240,
    "n": 1000,
    "scan": 1000,
-   "score": 967,
-   "task": 510
+   "score": 969,
+   "task": 507
   }
  }
 }

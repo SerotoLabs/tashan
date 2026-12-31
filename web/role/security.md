@@ -22,8 +22,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Openstates](https://tashan.sh/capability/pkg-cyanheads-openstates-mcp-server.html) | 45 | 317/wk | active |
 | 5 | [GitHub Autopilot](https://tashan.sh/capability/plugin-shweta-mishra-ai-github-autopilot-github-autopilot.html) | 42 | 23 ★ | active |
 | 6 | [Courtlistener · cyanheads](https://tashan.sh/capability/pkg-cyanheads-courtlistener-mcp-server.html) | 40 | 157/wk | active |
-| 7 | [Agentic Security](https://tashan.sh/capability/plugin-clear-capabilities-agentic-security-agentic-security.html) | 36 | 73 ★ | active |
-| 8 | [Tax Law](https://tashan.sh/capability/pkg-tax-law-mcp.html) | 70 | 4k/wk | active |
+| 7 | [Agentic Security](https://tashan.sh/capability/plugin-clear-capabilities-agentic-security-agentic-security.html) | 35 | 73 ★ | active |
+| 8 | [Tax Law](https://tashan.sh/capability/pkg-tax-law-mcp.html) | 70 | 2k/wk | active |
 | 9 | [Js Reverse](https://tashan.sh/capability/pkg-js-reverse-mcp.html) | 69 | 2k/wk | active |
 | 10 | [Labor Law](https://tashan.sh/capability/pkg-labor-law-mcp.html) | 66 | 3k/wk | active |
 | 11 | [NPM Sentinel](https://tashan.sh/capability/pkg-nekzus-mcp-server.html) | 64 | 863/wk | active |
@@ -31,9 +31,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 13 | [Qodo](https://tashan.sh/capability/plugin-qodo-ai-qodo-skills-qodo.html) | 50 | 44 ★ | active |
 | 14 | [Sonarqube](https://tashan.sh/capability/plugin-sonarsource-sonarqube-agent-plugins-sonarqube.html) | 50 | 98 ★ | active |
 | 15 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 49 | 326 ★ | active |
-| 16 | [AI Agent Firewall](https://tashan.sh/capability/pkg-fidacy-mcp.html) | 48 | 304/wk | active |
-| 17 | [Shieldcortex](https://tashan.sh/capability/pkg-shieldcortex.html) | 48 | 281/wk | active |
-| 18 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 47 | 22 ★ | active |
+| 16 | [AI Agent Firewall](https://tashan.sh/capability/pkg-fidacy-mcp.html) | 47 | 304/wk | active |
+| 17 | [Shieldcortex](https://tashan.sh/capability/pkg-shieldcortex.html) | 47 | 281/wk | active |
+| 18 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 46 | 22 ★ | active |
 | 19 | [Armorclaude](https://tashan.sh/capability/plugin-armoriq-armorclaude-armorclaude.html) | 46 | 44 ★ | active |
 | 20 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 44 | 284 ★ | active |
 | 21 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 43 | 21 ★ | active |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 43 | 37 ★ | active |
 | 40 | [Fresh Eyes Review](https://tashan.sh/capability/plugin-2389-research-claude-plugins-fresh-eyes-review.html) | 42 | 1 marketplaces | — |
 
-Showing the top 40 of 181. The full ranked shelf is at https://tashan.sh/role/security.html.
+Showing the top 40 of 185. The full ranked shelf is at https://tashan.sh/role/security.html.
 
 ## What these numbers are not
 

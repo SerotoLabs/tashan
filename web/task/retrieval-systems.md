@@ -11,11 +11,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 98 | 1.2m/wk | active |
+| 1 | [Context7](https://tashan.sh/capability/pkg-upstash-context7-mcp.html) | 97 | 1.2m/wk | active |
 | 2 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 38 | 7 ★ | active |
-| 3 | [Writ](https://tashan.sh/capability/plugin-infinri-writ-writ.html) | 36 | 163 ★ | active |
+| 3 | [Writ](https://tashan.sh/capability/plugin-infinri-writ-writ.html) | 35 | 163 ★ | active |
 | 4 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 34 | 12 ★ | active |
-| 5 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 32 | 28 ★ | active |
+| 5 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 31 | 28 ★ | active |
 | 6 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
 | 7 | [Pinecone](https://tashan.sh/capability/plugin-pinecone-io-pinecone-claude-code-plugin-pinecone.html) | 49 | 68 ★ | active |
 | 8 | [Airweave MCP Search](https://tashan.sh/capability/pkg-airweave-mcp-search.html) | 48 | 1k/wk | abandoned |
@@ -32,27 +32,27 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Sap AI Core](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-ai-core.html) | 42 | 1 marketplaces | — |
 | 20 | [Context Engine](https://tashan.sh/capability/plugin-context-engine-ai-context-engine-context-engine.html) | 50 | 402 ★ | active |
 | 21 | [Local RAG](https://tashan.sh/capability/pkg-mcp-local-rag.html) | 71 | 4k/wk | active |
-| 22 | [Socraticode](https://tashan.sh/capability/pkg-socraticode.html) | 64 | 2k/wk | active |
-| 23 | [Cocoindex Code](https://tashan.sh/capability/plugin-cocoindex-io-cocoindex-code-cocoindex-code.html) | 57 | 3k ★ | active |
-| 24 | [Novada](https://tashan.sh/capability/pkg-novada-mcp.html) | 44 | 347/wk | active |
-| 25 | [Enconvert](https://tashan.sh/capability/pkg-enconvert-mcp.html) | 44 | 212/wk | active |
-| 26 | [Grepmax](https://tashan.sh/capability/pkg-grepmax.html) | 43 | 104/wk | active |
-| 27 | [Clawmem](https://tashan.sh/capability/pkg-clawmem.html) | 42 | 144/wk | active |
-| 28 | [Freshvault](https://tashan.sh/capability/pkg-freshvault.html) | 40 | 258/wk | active |
-| 29 | [Ori Memory](https://tashan.sh/capability/pkg-ori-memory.html) | 39 | 154/wk | active |
-| 30 | [Basemind](https://tashan.sh/capability/pkg-basemind.html) | 39 | 42/wk | active |
-| 31 | [Agentdb](https://tashan.sh/capability/pkg-agentdb.html) | 74 | 94k/wk | active |
-| 32 | [Obsidian Hybrid Search](https://tashan.sh/capability/pkg-obsidian-hybrid-search.html) | 67 | 1k/wk | active |
-| 33 | [Docdex](https://tashan.sh/capability/pkg-docdex.html) | 64 | 991/wk | active |
-| 34 | [Octocode](https://tashan.sh/capability/pkg-octocode-mcp.html) | 56 | 3k/wk | active |
-| 35 | [Google Surf](https://tashan.sh/capability/pkg-google-surf-mcp.html) | 48 | 326/wk | active |
-| 36 | [Paparats MCP: Self-Hosted Semantic Code Search](https://tashan.sh/capability/pkg-paparats-cli.html) | 43 | 250/wk | active |
-| 37 | [Edk2 Opencode](https://tashan.sh/capability/pkg-edk2-opencode.html) | 42 | 205/wk | active |
-| 38 | [Sciverse · opendatalab](https://tashan.sh/capability/pkg-sciverse-mcp-server.html) | 42 | 181/wk | active |
-| 39 | [Obsidian Semantic Search](https://tashan.sh/capability/pkg-dalecb-obsidian-semantic-mcp.html) | 40 | 283/wk | active |
-| 40 | [Calibre](https://tashan.sh/capability/pkg-calibre-mcp.html) | 40 | 159/wk | active |
+| 22 | [Cocoindex Code](https://tashan.sh/capability/plugin-cocoindex-io-cocoindex-code-cocoindex-code.html) | 57 | 3k ★ | active |
+| 23 | [Novada](https://tashan.sh/capability/pkg-novada-mcp.html) | 44 | 347/wk | active |
+| 24 | [Enconvert](https://tashan.sh/capability/pkg-enconvert-mcp.html) | 44 | 212/wk | active |
+| 25 | [Grepmax](https://tashan.sh/capability/pkg-grepmax.html) | 43 | 104/wk | active |
+| 26 | [Clawmem](https://tashan.sh/capability/pkg-clawmem.html) | 42 | 144/wk | active |
+| 27 | [Freshvault](https://tashan.sh/capability/pkg-freshvault.html) | 39 | 258/wk | active |
+| 28 | [Ori Memory](https://tashan.sh/capability/pkg-ori-memory.html) | 39 | 154/wk | active |
+| 29 | [Basemind](https://tashan.sh/capability/pkg-basemind.html) | 39 | 42/wk | active |
+| 30 | [Agentdb](https://tashan.sh/capability/pkg-agentdb.html) | 74 | 94k/wk | active |
+| 31 | [Obsidian Hybrid Search](https://tashan.sh/capability/pkg-obsidian-hybrid-search.html) | 67 | 1k/wk | active |
+| 32 | [Docdex](https://tashan.sh/capability/pkg-docdex.html) | 63 | 991/wk | active |
+| 33 | [Octocode](https://tashan.sh/capability/pkg-octocode-mcp.html) | 55 | 3k/wk | active |
+| 34 | [Google Surf](https://tashan.sh/capability/pkg-google-surf-mcp.html) | 47 | 326/wk | active |
+| 35 | [Paparats MCP: Self-Hosted Semantic Code Search](https://tashan.sh/capability/pkg-paparats-cli.html) | 43 | 250/wk | active |
+| 36 | [Edk2 Opencode](https://tashan.sh/capability/pkg-edk2-opencode.html) | 42 | 205/wk | active |
+| 37 | [Sciverse · opendatalab](https://tashan.sh/capability/pkg-sciverse-mcp-server.html) | 42 | 181/wk | active |
+| 38 | [Cortex](https://tashan.sh/capability/pkg-danielblomma-cortex-mcp.html) | 40 | 153/wk | active |
+| 39 | [Keymem](https://tashan.sh/capability/pkg-keymem.html) | 40 | 151/wk | active |
+| 40 | [Obsidian Semantic Search](https://tashan.sh/capability/pkg-dalecb-obsidian-semantic-mcp.html) | 39 | 283/wk | active |
 
-Showing the top 40 of 119. The full ranked shelf is at https://tashan.sh/task/retrieval-systems.html.
+Showing the top 40 of 116. The full ranked shelf is at https://tashan.sh/task/retrieval-systems.html.
 
 ## What these numbers are not
 

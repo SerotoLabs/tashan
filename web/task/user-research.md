@@ -18,7 +18,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Pm Skills](https://tashan.sh/capability/plugin-product-on-purpose-pm-skills-pm-skills.html) | 54 | 504 ★ | active |
 | 6 | [Fullstory · fullstorydev](https://tashan.sh/capability/plugin-fullstorydev-fullstory-skills-fullstory.html) | 35 | 9 ★ | abandoned |
 | 7 | [Job Tracker Student](https://tashan.sh/capability/pkg-job-tracker-student-mcp.html) | 60 | 504/wk | active |
-| 8 | [Research · userintuition-ai](https://tashan.sh/capability/pkg-userintuition-ai-mcp.html) | 58 | 328/wk | active |
+| 8 | [Research · userintuition-ai](https://tashan.sh/capability/pkg-userintuition-ai-mcp.html) | 57 | 328/wk | active |
 | 9 | [Design Skills](https://tashan.sh/capability/plugin-cuellarfr-design-skills-design-skills.html) | 50 | 144 ★ | active |
 
 ## What these numbers are not

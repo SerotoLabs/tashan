@@ -16,38 +16,39 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Opendirectory](https://tashan.sh/capability/plugin-varnan-tech-opendirectory-opendirectory.html) | 51 | 558 ★ | active |
 | 4 | [Gongio](https://tashan.sh/capability/pkg-gongio-mcp.html) | 48 | 4k/wk | active |
 | 5 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 46 | 18 ★ | active |
-| 6 | [Zoominfo](https://tashan.sh/capability/plugin-zoominfo-zoominfo-mcp-plugin-zoominfo.html) | 40 | 3 ★ | active |
-| 7 | [Lusha](https://tashan.sh/capability/plugin-lusha-oss-lusha-mcp-plugin-lusha.html) | 39 | 3 ★ | active |
-| 8 | [Hubspot Admin](https://tashan.sh/capability/plugin-tomgranot-hubspot-admin-skills-hubspot-admin.html) | 38 | 56 ★ | active |
+| 6 | [Lusha](https://tashan.sh/capability/plugin-lusha-oss-lusha-mcp-plugin-lusha.html) | 39 | 3 ★ | active |
+| 7 | [Zoominfo](https://tashan.sh/capability/plugin-zoominfo-zoominfo-mcp-plugin-zoominfo.html) | 39 | 3 ★ | active |
+| 8 | [Hubspot Admin](https://tashan.sh/capability/plugin-tomgranot-hubspot-admin-skills-hubspot-admin.html) | 37 | 56 ★ | active |
 | 9 | [Monday CRM](https://tashan.sh/capability/plugin-mondaycom-mcp-monday-crm.html) | 56 | 417 ★ | active |
 | 10 | [Boondmanager](https://tashan.sh/capability/pkg-boondmanager-mcp-server.html) | 46 | 152/wk | active |
-| 11 | [Leadbay](https://tashan.sh/capability/pkg-leadbay-mcp.html) | 56 | 535/wk | active |
+| 11 | [Leadbay](https://tashan.sh/capability/pkg-leadbay-mcp.html) | 55 | 535/wk | active |
 | 12 | [Nevent](https://tashan.sh/capability/pkg-mcp-nevent.html) | 39 | 210/wk | active |
 | 13 | [Cargo](https://tashan.sh/capability/pkg-cargo-ai-cli.html) | 78 | 207k/wk | active |
 | 14 | [Conduyt CRM](https://tashan.sh/capability/pkg-conduyt-mcp.html) | 71 | 3k/wk | active |
-| 15 | [Plugforms](https://tashan.sh/capability/pkg-plugforms-mcp.html) | 60 | 726/wk | active |
-| 16 | [Ballast](https://tashan.sh/capability/pkg-useballast-mcp.html) | 60 | 594/wk | active |
-| 17 | [Hnbcrm](https://tashan.sh/capability/pkg-hnbcrm-mcp.html) | 58 | 348/wk | active |
-| 18 | [Revnu](https://tashan.sh/capability/pkg-revnu-cli.html) | 58 | 303/wk | active |
-| 19 | [PipeDM - Ban-Safe Social DM CRM & 24/7 AI Draft Queue](https://tashan.sh/capability/pkg-pipedm-mcp.html) | 56 | 334/wk | active |
-| 20 | [GhostPaw Affinity](https://tashan.sh/capability/pkg-ghostpaw-affinity.html) | 56 | 228/wk | active |
-| 21 | [Alter HubSpot CRM](https://tashan.sh/capability/pkg-alter-ai-hubspot-mcp.html) | 54 | 113/wk | active |
-| 22 | [Affinity](https://tashan.sh/capability/pkg-alludium-affinity-mcp-server.html) | 52 | 364/wk | active |
-| 23 | [Lagueco](https://tashan.sh/capability/pkg-altiusanalytics-lagueco-mcp.html) | 51 | 129/wk | active |
-| 24 | [Crmincloud](https://tashan.sh/capability/pkg-memori-ai-mcp-crmincloud.html) | 49 | 374/wk | active |
-| 25 | [Skills · vruum](https://tashan.sh/capability/pkg-vruum-skills.html) | 48 | 284/wk | active |
-| 26 | [Opstoolkit](https://tashan.sh/capability/pkg-opstoolkit-mcp.html) | 48 | 85/wk | active |
-| 27 | [sales tax tracker Tracker](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-tracker-mcp.html) | 46 | 71/wk | active |
-| 28 | [sales tax audit Audit](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-audit-mcp.html) | 46 | 68/wk | active |
-| 29 | [sales tax guide Guide](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-guide-mcp.html) | 46 | 65/wk | active |
-| 30 | [B2bleads](https://tashan.sh/capability/pkg-b2bleads-mcp.html) | 44 | 90/wk | active |
-| 31 | [Gambot WhatsApp Business API](https://tashan.sh/capability/pkg-gambot-mcp.html) | 43 | 236/wk | active |
-| 32 | [Free AI Ops](https://tashan.sh/capability/pkg-miraigent-free-ai-ops-mcp.html) | 42 | 115/wk | active |
-| 33 | [Luca](https://tashan.sh/capability/pkg-setluca-mcp.html) | 41 | 346/wk | active |
-| 34 | [Holded](https://tashan.sh/capability/pkg-t4dhg-mcp-holded.html) | 40 | 156/wk | active |
-| 35 | [Outbound Infrastructure Fingerprint](https://tashan.sh/capability/pkg-mambalabsdev-mcp-outbound-infrastructure-fingerprint.html) | 39 | 341/wk | active |
-| 36 | [Salesforce Cloud](https://tashan.sh/capability/pkg-aaronsb-salesforce-cloud-mcp.html) | 39 | 60/wk | active |
-| 37 | [Misarreach](https://tashan.sh/capability/pkg-misarreach-mcp.html) | 39 | 44/wk | active |
+| 15 | [Gopigeon](https://tashan.sh/capability/pkg-gopigeon-mcp.html) | 65 | 690/wk | active |
+| 16 | [Zamaf](https://tashan.sh/capability/pkg-zamaf-mcp.html) | 63 | 653/wk | active |
+| 17 | [Plugforms](https://tashan.sh/capability/pkg-plugforms-mcp.html) | 60 | 726/wk | active |
+| 18 | [Ballast](https://tashan.sh/capability/pkg-useballast-mcp.html) | 60 | 594/wk | active |
+| 19 | [Revnu](https://tashan.sh/capability/pkg-revnu-cli.html) | 58 | 303/wk | active |
+| 20 | [Hnbcrm](https://tashan.sh/capability/pkg-hnbcrm-mcp.html) | 57 | 348/wk | active |
+| 21 | [PipeDM - Ban-Safe Social DM CRM & 24/7 AI Draft Queue](https://tashan.sh/capability/pkg-pipedm-mcp.html) | 56 | 334/wk | active |
+| 22 | [GhostPaw Affinity](https://tashan.sh/capability/pkg-ghostpaw-affinity.html) | 56 | 228/wk | active |
+| 23 | [Alter HubSpot CRM](https://tashan.sh/capability/pkg-alter-ai-hubspot-mcp.html) | 53 | 113/wk | active |
+| 24 | [Affinity](https://tashan.sh/capability/pkg-alludium-affinity-mcp-server.html) | 52 | 364/wk | active |
+| 25 | [Lagueco](https://tashan.sh/capability/pkg-altiusanalytics-lagueco-mcp.html) | 50 | 129/wk | active |
+| 26 | [Crmincloud](https://tashan.sh/capability/pkg-memori-ai-mcp-crmincloud.html) | 48 | 374/wk | active |
+| 27 | [Skills · vruum](https://tashan.sh/capability/pkg-vruum-skills.html) | 48 | 284/wk | active |
+| 28 | [Opstoolkit](https://tashan.sh/capability/pkg-opstoolkit-mcp.html) | 48 | 85/wk | active |
+| 29 | [sales tax tracker Tracker](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-tracker-mcp.html) | 46 | 71/wk | active |
+| 30 | [sales tax audit Audit](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-audit-mcp.html) | 46 | 68/wk | active |
+| 31 | [sales tax guide Guide](https://tashan.sh/capability/pkg-mrfentmen-sales-tax-guide-mcp.html) | 45 | 65/wk | active |
+| 32 | [B2bleads](https://tashan.sh/capability/pkg-b2bleads-mcp.html) | 44 | 90/wk | active |
+| 33 | [Gambot WhatsApp Business API](https://tashan.sh/capability/pkg-gambot-mcp.html) | 43 | 236/wk | active |
+| 34 | [Free AI Ops](https://tashan.sh/capability/pkg-miraigent-free-ai-ops-mcp.html) | 42 | 115/wk | active |
+| 35 | [Luca](https://tashan.sh/capability/pkg-setluca-mcp.html) | 41 | 346/wk | active |
+| 36 | [Holded](https://tashan.sh/capability/pkg-t4dhg-mcp-holded.html) | 40 | 156/wk | active |
+| 37 | [Outbound Infrastructure Fingerprint](https://tashan.sh/capability/pkg-mambalabsdev-mcp-outbound-infrastructure-fingerprint.html) | 39 | 341/wk | active |
+| 38 | [Salesforce Cloud](https://tashan.sh/capability/pkg-aaronsb-salesforce-cloud-mcp.html) | 39 | 60/wk | active |
 
 ## What these numbers are not
 

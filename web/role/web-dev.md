@@ -17,16 +17,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Next DevTools](https://tashan.sh/capability/pkg-next-devtools-mcp.html) | 76 | 245k/wk | active |
 | 5 | [Shadcn UI](https://tashan.sh/capability/pkg-jpisnice-shadcn-ui-mcp-server.html) | 75 | 10k/wk | active |
 | 6 | [Impeccable](https://tashan.sh/capability/plugin-pbakaus-impeccable-impeccable.html) | 69 | 51k ★ | active |
-| 7 | [Figma](https://tashan.sh/capability/plugin-figma-mcp-server-guide-figma.html) | 61 | 2k ★ | active |
-| 8 | [Modern Web Guidance](https://tashan.sh/capability/plugin-googlechrome-modern-web-guidance-modern-web-guidance.html) | 61 | 2k ★ | active |
-| 9 | [Base44](https://tashan.sh/capability/plugin-base44-skills-base44.html) | 54 | 86 ★ | active |
+| 7 | [Modern Web Guidance](https://tashan.sh/capability/plugin-googlechrome-modern-web-guidance-modern-web-guidance.html) | 61 | 2k ★ | active |
+| 8 | [Figma](https://tashan.sh/capability/plugin-figma-mcp-server-guide-figma.html) | 60 | 2k ★ | active |
+| 9 | [Base44](https://tashan.sh/capability/plugin-base44-skills-base44.html) | 53 | 86 ★ | active |
 | 10 | [Auth0](https://tashan.sh/capability/plugin-auth0-agent-skills-auth0.html) | 49 | 40 ★ | active |
-| 11 | [Wix](https://tashan.sh/capability/plugin-wix-skills-wix.html) | 48 | 23 ★ | active |
-| 12 | [Workos](https://tashan.sh/capability/plugin-workos-skills-workos.html) | 48 | 43 ★ | active |
-| 13 | [Domscribe](https://tashan.sh/capability/plugin-patchorbit-domscribe-domscribe.html) | 48 | 179 ★ | stable |
+| 11 | [Workos](https://tashan.sh/capability/plugin-workos-skills-workos.html) | 48 | 43 ★ | active |
+| 12 | [Domscribe](https://tashan.sh/capability/plugin-patchorbit-domscribe-domscribe.html) | 48 | 179 ★ | stable |
+| 13 | [Wix](https://tashan.sh/capability/plugin-wix-skills-wix.html) | 47 | 23 ★ | active |
 | 14 | [Autocode](https://tashan.sh/capability/plugin-ilang-ai-autocode-autocode.html) | 44 | 85 ★ | active |
 | 15 | [Dx Aem](https://tashan.sh/capability/plugin-easingthemes-dx-aem-flow-dx-aem.html) | 40 | 6 ★ | active |
-| 16 | [Aptos Agent Skills](https://tashan.sh/capability/plugin-aptos-labs-aptos-agent-skills-aptos-agent-skills.html) | 40 | 19 ★ | active |
+| 16 | [Aptos Agent Skills](https://tashan.sh/capability/plugin-aptos-labs-aptos-agent-skills-aptos-agent-skills.html) | 39 | 19 ★ | active |
 | 17 | [Claude2figma](https://tashan.sh/capability/plugin-senlindesign-claude2figma-claude2figma.html) | 35 | 180 ★ | stable |
 | 18 | [Build With WordPress](https://tashan.sh/capability/plugin-automattic-claude-code-wordpress-com-build-with-wordpress.html) | 33 | 38 ★ | abandoned |
 | 19 | [The Design Library](https://tashan.sh/capability/plugin-zeta92-design-library-plugin-the-design-library.html) | 33 | 10 ★ | stable |
@@ -39,8 +39,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [WordPress](https://tashan.sh/capability/pkg-mcp-wordpress.html) | 70 | 3k/wk | active |
 | 27 | [Primevue](https://tashan.sh/capability/pkg-primevue-mcp.html) | 70 | 2k/wk | active |
 | 28 | [Daisyui Blueprint](https://tashan.sh/capability/pkg-daisyui-blueprint.html) | 58 | 2k/wk | active |
-| 29 | [Shopify AI Toolkit](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-ai-toolkit.html) | 57 | 476 ★ | active |
-| 30 | [Shopify Plugin](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-plugin.html) | 55 | 476 ★ | active |
+| 29 | [Shopify AI Toolkit](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-ai-toolkit.html) | 56 | 476 ★ | active |
+| 30 | [Shopify Plugin](https://tashan.sh/capability/plugin-shopify-shopify-ai-toolkit-shopify-plugin.html) | 54 | 476 ★ | active |
 | 31 | [Sap Fiori](https://tashan.sh/capability/plugin-sap-open-ux-tools-sap-fiori-mcp-server.html) | 53 | 153 ★ | active |
 | 32 | [Frontend Design](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-frontend-design.html) | 46 | 2 marketplaces | — |
 | 33 | [Laravel Boost](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-laravel-boost.html) | 46 | 2 marketplaces | — |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Sapui5](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sapui5.html) | 42 | 1 marketplaces | — |
 | 40 | [Sapui5 CLI](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sapui5-cli.html) | 42 | 1 marketplaces | — |
 
-Showing the top 40 of 118. The full ranked shelf is at https://tashan.sh/role/web-dev.html.
+Showing the top 40 of 122. The full ranked shelf is at https://tashan.sh/role/web-dev.html.
 
 ## What these numbers are not
 

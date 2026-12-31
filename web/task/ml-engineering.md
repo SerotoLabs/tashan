@@ -17,14 +17,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Tuning Engines - Governed AI Runtime](https://tashan.sh/capability/pkg-tuningengines-cli.html) | 43 | 241/wk | active |
 | 5 | [Gate402](https://tashan.sh/capability/pkg-gate402-mcp.html) | 39 | 234/wk | active |
 | 6 | [AI Hub Models](https://tashan.sh/capability/plugin-qualcomm-ai-hub-models-ai-hub-models.html) | 63 | 1k ★ | active |
-| 7 | [Opennodes](https://tashan.sh/capability/pkg-opennodes-cli.html) | 58 | 272/wk | active |
-| 8 | [Sparkrun](https://tashan.sh/capability/plugin-spark-arena-sparkrun-sparkrun.html) | 55 | 449 ★ | active |
+| 7 | [Opennodes](https://tashan.sh/capability/pkg-opennodes-cli.html) | 57 | 272/wk | active |
+| 8 | [Sparkrun](https://tashan.sh/capability/plugin-spark-arena-sparkrun-sparkrun.html) | 54 | 449 ★ | active |
 | 9 | [Tokcalc](https://tashan.sh/capability/pkg-tokcalc-mcp-server.html) | 48 | 107/wk | active |
-| 10 | [Drifts](https://tashan.sh/capability/pkg-mcp-drifts.html) | 46 | 290/wk | active |
-| 11 | [Gemini · houtini](https://tashan.sh/capability/pkg-houtini-gemini-mcp.html) | 45 | 368/wk | active |
-| 12 | [Gerbil](https://tashan.sh/capability/pkg-tryhamster-gerbil.html) | 45 | 100/wk | active |
-| 13 | [Grim](https://tashan.sh/capability/pkg-grim-mcp.html) | 44 | 120/wk | active |
-| 14 | [Inference](https://tashan.sh/capability/pkg-bsvkey-inference-mcp.html) | 42 | 173/wk | active |
+| 10 | [Gemini · houtini](https://tashan.sh/capability/pkg-houtini-gemini-mcp.html) | 45 | 368/wk | active |
+| 11 | [Drifts](https://tashan.sh/capability/pkg-mcp-drifts.html) | 45 | 290/wk | active |
+| 12 | [Gerbil](https://tashan.sh/capability/pkg-tryhamster-gerbil.html) | 44 | 100/wk | active |
+| 13 | [Grim](https://tashan.sh/capability/pkg-grim-mcp.html) | 43 | 120/wk | active |
+| 14 | [Inference](https://tashan.sh/capability/pkg-bsvkey-inference-mcp.html) | 41 | 173/wk | active |
 | 15 | [Neurarch](https://tashan.sh/capability/pkg-neurarch-mcp.html) | 41 | 94/wk | active |
 | 16 | [Ultralytics Platform](https://tashan.sh/capability/pkg-ultralytics-mcp.html) | 40 | 37/wk | active |
 | 17 | [Overfit](https://tashan.sh/capability/plugin-devonbike-overfit-overfit.html) | 35 | 15 ★ | active |
