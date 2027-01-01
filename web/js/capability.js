@@ -594,16 +594,20 @@ function repoHealth(c) {
     }
     var name = pretty(c.name).replace(/[^a-z0-9_-]/gi, "-").replace(/-+/g, "-").replace(/^-|-$/g, "");
     var pkg = c.npm_pkg;
-    var jsonSnip = '{\n  "mcpServers": {\n    "' + name + '": {\n      "command": "npx",\n      "args": ["-y", "' + pkg + '"]\n    }\n  }\n}';
-    var tomlSnip = '[mcp_servers.' + name + ']\ncommand = "npx"\nargs = ["-y", "' + pkg + '"]';
+    var extra = Array.isArray(c.pkg_args) ? c.pkg_args.filter(function (x) { return typeof x === "string" && x; }) : [];
+    var allArgs = ["-y", pkg].concat(extra);
+    var npxCmd = "npx " + allArgs.join(" ");
+    var argsJson = JSON.stringify(allArgs);
+    var jsonSnip = '{\n  "mcpServers": {\n    "' + name + '": {\n      "command": "npx",\n      "args": ' + argsJson + '\n    }\n  }\n}';
+    var tomlSnip = '[mcp_servers.' + name + ']\ncommand = "npx"\nargs = ' + argsJson;
     return '<div class="install">' +
       '<div class="install__hd"><h2>Install</h2>' + linksHTML + '</div>' +
       tabs(c, [
-        ["Claude Code", "One command in your terminal:", "claude mcp add " + name + " -- npx -y " + pkg, "sh"],
+        ["Claude Code", "One command in your terminal:", "claude mcp add " + name + " -- " + npxCmd, "sh"],
         ["Cursor", "Add to <code>~/.cursor/mcp.json</code> (or a project <code>.cursor/mcp.json</code>):", jsonSnip, "json"],
         ["Claude Desktop", "Add to <code>claude_desktop_config.json</code>, then restart:", jsonSnip, "json"],
         ["Codex CLI", "Add to <code>~/.codex/config.toml</code>:", tomlSnip, "toml"],
-        ["npx", "Run it directly:", "npx -y " + pkg, "sh"]
+        ["npx", "Run it directly:", npxCmd, "sh"]
       ]) + '</div>';
   }
 

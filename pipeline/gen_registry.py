@@ -74,7 +74,11 @@ def server_block(c):
     if c.get("title"):
         s["title"] = c["title"]
     if c.get("npm_pkg"):
-        s["packages"] = [{"registryType": "npm", "identifier": c["npm_pkg"]}]
+        pkg_entry = {"registryType": "npm", "identifier": c["npm_pkg"]}
+        extra = [a for a in (c.get("pkg_args") or []) if isinstance(a, str) and a]
+        if extra:
+            pkg_entry["packageArguments"] = [{"type": "positional", "value": a} for a in extra]
+        s["packages"] = [pkg_entry]
     if c.get("source_repo"):
         s["repository"] = {"url": "https://github.com/" + c["source_repo"], "source": "github"}
     return s

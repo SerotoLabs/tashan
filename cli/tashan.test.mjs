@@ -41,6 +41,10 @@ assert.strictEqual(s[0].client, "claude");
 assert.strictEqual(s[0].cmd, "claude mcp add context7 -- npx -y @upstash/context7-mcp", "claude one-liner matches site");
 assert.ok(s.find((x) => x.client === "cursor").cmd.includes('"@upstash/context7-mcp"'), "cursor json snippet");
 assert.strictEqual(installSnippets(rows[0], "npx")[0].cmd, "npx -y @upstash/context7-mcp", "client filter");
+let pa = installSnippets({ id: "pkg:hugr-lean", name: "hugr-lean", kind: "npm", npm_pkg: "hugr-lean", pkg_args: ["mcp"] }, null);
+assert.strictEqual(pa[0].cmd, "claude mcp add hugr-lean -- npx -y hugr-lean mcp", "claude snippet includes packageArguments");
+assert.ok(pa.find((x) => x.client === "cursor").cmd.includes('["-y","hugr-lean","mcp"]'), "cursor snippet includes packageArguments");
+assert.strictEqual(pa.find((x) => x.client === "npx").cmd, "npx -y hugr-lean mcp", "npx snippet includes packageArguments");
 
 // skill install
 let sk = installSnippets(rows[2], null);

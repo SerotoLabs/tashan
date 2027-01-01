@@ -163,9 +163,11 @@ def page(a, b, cat_label, gen):
     def install(c):
         if not c.get("npm_pkg"):
             return ""
+        extra = [a for a in (c.get("pkg_args") or []) if isinstance(a, str) and a]
+        tail = (" " + " ".join(extra)) if extra else ""
         return ('<div class="cmp__inst"><p class="cmp__insth mono">' + esc(H.disp(c)) + "</p>"
                 '<pre class="install__snip"><code>claude mcp add ' + esc(chrome.alias(c["name"]))
-                + " -- npx -y " + esc(c["npm_pkg"]) + "</code></pre></div>")
+                + " -- npx -y " + esc(c["npm_pkg"] + tail) + "</code></pre></div>")
 
     body = ('<main class="wrap" id="main"><article class="prose prose--wide">\n'
         '<p class="kicker"><a class="link" href="/">The Index</a> · '

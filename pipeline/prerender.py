@@ -174,6 +174,9 @@ def _selfcheck_markdown():
     # permissions are a JSON STRING in the export — joining it raw spells them one letter at a time
     perm = markdown(dict(base, sec_advisory_count=0, sec_permissions='["credentials", "network"]'), "")
     assert "credentials, network" in perm, perm
+    # registry packageArguments (e.g. hugr-lean / tashan-cli) must append after npm_pkg
+    with_args = markdown(dict(base, id="pkg:hugr-lean", name="hugr-lean", npm_pkg="hugr-lean", pkg_args=["mcp"]), "")
+    assert "claude mcp add hugr-lean -- npx -y hugr-lean mcp" in with_args, with_args
     print("ok — markdown dossier: install matches install_cmd, unknowns stated, permissions parsed")
 
 
@@ -237,7 +240,7 @@ def faq(c):
     elif c.get("kind") == "skill":
         inst = "Drop the skill folder into ~/.claude/skills/ (user scope) or .claude/skills/ (project scope)."
     elif c.get("npm_pkg"):
-        inst = "In Claude Code: run `claude mcp add " + chrome.alias(c["name"]) + " -- npx -y " + c["npm_pkg"] + "`. In Cursor / Claude Desktop, add it to mcp.json / claude_desktop_config.json."
+        inst = "In Claude Code: run `claude mcp add " + chrome.alias(c["name"]) + " -- " + npx_run(c) + "`. In Cursor / Claude Desktop, add it to mcp.json / claude_desktop_config.json."
     else:
         inst = "Configure it from its source repository — it is a remote / registry server."
     qa.append(("How do I install " + n + "?", inst))
@@ -588,7 +591,7 @@ def summary(c, gen=""):
                    'cp -r ' + esc(chrome.alias(c["name"])) + ' ~/.claude/skills/</code></pre>')
     elif c.get("npm_pkg"):
         install = '<p class="install__lbl mono">Install (Claude Code):</p><pre class="install__snip"><code>claude mcp add ' + \
-            esc(chrome.alias(c["name"])) + ' -- npx -y ' + esc(c["npm_pkg"]) + '</code></pre>'
+            esc(chrome.alias(c["name"])) + ' -- ' + esc(npx_run(c)) + '</code></pre>'
     # A PLUGIN IS NOT A REMOTE SERVER. There was no branch here at all, so the crawled HTML of 3,624
     # plugin pages carried no install path — while capability.js, which replaces this render, fell
     # through to its npm-less catch-all and told the reader to "configure it from its source" as if it
@@ -1931,6 +1934,18 @@ def markdown(c, gen):
     return "\n".join(L) + "\n"
 
 
+def npx_run(c):
+    """Build `npx -y <pkg> [packageArguments...]` matching web/js/capability.js::installBlock."""
+    raw = c.get("pkg_args") or []
+    if isinstance(raw, str):
+        try:
+            raw = json.loads(raw)
+        except ValueError:
+            raw = []
+    extra = [a for a in raw if isinstance(a, str) and a] if isinstance(raw, list) else []
+    return "npx -y " + c["npm_pkg"] + ((" " + " ".join(extra)) if extra else "")
+
+
 def install_cmd(c):
     """The install line, ONE definition, shared by page() and markdown(). See capability.js::installBlock."""
     if c.get("discontinued"):
@@ -1941,7 +1956,7 @@ def install_cmd(c):
         return ("/plugin marketplace add " + c["plugin_market_repo"]
                 + "\n/plugin install " + c["name"] + "@" + c["title"])
     if c.get("npm_pkg"):
-        return "claude mcp add " + chrome.alias(c["name"]) + " -- npx -y " + c["npm_pkg"]
+        return "claude mcp add " + chrome.alias(c["name"]) + " -- " + npx_run(c)
     return None
 
 

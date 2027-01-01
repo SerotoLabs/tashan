@@ -229,15 +229,123 @@ def pick_badge_candidates(caps, limit=10):
     return out[:limit]
 
 
-def render_markdown(today, bsky_hits, hn_hits, gh_hits, badge_hits):
+def scan_repo_inbox(token=None, fetcher=_fetch_json):
+    """Surface open external issues on SerotoLabs/tashan (excluding the rolling radar issue)."""
+    headers = {"accept": "application/vnd.github+json"}
+    if token:
+        headers["authorization"] = f"Bearer {token}"
+    try:
+        items = fetcher("https://api.github.com/repos/SerotoLabs/tashan/issues?state=open&per_page=20", headers=headers)
+    except Exception:
+        return []
+    out = []
+    for it in (items or []):
+        if it.get("pull_request"):
+            continue
+        labels = {str(lb.get("name") or "").lower() for lb in (it.get("labels") or [])}
+        if "radar" in labels:
+            continue
+        out.append({
+            "number": it.get("number"),
+            "title": _clean_text(it.get("title") or "", 110),
+            "author": (it.get("user") or {}).get("login") or "unknown",
+            "created": str(it.get("created_at") or "")[:10],
+            "url": it.get("html_url") or "",
+        })
+    return out
+
+
+def scan_devto_comments(days=7, fetcher=_fetch_json):
+    """Surface recent comments on published @serolabs Dev.to articles."""
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%d")
+    try:
+        arts = fetcher("https://dev.to/api/articles?username=serolabs&per_page=15")
+    except Exception:
+        return []
+    hits = []
+    for a in (arts or []):
+        if not a.get("comments_count") or not a.get("id"):
+            continue
+        try:
+            comms = fetcher(f"https://dev.to/api/comments?a_id={a['id']}")
+        except Exception:
+            continue
+
+        def _walk(nodes):
+            for n in (nodes or []):
+                user = (n.get("user") or {}).get("username") or ""
+                created = str(n.get("created_at") or "")[:10]
+                if user.lower() != "serolabs" and created >= cutoff:
+                    hits.append({
+                        "article": _clean_text(a.get("title") or "", 80),
+                        "user": user,
+                        "created": created,
+                        "text": _clean_text(n.get("body_html") or "", 140),
+                        "url": f"{a.get('url', '')}#comment-{n.get('id_code', '')}",
+                    })
+                _walk(n.get("children") or [])
+
+        _walk(comms)
+    hits.sort(key=lambda x: x["created"], reverse=True)
+    return hits[:10]
+
+
+def scan_workflow_health(token=None, hours=36, fetcher=_fetch_json):
+    """Surface failed GitHub Actions runs in the last 36 hours."""
+    cutoff = (datetime.now(timezone.utc) - timedelta(hours=hours)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    headers = {"accept": "application/vnd.github+json"}
+    if token:
+        headers["authorization"] = f"Bearer {token}"
+    try:
+        data = fetcher("https://api.github.com/repos/SerotoLabs/tashan/actions/runs?per_page=15", headers=headers)
+    except Exception:
+        return []
+    failed = []
+    for r in (data.get("workflow_runs") or []):
+        if r.get("conclusion") == "failure" and str(r.get("created_at") or "") >= cutoff:
+            failed.append({
+                "name": r.get("name") or "workflow",
+                "created": str(r.get("created_at") or "")[:16].replace("T", " "),
+                "url": r.get("html_url") or "",
+            })
+    return failed[:5]
+
+
+def render_markdown(today, bsky_hits, hn_hits, gh_hits, badge_hits, inbox_issues=(), devto_comments=(), wf_failures=()):
     L = [
-        f"# tashan Agentic Growth Radar ({today})",
+        f"# tashan Agentic Monitor & Growth Radar ({today})",
         "",
-        "Daily high-signal outreach, rescue, and badge-flywheel opportunities — strictly human-reviewed before replying so we never spam.",
+        "Daily automated inbox, pipeline health, and high-signal outreach opportunities.",
+        "",
+        "## 0. Automated Inbox & Pipeline Monitor",
+        "",
+    ]
+    if inbox_issues:
+        L.append(f"**Open external GitHub issues ({len(inbox_issues)})**")
+        for it in inbox_issues:
+            L.append(f"- **#{it['number']}** (`@{it['author']}`, {it['created']}) — [{it['title']}]({it['url']})")
+    else:
+        L.append("- **Open external GitHub issues:** 0 (all clear)")
+
+    if devto_comments:
+        L.append(f"\n**Recent Dev.to comments — last 7d ({len(devto_comments)})**")
+        for c in devto_comments:
+            L.append(f"- **{c['created']}** · `@{c['user']}` on *{c['article']}* — {c['text']} ([open]({c['url']}))")
+    else:
+        L.append("- **Recent Dev.to comments (7d):** 0")
+
+    if wf_failures:
+        L.append(f"\n**Workflow failures — last 36h ({len(wf_failures)})**")
+        for f in wf_failures:
+            L.append(f"- **{f['name']}** ({f['created']} UTC) — [inspect run]({f['url']})")
+    else:
+        L.append("- **Workflow health (36h):** all green")
+
+    L.extend([
         "",
         f"## 1. Bluesky pain-point posts ({len(bsky_hits)})",
         "",
-    ]
+    ])
     if bsky_hits:
         for h in bsky_hits:
             L.append(f"- **{h['created']}** · `@{h['author']}` ({h['likes']} likes) — {h['text']} ([open]({h['url']}))")
@@ -304,6 +412,15 @@ def _selftest():
     h = scan_hn(["mcp"], fetcher=fake_hn)
     assert len(h) == 1 and h[0]["url"] == "https://news.ycombinator.com/item?id=999"
 
+    def fake_inbox(_url, headers=None):
+        return [
+            {"number": 30, "title": "[radar]", "labels": [{"name": "radar"}], "user": {"login": "bot"}, "created_at": "2026-12-28T00:00:00Z", "html_url": "https://github.com/SerotoLabs/tashan/issues/30"},
+            {"number": 31, "title": "MCP install snippet omits packageArguments", "labels": [], "user": {"login": "gustavomhss"}, "created_at": "2026-12-29T21:44:00Z", "html_url": "https://github.com/SerotoLabs/tashan/issues/31"},
+        ]
+
+    inbox = scan_repo_inbox(fetcher=fake_inbox)
+    assert len(inbox) == 1 and inbox[0]["number"] == 31
+
     sample_caps = [
         {"id": "pkg:rising-mcp", "name": "Rising MCP", "slug": "pkg-rising-mcp", "vitality": "active",
          "tashan_score": 88, "sec_provenance": 1, "sec_advisory_count": 0, "sec_install_script": None,
@@ -314,9 +431,9 @@ def _selftest():
     ]
     cands = pick_badge_candidates(sample_caps)
     assert len(cands) == 1 and cands[0]["repo"] == "acme/rising-mcp"
-    md = render_markdown("2026-12-28", b, h, [], cands)
-    assert "dev.bsky.social" in md and "acme/rising-mcp" in md
-    print("ok — radar Bluesky/HN/GitHub filtering and badge candidate selection pass")
+    md = render_markdown("2026-12-28", b, h, [], cands, inbox_issues=inbox)
+    assert "dev.bsky.social" in md and "acme/rising-mcp" in md and "#31" in md
+    print("ok — radar monitor, Bluesky/HN/GitHub filtering and badge candidate selection pass")
     return 0
 
 
@@ -327,11 +444,16 @@ def main():
     caps = []
     if os.path.exists(DATA):
         caps = (json.load(open(DATA, encoding="utf-8")) or {}).get("capabilities") or []
+    token = os.environ.get("GITHUB_TOKEN", "").strip() or None
+    inbox_issues = scan_repo_inbox(token=token)
+    devto_comments = scan_devto_comments()
+    wf_failures = scan_workflow_health(token=token)
     bsky_hits = scan_bluesky(auth_headers=_bsky_auth_header())
     hn_hits = scan_hn()
-    gh_hits = scan_github_issues(token=os.environ.get("GITHUB_TOKEN", "").strip() or None)
+    gh_hits = scan_github_issues(token=token)
     badge_hits = pick_badge_candidates(caps)
-    md = render_markdown(today, bsky_hits, hn_hits, gh_hits, badge_hits)
+    md = render_markdown(today, bsky_hits, hn_hits, gh_hits, badge_hits,
+                         inbox_issues=inbox_issues, devto_comments=devto_comments, wf_failures=wf_failures)
     sys.stdout.write(md)
     return 0
 

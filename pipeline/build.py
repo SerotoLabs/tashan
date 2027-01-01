@@ -113,6 +113,9 @@ MIGRATE = ["expertise REAL", "expertise_verdict TEXT", "expertise_note TEXT",
            # (here and in enrich_meta), so nothing could answer "is the version I pinned out of date" —
            # npm_versions is a COUNT of releases, not a version.
            "npm_latest_version TEXT",
+           # Static positional/named CLI arguments from Official MCP Registry packages[].packageArguments
+           # (JSON list of safe shell tokens, e.g. ["mcp"] for hugr-lean / tashan-cli).
+           "pkg_args TEXT",
            # Host of a remote server's endpoint, from the registry's remotes[].url. Without it a config
            # entry {url:"https://mcp.exa.ai/mcp"} — which identify() reduces to the HOST — can never
            # resolve, and remote is the second-largest kind we track (4,215 rows, 0 resolvable before).
@@ -337,6 +340,49 @@ def load_configs(con):
     con.commit(); return n
 
 # ---------- phase B: ingest MCP registry (coverage) ----------
+SAFE_PKG_ARG_RE = re.compile(r"^[A-Za-z0-9_@./:=+-]{1,80}$")
+
+
+def extract_package_args(pkg):
+    """Extract safe static CLI arguments from Official MCP Registry packages[].packageArguments.
+
+    Only literal fixed values (or fixed defaults without valueHint/isSecret) matching SAFE_PKG_ARG_RE
+    are kept, so untrusted registry manifests can never inject shell metacharacters into install snippets.
+    """
+    raw = (pkg or {}).get("packageArguments") or []
+    if not isinstance(raw, list):
+        return None
+    out = []
+    for item in raw:
+        if not isinstance(item, dict) or item.get("isSecret"):
+            continue
+        atype = str(item.get("type") or "positional").lower()
+        val = item.get("value")
+        if val is None and not item.get("valueHint"):
+            val = item.get("default")
+        val_s = str(val).strip() if val is not None else ""
+        if atype == "named":
+            flag = str(item.get("name") or "").strip()
+            if not flag:
+                continue
+            if not flag.startswith("-"):
+                flag = "--" + flag
+            if not SAFE_PKG_ARG_RE.match(flag):
+                continue
+            if val_s:
+                if not SAFE_PKG_ARG_RE.match(val_s):
+                    continue
+                out.extend([flag, val_s])
+            elif item.get("isRequired") and not item.get("valueHint"):
+                out.append(flag)
+        else:
+            if val_s and SAFE_PKG_ARG_RE.match(val_s):
+                out.append(val_s)
+        if len(out) >= 6:
+            break
+    return json.dumps(out[:6]) if out else None
+
+
 def ingest_registry(con, full=False):
     """Incremental sync of the official registry via the Generic MCP Registry API.
 
@@ -355,12 +401,13 @@ def ingest_registry(con, full=False):
     SRC = "mcp-registry"
     base = "https://registry.modelcontextprotocol.io/v0.1/servers?limit=100"
     row = con.execute("SELECT last_synced FROM sync_state WHERE source=?", (SRC,)).fetchone()
-    since = None if (full or os.environ.get("REG_FULL")) else (row[0] if row else None)
+    has_args = con.execute("SELECT 1 FROM capabilities WHERE pkg_args IS NOT NULL LIMIT 1").fetchone()
+    since = None if (full or os.environ.get("REG_FULL") or not has_args) else (row[0] if row else None)
     if since:
         base += "&updated_since=" + urllib.parse.quote(since)
         print(f"  registry: incremental since {since}", flush=True)
     else:
-        print("  registry: FULL reconcile (no prior sync state)", flush=True)
+        print("  registry: FULL reconcile (no prior sync state or pkg_args backfill)", flush=True)
     started = datetime.now(timezone.utc).isoformat()
     cursor, seen, removed, deprecated = None, 0, 0, 0
     while seen < REG_CAP:
@@ -378,12 +425,12 @@ def ingest_registry(con, full=False):
             name = srv.get("name")
             if not name:
                 continue
-            npm_pkg, repo, kind = None, None, "remote"
+            npm_pkg, pkg_args, repo, kind = None, None, None, "remote"
             for p in (srv.get("packages") or []):
                 rt = (p.get("registryType") or p.get("registry_name") or "").lower()
                 ident = p.get("identifier") or p.get("name")
                 if rt in ("npm",) and ident:
-                    npm_pkg, kind = ident, "npm"; break
+                    npm_pkg, pkg_args, kind = ident, extract_package_args(p), "npm"; break
                 if rt in ("pypi", "pip") and ident and not npm_pkg:
                     kind = "python"
                 if rt in ("oci", "docker") and not npm_pkg:
@@ -424,17 +471,18 @@ def ingest_registry(con, full=False):
                 continue
             if status == "deprecated":
                 deprecated += 1
-            con.execute("""INSERT INTO capabilities (id,name,kind,title,description,npm_pkg,source_repo,registry_name,registry_status,registry_updated,remote_host,in_registry)
-              VALUES (?,?,?,?,?,?,?,?,?,?,?,1)
+            con.execute("""INSERT INTO capabilities (id,name,kind,title,description,npm_pkg,pkg_args,source_repo,registry_name,registry_status,registry_updated,remote_host,in_registry)
+              VALUES (?,?,?,?,?,?,?,?,?,?,?,?,1)
               ON CONFLICT(id) DO UPDATE SET title=COALESCE(excluded.title,capabilities.title),
                 description=COALESCE(excluded.description,capabilities.description),
                 source_repo=COALESCE(excluded.source_repo,capabilities.source_repo),
                 registry_name=excluded.registry_name, registry_status=excluded.registry_status,
                 registry_updated=excluded.registry_updated, in_registry=1,
                 npm_pkg=COALESCE(capabilities.npm_pkg,excluded.npm_pkg),
+                pkg_args=COALESCE(excluded.pkg_args,capabilities.pkg_args),
                 remote_host=COALESCE(excluded.remote_host,capabilities.remote_host)""",
               (cid, name.split("/")[-1], kind, srv.get("title"), srv.get("description"),
-               npm_pkg, repo, name, meta.get("status"), meta.get("updatedAt"), rhost))
+               npm_pkg, pkg_args, repo, name, meta.get("status"), meta.get("updatedAt"), rhost))
             seen += 1
         con.commit()
         cursor = (d.get("metadata") or {}).get("nextCursor")
@@ -1582,7 +1630,7 @@ def public_copy(row):
 
 
 def export(con):
-    cols = ["id","name","kind","title","description","npm_pkg","source_repo","registry_status",
+    cols = ["id","name","kind","title","description","npm_pkg","pkg_args","source_repo","registry_status",
             "config_reach","config_repos","stars_median","stars_max","last_seen",
             "npm_downloads","npm_last_publish","npm_created","npm_maintainers","npm_versions","npm_deprecated","npm_latest_version","remote_host",
             # with `title` (the marketplace NAME) this is what makes a plugin's install printable
@@ -1987,6 +2035,16 @@ def export(con):
             continue
         o["co_used"] = json.loads(o["co_used"]) if o["co_used"] else []
         o["gh_topics"] = o["gh_topics"].split(",") if o["gh_topics"] else []
+        if o.get("pkg_args"):
+            try:
+                _pa = json.loads(o["pkg_args"]) if isinstance(o["pkg_args"], str) else o["pkg_args"]
+                o["pkg_args"] = [a for a in _pa if isinstance(a, str) and a] if isinstance(_pa, list) else None
+                if not o["pkg_args"]:
+                    o["pkg_args"] = None
+            except ValueError:
+                o["pkg_args"] = None
+        else:
+            o["pkg_args"] = None
         o["slug"] = slugify(o["id"])                     # stable per-cap slug (matches gen_badges + prerender)
         caps.append(o)
 
@@ -2414,7 +2472,7 @@ def export(con):
     # similar_official matches 0 rows today (the CANARY description filter removes the two known
     # shadows before the detector runs) and must ship anyway, so the verdict can fire the day a real
     # typosquat appears — which, unlike a canary, will not announce itself.
-    SLIM = ["id", "name", "label", "kind", "category", "npm_pkg", "official", "registry_status", "slug",
+    SLIM = ["id", "name", "label", "kind", "category", "npm_pkg", "pkg_args", "official", "registry_status", "slug",
             "config_reach", "npm_downloads", "gh_stars", "adoption", "tashan_score", "upkeep", "vitality",
             "expertise", "expertise_verdict", "npm_deprecated", "gh_archived", "rated",
             "single_maintainer", "similar_official",
