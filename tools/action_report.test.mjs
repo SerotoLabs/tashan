@@ -168,4 +168,30 @@ assert.ok(formatReport(sample).includes("not transitive dependencies"), "report 
   }
 }
 
+// 8. Instruction & skill security findings (OWASP Agentic static scan)
+{
+  const withSecRules = {
+    summary: { total: 1, alert: 0, warn: 0, ok: 1 },
+    problems: [],
+    results: [sample.results[0]],
+    context: {
+      encoding: "o200k_base",
+      startup_tokens: 420,
+      startup_files: [{ label: "CLAUDE.md", tokens: 420, lines: 22 }],
+      warnings: [],
+      security_findings: [
+        { file: "CLAUDE.md", line: 7, level: "alert", owasp: "ASI01", rule: "unicode-tag", message: "hidden Unicode Tag smuggling (5 chars, first U+E0061)" },
+        { file: ".claude/skills/foo/SKILL.md", line: 12, level: "warn", owasp: "ASI04", rule: "unpinned-skill-exec", message: 'unpinned auto-exec "npx -y foo-mcp" in SKILL.md' },
+      ],
+    },
+  };
+  assert.deepEqual(countsOf(withSecRules), { total: 1, alerts: 1, warnings: 1, ok: 1, problems: 0 });
+  assert.equal(shouldFail(withSecRules, "alert"), true, "instruction security alert must fail --fail-on alert");
+  const rmd = formatReport(withSecRules);
+  assert.ok(rmd.includes("Instruction & skill security (OWASP Agentic static scan)"));
+  assert.ok(rmd.includes("`CLAUDE.md:7`"));
+  assert.ok(rmd.includes("`ASI01/unicode-tag`"));
+  assert.ok(rmd.includes("`ASI04/unpinned-skill-exec`"));
+}
+
 console.log("action_report.test.mjs: ALL PASS");

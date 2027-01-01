@@ -1,8 +1,8 @@
 {
   "name": "tashan-cli",
-  "version": "0.4.4",
+  "version": "0.5.0",
   "mcpName": "sh.tashan/tashan",
-  "description": "Local steward for Claude Code, Cursor & Codex: audit CLAUDE.md/AGENTS.md context tax & MCP security, scrub leaked secrets free (--redact), and compact MCP JSON tokens.",
+  "description": "Open security & supply-chain layer for AI coding agents: audit MCP servers, SKILL.md & CLAUDE.md/rules security (OWASP Agentic), compile Claude Code/Cursor allowlists & lockfiles, scrub leaked secrets free (--redact), and cut MCP JSON tokens.",
   "type": "module",
   "bin": {
     "tashan-cli": "tashan.mjs",
@@ -17,6 +17,8 @@
     "doctor.mjs",
     "inventory.mjs",
     "context.mjs",
+    "rules_scan.mjs",
+    "policy.mjs",
     "guard.mjs",
     "tokens.mjs",
     "savings.mjs",
@@ -35,6 +37,8 @@
     "context-budget",
     "secret-redaction",
     "mcp-security",
+    "ai-agent-security",
+    "owasp-agentic",
     "claude-md",
     "agents-md",
     "agent-skills",
@@ -43,7 +47,7 @@
   "homepage": "https://tashan.sh",
   "license": "MIT",
   "scripts": {
-    "test": "node tashan.test.mjs && node mcp.test.mjs && node tokens.test.mjs && node guard.test.mjs && node context.test.mjs"
+    "test": "node tashan.test.mjs && node mcp.test.mjs && node tokens.test.mjs && node guard.test.mjs && node context.test.mjs && node rules_scan.test.mjs && node policy.test.mjs"
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/",

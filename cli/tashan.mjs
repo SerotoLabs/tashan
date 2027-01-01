@@ -668,9 +668,11 @@ const rowsOf = (d) => (Array.isArray(d) ? d : d.capabilities || []);
 // The first line says what the tool DOES, not what it is. "The measured layer for AI capabilities"
 // is a positioning statement; nobody can act on it.
 const USAGE = `
-${bold("tashan")} — keep your agent's toolbox lean and safe ${dim("· " + SITE)}
+${bold("tashan")} — security & supply-chain layer for AI coding agents ${dim("· " + SITE)}
 
-  ${jade("tashan")}                      check your stack: risks, advisories, dead or unused tools ${dim("(default)")}
+  ${jade("tashan")}                      audit MCP servers, skills, CLAUDE.md/rules security & context tax ${dim("(default)")}
+  ${jade("tashan policy export")} --target claude|cursor|lock [--out <file>]   compile allowlists or .tashan-lock.json
+  ${jade("tashan policy verify")} <lockfile> [--project-only]   fail CI on skill/rule SHA-256 or server drift
   ${jade("tashan guard")} [--apply]      guard local MCP configs (prune tokens + scrub secrets; --restore undoes)
   ${jade("tashan wrap")} [--prune --redact --table --spill --receipts] -- <cmd> [args]   wrap one stdio MCP server
   ${jade("tashan daily")} [--by-tool | --receipts]  tokens removed, per-tool rollup, or call receipts
@@ -743,13 +745,13 @@ function renderInventory(inv) {
 
 export function renderDoctor(results, problems, sum, pro = false, verbose = false, keyState = null, inv = null,
                       index = null, use = null, ctx = null) {
-  const ctxBlock = renderContextSummary(ctx, { dim, amber: C("33"), jade });
+  const ctxBlock = renderContextSummary(ctx, { dim, amber: C("33"), jade, red, bold });
   if (!results.length && !ctxBlock) {
     return "\n  " + bold("No agent config found.") + "\n" +
       dim("  Looked in ~/.claude.json, ~/.cursor/mcp.json, Claude Desktop, .mcp.json, CLAUDE.md, AGENTS.md, ~/.claude/skills/ …") + "\n";
   }
   if (!results.length && ctxBlock) {
-    return "\n  " + bold("tashan doctor") + dim(" · static agent context audit (no MCP servers found in this repo)") + "\n\n" + ctxBlock;
+    return "\n  " + bold("tashan doctor") + dim(" · static agent context & rules audit (no MCP servers found in this repo)") + "\n\n" + ctxBlock;
   }
   const order = { alert: 0, warn: 1, ok: 2, unrated: 3, unknown: 4 };
   const flaggedRow = (r) => r.assessment.level === "alert" || r.assessment.level === "warn";
@@ -771,7 +773,8 @@ export function renderDoctor(results, problems, sum, pro = false, verbose = fals
   // inventory's count those two numbers disagreed, so the inventory carries the count alone and the
   // header says what everything was checked AGAINST — the one number that is ours to state.
   // THE ANSWER FIRST, then what you have, then the evidence.
-  const flagged = results.filter(flaggedRow).length;
+  const ctxAlerts = Number(ctx?.security_summary?.alert || 0);
+  const flagged = results.filter(flaggedRow).length + ctxAlerts;
   let out = "\n  " + bold("tashan doctor") + dim(index
     ? ` · ${index.records.toLocaleString("en-US")} capabilities measured ${index.date} · npm, GitHub, OSV, MCP registry`
     : " · checked against the tashan index") + "\n";
@@ -923,6 +926,131 @@ export function renderDoctor(results, problems, sum, pro = false, verbose = fals
 export const NEEDS_INDEX = new Set(["search", "top", "info", "add", "doctor"]);
 
 export async function main(argv) {
+  if (argv[0] === "policy") {
+    try {
+      const { compilePolicy, verifyLockfile } = await import("./policy.mjs");
+      const sub = argv[1];
+      const rest = argv.slice(2);
+      const usage =
+        "Usage:\n" +
+        "  tashan policy export --target claude|cursor|lock [--out <file>] [--min-score <n>] [--allow-unmeasured] [--allow-install-scripts] [--project-only] [--offline]\n" +
+        "  tashan policy verify <lockfile> [--project-only] [--offline] [--json]\n";
+      if (sub !== "export" && sub !== "verify") {
+        process.stderr.write(usage);
+        return 2;
+      }
+      let target = "claude", outPath = null, minScore = 0, allowUnmeasured = false,
+          allowInstallScripts = false, projectOnly = false, offline = false, asJson = false;
+      const pos = [];
+      for (let i = 0; i < rest.length; i++) {
+        const t = rest[i];
+        if (t === "--target" && rest[i + 1]) target = rest[++i];
+        else if (t.startsWith("--target=")) target = t.slice(9);
+        else if (t === "--out" && rest[i + 1]) outPath = rest[++i];
+        else if (t.startsWith("--out=")) outPath = t.slice(6);
+        else if (t === "--min-score" && rest[i + 1]) minScore = Number(rest[++i]) || 0;
+        else if (t.startsWith("--min-score=")) minScore = Number(t.slice(12)) || 0;
+        else if (t === "--allow-unmeasured") allowUnmeasured = true;
+        else if (t === "--allow-install-scripts") allowInstallScripts = true;
+        else if (t === "--project-only") projectOnly = true;
+        else if (t === "--offline") offline = true;
+        else if (t === "--json") asJson = true;
+        else if (t.startsWith("-")) {
+          process.stderr.write(`Unknown flag: ${t}\n${usage}`);
+          return 2;
+        } else {
+          pos.push(t);
+        }
+      }
+      const locs = configLocations().filter((l) => !projectOnly || l.scope === "project");
+      const skLocs = skillLocations().filter((l) => !projectOnly || l.scope === "project");
+      const { found } = collect(locs, skLocs);
+      if (!projectOnly) {
+        let s = null;
+        try { s = scan(); } catch { /* inventory optional */ }
+        if (s) {
+          for (const sv of s.servers) {
+            if (sv.scope !== "project" || sv.fromProjectFile) continue;
+            const ident = identify(sv.entry);
+            const cfgFindings = inspectConfigRisk(sv.entry, ident, sv.name);
+            found.push({
+              type: "server", client: "Claude Code", scope: basename(sv.project || "") || "project",
+              name: sv.name, path: join(homedir(), ".claude.json"), ...(ident || {}),
+              ...(cfgFindings.length ? { config_findings: cfgFindings } : {}),
+            });
+          }
+        }
+      }
+      let lookup = null;
+      let rows = [];
+      if (!offline) {
+        try { lookup = await loadLookup(); } catch {
+          try { rows = rowsOf(await loadData()); } catch { /* offline fallback */ }
+        }
+      }
+      const look = (item) => (lookup ? resolve(item, lookup) : item.kind === "plugin" ? null : match(item, rows));
+      const results = found.map((item) => {
+        const row = look(item);
+        return { item, row, assessment: assess(item, row) };
+      });
+      let ctx = null;
+      try {
+        ctx = await measureContext();
+        if (ctx && projectOnly) {
+          const projFiles = ctx.files.filter((f) => f.scope === "project");
+          ctx = {
+            ...ctx,
+            files: projFiles,
+            startup_files: projFiles.filter((f) => f.load === "startup"),
+            on_demand_files: projFiles.filter((f) => f.load !== "startup"),
+          };
+        }
+      } catch { /* context optional */ }
+
+      if (sub === "export") {
+        const artifact = compilePolicy({
+          target,
+          results,
+          context: ctx,
+          opts: { minScore, allowUnmeasured, allowInstallScripts },
+        });
+        const text = JSON.stringify(artifact, null, 2) + "\n";
+        if (outPath) {
+          writeFileSync(outPath, text, "utf8");
+          process.stderr.write(jade(`  wrote ${target} policy → ${outPath}`) + "\n");
+        } else {
+          process.stdout.write(text);
+        }
+        return 0;
+      }
+
+      // sub === "verify"
+      const lockPath = pos[0] || ".tashan-lock.json";
+      const lock = JSON.parse(readFileSync(lockPath, "utf8"));
+      const verdict = verifyLockfile(lock, { results, context: ctx });
+      if (asJson) {
+        process.stdout.write(JSON.stringify(verdict, null, 2) + "\n");
+      } else if (verdict.ok) {
+        const nInstr = Object.keys(lock.instructions || {}).length;
+        const nSrv = Object.keys(lock.servers || {}).length;
+        process.stdout.write("\n  " + jade("policy lock verified") +
+          dim(` · ${nInstr} instruction/skill file${nInstr === 1 ? "" : "s"} · ${nSrv} server${nSrv === 1 ? "" : "s"} · no drift`) + "\n");
+      } else {
+        process.stdout.write("\n  " + red(`policy drift detected (${verdict.summary.drift})`) +
+          dim(` · ${verdict.summary.alert} alert · ${verdict.summary.warn} warn`) + "\n");
+        for (const d of verdict.drift) {
+          const mark = d.level === "alert" ? red("!") : C("33")("~");
+          const paint = d.level === "alert" ? red : C("33");
+          process.stdout.write(`    ${mark} ${bold(d.target)} ${dim(`[${d.kind}]`)} ${paint(d.message)}\n`);
+        }
+        process.stdout.write("\n");
+      }
+      return verdict.ok ? 0 : 2;
+    } catch (err) {
+      process.stderr.write(red("  " + (err?.message || String(err))) + "\n");
+      return 1;
+    }
+  }
   if (argv[0] === "guard") {
     try {
       const { planGuard, applyGuard, formatGuardPlan, resolveGuardRunner } = await import("./guard.mjs");
@@ -1420,7 +1548,8 @@ export async function main(argv) {
       return 0;
     }
     process.stdout.write(renderDoctor(results, problems, sum, keyState === "active", a.all, keyState, inv, index, use, ctx) + "\n");
-    return sum.alert > 0 ? 2 : 0;      // nonzero exit when something needs attention, so it can gate CI
+    const ruleAlerts = Number(ctx?.security_summary?.alert || 0);
+    return (sum.alert > 0 || ruleAlerts > 0) ? 2 : 0;      // nonzero exit when something needs attention, so it can gate CI
   }
   process.stderr.write(red(`  unknown command: ${cmd}`) + "\n" + USAGE + "\n");
   return 1;

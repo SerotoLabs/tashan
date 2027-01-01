@@ -126,10 +126,15 @@ export function countsOf(data) {
   const s = data?.summary || {};
   const results = Array.isArray(data?.results) ? data.results : [];
   const problems = Array.isArray(data?.problems) ? data.problems : [];
+  const secFindings = Array.isArray(data?.context?.security_findings) ? data.context.security_findings : [];
+  const ruleAlerts = secFindings.filter((f) => f?.level === "alert").length;
+  const ruleWarnings = secFindings.filter((f) => f?.level === "warn").length;
+  const baseAlerts = Number.isFinite(s.alert) ? s.alert : results.filter(r => r?.assessment?.level === "alert").length;
+  const baseWarnings = Number.isFinite(s.warn) ? s.warn : results.filter(r => r?.assessment?.level === "warn").length;
   return {
     total: Number.isFinite(s.total) ? s.total : results.length,
-    alerts: Number.isFinite(s.alert) ? s.alert : results.filter(r => r?.assessment?.level === "alert").length,
-    warnings: Number.isFinite(s.warn) ? s.warn : results.filter(r => r?.assessment?.level === "warn").length,
+    alerts: baseAlerts + ruleAlerts,
+    warnings: baseWarnings + ruleWarnings,
     ok: Number.isFinite(s.ok) ? s.ok : results.filter(r => r?.assessment?.level === "ok").length,
     problems: problems.length,
   };
@@ -210,6 +215,23 @@ export function formatReport(data) {
   }
 
   const ctx = data?.context;
+  const secFindings = Array.isArray(ctx?.security_findings) ? ctx.security_findings : [];
+  if (secFindings.length) {
+    lines.push("**Instruction & skill security (OWASP Agentic static scan)**", "");
+    lines.push("| Level | File | Rule | Finding |");
+    lines.push("| :--- | :--- | :--- | :--- |");
+    for (const f of secFindings.slice(0, 20)) {
+      const lvl = LEVEL_LABEL[f.level] || escCell(f.level || "warn");
+      const loc = `\`${escCell(f.file)}:${f.line || 1}\``;
+      const tag = `\`${escCell(f.owasp || "ASI")}/${escCell(f.rule || "rule")}\``;
+      lines.push(`| ${lvl} | ${loc} | ${tag} | ${escCell(f.message)} |`);
+    }
+    if (secFindings.length > 20) {
+      lines.push("", `_+${secFindings.length - 20} additional findings omitted; inspect \`doctor --json\` for the full list._`);
+    }
+    lines.push("");
+  }
+
   if (ctx && Array.isArray(ctx.startup_files) && ctx.startup_files.length) {
     const top = ctx.startup_files
       .slice(0, 3)
@@ -226,7 +248,7 @@ export function formatReport(data) {
   }
 
   lines.push(
-    `_Checked locally against public npm, GitHub, OSV and MCP registry evidence · OSV checks each server's own package version only (not transitive dependencies) · nothing uploaded · [Add to your repo](${SITE}/start#ci) · [Supply-Chain Watch](${SITE}/learn/mcp-supply-chain-watch)_`,
+    `_Checked locally against public npm, GitHub, OSV and MCP registry evidence · OSV checks each server's own package version only (not transitive dependencies) · static rule scan covers deterministic Unicode/shell/exfil/bypass patterns only · nothing uploaded · [Add to your repo](${SITE}/start#ci) · [Supply-Chain Watch](${SITE}/learn/mcp-supply-chain-watch)_`,
     ""
   );
   return lines.join("\n");
