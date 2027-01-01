@@ -24,11 +24,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Hexacore Agent](https://tashan.sh/capability/pkg-hexacore-agent.html) | 53 | 204/wk | active |
 | 12 | [onboarding plan guide Guide](https://tashan.sh/capability/pkg-mrfentmen-onboarding-plan-guide-mcp.html) | 47 | 97/wk | active |
 | 13 | [onboarding plan audit Audit](https://tashan.sh/capability/pkg-mrfentmen-onboarding-plan-audit-mcp.html) | 46 | 74/wk | active |
-| 14 | [Sage](https://tashan.sh/capability/plugin-0-bscode-sage-sage.html) | 42 | 3 ★ | active |
-| 15 | [Coding Cs Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-coding-cs-bundle.html) | 41 | 1 marketplaces | active |
-| 16 | [Language Learning Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-language-learning-bundle.html) | 41 | 1 marketplaces | active |
-| 17 | [StudioMeyer Academy](https://tashan.sh/capability/pkg-mcp-academy.html) | 41 | 330/wk | active |
-| 18 | [Smarter Weather Developer Onboarding](https://tashan.sh/capability/pkg-smarterweather-mcp-onboarding.html) | 41 | 212/wk | active |
+| 14 | [Sage](https://tashan.sh/capability/plugin-0-bscode-sage-sage.html) | 41 | 3 ★ | active |
+| 15 | [Coding Cs Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-coding-cs-bundle.html) | 40 | 1 marketplaces | active |
+| 16 | [Language Learning Bundle](https://tashan.sh/capability/plugin-studentsuite-awesome-skills-plugins-for-students-language-learning-bundle.html) | 40 | 1 marketplaces | active |
+| 17 | [StudioMeyer Academy](https://tashan.sh/capability/pkg-mcp-academy.html) | 40 | 330/wk | active |
+| 18 | [Smarter Weather Developer Onboarding](https://tashan.sh/capability/pkg-smarterweather-mcp-onboarding.html) | 40 | 212/wk | active |
 | 19 | [Merekit](https://tashan.sh/capability/pkg-merekit-cli.html) | 40 | 81/wk | active |
 
 ## What these numbers are not

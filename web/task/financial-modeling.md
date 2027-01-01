@@ -14,9 +14,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Vulcan](https://tashan.sh/capability/plugin-ellipsis-labs-vulcan-cli-vulcan.html) | 41 | 18 ★ | active |
 | 2 | [Revolut X](https://tashan.sh/capability/plugin-revolut-engineering-revolut-x-api-revolut-x.html) | 46 | 49 ★ | active |
 | 3 | [Azure Cost Calculator](https://tashan.sh/capability/plugin-ahmadabdalla-azure-cost-calculator-azure-cost-calculator.html) | 40 | 17 ★ | active |
-| 4 | [Pigment](https://tashan.sh/capability/plugin-gopigment-ai-plugins-pigment.html) | 38 | 12 ★ | active |
-| 5 | [Management Consulting](https://tashan.sh/capability/plugin-anotb-management-consulting-plugin-management-consulting.html) | 38 | 43 ★ | active |
-| 6 | [Financial Planner](https://tashan.sh/capability/plugin-cjpatten-canadian-finance-planner-skill-financial-planner.html) | 37 | 43 ★ | active |
+| 4 | [Management Consulting](https://tashan.sh/capability/plugin-anotb-management-consulting-plugin-management-consulting.html) | 38 | 43 ★ | active |
+| 5 | [Financial Planner](https://tashan.sh/capability/plugin-cjpatten-canadian-finance-planner-skill-financial-planner.html) | 37 | 43 ★ | active |
+| 6 | [Pigment](https://tashan.sh/capability/plugin-gopigment-ai-plugins-pigment.html) | 37 | 12 ★ | active |
 | 7 | [Qmt Skills](https://tashan.sh/capability/plugin-dfkai-xtquantai-qmt-skills.html) | 35 | 151 ★ | stable |
 | 8 | [Slice Global](https://tashan.sh/capability/plugin-global-slice-claude-plugin-slice-global.html) | 33 | 9 ★ | active |
 | 9 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 32 | 45 ★ | active |
@@ -28,13 +28,13 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Yahoo Finance](https://tashan.sh/capability/pkg-yahoo-finance-mcp-server.html) | 40 | 262/wk | active |
 | 16 | [Zola](https://tashan.sh/capability/pkg-zola-mcp.html) | 41 | 142/wk | active |
 | 17 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 40 | 302/wk | active |
-| 18 | [Postgresai](https://tashan.sh/capability/pkg-postgresai.html) | 70 | 2k/wk | active |
-| 19 | [Next Finance](https://tashan.sh/capability/pkg-next-finance-mcp.html) | 68 | 2k/wk | active |
+| 18 | [Postgresai](https://tashan.sh/capability/pkg-postgresai.html) | 69 | 2k/wk | active |
+| 19 | [Next Finance](https://tashan.sh/capability/pkg-next-finance-mcp.html) | 68 | 1k/wk | active |
 | 20 | [Nyc Checkbook](https://tashan.sh/capability/pkg-betanyc-nyc-checkbook-mcp.html) | 67 | 902/wk | active |
 | 21 | [Token Cost Estimate & Budget Limit · TokenLid](https://tashan.sh/capability/pkg-token-cost-budget-limit-tokenlid-mcp.html) | 66 | 2k/wk | active |
 | 22 | [NYC Budget](https://tashan.sh/capability/pkg-betanyc-nyc-budget-mcp.html) | 62 | 405/wk | active |
 | 23 | [Actual Budget](https://tashan.sh/capability/pkg-ellamaxine-actual-budget-mcp.html) | 59 | 793/wk | active |
-| 24 | [Folio Review](https://tashan.sh/capability/pkg-folio-review-mcp.html) | 58 | 415/wk | active |
+| 24 | [Folio Review](https://tashan.sh/capability/pkg-folio-review-mcp.html) | 57 | 415/wk | active |
 | 25 | [Finzare](https://tashan.sh/capability/pkg-finzare-mcp.html) | 56 | 451/wk | active |
 | 26 | [Zortix](https://tashan.sh/capability/pkg-zortix-mcp.html) | 54 | 317/wk | active |
 | 27 | [Travel Ball Budget Planner](https://tashan.sh/capability/pkg-mrfentmen-travel-ball-budget-mcp.html) | 52 | 309/wk | active |
@@ -48,7 +48,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Fdic Banks](https://tashan.sh/capability/pkg-cyanheads-fdic-banks-mcp-server.html) | 43 | 317/wk | active |
 | 36 | [Fireflyiii](https://tashan.sh/capability/pkg-daften-fireflyiii-mcp.html) | 43 | 301/wk | active |
 | 37 | [Sanction](https://tashan.sh/capability/pkg-sanction-mcp.html) | 43 | 209/wk | active |
-| 38 | [Actual Budget · henfrydls](https://tashan.sh/capability/pkg-actual-budget-mcp.html) | 43 | 100/wk | active |
+| 38 | [Actual Budget · henfrydls](https://tashan.sh/capability/pkg-actual-budget-mcp.html) | 42 | 100/wk | active |
 | 39 | [SatGate – Economic Firewall for AI Agents](https://tashan.sh/capability/pkg-satgate-mcp-bridge.html) | 41 | 100/wk | active |
 | 40 | [Agentpay](https://tashan.sh/capability/pkg-agentpay-gateway.html) | 40 | 171/wk | active |
 

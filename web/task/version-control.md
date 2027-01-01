@@ -19,8 +19,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Perforce](https://tashan.sh/capability/plugin-tjboudreaux-cc-plugin-perforce-perforce.html) | 17 | 8 ★ | abandoned |
 | 7 | [Gitpin](https://tashan.sh/capability/pkg-gitpin.html) | not scored | 208/wk | abandoned |
 | 8 | [Atlassian Bitbucket](https://tashan.sh/capability/pkg-aashari-mcp-server-atlassian-bitbucket.html) | 75 | 16k/wk | active |
-| 9 | [worktree-compose (wtc)](https://tashan.sh/capability/pkg-worktree-compose.html) | 69 | 2k/wk | active |
-| 10 | [Kobo](https://tashan.sh/capability/pkg-loicngr-kobo.html) | 69 | 2k/wk | active |
+| 9 | [Kobo](https://tashan.sh/capability/pkg-loicngr-kobo.html) | 69 | 2k/wk | active |
+| 10 | [worktree-compose (wtc)](https://tashan.sh/capability/pkg-worktree-compose.html) | 68 | 2k/wk | active |
 | 11 | [Sprint Review](https://tashan.sh/capability/pkg-guuskeunen-sprint-review.html) | 65 | 1k/wk | active |
 | 12 | [Rebase](https://tashan.sh/capability/pkg-rebasepro-mcp.html) | 62 | 745/wk | active |
 | 13 | [Ctrlwhy](https://tashan.sh/capability/pkg-ctrlwhy.html) | 60 | 644/wk | active |
@@ -41,7 +41,6 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 28 | [Repo Forensics · mrfentmen](https://tashan.sh/capability/pkg-repo-forensics-mcp.html) | 40 | 203/wk | active |
 | 29 | [Git · paretools](https://tashan.sh/capability/pkg-paretools-git.html) | 40 | 171/wk | active |
 | 30 | [Quilt](https://tashan.sh/capability/pkg-quilt-dev-cli.html) | 39 | 119/wk | active |
-| 31 | [Overleaf](https://tashan.sh/capability/pkg-mcp-server-overleaf.html) | 39 | 57/wk | active |
 
 ## What these numbers are not
 

@@ -18,19 +18,19 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Nexus Agents](https://tashan.sh/capability/pkg-nexus-agents.html) | 40 | 194/wk | active |
 | 6 | [Kya OS](https://tashan.sh/capability/pkg-kya-os-mcp.html) | 75 | 8k/wk | active |
 | 7 | [Kikori](https://tashan.sh/capability/pkg-kikori.html) | 67 | 2k/wk | active |
-| 8 | [Qawai](https://tashan.sh/capability/pkg-qawai.html) | 67 | 1k/wk | active |
-| 9 | [Safeproxy](https://tashan.sh/capability/pkg-lexkurion-mcp-safeproxy.html) | 66 | 1k/wk | active |
-| 10 | [Nuxt UI Scan](https://tashan.sh/capability/pkg-nuxt-ui-scan.html) | 62 | 540/wk | active |
-| 11 | [Deps Watch](https://tashan.sh/capability/pkg-deps-watch-mcp.html) | 61 | 898/wk | active |
+| 8 | [Safeproxy](https://tashan.sh/capability/pkg-lexkurion-mcp-safeproxy.html) | 66 | 1k/wk | active |
+| 9 | [Qawai](https://tashan.sh/capability/pkg-qawai.html) | 65 | 799/wk | active |
+| 10 | [Deps Watch](https://tashan.sh/capability/pkg-deps-watch-mcp.html) | 61 | 898/wk | active |
+| 11 | [Nuxt UI Scan](https://tashan.sh/capability/pkg-nuxt-ui-scan.html) | 61 | 540/wk | active |
 | 12 | [Qnsi](https://tashan.sh/capability/pkg-heossihq-qnsi-mcp.html) | 59 | 516/wk | active |
 | 13 | [Auditabi](https://tashan.sh/capability/pkg-auditabi-mcp.html) | 59 | 396/wk | active |
 | 14 | [Windows Winrm](https://tashan.sh/capability/pkg-hugolsramos01-bit-windows-winrm-mcp.html) | 58 | 471/wk | active |
 | 15 | [Ubuntu SSH](https://tashan.sh/capability/pkg-hugolsramos01-bit-ubuntu-ssh-mcp.html) | 58 | 411/wk | active |
 | 16 | [Tastepro](https://tashan.sh/capability/pkg-tastepro.html) | 57 | 778/wk | active |
 | 17 | [Crosscheck](https://tashan.sh/capability/pkg-crosscheck-mcp.html) | 57 | 286/wk | active |
-| 18 | [Audit Gap Auditor](https://tashan.sh/capability/pkg-guardbee-mcp-audit-gap-auditor.html) | 56 | 240/wk | active |
-| 19 | [MCP configuration audit](https://tashan.sh/capability/pkg-asterionsec-mcp-audit.html) | 55 | 636/wk | active |
-| 20 | [Roast My Design System](https://tashan.sh/capability/pkg-roast-my-design-system.html) | 55 | 330/wk | active |
+| 18 | [MCP configuration audit](https://tashan.sh/capability/pkg-asterionsec-mcp-audit.html) | 55 | 636/wk | active |
+| 19 | [Roast My Design System](https://tashan.sh/capability/pkg-roast-my-design-system.html) | 55 | 330/wk | active |
+| 20 | [Audit Gap Auditor](https://tashan.sh/capability/pkg-guardbee-mcp-audit-gap-auditor.html) | 55 | 240/wk | active |
 | 21 | [QuillShield](https://tashan.sh/capability/pkg-quillaudits-mcp.html) | 54 | 407/wk | active |
 | 22 | [vector index audit Audit](https://tashan.sh/capability/pkg-mrfentmen-vector-index-audit-mcp.html) | 53 | 458/wk | active |
 | 23 | [salon booking audit Audit](https://tashan.sh/capability/pkg-mrfentmen-salon-booking-audit-mcp.html) | 53 | 450/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [color formula audit Audit](https://tashan.sh/capability/pkg-mrfentmen-color-formula-audit-mcp.html) | 47 | 97/wk | active |
 | 40 | [alumni network audit Audit](https://tashan.sh/capability/pkg-mrfentmen-alumni-network-audit-mcp.html) | 47 | 94/wk | active |
 
-Showing the top 40 of 137. The full ranked shelf is at https://tashan.sh/task/audit.html.
+Showing the top 40 of 136. The full ranked shelf is at https://tashan.sh/task/audit.html.
 
 ## What these numbers are not
 

@@ -15,7 +15,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Cad](https://tashan.sh/capability/plugin-earthtojake-text-to-cad-cad.html) | 63 | 11k ★ | active |
 | 3 | [Flexcompute](https://tashan.sh/capability/plugin-flexcompute-plugin-marketplace-flexcompute.html) | 36 | 5 ★ | active |
 | 4 | [Cwc Makers](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-cwc-makers.html) | 46 | 2 marketplaces | — |
-| 5 | [Easyeda MCP Pro](https://tashan.sh/capability/pkg-easyeda-mcp-pro.html) | 68 | 2k/wk | active |
+| 5 | [Easyeda MCP Pro](https://tashan.sh/capability/pkg-easyeda-mcp-pro.html) | 73 | 7k/wk | active |
 | 6 | [Kicad MCP Pro](https://tashan.sh/capability/pkg-kicad-mcp-pro.html) | 71 | 3k/wk | active |
 | 7 | [Universal Netlist](https://tashan.sh/capability/pkg-intelligentelectron-universal-netlist.html) | 67 | 933/wk | active |
 | 8 | [Ohmstead](https://tashan.sh/capability/pkg-ohmstead.html) | 63 | 619/wk | active |
@@ -25,7 +25,6 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 12 | [Atomx](https://tashan.sh/capability/pkg-atomx-mcp.html) | 59 | 451/wk | active |
 | 13 | [Copperflow](https://tashan.sh/capability/pkg-copperflow.html) | 54 | 157/wk | active |
 | 14 | [pcb review audit Audit](https://tashan.sh/capability/pkg-mrfentmen-pcb-review-audit-mcp.html) | 47 | 98/wk | active |
-| 15 | [Embedcalc](https://tashan.sh/capability/pkg-embedcalc-mcp.html) | 38 | 208/wk | active |
 
 ## What these numbers are not
 

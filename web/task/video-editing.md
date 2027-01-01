@@ -22,7 +22,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [Davinci Resolve](https://tashan.sh/capability/pkg-davinci-resolve-mcp.html) | 76 | 21k/wk | active |
 | 10 | [Adobe For Creativity](https://tashan.sh/capability/plugin-adobe-skills-adobe-for-creativity.html) | 53 | 150 ★ | active |
 | 11 | [Quickdesign](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-quickdesign.html) | 42 | 1 marketplaces | — |
-| 12 | [Claude Video Vision](https://tashan.sh/capability/pkg-claude-video-vision.html) | 56 | 3k/wk | active |
+| 12 | [Claude Video Vision](https://tashan.sh/capability/pkg-claude-video-vision.html) | 60 | 9k/wk | active |
 | 13 | [Rendobar](https://tashan.sh/capability/pkg-rendobar-mcp.html) | 41 | 197/wk | active |
 | 14 | [Video Analyzer](https://tashan.sh/capability/pkg-mcp-video-analyzer.html) | 65 | 2k/wk | active |
 | 15 | [Oh My Cassette](https://tashan.sh/capability/plugin-cassette-editor-oh-my-cassette-oh-my-cassette.html) | 51 | 138 ★ | active |
@@ -36,18 +36,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [Mosio](https://tashan.sh/capability/pkg-usemosio-cli.html) | 70 | 2k/wk | active |
 | 24 | [Cutspec](https://tashan.sh/capability/pkg-cutspec-mcp.html) | 69 | 2k/wk | active |
 | 25 | [Postyframes](https://tashan.sh/capability/pkg-postyframes.html) | 68 | 2k/wk | active |
-| 26 | [PinePaper Studio](https://tashan.sh/capability/pkg-pinepaper-studio-mcp-server.html) | 68 | 1k/wk | active |
+| 26 | [PinePaper Studio](https://tashan.sh/capability/pkg-pinepaper-studio-mcp-server.html) | 67 | 1k/wk | active |
 | 27 | [Video Studio — vertical reels with ffmpeg](https://tashan.sh/capability/pkg-video-studio-spru.html) | 66 | 1k/wk | active |
 | 28 | [Hookcut](https://tashan.sh/capability/pkg-cancelyoursaas-hookcut-mcp.html) | 66 | 824/wk | active |
 | 29 | [app.ionelul.com tools](https://tashan.sh/capability/pkg-app-ionelul-mcp.html) | 65 | 1k/wk | active |
-| 30 | [Rushes](https://tashan.sh/capability/pkg-rushes.html) | 65 | 618/wk | active |
-| 31 | [Cutdock](https://tashan.sh/capability/pkg-cutdock.html) | 64 | 1k/wk | active |
+| 30 | [Cutdock](https://tashan.sh/capability/pkg-cutdock.html) | 64 | 1k/wk | active |
+| 31 | [Rushes](https://tashan.sh/capability/pkg-rushes.html) | 64 | 618/wk | active |
 | 32 | [Bilibili Huasheng Video](https://tashan.sh/capability/pkg-huasheng-labs-hs.html) | 63 | 1k/wk | active |
 | 33 | [Demoreel](https://tashan.sh/capability/pkg-phil65-demoreel.html) | 63 | 639/wk | active |
-| 34 | [Screencast](https://tashan.sh/capability/pkg-tmhs-screencast-mcp.html) | 63 | 454/wk | active |
-| 35 | [Inspect](https://tashan.sh/capability/pkg-dougabako-inspect.html) | 62 | 775/wk | active |
-| 36 | [Opencaptions](https://tashan.sh/capability/pkg-opencaptions.html) | 62 | 481/wk | active |
-| 37 | [Todrawn Scribe](https://tashan.sh/capability/pkg-todrawn-scribe-mcp.html) | 62 | 481/wk | active |
+| 34 | [Inspect](https://tashan.sh/capability/pkg-dougabako-inspect.html) | 62 | 775/wk | active |
+| 35 | [Opencaptions](https://tashan.sh/capability/pkg-opencaptions.html) | 62 | 481/wk | active |
+| 36 | [Todrawn Scribe](https://tashan.sh/capability/pkg-todrawn-scribe-mcp.html) | 62 | 481/wk | active |
+| 37 | [Screencast](https://tashan.sh/capability/pkg-tmhs-screencast-mcp.html) | 62 | 454/wk | active |
 | 38 | [Compressor](https://tashan.sh/capability/pkg-compressor-app-cli.html) | 61 | 806/wk | active |
 | 39 | [Tourwright](https://tashan.sh/capability/pkg-tourwright.html) | 61 | 542/wk | active |
 | 40 | [Ffmpeg](https://tashan.sh/capability/pkg-ash-j1997-ffmpeg-mcp-server.html) | 60 | 698/wk | active |

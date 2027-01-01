@@ -26,22 +26,22 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Kiwoom Securities](https://tashan.sh/capability/pkg-kiwoom-mcp-server.html) | 41 | 92/wk | active |
 | 8 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 39 | 13 ★ | active |
 | 9 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 37 | 6 ★ | active |
-| 10 | [Natural Japanese](https://tashan.sh/capability/plugin-coji-natural-japanese-natural-japanese.html) | 35 | 123 ★ | active |
+| 10 | [Natural Japanese](https://tashan.sh/capability/plugin-coji-natural-japanese-natural-japanese.html) | 34 | 123 ★ | active |
 | 11 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 77 | 3k/wk | active |
 | 12 | [Growthbook](https://tashan.sh/capability/pkg-growthbook-mcp.html) | 75 | 7k/wk | active |
 | 13 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 68 | 1k/wk | active |
 | 14 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 66 | 54k ★ | active |
 | 15 | [Search Console · AminForou](https://tashan.sh/capability/plugin-aminforou-mcp-gsc-search-console-mcp.html) | 54 | 1k ★ | active |
 | 16 | [Sanity](https://tashan.sh/capability/plugin-sanity-io-agent-toolkit-sanity.html) | 53 | 168 ★ | active |
-| 17 | [Opendirectory](https://tashan.sh/capability/plugin-varnan-tech-opendirectory-opendirectory.html) | 51 | 558 ★ | active |
+| 17 | [Opendirectory](https://tashan.sh/capability/plugin-varnan-tech-opendirectory-opendirectory.html) | 50 | 558 ★ | active |
 | 18 | [Claude Blog](https://tashan.sh/capability/plugin-agricidaniel-claude-blog-claude-blog.html) | 49 | 1k ★ | active |
 | 19 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 48 | 137 ★ | active |
 | 20 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 46 | 18 ★ | active |
 | 21 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 44 | 256/wk | active |
 | 22 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 43 | 238 ★ | active |
 | 23 | [Eurostat](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 41 | 214/wk | active |
-| 24 | [Llamaventures](https://tashan.sh/capability/pkg-llamaventures-cli.html) | 41 | 125/wk | active |
-| 25 | [Sui Analytics](https://tashan.sh/capability/pkg-sui-analytics-mcp.html) | 40 | 220/wk | active |
+| 24 | [Sui Analytics](https://tashan.sh/capability/pkg-sui-analytics-mcp.html) | 40 | 220/wk | active |
+| 25 | [Llamaventures](https://tashan.sh/capability/pkg-llamaventures-cli.html) | 40 | 125/wk | active |
 | 26 | [Akii SEO AI Search Optimizer](https://tashan.sh/capability/plugin-akii-technologies-ltd-akii-seo-ai-search-optimizer-akii-seo-ai-search-optimizer.html) | 39 | 73 ★ | stable |
 | 27 | [Ultimate SEO Geo](https://tashan.sh/capability/plugin-mykpono-ultimate-seo-geo-ultimate-seo-geo.html) | 34 | 61 ★ | stable |
 | 28 | [Deepmiro](https://tashan.sh/capability/plugin-kakarot-dev-deepmiro-deepmiro.html) | 33 | 7 ★ | abandoned |

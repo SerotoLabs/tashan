@@ -16,7 +16,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Orchestra](https://tashan.sh/capability/plugin-orchestra-hq-orchestra-skills-orchestra.html) | 38 | 9 ★ | active |
 | 4 | [ClickHouse Best Practices](https://tashan.sh/capability/plugin-clickhouse-agent-skills-clickhouse-best-practices.html) | 56 | 498 ★ | active |
 | 5 | [Databricks](https://tashan.sh/capability/plugin-databricks-databricks-agent-skills-databricks.html) | 54 | 228 ★ | active |
-| 6 | [Data Agent Kit Starter Pack](https://tashan.sh/capability/plugin-gemini-cli-extensions-data-agent-kit-starter-pack-data-agent-kit-starter-pack.html) | 53 | 151 ★ | active |
+| 6 | [Data Agent Kit Starter Pack](https://tashan.sh/capability/plugin-gemini-cli-extensions-data-agent-kit-starter-pack-data-agent-kit-starter-pack.html) | 52 | 151 ★ | active |
 | 7 | [Open Ontologies](https://tashan.sh/capability/plugin-fabio-rovai-open-ontologies-open-ontologies.html) | 49 | 212 ★ | active |
 | 8 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 47 | 23 ★ | active |
 | 9 | [Datahub Skills](https://tashan.sh/capability/plugin-datahub-project-datahub-skills-datahub-skills.html) | 47 | 34 ★ | active |
@@ -40,11 +40,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 27 | [Launch Kit](https://tashan.sh/capability/pkg-launchsecure-launch-kit.html) | 69 | 4k/wk | active |
 | 28 | [Grape Kit](https://tashan.sh/capability/pkg-grape-dev-grape-kit.html) | 66 | 372/wk | active |
 | 29 | [Visual Data Pipeline & DAG Workflow · WireDag](https://tashan.sh/capability/pkg-wiredag-mcp.html) | 63 | 1k/wk | active |
-| 30 | [Agent Tasks](https://tashan.sh/capability/pkg-agent-tasks.html) | 62 | 639/wk | active |
+| 30 | [Agent Tasks](https://tashan.sh/capability/pkg-agent-tasks.html) | 61 | 639/wk | active |
 | 31 | [Hnbcrm](https://tashan.sh/capability/pkg-hnbcrm-mcp.html) | 57 | 348/wk | active |
 | 32 | [String Utility Belt](https://tashan.sh/capability/pkg-string-utility-belt-mcp.html) | 50 | 138/wk | active |
 | 33 | [Cmf](https://tashan.sh/capability/plugin-hewlettpackard-cmf-cmf.html) | 48 | 36 ★ | active |
-| 34 | [Agentic Kdd](https://tashan.sh/capability/pkg-agentic-kdd.html) | 43 | 243/wk | active |
+| 34 | [Agentic Kdd](https://tashan.sh/capability/pkg-agentic-kdd.html) | 42 | 243/wk | active |
 | 35 | [Dpf It](https://tashan.sh/capability/pkg-dpf-it-mcp-server.html) | not scored | 93/wk | abandoned |
 
 ## What these numbers are not

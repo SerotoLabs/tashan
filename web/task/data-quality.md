@@ -21,8 +21,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 8 | [Atlan](https://tashan.sh/capability/plugin-atlanhq-agent-toolkit-atlan.html) | 45 | 32 ★ | abandoned |
 | 9 | [Knowledge Catalog](https://tashan.sh/capability/plugin-gemini-cli-extensions-knowledge-catalog-knowledge-catalog.html) | 45 | 25 ★ | active |
 | 10 | [Sift](https://tashan.sh/capability/pkg-heyife-siftdata.html) | 63 | 420/wk | active |
-| 11 | [Mxstage](https://tashan.sh/capability/pkg-mxstage-mxstage.html) | 45 | 185/wk | active |
-| 12 | [Icedq](https://tashan.sh/capability/pkg-icedq-mcp-server.html) | 44 | 205/wk | active |
+| 11 | [Icedq](https://tashan.sh/capability/pkg-icedq-mcp-server.html) | 44 | 205/wk | active |
+| 12 | [Mxstage](https://tashan.sh/capability/pkg-mxstage-mxstage.html) | 44 | 185/wk | active |
 
 ## What these numbers are not
 

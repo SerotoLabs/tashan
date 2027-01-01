@@ -36,7 +36,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 18 | [Animated Sketch Diagram](https://tashan.sh/capability/plugin-oldyade-animated-sketch-diagram-animated-sketch-diagram.html) | 28 | 11 ★ | active |
 | 19 | [Gemini](https://tashan.sh/capability/pkg-chrischall-gemini-mcp.html) | 67 | 1k/wk | active |
 | 20 | [Rive](https://tashan.sh/capability/pkg-rive-mcp-server.html) | 64 | 812/wk | active |
-| 21 | [Claude Video Vision](https://tashan.sh/capability/pkg-claude-video-vision.html) | 56 | 3k/wk | active |
+| 21 | [Claude Video Vision](https://tashan.sh/capability/pkg-claude-video-vision.html) | 60 | 9k/wk | active |
 | 22 | [Raven](https://tashan.sh/capability/pkg-raven-mcp.html) | 53 | 184/wk | active |
 | 23 | [Agent Canvas](https://tashan.sh/capability/pkg-modellix-agent-canvas.html) | 42 | 276/wk | active |
 | 24 | [Rendobar](https://tashan.sh/capability/pkg-rendobar-mcp.html) | 41 | 197/wk | active |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Gpt Image 2](https://tashan.sh/capability/pkg-runapi-ai-gpt-image-2-mcp.html) | 39 | 210/wk | active |
 | 40 | [Goldbean](https://tashan.sh/capability/pkg-goldbean-mcp.html) | 39 | 130/wk | active |
 
-Showing the top 40 of 240. The full ranked shelf is at https://tashan.sh/role/creator.html.
+Showing the top 40 of 239. The full ranked shelf is at https://tashan.sh/role/creator.html.
 
 ## What these numbers are not
 

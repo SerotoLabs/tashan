@@ -20,8 +20,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 46 | 18 ★ | active |
 | 8 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 44 | 256/wk | active |
 | 9 | [Eurostat](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 41 | 214/wk | active |
-| 10 | [Llamaventures](https://tashan.sh/capability/pkg-llamaventures-cli.html) | 41 | 125/wk | active |
-| 11 | [Sui Analytics](https://tashan.sh/capability/pkg-sui-analytics-mcp.html) | 40 | 220/wk | active |
+| 10 | [Sui Analytics](https://tashan.sh/capability/pkg-sui-analytics-mcp.html) | 40 | 220/wk | active |
+| 11 | [Llamaventures](https://tashan.sh/capability/pkg-llamaventures-cli.html) | 40 | 125/wk | active |
 | 12 | [Deepmiro](https://tashan.sh/capability/plugin-kakarot-dev-deepmiro-deepmiro.html) | 33 | 7 ★ | abandoned |
 | 13 | [Product Org OS](https://tashan.sh/capability/plugin-yohayetsion-product-org-os-product-org-os.html) | 30 | 4 ★ | active |
 | 14 | [Aventure](https://tashan.sh/capability/pkg-aventurevc-mcp-server.html) | 77 | 31k/wk | active |

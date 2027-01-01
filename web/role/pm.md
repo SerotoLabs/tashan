@@ -23,8 +23,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) | 83 | 37k/wk | active |
 | 2 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 64 | 3k/wk | active |
 | 3 | [Huly](https://tashan.sh/capability/pkg-firfi-huly-mcp.html) | 48 | 387/wk | active |
-| 4 | [Vikunja Fastmcp](https://tashan.sh/capability/pkg-vikunja-fastmcp.html) | 44 | 306/wk | active |
-| 5 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 43 | 191 ★ | active |
+| 4 | [Vikunja Fastmcp](https://tashan.sh/capability/pkg-vikunja-fastmcp.html) | 43 | 306/wk | active |
+| 5 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 42 | 191 ★ | active |
 | 6 | [Kiwoom Securities](https://tashan.sh/capability/pkg-kiwoom-mcp-server.html) | 41 | 92/wk | active |
 | 7 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 39 | 13 ★ | active |
 | 8 | [Ideonomy](https://tashan.sh/capability/plugin-latentwill-ideonomy-skill-ideonomy.html) | 39 | 39 ★ | abandoned |
@@ -46,8 +46,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 24 | [AI Devkit](https://tashan.sh/capability/plugin-codeaholicguy-ai-devkit-ai-devkit.html) | 56 | 2k ★ | active |
 | 25 | [Cookiy](https://tashan.sh/capability/plugin-cookiy-ai-user-research-skill-cookiy.html) | 55 | 1k ★ | active |
 | 26 | [Adversarial Spec](https://tashan.sh/capability/plugin-zscole-adversarial-spec-adversarial-spec.html) | 52 | 554 ★ | stable |
-| 27 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 49 | 326 ★ | active |
-| 28 | [Linear Claude Skill](https://tashan.sh/capability/plugin-wrsmith108-linear-claude-skill-linear-claude-skill.html) | 47 | 118 ★ | active |
+| 27 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 48 | 326 ★ | active |
+| 28 | [Linear Claude Skill](https://tashan.sh/capability/plugin-wrsmith108-linear-claude-skill-linear-claude-skill.html) | 46 | 118 ★ | active |
 | 29 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 46 | 18 ★ | active |
 | 30 | [Jira · mulhamna](https://tashan.sh/capability/plugin-mulhamna-jira-commands-jira.html) | 44 | 46 ★ | active |
 | 31 | [Session Orchestrator](https://tashan.sh/capability/plugin-kanevry-session-orchestrator-session-orchestrator.html) | 44 | 48 ★ | active |
@@ -56,12 +56,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 34 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 44 | 256/wk | active |
 | 35 | [Draft](https://tashan.sh/capability/plugin-mayurpise-draft-draft.html) | 43 | 39 ★ | active |
 | 36 | [Naksha Studio](https://tashan.sh/capability/plugin-adityaraj0421-naksha-studio-naksha-studio.html) | 43 | 302 ★ | stable |
-| 37 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 43 | 28 ★ | active |
-| 38 | [Karma](https://tashan.sh/capability/plugin-show-karma-skills-karma.html) | 42 | 27 ★ | active |
+| 37 | [Karma](https://tashan.sh/capability/plugin-show-karma-skills-karma.html) | 42 | 27 ★ | active |
+| 38 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 42 | 28 ★ | active |
 | 39 | [AI Adoption Playbook](https://tashan.sh/capability/plugin-adimango-ai-adoption-playbook-ai-adoption-playbook.html) | 41 | 20 ★ | active |
 | 40 | [Claude Ops](https://tashan.sh/capability/plugin-lifecycle-innovations-limited-claude-ops-claude-ops.html) | 41 | 20 ★ | active |
 
-Showing the top 40 of 192. The full ranked shelf is at https://tashan.sh/role/pm.html.
+Showing the top 40 of 190. The full ranked shelf is at https://tashan.sh/role/pm.html.
 
 ## What these numbers are not
 

@@ -18,11 +18,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Orchestra](https://tashan.sh/capability/plugin-orchestra-hq-orchestra-skills-orchestra.html) | 38 | 9 ★ | active |
 | 6 | [Whodb](https://tashan.sh/capability/plugin-clidey-whodb-whodb.html) | 60 | 5k ★ | active |
 | 7 | [ClickHouse Best Practices](https://tashan.sh/capability/plugin-clickhouse-agent-skills-clickhouse-best-practices.html) | 56 | 498 ★ | active |
-| 8 | [Codspeed](https://tashan.sh/capability/plugin-codspeedhq-codspeed-codspeed.html) | 55 | 235 ★ | active |
-| 9 | [Databricks](https://tashan.sh/capability/plugin-databricks-databricks-agent-skills-databricks.html) | 54 | 228 ★ | active |
-| 10 | [Data Agent Kit Starter Pack](https://tashan.sh/capability/plugin-gemini-cli-extensions-data-agent-kit-starter-pack-data-agent-kit-starter-pack.html) | 53 | 151 ★ | active |
-| 11 | [Dataverse · microsoft](https://tashan.sh/capability/plugin-microsoft-dataverse-skills-dataverse.html) | 53 | 184 ★ | active |
-| 12 | [Geosql](https://tashan.sh/capability/plugin-dekart-xyz-geosql-geosql.html) | 53 | 558 ★ | active |
+| 8 | [Databricks](https://tashan.sh/capability/plugin-databricks-databricks-agent-skills-databricks.html) | 54 | 228 ★ | active |
+| 9 | [Codspeed](https://tashan.sh/capability/plugin-codspeedhq-codspeed-codspeed.html) | 54 | 235 ★ | active |
+| 10 | [Dataverse · microsoft](https://tashan.sh/capability/plugin-microsoft-dataverse-skills-dataverse.html) | 53 | 184 ★ | active |
+| 11 | [Geosql](https://tashan.sh/capability/plugin-dekart-xyz-geosql-geosql.html) | 53 | 558 ★ | active |
+| 12 | [Data Agent Kit Starter Pack](https://tashan.sh/capability/plugin-gemini-cli-extensions-data-agent-kit-starter-pack-data-agent-kit-starter-pack.html) | 52 | 151 ★ | active |
 | 13 | [Neon](https://tashan.sh/capability/plugin-neondatabase-agent-skills-neon.html) | 50 | 81 ★ | active |
 | 14 | [Open Ontologies](https://tashan.sh/capability/plugin-fabio-rovai-open-ontologies-open-ontologies.html) | 49 | 212 ★ | active |
 | 15 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 47 | 23 ★ | active |
@@ -50,7 +50,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 37 | [Sap Hana Cloud Data Intelligence](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-hana-cloud-data-intelligence.html) | 42 | 1 marketplaces | — |
 | 38 | [Sap Sqlscript](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-sqlscript.html) | 42 | 1 marketplaces | — |
 | 39 | [Oe · openenterprise](https://tashan.sh/capability/pkg-openenterprise-oe-mcp.html) | not scored | 63/wk | abandoned |
-| 40 | [MongoDB · mongodb](https://tashan.sh/capability/plugin-mongodb-agent-skills-mongodb.html) | 53 | 164 ★ | active |
+| 40 | [MongoDB · mongodb](https://tashan.sh/capability/plugin-mongodb-agent-skills-mongodb.html) | 52 | 164 ★ | active |
 
 Showing the top 40 of 68. The full ranked shelf is at https://tashan.sh/role/data-engineer.html.
 

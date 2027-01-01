@@ -14,8 +14,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) | 83 | 37k/wk | active |
 | 2 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 64 | 3k/wk | active |
 | 3 | [Huly](https://tashan.sh/capability/pkg-firfi-huly-mcp.html) | 48 | 387/wk | active |
-| 4 | [Vikunja Fastmcp](https://tashan.sh/capability/pkg-vikunja-fastmcp.html) | 44 | 306/wk | active |
-| 5 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 43 | 191 ★ | active |
+| 4 | [Vikunja Fastmcp](https://tashan.sh/capability/pkg-vikunja-fastmcp.html) | 43 | 306/wk | active |
+| 5 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 42 | 191 ★ | active |
 | 6 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 38 | 3 ★ | active |
 | 7 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 38 | 10 ★ | active |
 | 8 | [Dominion Flow](https://tashan.sh/capability/plugin-thierryn-fire-flow-dominion-flow.html) | 33 | 77 ★ | stable |
@@ -23,7 +23,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [GitLab](https://tashan.sh/capability/pkg-zereight-mcp-gitlab.html) | 79 | 220k/wk | active |
 | 11 | [Mattpocock Skills](https://tashan.sh/capability/plugin-mattpocock-skills-mattpocock-skills.html) | 67 | 191k ★ | active |
 | 12 | [AI Devkit](https://tashan.sh/capability/plugin-codeaholicguy-ai-devkit-ai-devkit.html) | 56 | 2k ★ | active |
-| 13 | [Linear Claude Skill](https://tashan.sh/capability/plugin-wrsmith108-linear-claude-skill-linear-claude-skill.html) | 47 | 118 ★ | active |
+| 13 | [Linear Claude Skill](https://tashan.sh/capability/plugin-wrsmith108-linear-claude-skill-linear-claude-skill.html) | 46 | 118 ★ | active |
 | 14 | [Jira · mulhamna](https://tashan.sh/capability/plugin-mulhamna-jira-commands-jira.html) | 44 | 46 ★ | active |
 | 15 | [Session Orchestrator](https://tashan.sh/capability/plugin-kanevry-session-orchestrator-session-orchestrator.html) | 44 | 48 ★ | active |
 | 16 | [Karma](https://tashan.sh/capability/plugin-show-karma-skills-karma.html) | 42 | 27 ★ | active |
@@ -48,11 +48,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Gsd Plugin](https://tashan.sh/capability/plugin-jnuyens-gsd-plugin-gsd-plugin.html) | 46 | 84 ★ | active |
 | 36 | [AI Team OS](https://tashan.sh/capability/plugin-cronusl-1141-ai-company-ai-team-os.html) | 44 | 326 ★ | active |
 | 37 | [Supply Chain Skills](https://tashan.sh/capability/plugin-kishorkukreja-awesome-supply-chain-supply-chain-skills.html) | 44 | 51 ★ | stable |
-| 38 | [Rk Skills](https://tashan.sh/capability/plugin-richkuo-rk-skills-rk-skills.html) | 44 | 43 ★ | active |
+| 38 | [Rk Skills](https://tashan.sh/capability/plugin-richkuo-rk-skills-rk-skills.html) | 43 | 43 ★ | active |
 | 39 | [Workfile](https://tashan.sh/capability/pkg-illodev-workfile.html) | 47 | 251/wk | active |
 | 40 | [State Memory](https://tashan.sh/capability/pkg-putervision-state-memory-mcp.html) | 42 | 335/wk | active |
 
-Showing the top 40 of 86. The full ranked shelf is at https://tashan.sh/task/project-management.html.
+Showing the top 40 of 85. The full ranked shelf is at https://tashan.sh/task/project-management.html.
 
 ## What these numbers are not
 

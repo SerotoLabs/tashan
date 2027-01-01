@@ -24,35 +24,35 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 11 | [Ppt Master](https://tashan.sh/capability/plugin-hugohe3-ppt-master-ppt-master.html) | 71 | 50k ★ | active |
 | 12 | [Ustapdf](https://tashan.sh/capability/pkg-ustapdf-mcp.html) | 70 | 3k/wk | active |
 | 13 | [Anymd](https://tashan.sh/capability/pkg-sylphx-anymd.html) | 70 | 2k/wk | active |
-| 14 | [Opencalque](https://tashan.sh/capability/pkg-opencalque.html) | 69 | 2k/wk | active |
+| 14 | [Word Mail Merge · BatchDoc](https://tashan.sh/capability/pkg-batchdoc-mcp.html) | 69 | 2k/wk | active |
 | 15 | [Truecopy](https://tashan.sh/capability/pkg-truecopy.html) | 69 | 1k/wk | active |
 | 16 | [Md2nativedocx](https://tashan.sh/capability/pkg-md2nativedocx-mcp.html) | 69 | 1k/wk | active |
-| 17 | [Rust Pptx](https://tashan.sh/capability/pkg-rust-pptx.html) | 68 | 2k/wk | active |
-| 18 | [Elephant: PDF AI & Docs Q&A](https://tashan.sh/capability/pkg-calypsohq-elephant-mcp-server.html) | 68 | 2k/wk | active |
-| 19 | [docx Document Workspace (TUI, CLI & MCP)](https://tashan.sh/capability/pkg-bitefoundry-docx.html) | 67 | 1k/wk | active |
-| 20 | [Citation Impact Report Citefolio](https://tashan.sh/capability/pkg-citation-impact-report-citefolio-mcp.html) | 67 | 987/wk | active |
-| 21 | [Invoice Reader](https://tashan.sh/capability/pkg-invoice-reader-mcp.html) | 66 | 2k/wk | active |
-| 22 | [Gruntkit](https://tashan.sh/capability/pkg-gruntkit.html) | 66 | 1k/wk | active |
-| 23 | [Upload Guard](https://tashan.sh/capability/pkg-upload-guard.html) | 66 | 1k/wk | active |
-| 24 | [Hilvana](https://tashan.sh/capability/pkg-hilvana-mcp.html) | 66 | 1k/wk | active |
-| 25 | [Scheduled Task Monitor · RunWatch](https://tashan.sh/capability/pkg-runwatch-mcp.html) | 66 | 841/wk | active |
+| 17 | [Opencalque](https://tashan.sh/capability/pkg-opencalque.html) | 68 | 2k/wk | active |
+| 18 | [Rust Pptx](https://tashan.sh/capability/pkg-rust-pptx.html) | 68 | 2k/wk | active |
+| 19 | [Artifacthosting](https://tashan.sh/capability/pkg-artifacthosting-mcp.html) | 68 | 2k/wk | active |
+| 20 | [Elephant: PDF AI & Docs Q&A](https://tashan.sh/capability/pkg-calypsohq-elephant-mcp-server.html) | 68 | 898/wk | active |
+| 21 | [docx Document Workspace (TUI, CLI & MCP)](https://tashan.sh/capability/pkg-bitefoundry-docx.html) | 67 | 1k/wk | active |
+| 22 | [Doconda](https://tashan.sh/capability/pkg-doconda-mcp.html) | 67 | 673/wk | active |
+| 23 | [Invoice Reader](https://tashan.sh/capability/pkg-invoice-reader-mcp.html) | 66 | 2k/wk | active |
+| 24 | [Citation Impact Report Citefolio](https://tashan.sh/capability/pkg-citation-impact-report-citefolio-mcp.html) | 66 | 987/wk | active |
+| 25 | [Gruntkit](https://tashan.sh/capability/pkg-gruntkit.html) | 65 | 1k/wk | active |
 | 26 | [Thesisfit](https://tashan.sh/capability/pkg-thesis-format-word-template-thesisfit-mcp.html) | 65 | 1k/wk | active |
-| 27 | [app.ionelul.com tools](https://tashan.sh/capability/pkg-app-ionelul-mcp.html) | 65 | 1k/wk | active |
-| 28 | [Thesis Defense PPT & Slides · DefenseDeck](https://tashan.sh/capability/pkg-thesis-defense-ppt-defensedeck-mcp.html) | 65 | 1k/wk | active |
-| 29 | [Sprint Review](https://tashan.sh/capability/pkg-guuskeunen-sprint-review.html) | 65 | 1k/wk | active |
-| 30 | [Zarazhangrui Frontend Slides](https://tashan.sh/capability/plugin-zarazhangrui-frontend-slides-zarazhangrui-frontend-slides.html) | 64 | 29k ★ | stable |
-| 31 | [Pptrunner](https://tashan.sh/capability/pkg-pptrunner-mcp.html) | 64 | 1k/wk | active |
-| 32 | [Promptguardlocal](https://tashan.sh/capability/pkg-promptguardlocal.html) | 64 | 854/wk | active |
-| 33 | [pptx Presentation Workspace](https://tashan.sh/capability/pkg-bitefoundry-pptx.html) | 63 | 971/wk | active |
-| 34 | [Findingsmith](https://tashan.sh/capability/pkg-0xexploitlabs-findingsmith.html) | 63 | 819/wk | active |
-| 35 | [preview Terminal File Previewer (TUI, CLI & MCP)](https://tashan.sh/capability/pkg-bitefoundry-preview.html) | 63 | 672/wk | active |
-| 36 | [Official Document Format & Gongwen · RedMast](https://tashan.sh/capability/pkg-gongwen-official-document-format-redmast-mcp.html) | 62 | 868/wk | active |
-| 37 | [PUB Viewer – Microsoft Publisher files](https://tashan.sh/capability/pkg-pubviewer-mcp.html) | 62 | 753/wk | active |
-| 38 | [QuickReport (.qrp) to PDF (Contenta Converter)](https://tashan.sh/capability/pkg-contentasoft-qrp-to-pdf.html) | 62 | 692/wk | active |
-| 39 | [Matrix](https://tashan.sh/capability/pkg-matthiasnordwig-matrix-mcp.html) | 62 | 501/wk | active |
-| 40 | [Pdfsift](https://tashan.sh/capability/pkg-vitorsilverio-pdfsift.html) | 62 | 469/wk | active |
+| 27 | [Upload Guard](https://tashan.sh/capability/pkg-upload-guard.html) | 65 | 1k/wk | active |
+| 28 | [SmashFile PDF tools](https://tashan.sh/capability/pkg-smashfile-pdf-mcp.html) | 65 | 1k/wk | active |
+| 29 | [app.ionelul.com tools](https://tashan.sh/capability/pkg-app-ionelul-mcp.html) | 65 | 1k/wk | active |
+| 30 | [Thesis Defense PPT & Slides · DefenseDeck](https://tashan.sh/capability/pkg-thesis-defense-ppt-defensedeck-mcp.html) | 65 | 1k/wk | active |
+| 31 | [Sprint Review](https://tashan.sh/capability/pkg-guuskeunen-sprint-review.html) | 65 | 1k/wk | active |
+| 32 | [Hilvana](https://tashan.sh/capability/pkg-hilvana-mcp.html) | 65 | 1k/wk | active |
+| 33 | [Scheduled Task Monitor · RunWatch](https://tashan.sh/capability/pkg-runwatch-mcp.html) | 65 | 841/wk | active |
+| 34 | [Zarazhangrui Frontend Slides](https://tashan.sh/capability/plugin-zarazhangrui-frontend-slides-zarazhangrui-frontend-slides.html) | 64 | 29k ★ | stable |
+| 35 | [Pptrunner](https://tashan.sh/capability/pkg-pptrunner-mcp.html) | 64 | 1k/wk | active |
+| 36 | [pptx Presentation Workspace](https://tashan.sh/capability/pkg-bitefoundry-pptx.html) | 63 | 971/wk | active |
+| 37 | [Promptguardlocal](https://tashan.sh/capability/pkg-promptguardlocal.html) | 63 | 854/wk | active |
+| 38 | [Findingsmith](https://tashan.sh/capability/pkg-0xexploitlabs-findingsmith.html) | 63 | 819/wk | active |
+| 39 | [preview Terminal File Previewer (TUI, CLI & MCP)](https://tashan.sh/capability/pkg-bitefoundry-preview.html) | 63 | 672/wk | active |
+| 40 | [Official Document Format & Gongwen · RedMast](https://tashan.sh/capability/pkg-gongwen-official-document-format-redmast-mcp.html) | 62 | 868/wk | active |
 
-Showing the top 40 of 126. The full ranked shelf is at https://tashan.sh/task/document-production.html.
+Showing the top 40 of 130. The full ranked shelf is at https://tashan.sh/task/document-production.html.
 
 ## What these numbers are not
 

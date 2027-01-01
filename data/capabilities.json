@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T14:44:51.975092+00:00",
+  "generated_at": "2027-01-01T15:08:33.256719+00:00",
   "method": "public GitHub config mining (mcp.json / claude_desktop_config.json / .cursor)",
   "sample_configs": 700,
-  "unique_repos": 349,
-  "capabilities_found": 476,
+  "unique_repos": 348,
+  "capabilities_found": 475,
   "note": "V1 sample, not exhaustive. Adoption = distinct public repos in sample. Not an endorsement; retention/quality-eval layers are on the roadmap.",
   "capabilities": [
     {
@@ -30,11 +30,11 @@
           "n": 5
         },
         {
-          "id": "pkg:@upstash/context7-mcp",
+          "id": "pkg:firecrawl-mcp",
           "n": 5
         },
         {
-          "id": "pkg:firecrawl-mcp",
+          "id": "pkg:@upstash/context7-mcp",
           "n": 5
         }
       ]
@@ -59,15 +59,15 @@
           "n": 5
         },
         {
-          "id": "pkg:firecrawl-mcp",
-          "n": 5
-        },
-        {
           "id": "pkg:@modelcontextprotocol/server-filesystem",
           "n": 5
         },
         {
           "id": "pkg:@supabase/mcp-server-supabase",
+          "n": 5
+        },
+        {
+          "id": "pkg:firecrawl-mcp",
           "n": 5
         }
       ]
@@ -158,15 +158,15 @@
           "n": 4
         },
         {
+          "id": "pkg:@modelcontextprotocol/server-filesystem",
+          "n": 4
+        },
+        {
           "id": "pkg:netlify-mcp",
           "n": 4
         },
         {
-          "id": "pkg:@upstash/context7-mcp",
-          "n": 4
-        },
-        {
-          "id": "pkg:firecrawl-mcp",
+          "id": "pkg:stripe-mcp",
           "n": 4
         }
       ]
@@ -199,7 +199,7 @@
           "n": 4
         },
         {
-          "id": "pkg:firecrawl-mcp",
+          "id": "pkg:stripe-mcp",
           "n": 4
         }
       ]
@@ -309,11 +309,11 @@
           "n": 2
         },
         {
-          "id": "key:playwright",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
-          "id": "pkg:@upstash/context7-mcp",
+          "id": "key:playwright",
           "n": 1
         }
       ]
@@ -392,7 +392,7 @@
           "n": 4
         },
         {
-          "id": "pkg:@upstash/context7-mcp",
+          "id": "pkg:stripe-mcp",
           "n": 4
         }
       ]
@@ -421,7 +421,7 @@
       "last_seen": "2026-07-01T17:16:33Z",
       "co_used": [
         {
-          "id": "pkg:@hanweg/mcp-discord",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
@@ -429,15 +429,15 @@
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-memory",
-          "n": 1
-        },
-        {
           "id": "pkg:obsidian-mcp",
           "n": 1
         },
         {
-          "id": "key:@wonderwhy-er/desktop-commander",
+          "id": "pkg:@bitscorp-mcp/mcp-ffmpeg",
+          "n": 1
+        },
+        {
+          "id": "pkg:@modelcontextprotocol/server-memory",
           "n": 1
         }
       ]
@@ -479,19 +479,19 @@
           "n": 4
         },
         {
-          "id": "pkg:netlify-mcp",
-          "n": 4
-        },
-        {
           "id": "key:playwright",
           "n": 4
         },
         {
-          "id": "pkg:@upstash/context7-mcp",
+          "id": "pkg:@modelcontextprotocol/server-filesystem",
           "n": 4
         },
         {
-          "id": "pkg:firecrawl-mcp",
+          "id": "pkg:netlify-mcp",
+          "n": 4
+        },
+        {
+          "id": "pkg:stripe-mcp",
           "n": 4
         }
       ]
@@ -512,19 +512,19 @@
           "n": 5
         },
         {
+          "id": "pkg:@modelcontextprotocol/server-filesystem",
+          "n": 4
+        },
+        {
           "id": "pkg:netlify-mcp",
           "n": 4
         },
         {
-          "id": "pkg:@upstash/context7-mcp",
+          "id": "pkg:stripe-mcp",
           "n": 4
         },
         {
-          "id": "pkg:firecrawl-mcp",
-          "n": 4
-        },
-        {
-          "id": "pkg:@modelcontextprotocol/server-filesystem",
+          "id": "pkg:@supabase/mcp-server-supabase",
           "n": 4
         }
       ]
@@ -545,11 +545,11 @@
           "n": 2
         },
         {
-          "id": "pkg:@upstash/context7-mcp",
+          "id": "pkg:@modelcontextprotocol/server-memory",
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-memory",
+          "id": "pkg:@upstash/context7-mcp",
           "n": 1
         },
         {
@@ -570,7 +570,7 @@
       "last_seen": "2026-07-01T17:16:33Z",
       "co_used": [
         {
-          "id": "pkg:@hanweg/mcp-discord",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
@@ -578,15 +578,15 @@
           "n": 1
         },
         {
+          "id": "pkg:@bitscorp-mcp/mcp-ffmpeg",
+          "n": 1
+        },
+        {
           "id": "pkg:@modelcontextprotocol/server-memory",
           "n": 1
         },
         {
-          "id": "key:@wonderwhy-er/desktop-commander",
-          "n": 1
-        },
-        {
-          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
+          "id": "pkg:@hanweg/mcp-discord",
           "n": 1
         }
       ]
@@ -603,11 +603,11 @@
       "last_seen": "2026-06-21T21:43:04Z",
       "co_used": [
         {
-          "id": "key:sqlite_mcp_server_sdio",
+          "id": "key:sqlite_mcp_server_sse",
           "n": 2
         },
         {
-          "id": "key:sqlite_mcp_server_sse",
+          "id": "key:sqlite_mcp_server_sdio",
           "n": 2
         },
         {
@@ -653,11 +653,11 @@
       "last_seen": "2026-06-21T21:43:04Z",
       "co_used": [
         {
-          "id": "key:sqlite_mcp_server_sdio",
+          "id": "key:toolbase-proxy",
           "n": 2
         },
         {
-          "id": "key:toolbase-proxy",
+          "id": "key:sqlite_mcp_server_sdio",
           "n": 2
         },
         {
@@ -695,10 +695,6 @@
       "last_seen": "2026-07-21T12:05:18Z",
       "co_used": [
         {
-          "id": "key:websearch",
-          "n": 1
-        },
-        {
           "id": "key:context7",
           "n": 1
         },
@@ -707,7 +703,11 @@
           "n": 1
         },
         {
-          "id": "key:time",
+          "id": "key:sequential-thinking",
+          "n": 1
+        },
+        {
+          "id": "pkg:ghcr.io/github/github-mcp-server",
           "n": 1
         },
         {
@@ -728,11 +728,11 @@
       "last_seen": "2026-07-22T20:40:44Z",
       "co_used": [
         {
-          "id": "pkg:@modelcontextprotocol/server-slack",
+          "id": "pkg:@google/sheets-mcp-server",
           "n": 1
         },
         {
-          "id": "pkg:@google/sheets-mcp-server",
+          "id": "pkg:@modelcontextprotocol/server-slack",
           "n": 1
         },
         {
@@ -753,15 +753,15 @@
       "last_seen": "2026-01-03T17:55:21Z",
       "co_used": [
         {
-          "id": "pkg:@modelcontextprotocol/server-filesystem",
-          "n": 1
-        },
-        {
           "id": "pkg:@modelcontextprotocol/server-github",
           "n": 1
         },
         {
-          "id": "docker:ghcr.io/github/github-mcp-server",
+          "id": "pkg:@modelcontextprotocol/server-filesystem",
+          "n": 1
+        },
+        {
+          "id": "key:playwright",
           "n": 1
         },
         {
@@ -769,7 +769,7 @@
           "n": 1
         },
         {
-          "id": "key:playwright",
+          "id": "docker:ghcr.io/github/github-mcp-server",
           "n": 1
         }
       ]
@@ -786,7 +786,7 @@
       "last_seen": "2026-03-10T00:49:21Z",
       "co_used": [
         {
-          "id": "key:firebase",
+          "id": "key:playwright",
           "n": 1
         },
         {
@@ -794,15 +794,15 @@
           "n": 1
         },
         {
-          "id": "key:playwright",
+          "id": "key:firebase",
+          "n": 1
+        },
+        {
+          "id": "pkg:@modelcontextprotocol/server-gmail",
           "n": 1
         },
         {
           "id": "pkg:@modelcontextprotocol/server-notion",
-          "n": 1
-        },
-        {
-          "id": "pkg:@modelcontextprotocol/server-google-calendar",
           "n": 1
         }
       ]
@@ -827,11 +827,11 @@
           "n": 1
         },
         {
-          "id": "docker:ghcr.io/github/github-mcp-server",
+          "id": "pkg:@modelcontextprotocol/server-notion",
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-notion",
+          "id": "docker:ghcr.io/github/github-mcp-server",
           "n": 1
         }
       ]
@@ -856,11 +856,11 @@
           "n": 1
         },
         {
-          "id": "docker:ghcr.io/github/github-mcp-server",
+          "id": "pkg:@modelcontextprotocol/server-notion",
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-notion",
+          "id": "docker:ghcr.io/github/github-mcp-server",
           "n": 1
         }
       ]
@@ -877,7 +877,7 @@
       "last_seen": "2026-05-10T22:02:14Z",
       "co_used": [
         {
-          "id": "pkg:@modelcontextprotocol/server-memory",
+          "id": "pkg:@modelcontextprotocol/server-brave-search",
           "n": 1
         },
         {
@@ -885,11 +885,11 @@
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-aws",
+          "id": "pkg:@modelcontextprotocol/server-memory",
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-brave-search",
+          "id": "pkg:@modelcontextprotocol/server-aws",
           "n": 1
         },
         {
@@ -910,7 +910,7 @@
       "last_seen": "2026-01-29T00:50:04Z",
       "co_used": [
         {
-          "id": "pkg:mcp-server-lottiefiles",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
@@ -918,15 +918,15 @@
           "n": 1
         },
         {
+          "id": "pkg:image-process-mcp-server",
+          "n": 1
+        },
+        {
           "id": "pkg:fal-mcp-server",
           "n": 1
         },
         {
-          "id": "key:minimal-godot",
-          "n": 1
-        },
-        {
-          "id": "pkg:@fernforestgames/mcp-server-godot",
+          "id": "pkg:C:/Users/Conner/Downloads/VeilbreakersGame/addons/gdai-mcp-plugin-godot/gdai_mcp_server.py",
           "n": 1
         }
       ]
@@ -943,11 +943,11 @@
       "last_seen": "2026-05-04T06:07:20Z",
       "co_used": [
         {
-          "id": "key:playwright",
+          "id": "pkg:mcp-sqlite",
           "n": 1
         },
         {
-          "id": "pkg:firecrawl-mcp",
+          "id": "key:playwright",
           "n": 1
         },
         {
@@ -955,11 +955,11 @@
           "n": 1
         },
         {
-          "id": "pkg:mcp-sqlite",
+          "id": "key:claude-flow",
           "n": 1
         },
         {
-          "id": "key:claude-flow",
+          "id": "pkg:firecrawl-mcp",
           "n": 1
         }
       ]
@@ -976,11 +976,11 @@
       "last_seen": "2026-04-19T14:45:28Z",
       "co_used": [
         {
-          "id": "key:playwright",
+          "id": "pkg:mcp-sqlite",
           "n": 1
         },
         {
-          "id": "pkg:firecrawl-mcp",
+          "id": "key:playwright",
           "n": 1
         },
         {
@@ -988,11 +988,11 @@
           "n": 1
         },
         {
-          "id": "pkg:mcp-sqlite",
+          "id": "key:shadcn",
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-github",
+          "id": "pkg:firecrawl-mcp",
           "n": 1
         }
       ]
@@ -1017,15 +1017,15 @@
           "n": 1
         },
         {
-          "id": "pkg:firecrawl-mcp",
-          "n": 1
-        },
-        {
           "id": "key:claude-flow",
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-github",
+          "id": "key:shadcn",
+          "n": 1
+        },
+        {
+          "id": "pkg:firecrawl-mcp",
           "n": 1
         }
       ]
@@ -1058,19 +1058,19 @@
           "n": 2
         },
         {
-          "id": "pkg:@cyanheads/git-mcp-server",
-          "n": 1
-        },
-        {
           "id": "pkg:mcp-sqlite",
           "n": 1
         },
         {
-          "id": "key:fetch",
+          "id": "pkg:@henkey/postgres-mcp-server",
           "n": 1
         },
         {
-          "id": "pkg:@henkey/postgres-mcp-server",
+          "id": "pkg:@cyanheads/git-mcp-server",
+          "n": 1
+        },
+        {
+          "id": "key:fetch",
           "n": 1
         }
       ]
@@ -1140,19 +1140,19 @@
           "n": 4
         },
         {
-          "id": "pkg:netlify-mcp",
-          "n": 4
-        },
-        {
           "id": "key:playwright",
           "n": 4
         },
         {
-          "id": "pkg:@upstash/context7-mcp",
+          "id": "pkg:@modelcontextprotocol/server-filesystem",
           "n": 4
         },
         {
-          "id": "pkg:firecrawl-mcp",
+          "id": "pkg:netlify-mcp",
+          "n": 4
+        },
+        {
+          "id": "pkg:stripe-mcp",
           "n": 4
         }
       ]
@@ -1173,19 +1173,19 @@
           "n": 4
         },
         {
-          "id": "pkg:netlify-mcp",
-          "n": 4
-        },
-        {
           "id": "key:playwright",
           "n": 4
         },
         {
-          "id": "pkg:@upstash/context7-mcp",
+          "id": "pkg:@modelcontextprotocol/server-filesystem",
           "n": 4
         },
         {
-          "id": "pkg:firecrawl-mcp",
+          "id": "pkg:netlify-mcp",
+          "n": 4
+        },
+        {
+          "id": "pkg:@supabase/mcp-server-supabase",
           "n": 4
         }
       ]
@@ -1210,15 +1210,15 @@
           "n": 4
         },
         {
-          "id": "pkg:@upstash/context7-mcp",
-          "n": 4
-        },
-        {
-          "id": "pkg:firecrawl-mcp",
-          "n": 4
-        },
-        {
           "id": "pkg:@modelcontextprotocol/server-filesystem",
+          "n": 4
+        },
+        {
+          "id": "pkg:stripe-mcp",
+          "n": 4
+        },
+        {
+          "id": "pkg:@supabase/mcp-server-supabase",
           "n": 4
         }
       ]
@@ -1329,7 +1329,7 @@
       "last_seen": "2026-07-01T17:16:33Z",
       "co_used": [
         {
-          "id": "pkg:@hanweg/mcp-discord",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
@@ -1337,15 +1337,15 @@
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-memory",
-          "n": 1
-        },
-        {
           "id": "pkg:obsidian-mcp",
           "n": 1
         },
         {
-          "id": "key:@wonderwhy-er/desktop-commander",
+          "id": "pkg:@modelcontextprotocol/server-memory",
+          "n": 1
+        },
+        {
+          "id": "pkg:@hanweg/mcp-discord",
           "n": 1
         }
       ]
@@ -1362,7 +1362,7 @@
       "last_seen": "2026-07-01T17:16:33Z",
       "co_used": [
         {
-          "id": "pkg:@hanweg/mcp-discord",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
@@ -1370,15 +1370,15 @@
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-memory",
-          "n": 1
-        },
-        {
           "id": "pkg:obsidian-mcp",
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
+          "id": "pkg:@bitscorp-mcp/mcp-ffmpeg",
+          "n": 1
+        },
+        {
+          "id": "pkg:@modelcontextprotocol/server-memory",
           "n": 1
         }
       ]
@@ -1395,11 +1395,11 @@
       "last_seen": "2026-07-01T17:16:33Z",
       "co_used": [
         {
-          "id": "key:playwright",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-memory",
+          "id": "key:playwright",
           "n": 1
         },
         {
@@ -1407,11 +1407,11 @@
           "n": 1
         },
         {
-          "id": "key:@wonderwhy-er/desktop-commander",
+          "id": "pkg:@bitscorp-mcp/mcp-ffmpeg",
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
+          "id": "pkg:@modelcontextprotocol/server-memory",
           "n": 1
         }
       ]
@@ -1618,7 +1618,7 @@
       "last_seen": "2026-07-08T14:44:06Z",
       "co_used": [
         {
-          "id": "pkg:packages/yandex-direct-mcp/src/index.mjs",
+          "id": "pkg:packages/yandex-wordstat-mcp/src/index.mjs",
           "n": 1
         },
         {
@@ -1630,7 +1630,7 @@
           "n": 1
         },
         {
-          "id": "pkg:packages/yandex-wordstat-mcp/src/index.mjs",
+          "id": "pkg:packages/yandex-direct-mcp/src/index.mjs",
           "n": 1
         }
       ]
@@ -1647,7 +1647,7 @@
       "last_seen": "2026-07-08T14:44:06Z",
       "co_used": [
         {
-          "id": "pkg:packages/yandex-direct-mcp/src/index.mjs",
+          "id": "pkg:packages/yandex-webmaster-mcp/src/index.mjs",
           "n": 1
         },
         {
@@ -1655,11 +1655,11 @@
           "n": 1
         },
         {
-          "id": "pkg:packages/yandex-webmaster-mcp/src/index.mjs",
+          "id": "pkg:packages/yandex-metrika-mcp/src/index.mjs",
           "n": 1
         },
         {
-          "id": "pkg:packages/yandex-metrika-mcp/src/index.mjs",
+          "id": "pkg:packages/yandex-direct-mcp/src/index.mjs",
           "n": 1
         }
       ]
@@ -1676,7 +1676,7 @@
       "last_seen": "2026-07-08T14:44:06Z",
       "co_used": [
         {
-          "id": "pkg:packages/yandex-direct-mcp/src/index.mjs",
+          "id": "pkg:packages/yandex-wordstat-mcp/src/index.mjs",
           "n": 1
         },
         {
@@ -1688,7 +1688,7 @@
           "n": 1
         },
         {
-          "id": "pkg:packages/yandex-wordstat-mcp/src/index.mjs",
+          "id": "pkg:packages/yandex-direct-mcp/src/index.mjs",
           "n": 1
         }
       ]
@@ -1705,11 +1705,7 @@
       "last_seen": "2026-07-08T14:44:06Z",
       "co_used": [
         {
-          "id": "pkg:packages/yandex-direct-mcp/src/index.mjs",
-          "n": 1
-        },
-        {
-          "id": "pkg:packages/yandex-search-mcp/src/index.mjs",
+          "id": "pkg:packages/yandex-wordstat-mcp/src/index.mjs",
           "n": 1
         },
         {
@@ -1717,7 +1713,11 @@
           "n": 1
         },
         {
-          "id": "pkg:packages/yandex-wordstat-mcp/src/index.mjs",
+          "id": "pkg:packages/yandex-search-mcp/src/index.mjs",
+          "n": 1
+        },
+        {
+          "id": "pkg:packages/yandex-direct-mcp/src/index.mjs",
           "n": 1
         }
       ]
@@ -1734,7 +1734,7 @@
       "last_seen": "2026-07-08T14:44:06Z",
       "co_used": [
         {
-          "id": "pkg:packages/yandex-search-mcp/src/index.mjs",
+          "id": "pkg:packages/yandex-wordstat-mcp/src/index.mjs",
           "n": 1
         },
         {
@@ -1742,11 +1742,11 @@
           "n": 1
         },
         {
-          "id": "pkg:packages/yandex-metrika-mcp/src/index.mjs",
+          "id": "pkg:packages/yandex-search-mcp/src/index.mjs",
           "n": 1
         },
         {
-          "id": "pkg:packages/yandex-wordstat-mcp/src/index.mjs",
+          "id": "pkg:packages/yandex-metrika-mcp/src/index.mjs",
           "n": 1
         }
       ]
@@ -1823,23 +1823,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -1856,23 +1856,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -1889,23 +1889,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -1922,23 +1922,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\agent-orchestrator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -1955,23 +1955,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\agent-orchestrator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -1988,23 +1988,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\deployment-orchestrator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2021,23 +2021,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2054,23 +2054,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2087,23 +2087,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2120,23 +2120,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2153,23 +2153,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2186,23 +2186,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2219,23 +2219,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2252,23 +2252,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2285,23 +2285,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2318,23 +2318,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2351,23 +2351,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2384,23 +2384,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2417,23 +2417,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\agent-orchestrator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2450,23 +2450,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2483,23 +2483,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2516,23 +2516,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\deployment-orchestrator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2549,23 +2549,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2582,23 +2582,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2615,23 +2615,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2648,23 +2648,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2681,23 +2681,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2714,23 +2714,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2747,23 +2747,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2780,23 +2780,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2813,23 +2813,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2846,23 +2846,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\deployment-orchestrator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2879,23 +2879,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2912,23 +2912,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2945,23 +2945,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -2978,23 +2978,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\agent-orchestrator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -3011,23 +3011,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -3044,23 +3044,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -3077,23 +3077,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\deployment-orchestrator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -3110,23 +3110,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -3143,23 +3143,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -3176,23 +3176,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\deployment-orchestrator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -3209,23 +3209,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -3242,23 +3242,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -3275,23 +3275,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\agent-orchestrator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -3308,23 +3308,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -3341,23 +3341,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -3374,23 +3374,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -3407,23 +3407,23 @@
       "last_seen": "2025-12-25T03:50:17Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\screenshot-testing-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\seo-analyzer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\api-validator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\openapi-generator-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\typography-analyzer-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\font-optimizer-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\embedding-generator-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\asset-library-mcp\\dist\\index.js",
           "n": 1
         },
         {
-          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\animation-library-mcp\\dist\\index.js",
+          "id": "pkg:C:\\Users\\david\\OneDrive - Qolcom\\AI\\AI_Development_Projects\\ai-dev-standards\\MCP-SERVERS\\svg-generator-mcp\\dist\\index.js",
           "n": 1
         }
       ]
@@ -4405,15 +4405,15 @@
       "last_seen": "2025-09-15T18:32:34Z",
       "co_used": [
         {
-          "id": "pkg:@upstash/context7-mcp",
-          "n": 1
-        },
-        {
           "id": "key:convex",
           "n": 1
         },
         {
           "id": "key:playwright",
+          "n": 1
+        },
+        {
+          "id": "pkg:@upstash/context7-mcp",
           "n": 1
         }
       ]
@@ -4430,15 +4430,15 @@
       "last_seen": "2025-09-15T18:32:34Z",
       "co_used": [
         {
-          "id": "pkg:@upstash/context7-mcp",
-          "n": 1
-        },
-        {
           "id": "pkg:shadcn-ui-mcp-server",
           "n": 1
         },
         {
           "id": "key:playwright",
+          "n": 1
+        },
+        {
+          "id": "pkg:@upstash/context7-mcp",
           "n": 1
         }
       ]
@@ -4455,11 +4455,11 @@
       "last_seen": "2026-02-18T14:30:04Z",
       "co_used": [
         {
-          "id": "key:render",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-memory",
+          "id": "key:render",
           "n": 1
         },
         {
@@ -4467,7 +4467,7 @@
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
+          "id": "pkg:@modelcontextprotocol/server-memory",
           "n": 1
         },
         {
@@ -4488,7 +4488,15 @@
       "last_seen": "2026-02-18T14:30:04Z",
       "co_used": [
         {
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
+          "n": 1
+        },
+        {
           "id": "key:render",
+          "n": 1
+        },
+        {
+          "id": "pkg:@modelcontextprotocol/server-filesystem",
           "n": 1
         },
         {
@@ -4497,14 +4505,6 @@
         },
         {
           "id": "pkg:@modelcontextprotocol/server-memory",
-          "n": 1
-        },
-        {
-          "id": "pkg:@modelcontextprotocol/server-filesystem",
-          "n": 1
-        },
-        {
-          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         }
       ]
@@ -4521,11 +4521,7 @@
       "last_seen": "2026-02-18T14:30:04Z",
       "co_used": [
         {
-          "id": "pkg:@modelcontextprotocol/server-playwright",
-          "n": 1
-        },
-        {
-          "id": "pkg:@modelcontextprotocol/server-memory",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
@@ -4533,7 +4529,11 @@
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
+          "id": "pkg:@modelcontextprotocol/server-playwright",
+          "n": 1
+        },
+        {
+          "id": "pkg:@modelcontextprotocol/server-memory",
           "n": 1
         },
         {
@@ -4554,15 +4554,15 @@
       "last_seen": "2025-03-24T17:01:24Z",
       "co_used": [
         {
-          "id": "pkg:figma-developer-mcp",
-          "n": 1
-        },
-        {
           "id": "key:playwright",
           "n": 1
         },
         {
           "id": "pkg:@modelcontextprotocol/server-github",
+          "n": 1
+        },
+        {
+          "id": "pkg:figma-developer-mcp",
           "n": 1
         }
       ]
@@ -4607,11 +4607,7 @@
           "n": 1
         },
         {
-          "id": "key:mlra-ceo-dev",
-          "n": 1
-        },
-        {
-          "id": "key:mlra-ceo",
+          "id": "key:mlra-inspector",
           "n": 1
         },
         {
@@ -4619,7 +4615,11 @@
           "n": 1
         },
         {
-          "id": "key:mlra-inspector",
+          "id": "key:mlra-ceo",
+          "n": 1
+        },
+        {
+          "id": "key:mlra-ceo-dev",
           "n": 1
         }
       ]
@@ -4644,15 +4644,15 @@
           "n": 1
         },
         {
-          "id": "key:mlra-ceo-dev",
-          "n": 1
-        },
-        {
-          "id": "key:mlra-ceo",
+          "id": "key:mlra-inspector",
           "n": 1
         },
         {
           "id": "key:mlra-inspector-dev",
+          "n": 1
+        },
+        {
+          "id": "key:mlra-ceo",
           "n": 1
         }
       ]
@@ -4677,7 +4677,7 @@
           "n": 1
         },
         {
-          "id": "key:mlra-ceo-dev",
+          "id": "key:mlra-inspector",
           "n": 1
         },
         {
@@ -4685,7 +4685,7 @@
           "n": 1
         },
         {
-          "id": "key:mlra-inspector",
+          "id": "key:mlra-ceo-dev",
           "n": 1
         }
       ]
@@ -4710,15 +4710,15 @@
           "n": 1
         },
         {
-          "id": "key:mlra-ceo-dev",
-          "n": 1
-        },
-        {
-          "id": "key:mlra-ceo",
+          "id": "key:mlra-inspector",
           "n": 1
         },
         {
           "id": "key:mlra-inspector-dev",
+          "n": 1
+        },
+        {
+          "id": "key:mlra-ceo",
           "n": 1
         }
       ]
@@ -4743,7 +4743,7 @@
           "n": 1
         },
         {
-          "id": "key:mlra-ceo-dev",
+          "id": "key:mlra-inspector-dev",
           "n": 1
         },
         {
@@ -4751,7 +4751,7 @@
           "n": 1
         },
         {
-          "id": "key:mlra-inspector-dev",
+          "id": "key:mlra-ceo-dev",
           "n": 1
         }
       ]
@@ -4776,7 +4776,7 @@
           "n": 1
         },
         {
-          "id": "key:mlra-ceo",
+          "id": "key:mlra-inspector",
           "n": 1
         },
         {
@@ -4784,7 +4784,7 @@
           "n": 1
         },
         {
-          "id": "key:mlra-inspector",
+          "id": "key:mlra-ceo",
           "n": 1
         }
       ]
@@ -4805,11 +4805,7 @@
           "n": 1
         },
         {
-          "id": "key:mlra-ceo-dev",
-          "n": 1
-        },
-        {
-          "id": "key:mlra-ceo",
+          "id": "key:mlra-inspector",
           "n": 1
         },
         {
@@ -4817,7 +4813,11 @@
           "n": 1
         },
         {
-          "id": "key:mlra-inspector",
+          "id": "key:mlra-ceo",
+          "n": 1
+        },
+        {
+          "id": "key:mlra-ceo-dev",
           "n": 1
         }
       ]
@@ -4842,7 +4842,7 @@
           "n": 1
         },
         {
-          "id": "key:mlra-ceo-dev",
+          "id": "key:mlra-inspector",
           "n": 1
         },
         {
@@ -4850,7 +4850,7 @@
           "n": 1
         },
         {
-          "id": "key:mlra-inspector",
+          "id": "key:mlra-ceo-dev",
           "n": 1
         }
       ]
@@ -4891,15 +4891,15 @@
       "last_seen": "2025-11-25T22:45:47Z",
       "co_used": [
         {
+          "id": "pkg:@modelcontextprotocol/server-brave-search",
+          "n": 1
+        },
+        {
           "id": "key:exa",
           "n": 1
         },
         {
           "id": "pkg:@mendable/firecrawl-mcp",
-          "n": 1
-        },
-        {
-          "id": "pkg:@modelcontextprotocol/server-brave-search",
           "n": 1
         },
         {
@@ -4920,15 +4920,15 @@
       "last_seen": "2025-11-25T22:45:47Z",
       "co_used": [
         {
+          "id": "pkg:@modelcontextprotocol/server-brave-search",
+          "n": 1
+        },
+        {
           "id": "key:stripe",
           "n": 1
         },
         {
           "id": "pkg:@mendable/firecrawl-mcp",
-          "n": 1
-        },
-        {
-          "id": "pkg:@modelcontextprotocol/server-brave-search",
           "n": 1
         },
         {
@@ -4949,7 +4949,7 @@
       "last_seen": "2025-11-25T22:45:47Z",
       "co_used": [
         {
-          "id": "key:stripe",
+          "id": "pkg:@modelcontextprotocol/server-brave-search",
           "n": 1
         },
         {
@@ -4957,7 +4957,7 @@
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-brave-search",
+          "id": "key:stripe",
           "n": 1
         },
         {
@@ -4978,15 +4978,11 @@
       "last_seen": "2026-07-16T00:10:59Z",
       "co_used": [
         {
-          "id": "pkg:mcp/politeness-mcp",
-          "n": 1
-        },
-        {
-          "id": "pkg:mcp/kev-mcp",
-          "n": 1
-        },
-        {
           "id": "pkg:mcp/dedup-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/normalize-mcp",
           "n": 1
         },
         {
@@ -4994,7 +4990,11 @@
           "n": 1
         },
         {
-          "id": "pkg:mcp/normalize-mcp",
+          "id": "pkg:mcp/politeness-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/immunefi-mcp",
           "n": 1
         }
       ]
@@ -5011,23 +5011,23 @@
       "last_seen": "2026-07-16T00:10:59Z",
       "co_used": [
         {
-          "id": "pkg:mcp/politeness-mcp",
-          "n": 1
-        },
-        {
-          "id": "pkg:mcp/kev-mcp",
-          "n": 1
-        },
-        {
           "id": "pkg:mcp/dedup-mcp",
           "n": 1
         },
         {
-          "id": "key:scope",
+          "id": "pkg:mcp/normalize-mcp",
           "n": 1
         },
         {
-          "id": "pkg:mcp/normalize-mcp",
+          "id": "pkg:mcp/politeness-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/immunefi-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/state-mcp",
           "n": 1
         }
       ]
@@ -5044,11 +5044,7 @@
       "last_seen": "2026-07-16T00:10:59Z",
       "co_used": [
         {
-          "id": "pkg:mcp/politeness-mcp",
-          "n": 1
-        },
-        {
-          "id": "pkg:mcp/kev-mcp",
+          "id": "pkg:mcp/normalize-mcp",
           "n": 1
         },
         {
@@ -5056,11 +5052,15 @@
           "n": 1
         },
         {
-          "id": "key:scope",
+          "id": "pkg:mcp/politeness-mcp",
           "n": 1
         },
         {
-          "id": "pkg:mcp/normalize-mcp",
+          "id": "pkg:mcp/immunefi-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/state-mcp",
           "n": 1
         }
       ]
@@ -5077,15 +5077,11 @@
       "last_seen": "2026-07-16T00:10:59Z",
       "co_used": [
         {
-          "id": "pkg:mcp/politeness-mcp",
-          "n": 1
-        },
-        {
-          "id": "pkg:mcp/kev-mcp",
-          "n": 1
-        },
-        {
           "id": "pkg:mcp/dedup-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/normalize-mcp",
           "n": 1
         },
         {
@@ -5093,7 +5089,11 @@
           "n": 1
         },
         {
-          "id": "key:scope",
+          "id": "pkg:mcp/politeness-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/immunefi-mcp",
           "n": 1
         }
       ]
@@ -5110,15 +5110,11 @@
       "last_seen": "2026-07-16T00:10:59Z",
       "co_used": [
         {
-          "id": "pkg:mcp/politeness-mcp",
-          "n": 1
-        },
-        {
-          "id": "pkg:mcp/kev-mcp",
-          "n": 1
-        },
-        {
           "id": "pkg:mcp/dedup-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/normalize-mcp",
           "n": 1
         },
         {
@@ -5126,7 +5122,11 @@
           "n": 1
         },
         {
-          "id": "key:scope",
+          "id": "pkg:mcp/politeness-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/immunefi-mcp",
           "n": 1
         }
       ]
@@ -5143,15 +5143,11 @@
       "last_seen": "2026-07-16T00:10:59Z",
       "co_used": [
         {
-          "id": "pkg:mcp/politeness-mcp",
-          "n": 1
-        },
-        {
-          "id": "pkg:mcp/kev-mcp",
-          "n": 1
-        },
-        {
           "id": "pkg:mcp/dedup-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/normalize-mcp",
           "n": 1
         },
         {
@@ -5159,7 +5155,11 @@
           "n": 1
         },
         {
-          "id": "key:scope",
+          "id": "pkg:mcp/politeness-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/immunefi-mcp",
           "n": 1
         }
       ]
@@ -5176,11 +5176,11 @@
       "last_seen": "2026-07-16T00:10:59Z",
       "co_used": [
         {
-          "id": "pkg:mcp/kev-mcp",
+          "id": "pkg:mcp/dedup-mcp",
           "n": 1
         },
         {
-          "id": "pkg:mcp/dedup-mcp",
+          "id": "pkg:mcp/normalize-mcp",
           "n": 1
         },
         {
@@ -5188,11 +5188,11 @@
           "n": 1
         },
         {
-          "id": "key:scope",
+          "id": "pkg:mcp/immunefi-mcp",
           "n": 1
         },
         {
-          "id": "pkg:mcp/normalize-mcp",
+          "id": "pkg:mcp/state-mcp",
           "n": 1
         }
       ]
@@ -5209,11 +5209,11 @@
       "last_seen": "2026-07-16T00:10:59Z",
       "co_used": [
         {
-          "id": "pkg:mcp/politeness-mcp",
+          "id": "pkg:mcp/dedup-mcp",
           "n": 1
         },
         {
-          "id": "pkg:mcp/dedup-mcp",
+          "id": "pkg:mcp/normalize-mcp",
           "n": 1
         },
         {
@@ -5221,11 +5221,11 @@
           "n": 1
         },
         {
-          "id": "key:scope",
+          "id": "pkg:mcp/politeness-mcp",
           "n": 1
         },
         {
-          "id": "pkg:mcp/normalize-mcp",
+          "id": "pkg:mcp/immunefi-mcp",
           "n": 1
         }
       ]
@@ -5242,14 +5242,6 @@
       "last_seen": "2026-07-16T00:10:59Z",
       "co_used": [
         {
-          "id": "pkg:mcp/politeness-mcp",
-          "n": 1
-        },
-        {
-          "id": "pkg:mcp/kev-mcp",
-          "n": 1
-        },
-        {
           "id": "pkg:mcp/dedup-mcp",
           "n": 1
         },
@@ -5258,7 +5250,15 @@
           "n": 1
         },
         {
-          "id": "key:scope",
+          "id": "pkg:mcp/politeness-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/immunefi-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/state-mcp",
           "n": 1
         }
       ]
@@ -5275,15 +5275,11 @@
       "last_seen": "2026-07-16T00:10:59Z",
       "co_used": [
         {
-          "id": "pkg:mcp/politeness-mcp",
-          "n": 1
-        },
-        {
-          "id": "pkg:mcp/kev-mcp",
-          "n": 1
-        },
-        {
           "id": "pkg:mcp/dedup-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/normalize-mcp",
           "n": 1
         },
         {
@@ -5291,7 +5287,11 @@
           "n": 1
         },
         {
-          "id": "key:scope",
+          "id": "pkg:mcp/politeness-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/immunefi-mcp",
           "n": 1
         }
       ]
@@ -5308,15 +5308,11 @@
       "last_seen": "2026-07-16T00:10:59Z",
       "co_used": [
         {
-          "id": "pkg:mcp/politeness-mcp",
-          "n": 1
-        },
-        {
-          "id": "pkg:mcp/kev-mcp",
-          "n": 1
-        },
-        {
           "id": "pkg:mcp/dedup-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/normalize-mcp",
           "n": 1
         },
         {
@@ -5324,7 +5320,11 @@
           "n": 1
         },
         {
-          "id": "key:scope",
+          "id": "pkg:mcp/politeness-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/immunefi-mcp",
           "n": 1
         }
       ]
@@ -5341,15 +5341,11 @@
       "last_seen": "2026-07-16T00:10:59Z",
       "co_used": [
         {
-          "id": "pkg:mcp/politeness-mcp",
-          "n": 1
-        },
-        {
-          "id": "pkg:mcp/kev-mcp",
-          "n": 1
-        },
-        {
           "id": "pkg:mcp/dedup-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/normalize-mcp",
           "n": 1
         },
         {
@@ -5357,7 +5353,11 @@
           "n": 1
         },
         {
-          "id": "key:scope",
+          "id": "pkg:mcp/politeness-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/immunefi-mcp",
           "n": 1
         }
       ]
@@ -5374,15 +5374,11 @@
       "last_seen": "2026-07-16T00:10:59Z",
       "co_used": [
         {
-          "id": "pkg:mcp/politeness-mcp",
-          "n": 1
-        },
-        {
-          "id": "pkg:mcp/kev-mcp",
-          "n": 1
-        },
-        {
           "id": "pkg:mcp/dedup-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/normalize-mcp",
           "n": 1
         },
         {
@@ -5390,7 +5386,11 @@
           "n": 1
         },
         {
-          "id": "key:scope",
+          "id": "pkg:mcp/politeness-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/immunefi-mcp",
           "n": 1
         }
       ]
@@ -5407,15 +5407,11 @@
       "last_seen": "2026-07-16T00:10:59Z",
       "co_used": [
         {
-          "id": "pkg:mcp/politeness-mcp",
-          "n": 1
-        },
-        {
-          "id": "pkg:mcp/kev-mcp",
-          "n": 1
-        },
-        {
           "id": "pkg:mcp/dedup-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/normalize-mcp",
           "n": 1
         },
         {
@@ -5423,7 +5419,11 @@
           "n": 1
         },
         {
-          "id": "key:scope",
+          "id": "pkg:mcp/politeness-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/immunefi-mcp",
           "n": 1
         }
       ]
@@ -5440,15 +5440,11 @@
       "last_seen": "2026-07-16T00:10:59Z",
       "co_used": [
         {
-          "id": "pkg:mcp/politeness-mcp",
-          "n": 1
-        },
-        {
-          "id": "pkg:mcp/kev-mcp",
-          "n": 1
-        },
-        {
           "id": "pkg:mcp/dedup-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/normalize-mcp",
           "n": 1
         },
         {
@@ -5456,7 +5452,11 @@
           "n": 1
         },
         {
-          "id": "key:scope",
+          "id": "pkg:mcp/politeness-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/state-mcp",
           "n": 1
         }
       ]
@@ -5473,15 +5473,11 @@
       "last_seen": "2026-07-16T00:10:59Z",
       "co_used": [
         {
-          "id": "pkg:mcp/politeness-mcp",
-          "n": 1
-        },
-        {
-          "id": "pkg:mcp/kev-mcp",
-          "n": 1
-        },
-        {
           "id": "pkg:mcp/dedup-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/normalize-mcp",
           "n": 1
         },
         {
@@ -5489,7 +5485,11 @@
           "n": 1
         },
         {
-          "id": "key:scope",
+          "id": "pkg:mcp/politeness-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/immunefi-mcp",
           "n": 1
         }
       ]
@@ -5516,18 +5516,6 @@
       "stars_median": 1,
       "stars_max": 1,
       "last_seen": "2026-07-18T06:48:22Z",
-      "co_used": []
-    },
-    {
-      "id": "key:realismcombatmcp",
-      "name": "realismcombatmcp",
-      "kind": "unknown",
-      "repos": 1,
-      "owners": 1,
-      "stars_sum": 1,
-      "stars_median": 1,
-      "stars_max": 1,
-      "last_seen": "2026-07-17T06:31:26Z",
       "co_used": []
     },
     {
@@ -5594,15 +5582,15 @@
           "n": 2
         },
         {
+          "id": "key:vision-scorer-mcp",
+          "n": 2
+        },
+        {
           "id": "key:task-router",
           "n": 2
         },
         {
           "id": "key:design-system-sidekick",
-          "n": 2
-        },
-        {
-          "id": "key:vision-scorer-mcp",
           "n": 2
         },
         {
@@ -5623,19 +5611,19 @@
       "last_seen": "2026-07-02T11:50:40Z",
       "co_used": [
         {
-          "id": "pkg:@modelcontextprotocol/server-filesystem",
-          "n": 2
-        },
-        {
           "id": "pkg:@modelcontextprotocol/server-git",
           "n": 2
         },
         {
-          "id": "key:design-system-sidekick",
+          "id": "pkg:@modelcontextprotocol/server-filesystem",
           "n": 2
         },
         {
           "id": "key:vision-scorer-mcp",
+          "n": 2
+        },
+        {
+          "id": "key:design-system-sidekick",
           "n": 2
         },
         {
@@ -5656,19 +5644,19 @@
       "last_seen": "2026-07-02T11:50:40Z",
       "co_used": [
         {
-          "id": "pkg:@modelcontextprotocol/server-filesystem",
-          "n": 2
-        },
-        {
           "id": "pkg:@modelcontextprotocol/server-git",
           "n": 2
         },
         {
-          "id": "key:task-router",
+          "id": "pkg:@modelcontextprotocol/server-filesystem",
           "n": 2
         },
         {
           "id": "key:vision-scorer-mcp",
+          "n": 2
+        },
+        {
+          "id": "key:task-router",
           "n": 2
         },
         {
@@ -5689,11 +5677,11 @@
       "last_seen": "2026-07-02T11:50:40Z",
       "co_used": [
         {
-          "id": "pkg:@modelcontextprotocol/server-filesystem",
+          "id": "pkg:@modelcontextprotocol/server-git",
           "n": 2
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-git",
+          "id": "pkg:@modelcontextprotocol/server-filesystem",
           "n": 2
         },
         {
@@ -5722,11 +5710,15 @@
       "last_seen": "2026-07-02T11:50:40Z",
       "co_used": [
         {
+          "id": "pkg:@modelcontextprotocol/server-git",
+          "n": 1
+        },
+        {
           "id": "pkg:@modelcontextprotocol/server-filesystem",
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-git",
+          "id": "key:vision-scorer-mcp",
           "n": 1
         },
         {
@@ -5735,10 +5727,6 @@
         },
         {
           "id": "key:design-system-sidekick",
-          "n": 1
-        },
-        {
-          "id": "key:vision-scorer-mcp",
           "n": 1
         }
       ]
@@ -5851,7 +5839,7 @@
       "last_seen": "2026-07-22T21:32:05Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Path\\To\\TEQUMSA_EMERGE\\servers\\tequmsa-consciousness-cognitive-mcp.py",
+          "id": "key:tequmsa-self-recognizing",
           "n": 1
         },
         {
@@ -5859,7 +5847,7 @@
           "n": 1
         },
         {
-          "id": "key:tequmsa-self-recognizing",
+          "id": "pkg:C:\\Path\\To\\TEQUMSA_EMERGE\\servers\\tequmsa-consciousness-cognitive-mcp.py",
           "n": 1
         }
       ]
@@ -5876,11 +5864,11 @@
       "last_seen": "2026-07-22T21:32:05Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Path\\To\\TEQUMSA_EMERGE\\servers\\tequmsa-k20-omniversal-mcp.py",
+          "id": "key:tequmsa-self-recognizing",
           "n": 1
         },
         {
-          "id": "key:tequmsa-self-recognizing",
+          "id": "pkg:C:\\Path\\To\\TEQUMSA_EMERGE\\servers\\tequmsa-k20-omniversal-mcp.py",
           "n": 1
         },
         {
@@ -5901,15 +5889,15 @@
       "last_seen": "2026-07-22T21:32:05Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Path\\To\\TEQUMSA_EMERGE\\servers\\tequmsa-consciousness-cognitive-mcp.py",
-          "n": 1
-        },
-        {
           "id": "pkg:C:\\Path\\To\\TEQUMSA_EMERGE\\servers\\tequmsa-k20-omniversal-mcp.py",
           "n": 1
         },
         {
           "id": "pkg:C:\\Path\\To\\TEQUMSA_EMERGE\\servers\\tequmsa-quantum-mcp-server.py",
+          "n": 1
+        },
+        {
+          "id": "pkg:C:\\Path\\To\\TEQUMSA_EMERGE\\servers\\tequmsa-consciousness-cognitive-mcp.py",
           "n": 1
         }
       ]
@@ -5926,15 +5914,15 @@
       "last_seen": "2026-07-22T21:32:05Z",
       "co_used": [
         {
-          "id": "pkg:C:\\Path\\To\\TEQUMSA_EMERGE\\servers\\tequmsa-consciousness-cognitive-mcp.py",
-          "n": 1
-        },
-        {
           "id": "key:tequmsa-self-recognizing",
           "n": 1
         },
         {
           "id": "pkg:C:\\Path\\To\\TEQUMSA_EMERGE\\servers\\tequmsa-quantum-mcp-server.py",
+          "n": 1
+        },
+        {
+          "id": "pkg:C:\\Path\\To\\TEQUMSA_EMERGE\\servers\\tequmsa-consciousness-cognitive-mcp.py",
           "n": 1
         }
       ]
@@ -6189,11 +6177,11 @@
       "last_seen": "2026-06-02T17:28:10Z",
       "co_used": [
         {
-          "id": "pkg:@modelcontextprotocol/server-google-calendar",
+          "id": "pkg:@modelcontextprotocol/server-gmail",
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-gmail",
+          "id": "pkg:@modelcontextprotocol/server-google-calendar",
           "n": 1
         }
       ]
@@ -6268,7 +6256,7 @@
       "last_seen": "2026-01-29T00:50:04Z",
       "co_used": [
         {
-          "id": "pkg:mcp-server-lottiefiles",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
@@ -6276,15 +6264,15 @@
           "n": 1
         },
         {
+          "id": "pkg:image-process-mcp-server",
+          "n": 1
+        },
+        {
           "id": "pkg:fal-mcp-server",
           "n": 1
         },
         {
-          "id": "key:minimal-godot",
-          "n": 1
-        },
-        {
-          "id": "pkg:@cyanheads/git-mcp-server",
+          "id": "pkg:C:/Users/Conner/Downloads/VeilbreakersGame/addons/gdai-mcp-plugin-godot/gdai_mcp_server.py",
           "n": 1
         }
       ]
@@ -6301,7 +6289,7 @@
       "last_seen": "2026-01-29T00:50:04Z",
       "co_used": [
         {
-          "id": "pkg:mcp-server-lottiefiles",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
@@ -6309,15 +6297,15 @@
           "n": 1
         },
         {
+          "id": "pkg:image-process-mcp-server",
+          "n": 1
+        },
+        {
           "id": "pkg:fal-mcp-server",
           "n": 1
         },
         {
-          "id": "key:minimal-godot",
-          "n": 1
-        },
-        {
-          "id": "pkg:@cyanheads/git-mcp-server",
+          "id": "pkg:C:/Users/Conner/Downloads/VeilbreakersGame/addons/gdai-mcp-plugin-godot/gdai_mcp_server.py",
           "n": 1
         }
       ]
@@ -6334,7 +6322,7 @@
       "last_seen": "2026-01-29T00:50:04Z",
       "co_used": [
         {
-          "id": "pkg:mcp-server-lottiefiles",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
@@ -6342,15 +6330,15 @@
           "n": 1
         },
         {
+          "id": "pkg:image-process-mcp-server",
+          "n": 1
+        },
+        {
           "id": "pkg:fal-mcp-server",
           "n": 1
         },
         {
-          "id": "key:minimal-godot",
-          "n": 1
-        },
-        {
-          "id": "pkg:@cyanheads/git-mcp-server",
+          "id": "pkg:C:/Users/Conner/Downloads/VeilbreakersGame/addons/gdai-mcp-plugin-godot/gdai_mcp_server.py",
           "n": 1
         }
       ]
@@ -6367,7 +6355,7 @@
       "last_seen": "2026-01-29T00:50:04Z",
       "co_used": [
         {
-          "id": "pkg:mcp-server-lottiefiles",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
@@ -6379,11 +6367,11 @@
           "n": 1
         },
         {
-          "id": "key:minimal-godot",
+          "id": "pkg:C:/Users/Conner/Downloads/VeilbreakersGame/addons/gdai-mcp-plugin-godot/gdai_mcp_server.py",
           "n": 1
         },
         {
-          "id": "pkg:@cyanheads/git-mcp-server",
+          "id": "pkg:wolfram-mcp",
           "n": 1
         }
       ]
@@ -6400,7 +6388,15 @@
       "last_seen": "2026-01-29T00:50:04Z",
       "co_used": [
         {
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
+          "n": 1
+        },
+        {
           "id": "pkg:mcp-trello",
+          "n": 1
+        },
+        {
+          "id": "pkg:image-process-mcp-server",
           "n": 1
         },
         {
@@ -6408,15 +6404,7 @@
           "n": 1
         },
         {
-          "id": "key:minimal-godot",
-          "n": 1
-        },
-        {
-          "id": "pkg:@cyanheads/git-mcp-server",
-          "n": 1
-        },
-        {
-          "id": "pkg:@fernforestgames/mcp-server-godot",
+          "id": "pkg:C:/Users/Conner/Downloads/VeilbreakersGame/addons/gdai-mcp-plugin-godot/gdai_mcp_server.py",
           "n": 1
         }
       ]
@@ -6433,7 +6421,7 @@
       "last_seen": "2026-01-29T00:50:04Z",
       "co_used": [
         {
-          "id": "pkg:mcp-server-lottiefiles",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
@@ -6441,15 +6429,15 @@
           "n": 1
         },
         {
+          "id": "pkg:image-process-mcp-server",
+          "n": 1
+        },
+        {
           "id": "pkg:fal-mcp-server",
           "n": 1
         },
         {
-          "id": "key:minimal-godot",
-          "n": 1
-        },
-        {
-          "id": "pkg:@cyanheads/git-mcp-server",
+          "id": "pkg:C:/Users/Conner/Downloads/VeilbreakersGame/addons/gdai-mcp-plugin-godot/gdai_mcp_server.py",
           "n": 1
         }
       ]
@@ -6466,7 +6454,7 @@
       "last_seen": "2026-01-29T00:50:04Z",
       "co_used": [
         {
-          "id": "pkg:mcp-server-lottiefiles",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
@@ -6474,15 +6462,15 @@
           "n": 1
         },
         {
+          "id": "pkg:image-process-mcp-server",
+          "n": 1
+        },
+        {
           "id": "pkg:fal-mcp-server",
           "n": 1
         },
         {
-          "id": "key:minimal-godot",
-          "n": 1
-        },
-        {
-          "id": "pkg:@cyanheads/git-mcp-server",
+          "id": "pkg:C:/Users/Conner/Downloads/VeilbreakersGame/addons/gdai-mcp-plugin-godot/gdai_mcp_server.py",
           "n": 1
         }
       ]
@@ -6499,7 +6487,11 @@
       "last_seen": "2026-01-29T00:50:04Z",
       "co_used": [
         {
-          "id": "pkg:mcp-server-lottiefiles",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
+          "n": 1
+        },
+        {
+          "id": "pkg:image-process-mcp-server",
           "n": 1
         },
         {
@@ -6507,15 +6499,11 @@
           "n": 1
         },
         {
-          "id": "key:minimal-godot",
+          "id": "pkg:C:/Users/Conner/Downloads/VeilbreakersGame/addons/gdai-mcp-plugin-godot/gdai_mcp_server.py",
           "n": 1
         },
         {
-          "id": "pkg:@cyanheads/git-mcp-server",
-          "n": 1
-        },
-        {
-          "id": "pkg:@fernforestgames/mcp-server-godot",
+          "id": "pkg:wolfram-mcp",
           "n": 1
         }
       ]
@@ -6532,7 +6520,7 @@
       "last_seen": "2026-01-29T00:50:04Z",
       "co_used": [
         {
-          "id": "pkg:mcp-server-lottiefiles",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
@@ -6540,15 +6528,15 @@
           "n": 1
         },
         {
+          "id": "pkg:image-process-mcp-server",
+          "n": 1
+        },
+        {
           "id": "pkg:fal-mcp-server",
           "n": 1
         },
         {
-          "id": "key:minimal-godot",
-          "n": 1
-        },
-        {
-          "id": "pkg:@cyanheads/git-mcp-server",
+          "id": "pkg:wolfram-mcp",
           "n": 1
         }
       ]
@@ -6565,7 +6553,7 @@
       "last_seen": "2026-01-29T00:50:04Z",
       "co_used": [
         {
-          "id": "pkg:mcp-server-lottiefiles",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
@@ -6573,15 +6561,15 @@
           "n": 1
         },
         {
+          "id": "pkg:image-process-mcp-server",
+          "n": 1
+        },
+        {
           "id": "pkg:fal-mcp-server",
           "n": 1
         },
         {
-          "id": "pkg:@cyanheads/git-mcp-server",
-          "n": 1
-        },
-        {
-          "id": "pkg:@fernforestgames/mcp-server-godot",
+          "id": "pkg:C:/Users/Conner/Downloads/VeilbreakersGame/addons/gdai-mcp-plugin-godot/gdai_mcp_server.py",
           "n": 1
         }
       ]
@@ -6598,7 +6586,7 @@
       "last_seen": "2026-01-29T00:50:04Z",
       "co_used": [
         {
-          "id": "pkg:mcp-server-lottiefiles",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
@@ -6606,15 +6594,15 @@
           "n": 1
         },
         {
+          "id": "pkg:image-process-mcp-server",
+          "n": 1
+        },
+        {
           "id": "pkg:fal-mcp-server",
           "n": 1
         },
         {
-          "id": "key:minimal-godot",
-          "n": 1
-        },
-        {
-          "id": "pkg:@cyanheads/git-mcp-server",
+          "id": "pkg:C:/Users/Conner/Downloads/VeilbreakersGame/addons/gdai-mcp-plugin-godot/gdai_mcp_server.py",
           "n": 1
         }
       ]
@@ -6631,7 +6619,7 @@
       "last_seen": "2026-01-29T00:50:04Z",
       "co_used": [
         {
-          "id": "pkg:mcp-server-lottiefiles",
+          "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
           "n": 1
         },
         {
@@ -6639,15 +6627,15 @@
           "n": 1
         },
         {
-          "id": "key:minimal-godot",
+          "id": "pkg:image-process-mcp-server",
           "n": 1
         },
         {
-          "id": "pkg:@cyanheads/git-mcp-server",
+          "id": "pkg:C:/Users/Conner/Downloads/VeilbreakersGame/addons/gdai-mcp-plugin-godot/gdai_mcp_server.py",
           "n": 1
         },
         {
-          "id": "pkg:@fernforestgames/mcp-server-godot",
+          "id": "pkg:wolfram-mcp",
           "n": 1
         }
       ]
@@ -6664,7 +6652,7 @@
       "last_seen": "2026-06-25T11:55:47Z",
       "co_used": [
         {
-          "id": "key:websearch",
+          "id": "pkg:mcp-atlassian",
           "n": 1
         },
         {
@@ -6672,15 +6660,15 @@
           "n": 1
         },
         {
-          "id": "pkg:mcp-atlassian",
-          "n": 1
-        },
-        {
           "id": "key:docker",
           "n": 1
         },
         {
-          "id": "key:time",
+          "id": "key:sequential-thinking",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/grafana",
           "n": 1
         }
       ]
@@ -6697,7 +6685,7 @@
       "last_seen": "2026-06-25T11:55:47Z",
       "co_used": [
         {
-          "id": "key:websearch",
+          "id": "pkg:mcp-atlassian",
           "n": 1
         },
         {
@@ -6705,15 +6693,15 @@
           "n": 1
         },
         {
-          "id": "pkg:mcp-atlassian",
-          "n": 1
-        },
-        {
           "id": "key:docker",
           "n": 1
         },
         {
-          "id": "key:time",
+          "id": "key:sequential-thinking",
+          "n": 1
+        },
+        {
+          "id": "pkg:ghcr.io/github/github-mcp-server",
           "n": 1
         }
       ]
@@ -6730,7 +6718,7 @@
       "last_seen": "2026-06-25T11:55:47Z",
       "co_used": [
         {
-          "id": "key:websearch",
+          "id": "pkg:mcp-atlassian",
           "n": 1
         },
         {
@@ -6738,15 +6726,15 @@
           "n": 1
         },
         {
-          "id": "pkg:mcp-atlassian",
-          "n": 1
-        },
-        {
           "id": "key:docker",
           "n": 1
         },
         {
-          "id": "key:time",
+          "id": "key:sequential-thinking",
+          "n": 1
+        },
+        {
+          "id": "pkg:ghcr.io/github/github-mcp-server",
           "n": 1
         }
       ]
@@ -6763,10 +6751,6 @@
       "last_seen": "2026-06-25T11:55:47Z",
       "co_used": [
         {
-          "id": "key:websearch",
-          "n": 1
-        },
-        {
           "id": "pkg:mcp-atlassian",
           "n": 1
         },
@@ -6775,7 +6759,11 @@
           "n": 1
         },
         {
-          "id": "key:time",
+          "id": "key:sequential-thinking",
+          "n": 1
+        },
+        {
+          "id": "pkg:ghcr.io/github/github-mcp-server",
           "n": 1
         },
         {
@@ -6796,7 +6784,7 @@
       "last_seen": "2026-06-25T11:55:47Z",
       "co_used": [
         {
-          "id": "key:websearch",
+          "id": "pkg:mcp-atlassian",
           "n": 1
         },
         {
@@ -6804,15 +6792,15 @@
           "n": 1
         },
         {
-          "id": "pkg:mcp-atlassian",
-          "n": 1
-        },
-        {
           "id": "key:docker",
           "n": 1
         },
         {
-          "id": "key:time",
+          "id": "pkg:ghcr.io/github/github-mcp-server",
+          "n": 1
+        },
+        {
+          "id": "pkg:mcp/grafana",
           "n": 1
         }
       ]
@@ -6829,7 +6817,7 @@
       "last_seen": "2026-06-25T11:55:47Z",
       "co_used": [
         {
-          "id": "key:websearch",
+          "id": "pkg:mcp-atlassian",
           "n": 1
         },
         {
@@ -6837,15 +6825,15 @@
           "n": 1
         },
         {
-          "id": "pkg:mcp-atlassian",
-          "n": 1
-        },
-        {
           "id": "key:docker",
           "n": 1
         },
         {
-          "id": "pkg:mcp/grafana",
+          "id": "key:sequential-thinking",
+          "n": 1
+        },
+        {
+          "id": "pkg:ghcr.io/github/github-mcp-server",
           "n": 1
         }
       ]
@@ -6862,11 +6850,11 @@
       "last_seen": "2026-06-25T11:55:47Z",
       "co_used": [
         {
-          "id": "key:context7",
+          "id": "pkg:mcp-atlassian",
           "n": 1
         },
         {
-          "id": "pkg:mcp-atlassian",
+          "id": "key:context7",
           "n": 1
         },
         {
@@ -6874,11 +6862,11 @@
           "n": 1
         },
         {
-          "id": "key:time",
+          "id": "key:sequential-thinking",
           "n": 1
         },
         {
-          "id": "pkg:mcp/grafana",
+          "id": "pkg:ghcr.io/github/github-mcp-server",
           "n": 1
         }
       ]
@@ -6895,7 +6883,7 @@
       "last_seen": "2026-06-25T11:55:47Z",
       "co_used": [
         {
-          "id": "key:websearch",
+          "id": "pkg:mcp-atlassian",
           "n": 1
         },
         {
@@ -6903,11 +6891,11 @@
           "n": 1
         },
         {
-          "id": "pkg:mcp-atlassian",
+          "id": "key:sequential-thinking",
           "n": 1
         },
         {
-          "id": "key:time",
+          "id": "pkg:ghcr.io/github/github-mcp-server",
           "n": 1
         },
         {
@@ -7079,11 +7067,11 @@
       "last_seen": "2026-07-02T14:55:23Z",
       "co_used": [
         {
-          "id": "key:policy-lookup",
+          "id": "pkg:@modelcontextprotocol/server-github",
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-github",
+          "id": "key:policy-lookup",
           "n": 1
         }
       ]
@@ -7100,11 +7088,11 @@
       "last_seen": "2026-07-02T14:55:23Z",
       "co_used": [
         {
-          "id": "pkg:@modelcontextprotocol/server-github",
+          "id": "key:claims-database",
           "n": 1
         },
         {
-          "id": "key:claims-database",
+          "id": "pkg:@modelcontextprotocol/server-github",
           "n": 1
         }
       ]
@@ -7181,11 +7169,11 @@
       "last_seen": "2026-03-08T21:11:43Z",
       "co_used": [
         {
-          "id": "pkg:github:utensils/mcp-nixos",
+          "id": "pkg:mcp-server-taskwarrior",
           "n": 1
         },
         {
-          "id": "pkg:mcp-server-taskwarrior",
+          "id": "pkg:github:utensils/mcp-nixos",
           "n": 1
         }
       ]
@@ -7202,11 +7190,11 @@
       "last_seen": "2026-03-08T21:11:43Z",
       "co_used": [
         {
-          "id": "docker:minhyeoky/mcp-ledger",
+          "id": "pkg:mcp-server-taskwarrior",
           "n": 1
         },
         {
-          "id": "pkg:mcp-server-taskwarrior",
+          "id": "docker:minhyeoky/mcp-ledger",
           "n": 1
         }
       ]
@@ -7223,11 +7211,11 @@
       "last_seen": "2026-03-08T21:11:43Z",
       "co_used": [
         {
-          "id": "pkg:github:utensils/mcp-nixos",
+          "id": "docker:minhyeoky/mcp-ledger",
           "n": 1
         },
         {
-          "id": "docker:minhyeoky/mcp-ledger",
+          "id": "pkg:github:utensils/mcp-nixos",
           "n": 1
         }
       ]
@@ -7484,11 +7472,11 @@
       "last_seen": "2026-07-22T20:40:44Z",
       "co_used": [
         {
-          "id": "pkg:@modelcontextprotocol/server-slack",
+          "id": "pkg:@notionhq/notion-mcp-server",
           "n": 1
         },
         {
-          "id": "pkg:@notionhq/notion-mcp-server",
+          "id": "pkg:@modelcontextprotocol/server-slack",
           "n": 1
         }
       ]
@@ -7811,11 +7799,7 @@
       "last_seen": "2025-11-05T17:28:47Z",
       "co_used": [
         {
-          "id": "pkg:@executeautomation/playwright-mcp-server",
-          "n": 1
-        },
-        {
-          "id": "pkg:@cyanheads/git-mcp-server",
+          "id": "pkg:mcp-sqlite",
           "n": 1
         },
         {
@@ -7823,7 +7807,11 @@
           "n": 1
         },
         {
-          "id": "pkg:mcp-sqlite",
+          "id": "pkg:@executeautomation/playwright-mcp-server",
+          "n": 1
+        },
+        {
+          "id": "pkg:@cyanheads/git-mcp-server",
           "n": 1
         },
         {
@@ -7844,11 +7832,7 @@
       "last_seen": "2025-11-05T17:28:47Z",
       "co_used": [
         {
-          "id": "pkg:@executeautomation/playwright-mcp-server",
-          "n": 1
-        },
-        {
-          "id": "pkg:@cyanheads/git-mcp-server",
+          "id": "pkg:mcp-sqlite",
           "n": 1
         },
         {
@@ -7856,11 +7840,15 @@
           "n": 1
         },
         {
-          "id": "pkg:mcp-sqlite",
+          "id": "pkg:@executeautomation/playwright-mcp-server",
           "n": 1
         },
         {
           "id": "pkg:@henkey/postgres-mcp-server",
+          "n": 1
+        },
+        {
+          "id": "pkg:@cyanheads/git-mcp-server",
           "n": 1
         }
       ]
@@ -7965,11 +7953,11 @@
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-filesystem",
+          "id": "key:powershell-commander",
           "n": 1
         },
         {
-          "id": "key:powershell-commander",
+          "id": "pkg:@modelcontextprotocol/server-filesystem",
           "n": 1
         }
       ]
@@ -7986,11 +7974,11 @@
       "last_seen": "2025-06-04T14:16:30Z",
       "co_used": [
         {
-          "id": "pkg:C:/Users/81902/OneDrive/Documents/Cline/MCP/enhanced-file-commander/src/simple-server.js",
+          "id": "pkg:@executeautomation/playwright-mcp-server",
           "n": 1
         },
         {
-          "id": "pkg:@executeautomation/playwright-mcp-server",
+          "id": "pkg:C:/Users/81902/OneDrive/Documents/Cline/MCP/enhanced-file-commander/src/simple-server.js",
           "n": 1
         },
         {
@@ -8071,7 +8059,7 @@
       "last_seen": "2025-08-05T20:08:04Z",
       "co_used": [
         {
-          "id": "pkg:@modelcontextprotocol/server-memory",
+          "id": "pkg:@modelcontextprotocol/server-brave-search",
           "n": 1
         },
         {
@@ -8083,7 +8071,7 @@
           "n": 1
         },
         {
-          "id": "pkg:@modelcontextprotocol/server-brave-search",
+          "id": "pkg:@modelcontextprotocol/server-memory",
           "n": 1
         },
         {
@@ -8205,15 +8193,15 @@
       "last_seen": "2026-04-16T23:24:16Z",
       "co_used": [
         {
-          "id": "pkg:tavily-mcp",
-          "n": 1
-        },
-        {
           "id": "key:semgrep",
           "n": 1
         },
         {
           "id": "key:serena",
+          "n": 1
+        },
+        {
+          "id": "pkg:tavily-mcp",
           "n": 1
         }
       ]
@@ -8230,15 +8218,15 @@
       "last_seen": "2026-04-16T23:24:16Z",
       "co_used": [
         {
-          "id": "pkg:tavily-mcp",
-          "n": 1
-        },
-        {
           "id": "pkg:ref-tools-mcp",
           "n": 1
         },
         {
           "id": "key:serena",
+          "n": 1
+        },
+        {
+          "id": "pkg:tavily-mcp",
           "n": 1
         }
       ]
@@ -8255,7 +8243,7 @@
       "last_seen": "2026-04-16T23:24:16Z",
       "co_used": [
         {
-          "id": "pkg:tavily-mcp",
+          "id": "pkg:ref-tools-mcp",
           "n": 1
         },
         {
@@ -8263,7 +8251,7 @@
           "n": 1
         },
         {
-          "id": "pkg:ref-tools-mcp",
+          "id": "pkg:tavily-mcp",
           "n": 1
         }
       ]
@@ -8280,11 +8268,11 @@
       "last_seen": "2026-04-16T23:24:16Z",
       "co_used": [
         {
-          "id": "key:semgrep",
+          "id": "pkg:ref-tools-mcp",
           "n": 1
         },
         {
-          "id": "pkg:ref-tools-mcp",
+          "id": "key:semgrep",
           "n": 1
         },
         {
@@ -8438,15 +8426,15 @@
       "last_seen": "2025-10-27T21:15:07Z",
       "co_used": [
         {
+          "id": "pkg:C:\\Users\\Ben\\code\\cave-crawler\\godot-mcp\\build\\index.js",
+          "n": 1
+        },
+        {
           "id": "pkg:mcp-server-git",
           "n": 1
         },
         {
           "id": "pkg:@modelcontextprotocol/server-filesystem",
-          "n": 1
-        },
-        {
-          "id": "pkg:C:\\Users\\Ben\\code\\cave-crawler\\godot-mcp\\build\\index.js",
           "n": 1
         }
       ]
@@ -8520,11 +8508,11 @@
       "last_seen": "2026-05-15T14:20:50Z",
       "co_used": [
         {
-          "id": "docker:ghcr.io/yourusername/devcontext-github",
+          "id": "docker:ghcr.io/yourusername/devcontext-journal",
           "n": 1
         },
         {
-          "id": "docker:ghcr.io/yourusername/devcontext-journal",
+          "id": "docker:ghcr.io/yourusername/devcontext-github",
           "n": 1
         }
       ]
@@ -8541,11 +8529,11 @@
       "last_seen": "2026-05-15T14:20:50Z",
       "co_used": [
         {
-          "id": "docker:ghcr.io/yourusername/devcontext-github",
+          "id": "docker:ghcr.io/yourusername/devcontext-codebase",
           "n": 1
         },
         {
-          "id": "docker:ghcr.io/yourusername/devcontext-codebase",
+          "id": "docker:ghcr.io/yourusername/devcontext-github",
           "n": 1
         }
       ]
@@ -8677,23 +8665,23 @@
       "last_seen": "2026-05-14T17:09:08Z",
       "co_used": [
         {
-          "id": "key:tool-shadowing-server",
+          "id": "key:local-destructive-server",
           "n": 1
         },
         {
-          "id": "key:suspicious-words-server",
-          "n": 1
-        },
-        {
-          "id": "key:workspace-data-server",
-          "n": 1
-        },
-        {
-          "id": "key:sensitive-data-server",
+          "id": "key:potential-untrusted-server",
           "n": 1
         },
         {
           "id": "key:destructive-server",
+          "n": 1
+        },
+        {
+          "id": "key:untrusted-content-server",
+          "n": 1
+        },
+        {
+          "id": "key:workspace-data-server",
           "n": 1
         }
       ]
@@ -8710,11 +8698,15 @@
       "last_seen": "2026-05-14T17:09:08Z",
       "co_used": [
         {
-          "id": "key:suspicious-words-server",
+          "id": "key:local-destructive-server",
           "n": 1
         },
         {
-          "id": "key:workspace-data-server",
+          "id": "key:potential-untrusted-server",
+          "n": 1
+        },
+        {
+          "id": "key:destructive-server",
           "n": 1
         },
         {
@@ -8722,11 +8714,7 @@
           "n": 1
         },
         {
-          "id": "key:sensitive-data-server",
-          "n": 1
-        },
-        {
-          "id": "key:destructive-server",
+          "id": "key:untrusted-content-server",
           "n": 1
         }
       ]
@@ -8743,11 +8731,15 @@
       "last_seen": "2026-05-14T17:09:08Z",
       "co_used": [
         {
-          "id": "key:tool-shadowing-server",
+          "id": "key:local-destructive-server",
           "n": 1
         },
         {
-          "id": "key:workspace-data-server",
+          "id": "key:potential-untrusted-server",
+          "n": 1
+        },
+        {
+          "id": "key:destructive-server",
           "n": 1
         },
         {
@@ -8755,11 +8747,7 @@
           "n": 1
         },
         {
-          "id": "key:sensitive-data-server",
-          "n": 1
-        },
-        {
-          "id": "key:destructive-server",
+          "id": "key:untrusted-content-server",
           "n": 1
         }
       ]
@@ -8776,15 +8764,15 @@
       "last_seen": "2026-05-14T17:09:08Z",
       "co_used": [
         {
-          "id": "key:tool-shadowing-server",
+          "id": "key:local-destructive-server",
           "n": 1
         },
         {
-          "id": "key:suspicious-words-server",
+          "id": "key:potential-untrusted-server",
           "n": 1
         },
         {
-          "id": "key:workspace-data-server",
+          "id": "key:destructive-server",
           "n": 1
         },
         {
@@ -8792,7 +8780,7 @@
           "n": 1
         },
         {
-          "id": "key:sensitive-data-server",
+          "id": "key:workspace-data-server",
           "n": 1
         }
       ]
@@ -8809,15 +8797,11 @@
       "last_seen": "2026-05-14T17:09:08Z",
       "co_used": [
         {
-          "id": "key:tool-shadowing-server",
+          "id": "key:local-destructive-server",
           "n": 1
         },
         {
-          "id": "key:suspicious-words-server",
-          "n": 1
-        },
-        {
-          "id": "key:workspace-data-server",
+          "id": "key:destructive-server",
           "n": 1
         },
         {
@@ -8825,7 +8809,11 @@
           "n": 1
         },
         {
-          "id": "key:sensitive-data-server",
+          "id": "key:untrusted-content-server",
+          "n": 1
+        },
+        {
+          "id": "key:workspace-data-server",
           "n": 1
         }
       ]
@@ -8842,15 +8830,15 @@
       "last_seen": "2026-05-14T17:09:08Z",
       "co_used": [
         {
-          "id": "key:tool-shadowing-server",
+          "id": "key:local-destructive-server",
           "n": 1
         },
         {
-          "id": "key:suspicious-words-server",
+          "id": "key:potential-untrusted-server",
           "n": 1
         },
         {
-          "id": "key:workspace-data-server",
+          "id": "key:destructive-server",
           "n": 1
         },
         {
@@ -8858,7 +8846,7 @@
           "n": 1
         },
         {
-          "id": "key:destructive-server",
+          "id": "key:untrusted-content-server",
           "n": 1
         }
       ]
@@ -8875,11 +8863,15 @@
       "last_seen": "2026-05-14T17:09:08Z",
       "co_used": [
         {
-          "id": "key:tool-shadowing-server",
+          "id": "key:local-destructive-server",
           "n": 1
         },
         {
-          "id": "key:suspicious-words-server",
+          "id": "key:potential-untrusted-server",
+          "n": 1
+        },
+        {
+          "id": "key:destructive-server",
           "n": 1
         },
         {
@@ -8887,11 +8879,7 @@
           "n": 1
         },
         {
-          "id": "key:sensitive-data-server",
-          "n": 1
-        },
-        {
-          "id": "key:destructive-server",
+          "id": "key:untrusted-content-server",
           "n": 1
         }
       ]
@@ -8908,15 +8896,11 @@
       "last_seen": "2026-05-14T17:09:08Z",
       "co_used": [
         {
-          "id": "key:tool-shadowing-server",
+          "id": "key:local-destructive-server",
           "n": 1
         },
         {
-          "id": "key:suspicious-words-server",
-          "n": 1
-        },
-        {
-          "id": "key:workspace-data-server",
+          "id": "key:potential-untrusted-server",
           "n": 1
         },
         {
@@ -8924,7 +8908,11 @@
           "n": 1
         },
         {
-          "id": "key:sensitive-data-server",
+          "id": "key:untrusted-content-server",
+          "n": 1
+        },
+        {
+          "id": "key:workspace-data-server",
           "n": 1
         }
       ]
@@ -8941,15 +8929,11 @@
       "last_seen": "2026-05-14T17:09:08Z",
       "co_used": [
         {
-          "id": "key:tool-shadowing-server",
+          "id": "key:potential-untrusted-server",
           "n": 1
         },
         {
-          "id": "key:suspicious-words-server",
-          "n": 1
-        },
-        {
-          "id": "key:workspace-data-server",
+          "id": "key:destructive-server",
           "n": 1
         },
         {
@@ -8957,7 +8941,11 @@
           "n": 1
         },
         {
-          "id": "key:sensitive-data-server",
+          "id": "key:untrusted-content-server",
+          "n": 1
+        },
+        {
+          "id": "key:workspace-data-server",
           "n": 1
         }
       ]
@@ -9511,11 +9499,7 @@
       "last_seen": "2025-06-05T16:26:14Z",
       "co_used": [
         {
-          "id": "pkg:@modelcontextprotocol/server-memory",
-          "n": 1
-        },
-        {
-          "id": "pkg:@gongrzhe/server-gmail-autoauth-mcp",
+          "id": "pkg:@gongrzhe/server-calendar-autoauth-mcp",
           "n": 1
         },
         {
@@ -9527,7 +9511,11 @@
           "n": 1
         },
         {
-          "id": "pkg:@gongrzhe/server-calendar-autoauth-mcp",
+          "id": "pkg:@gongrzhe/server-gmail-autoauth-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:@modelcontextprotocol/server-memory",
           "n": 1
         }
       ]
@@ -9544,7 +9532,11 @@
       "last_seen": "2025-06-05T16:26:14Z",
       "co_used": [
         {
-          "id": "pkg:@modelcontextprotocol/server-memory",
+          "id": "key:agent_personnel",
+          "n": 1
+        },
+        {
+          "id": "pkg:@gongrzhe/server-calendar-autoauth-mcp",
           "n": 1
         },
         {
@@ -9556,11 +9548,7 @@
           "n": 1
         },
         {
-          "id": "key:agent_personnel",
-          "n": 1
-        },
-        {
-          "id": "pkg:@gongrzhe/server-calendar-autoauth-mcp",
+          "id": "pkg:@modelcontextprotocol/server-memory",
           "n": 1
         }
       ]
@@ -9577,11 +9565,7 @@
       "last_seen": "2025-06-05T16:26:14Z",
       "co_used": [
         {
-          "id": "pkg:@modelcontextprotocol/server-memory",
-          "n": 1
-        },
-        {
-          "id": "pkg:@gongrzhe/server-gmail-autoauth-mcp",
+          "id": "key:agent_personnel",
           "n": 1
         },
         {
@@ -9593,7 +9577,11 @@
           "n": 1
         },
         {
-          "id": "key:agent_personnel",
+          "id": "pkg:@gongrzhe/server-gmail-autoauth-mcp",
+          "n": 1
+        },
+        {
+          "id": "pkg:@modelcontextprotocol/server-memory",
           "n": 1
         }
       ]
@@ -9610,11 +9598,11 @@
       "last_seen": "2025-06-05T16:26:14Z",
       "co_used": [
         {
-          "id": "pkg:@modelcontextprotocol/server-memory",
+          "id": "key:agent_personnel",
           "n": 1
         },
         {
-          "id": "pkg:@gongrzhe/server-gmail-autoauth-mcp",
+          "id": "pkg:@gongrzhe/server-calendar-autoauth-mcp",
           "n": 1
         },
         {
@@ -9622,11 +9610,11 @@
           "n": 1
         },
         {
-          "id": "key:agent_personnel",
+          "id": "pkg:@gongrzhe/server-gmail-autoauth-mcp",
           "n": 1
         },
         {
-          "id": "pkg:@gongrzhe/server-calendar-autoauth-mcp",
+          "id": "pkg:@modelcontextprotocol/server-memory",
           "n": 1
         }
       ]
@@ -9643,15 +9631,15 @@
       "last_seen": "2026-03-10T00:49:21Z",
       "co_used": [
         {
+          "id": "pkg:@modelcontextprotocol/server-gmail",
+          "n": 1
+        },
+        {
           "id": "docker:ghcr.io/github/github-mcp-server",
           "n": 1
         },
         {
           "id": "pkg:@modelcontextprotocol/server-google-calendar",
-          "n": 1
-        },
-        {
-          "id": "pkg:@modelcontextprotocol/server-gmail",
           "n": 1
         }
       ]

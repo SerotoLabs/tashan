@@ -38,21 +38,21 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 25 | [Pm Skills](https://tashan.sh/capability/plugin-product-on-purpose-pm-skills-pm-skills.html) | 54 | 504 ★ | active |
 | 26 | [Spec First](https://tashan.sh/capability/plugin-bitcraft-apps-spec-first-spec-first.html) | 29 | 4 ★ | abandoned |
 | 27 | [Aioproductoscom](https://tashan.sh/capability/pkg-aioproductoscom-mcp.html) | 42 | 215/wk | active |
-| 28 | [Lanhu](https://tashan.sh/capability/pkg-mcp-lanhu.html) | 38 | 243/wk | active |
-| 29 | [Cloud ALM by Didro](https://tashan.sh/capability/pkg-cloud-alm-mcp-server.html) | 61 | 406/wk | active |
-| 30 | [Lastro](https://tashan.sh/capability/pkg-nakyo-lastro.html) | 59 | 738/wk | active |
-| 31 | [Kibi](https://tashan.sh/capability/pkg-getkibi-mcp.html) | 57 | 636/wk | active |
-| 32 | [Spectorque](https://tashan.sh/capability/pkg-spectorque.html) | 52 | 322/wk | active |
-| 33 | [Compliance](https://tashan.sh/capability/pkg-yawlabs-mcp-compliance.html) | 48 | 369/wk | active |
-| 34 | [Cloud](https://tashan.sh/capability/pkg-unified-product-graph-cloud-server.html) | 47 | 293/wk | active |
-| 35 | [Unified Product Graph · @unified-product-graph](https://tashan.sh/capability/pkg-unified-product-graph-mcp-server.html) | 46 | 293/wk | active |
-| 36 | [Qatouch](https://tashan.sh/capability/pkg-qatouch-mcp-server.html) | 42 | 274/wk | active |
-| 37 | [Pointcast](https://tashan.sh/capability/pkg-pointcast.html) | 41 | 58/wk | active |
-| 38 | [Phuryn Pm Skills Grammar Check](https://tashan.sh/capability/plugin-phuryn-pm-skills-phuryn-pm-skills-grammar-check.html) | 40 | 1 marketplaces | active |
-| 39 | [Aha](https://tashan.sh/capability/pkg-cedricziel-aha-mcp.html) | 40 | 141/wk | active |
-| 40 | [Specpack](https://tashan.sh/capability/pkg-specpack.html) | 39 | 168/wk | active |
+| 28 | [Cloud ALM by Didro](https://tashan.sh/capability/pkg-cloud-alm-mcp-server.html) | 61 | 406/wk | active |
+| 29 | [Lastro](https://tashan.sh/capability/pkg-nakyo-lastro.html) | 59 | 738/wk | active |
+| 30 | [Kibi](https://tashan.sh/capability/pkg-getkibi-mcp.html) | 57 | 636/wk | active |
+| 31 | [Spectorque](https://tashan.sh/capability/pkg-spectorque.html) | 52 | 322/wk | active |
+| 32 | [Compliance](https://tashan.sh/capability/pkg-yawlabs-mcp-compliance.html) | 48 | 369/wk | active |
+| 33 | [Cloud](https://tashan.sh/capability/pkg-unified-product-graph-cloud-server.html) | 47 | 293/wk | active |
+| 34 | [Unified Product Graph · @unified-product-graph](https://tashan.sh/capability/pkg-unified-product-graph-mcp-server.html) | 46 | 293/wk | active |
+| 35 | [Qatouch](https://tashan.sh/capability/pkg-qatouch-mcp-server.html) | 42 | 274/wk | active |
+| 36 | [Pointcast](https://tashan.sh/capability/pkg-pointcast.html) | 41 | 58/wk | active |
+| 37 | [Aha](https://tashan.sh/capability/pkg-cedricziel-aha-mcp.html) | 40 | 141/wk | active |
+| 38 | [Phuryn Pm Skills Grammar Check](https://tashan.sh/capability/plugin-phuryn-pm-skills-phuryn-pm-skills-grammar-check.html) | 39 | 1 marketplaces | active |
+| 39 | [Specpack](https://tashan.sh/capability/pkg-specpack.html) | 39 | 168/wk | active |
+| 40 | [Vaspera Pm](https://tashan.sh/capability/pkg-vaspera-pm.html) | 39 | 111/wk | active |
 
-Showing the top 40 of 50. The full ranked shelf is at https://tashan.sh/task/prd-and-specs.html.
+Showing the top 40 of 49. The full ranked shelf is at https://tashan.sh/task/prd-and-specs.html.
 
 ## What these numbers are not
 

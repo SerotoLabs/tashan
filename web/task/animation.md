@@ -39,18 +39,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [Gpt Image](https://tashan.sh/capability/pkg-runapi-ai-gpt-image-mcp.html) | 39 | 221/wk | active |
 | 27 | [Gpt 4o Image](https://tashan.sh/capability/pkg-runapi-ai-gpt-4o-image-mcp.html) | 39 | 213/wk | active |
 | 28 | [Gpt Image 2](https://tashan.sh/capability/pkg-runapi-ai-gpt-image-2-mcp.html) | 39 | 210/wk | active |
-| 29 | [Z Image](https://tashan.sh/capability/pkg-runapi-ai-z-image-mcp.html) | 38 | 219/wk | active |
-| 30 | [Pixel Plugin](https://tashan.sh/capability/plugin-willibrandon-pixel-plugin-pixel-plugin.html) | 36 | 291 ★ | stable |
-| 31 | [Codesign](https://tashan.sh/capability/pkg-imgly-codesign-mcp.html) | 82 | 75k/wk | active |
-| 32 | [Kolbo](https://tashan.sh/capability/pkg-kolbo-mcp.html) | 74 | 9k/wk | active |
-| 33 | [Open Arch Kit](https://tashan.sh/capability/pkg-open-arch-kit.html) | 72 | 4k/wk | active |
-| 34 | [Diffusers](https://tashan.sh/capability/plugin-huggingface-diffusers-diffusers.html) | 71 | 35k ★ | active |
-| 35 | [Postyframes](https://tashan.sh/capability/pkg-postyframes.html) | 68 | 2k/wk | active |
-| 36 | [PinePaper Studio](https://tashan.sh/capability/pkg-pinepaper-studio-mcp-server.html) | 68 | 1k/wk | active |
-| 37 | [Pixeldojo](https://tashan.sh/capability/pkg-pixeldojo-mcp.html) | 68 | 1k/wk | active |
-| 38 | [Multimodal](https://tashan.sh/capability/pkg-ajmalaksar-multimodal-mcp.html) | 67 | 1k/wk | active |
-| 39 | [Cutpro](https://tashan.sh/capability/pkg-cutpro-mcp.html) | 67 | 652/wk | active |
-| 40 | [AI Image Gen](https://tashan.sh/capability/pkg-ai-image-gen-mcp.html) | 65 | 1k/wk | active |
+| 29 | [Pixel Plugin](https://tashan.sh/capability/plugin-willibrandon-pixel-plugin-pixel-plugin.html) | 36 | 291 ★ | stable |
+| 30 | [Codesign](https://tashan.sh/capability/pkg-imgly-codesign-mcp.html) | 82 | 75k/wk | active |
+| 31 | [Kolbo](https://tashan.sh/capability/pkg-kolbo-mcp.html) | 74 | 9k/wk | active |
+| 32 | [Open Arch Kit](https://tashan.sh/capability/pkg-open-arch-kit.html) | 72 | 4k/wk | active |
+| 33 | [Diffusers](https://tashan.sh/capability/plugin-huggingface-diffusers-diffusers.html) | 71 | 35k ★ | active |
+| 34 | [Postyframes](https://tashan.sh/capability/pkg-postyframes.html) | 68 | 2k/wk | active |
+| 35 | [PinePaper Studio](https://tashan.sh/capability/pkg-pinepaper-studio-mcp-server.html) | 67 | 1k/wk | active |
+| 36 | [Multimodal](https://tashan.sh/capability/pkg-ajmalaksar-multimodal-mcp.html) | 67 | 1k/wk | active |
+| 37 | [Cutpro](https://tashan.sh/capability/pkg-cutpro-mcp.html) | 67 | 652/wk | active |
+| 38 | [AI Image Gen](https://tashan.sh/capability/pkg-ai-image-gen-mcp.html) | 65 | 1k/wk | active |
+| 39 | [Keyform](https://tashan.sh/capability/pkg-keyform-mcp.html) | 65 | 1k/wk | active |
+| 40 | [Pixeldojo](https://tashan.sh/capability/pkg-pixeldojo-mcp.html) | 65 | 734/wk | active |
 
 Showing the top 40 of 105. The full ranked shelf is at https://tashan.sh/task/animation.html.
 

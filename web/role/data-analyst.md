@@ -34,11 +34,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Microcharts](https://tashan.sh/capability/pkg-microcharts-mcp.html) | 43 | 315/wk | active |
 | 17 | [Census · cyanheads](https://tashan.sh/capability/pkg-cyanheads-census-mcp-server.html) | 40 | 104/wk | active |
 | 18 | [Altertable](https://tashan.sh/capability/plugin-altertable-ai-skills-altertable.html) | 38 | 7 ★ | active |
-| 19 | [Pigment](https://tashan.sh/capability/plugin-gopigment-ai-plugins-pigment.html) | 38 | 12 ★ | active |
-| 20 | [Alation](https://tashan.sh/capability/plugin-alation-alation-plugins-alation.html) | 37 | 6 ★ | active |
+| 19 | [Alation](https://tashan.sh/capability/plugin-alation-alation-plugins-alation.html) | 37 | 6 ★ | active |
+| 20 | [Pigment](https://tashan.sh/capability/plugin-gopigment-ai-plugins-pigment.html) | 37 | 12 ★ | active |
 | 21 | [Qmt Skills](https://tashan.sh/capability/plugin-dfkai-xtquantai-qmt-skills.html) | 35 | 151 ★ | stable |
 | 22 | [Everyday Causal Skills](https://tashan.sh/capability/plugin-robsontigre-everyday-causal-skills-everyday-causal-skills.html) | 32 | 59 ★ | active |
-| 23 | [Dbx App](https://tashan.sh/capability/pkg-dbx-app-mcp-server.html) | 73 | 11k/wk | active |
+| 23 | [Dbx App](https://tashan.sh/capability/pkg-dbx-app-mcp-server.html) | 71 | 4k/wk | active |
 | 24 | [Qsv Data Wrangling](https://tashan.sh/capability/plugin-dathere-qsv-qsv-data-wrangling.html) | 59 | 4k ★ | active |
 | 25 | [Monday CRM](https://tashan.sh/capability/plugin-mondaycom-mcp-monday-crm.html) | 56 | 417 ★ | active |
 | 26 | [Grafana Assistant](https://tashan.sh/capability/plugin-grafana-ai-marketplace-grafana-assistant.html) | 50 | 4 marketplaces | — |
@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Looker](https://tashan.sh/capability/plugin-gemini-cli-extensions-looker-looker.html) | 48 | 52 ★ | active |
 | 40 | [Amplitude](https://tashan.sh/capability/plugin-amplitude-mcp-marketplace-amplitude.html) | 46 | 30 ★ | active |
 
-Showing the top 40 of 211. The full ranked shelf is at https://tashan.sh/role/data-analyst.html.
+Showing the top 40 of 212. The full ranked shelf is at https://tashan.sh/role/data-analyst.html.
 
 ## What these numbers are not
 

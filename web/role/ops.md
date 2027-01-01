@@ -25,7 +25,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) | 83 | 37k/wk | active |
 | 4 | [Trusty Squire](https://tashan.sh/capability/pkg-trusty-squire-mcp.html) | 77 | 7k/wk | active |
 | 5 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 73 | 8k/wk | active |
-| 6 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 73 | 5k/wk | active |
+| 6 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 72 | 5k/wk | active |
 | 7 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 72 | 6k/wk | active |
 | 8 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 69 | 1k/wk | active |
 | 9 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 64 | 3k/wk | active |
@@ -38,10 +38,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Reolink CLI](https://tashan.sh/capability/plugin-reolink-reolink-cli-reolink-cli.html) | 47 | 80 ★ | active |
 | 17 | [NotebookLM](https://tashan.sh/capability/pkg-roomi-fields-notebooklm-mcp.html) | 45 | 367/wk | active |
 | 18 | [Freightutils](https://tashan.sh/capability/pkg-freightutils-mcp.html) | 45 | 311/wk | active |
-| 19 | [Noosphere](https://tashan.sh/capability/plugin-jinning6-noosphere-noosphere.html) | 44 | 18 ★ | active |
-| 20 | [Vikunja Fastmcp](https://tashan.sh/capability/pkg-vikunja-fastmcp.html) | 44 | 306/wk | active |
-| 21 | [Obsidian Visual Skills](https://tashan.sh/capability/plugin-axtonliu-axton-obsidian-visual-skills-obsidian-visual-skills.html) | 43 | 3k ★ | stable |
-| 22 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 43 | 191 ★ | active |
+| 19 | [Noosphere](https://tashan.sh/capability/plugin-jinning6-noosphere-noosphere.html) | 43 | 18 ★ | active |
+| 20 | [Obsidian Visual Skills](https://tashan.sh/capability/plugin-axtonliu-axton-obsidian-visual-skills-obsidian-visual-skills.html) | 43 | 3k ★ | stable |
+| 21 | [Vikunja Fastmcp](https://tashan.sh/capability/pkg-vikunja-fastmcp.html) | 43 | 306/wk | active |
+| 22 | [Maister](https://tashan.sh/capability/plugin-skillpanel-maister-maister.html) | 42 | 191 ★ | active |
 | 23 | [Redditapis](https://tashan.sh/capability/pkg-redditapis-mcp.html) | 42 | 228/wk | active |
 | 24 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 41 | 32 ★ | active |
 | 25 | [Postiz](https://tashan.sh/capability/plugin-gitroomhq-postiz-agent-postiz.html) | 41 | 381 ★ | active |
@@ -61,7 +61,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 31 | 28 ★ | active |
 | 40 | [Astravue](https://tashan.sh/capability/plugin-astravueorg-astravue-mcp-server-astravue.html) | 30 | 12 ★ | abandoned |
 
-Showing the top 40 of 1,042. The full ranked shelf is at https://tashan.sh/role/ops.html.
+Showing the top 40 of 1,046. The full ranked shelf is at https://tashan.sh/role/ops.html.
 
 ## What these numbers are not
 

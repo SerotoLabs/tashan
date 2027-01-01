@@ -11,15 +11,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [React Native AI DevTools](https://tashan.sh/capability/pkg-react-native-ai-devtools.html) | 72 | 7k/wk | active |
+| 1 | [React Native AI DevTools](https://tashan.sh/capability/pkg-react-native-ai-devtools.html) | 74 | 18k/wk | active |
 | 2 | [Ios Simulator](https://tashan.sh/capability/pkg-ios-simulator-mcp.html) | 69 | 11k/wk | active |
 | 3 | [Unicli](https://tashan.sh/capability/plugin-yucchiy-unicli-unicli.html) | 50 | 248 ★ | active |
 | 4 | [Growthbook · growthbook](https://tashan.sh/capability/plugin-growthbook-skills-growthbook.html) | 45 | 18 ★ | active |
 | 5 | [Asc](https://tashan.sh/capability/pkg-pofky-asc-mcp.html) | 41 | 177/wk | active |
 | 6 | [Scandit SDK](https://tashan.sh/capability/plugin-scandit-scandit-sdk-skills-scandit-sdk.html) | 40 | 15 ★ | active |
-| 7 | [Tray API](https://tashan.sh/capability/plugin-tray-tecnologia-tray-api-claude-plugin-tray-api.html) | 39 | 13 ★ | active |
-| 8 | [Suiper](https://tashan.sh/capability/plugin-pivyme-suiperpower-suiper.html) | 39 | 12 ★ | active |
-| 9 | [Specrails](https://tashan.sh/capability/plugin-fjpulidop-specrails-core-specrails.html) | 38 | 9 ★ | active |
+| 7 | [Suiper](https://tashan.sh/capability/plugin-pivyme-suiperpower-suiper.html) | 39 | 12 ★ | active |
+| 8 | [Specrails](https://tashan.sh/capability/plugin-fjpulidop-specrails-core-specrails.html) | 38 | 9 ★ | active |
+| 9 | [Tray API](https://tashan.sh/capability/plugin-tray-tecnologia-tray-api-claude-plugin-tray-api.html) | 38 | 13 ★ | active |
 | 10 | [Summer](https://tashan.sh/capability/plugin-summerengine-summer-summer.html) | 37 | 32 ★ | active |
 | 11 | [Minecraft Java](https://tashan.sh/capability/plugin-chapmanjw-minecraft-java-fabric-claude-plugin-minecraft-java.html) | 37 | 5 ★ | active |
 | 12 | [Nanostack](https://tashan.sh/capability/plugin-garagon-nanostack-nanostack.html) | 36 | 204 ★ | stable |
@@ -32,12 +32,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Sfmc](https://tashan.sh/capability/pkg-mcp-server-sfmc.html) | 64 | 651/wk | active |
 | 20 | [Expo](https://tashan.sh/capability/plugin-expo-skills-expo.html) | 63 | 2k ★ | active |
 | 21 | [Swiftui Expert](https://tashan.sh/capability/plugin-avdlee-swiftui-agent-skill-swiftui-expert.html) | 61 | 3k ★ | active |
-| 22 | [XcodeBuildMCP](https://tashan.sh/capability/pkg-xcodebuildmcp.html) | 61 | 92k/wk | active |
+| 22 | [XcodeBuildMCP](https://tashan.sh/capability/pkg-xcodebuildmcp.html) | 60 | 92k/wk | active |
 | 23 | [Dart Flutter](https://tashan.sh/capability/plugin-flutter-agent-plugins-dart-flutter.html) | 58 | 3k ★ | active |
 | 24 | [Brooks Lint](https://tashan.sh/capability/plugin-hyhmrright-brooks-lint-brooks-lint.html) | 55 | 1k ★ | active |
 | 25 | [Yaver](https://tashan.sh/capability/pkg-yaver-cli.html) | 55 | 898/wk | active |
-| 26 | [Godot Prompter](https://tashan.sh/capability/plugin-jame581-godotprompter-godot-prompter.html) | 53 | 485 ★ | active |
-| 27 | [Unreal Engine Skills For Claude Code](https://tashan.sh/capability/plugin-epicgames-unreal-engine-skills-for-claude-code-plugin-unreal-engine-skills-for-claude-code.html) | 52 | 157 ★ | active |
+| 26 | [Unreal Engine Skills For Claude Code](https://tashan.sh/capability/plugin-epicgames-unreal-engine-skills-for-claude-code-plugin-unreal-engine-skills-for-claude-code.html) | 52 | 157 ★ | active |
+| 27 | [Godot Prompter](https://tashan.sh/capability/plugin-jame581-godotprompter-godot-prompter.html) | 52 | 485 ★ | active |
 | 28 | [Laravel API Tool Kit](https://tashan.sh/capability/plugin-ahmedesa-laravel-api-tool-kit-laravel-api-tool-kit.html) | 52 | 532 ★ | stable |
 | 29 | [Apollo Skills](https://tashan.sh/capability/plugin-apollographql-skills-apollo-skills.html) | 51 | 100 ★ | active |
 | 30 | [Auth0](https://tashan.sh/capability/plugin-auth0-agent-skills-auth0.html) | 49 | 40 ★ | active |
@@ -49,10 +49,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 36 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 46 | 22 ★ | active |
 | 37 | [Mercadopago](https://tashan.sh/capability/plugin-mercadopago-mercadopago-claude-marketplace-mercadopago.html) | 46 | 24 ★ | active |
 | 38 | [Insforge · insforge](https://tashan.sh/capability/plugin-insforge-insforge-skills-insforge.html) | 45 | 33 ★ | active |
-| 39 | [Salesforce Metadata](https://tashan.sh/capability/pkg-salesforce-metadata-mcp.html) | 45 | 274/wk | active |
-| 40 | [Harness Kit](https://tashan.sh/capability/plugin-romabeckman-harness-kit-harness-kit.html) | 44 | 25 ★ | active |
+| 39 | [Delphi Dev](https://tashan.sh/capability/plugin-adrianosantostreina-delphi-dev-delphi-dev.html) | 45 | 71 ★ | stable |
+| 40 | [Salesforce Metadata](https://tashan.sh/capability/pkg-salesforce-metadata-mcp.html) | 45 | 274/wk | active |
 
-Showing the top 40 of 263. The full ranked shelf is at https://tashan.sh/task/application-development.html.
+Showing the top 40 of 261. The full ranked shelf is at https://tashan.sh/task/application-development.html.
 
 ## What these numbers are not
 

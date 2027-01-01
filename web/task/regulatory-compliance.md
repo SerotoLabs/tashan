@@ -11,9 +11,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 76 | 22k/wk | active |
-| 2 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 48 | 363/wk | active |
-| 3 | [Openstates](https://tashan.sh/capability/pkg-cyanheads-openstates-mcp-server.html) | 45 | 317/wk | active |
+| 1 | [Korean Law](https://tashan.sh/capability/pkg-korean-law-mcp.html) | 75 | 22k/wk | active |
+| 2 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 47 | 363/wk | active |
+| 3 | [Openstates](https://tashan.sh/capability/pkg-cyanheads-openstates-mcp-server.html) | 44 | 317/wk | active |
 | 4 | [Courtlistener · cyanheads](https://tashan.sh/capability/pkg-cyanheads-courtlistener-mcp-server.html) | 40 | 157/wk | active |
 | 5 | [Tax Law](https://tashan.sh/capability/pkg-tax-law-mcp.html) | 70 | 2k/wk | active |
 | 6 | [Labor Law](https://tashan.sh/capability/pkg-labor-law-mcp.html) | 66 | 3k/wk | active |
@@ -22,7 +22,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 42 | 27 ★ | active |
 | 10 | [Akf](https://tashan.sh/capability/plugin-hmakt99-akf-akf.html) | 39 | 13 ★ | active |
 | 11 | [Fort](https://tashan.sh/capability/plugin-djadmin-fort-fort.html) | 32 | 73 ★ | active |
-| 12 | [Secure Sdlc Agents](https://tashan.sh/capability/plugin-kaademos-secure-sdlc-agents-secure-sdlc-agents.html) | 29 | 12 ★ | active |
+| 12 | [Secure Sdlc Agents](https://tashan.sh/capability/plugin-kaademos-secure-sdlc-agents-secure-sdlc-agents.html) | 28 | 12 ★ | active |
 | 13 | [Vanta MCP Plugin](https://tashan.sh/capability/plugin-vantainc-vanta-mcp-plugin-vanta-mcp-plugin.html) | 50 | 4 marketplaces | — |
 | 14 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 43 | 37 ★ | active |
 | 15 | [Langguard Scope](https://tashan.sh/capability/plugin-langguard-ai-scope-mcp-langguard-scope-mcp.html) | 32 | 5 ★ | active |

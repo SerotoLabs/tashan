@@ -15,7 +15,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Discord · @discord-mcp](https://tashan.sh/capability/pkg-discord-mcp-cli.html) | 44 | 289/wk | active |
 | 3 | [Discord · anthropics](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-discord.html) | 46 | 2 marketplaces | — |
 | 4 | [Imessage](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-imessage.html) | 46 | 2 marketplaces | — |
-| 5 | [Lark](https://tashan.sh/capability/pkg-larksuiteoapi-lark-mcp.html) | 41 | 17k/wk | abandoned |
+| 5 | [Lark](https://tashan.sh/capability/pkg-larksuiteoapi-lark-mcp.html) | 41 | 23k/wk | abandoned |
 | 6 | [Slack · sigmacomputing](https://tashan.sh/capability/pkg-sigmacomputing-slack-mcp-server.html) | 38 | 2k/wk | abandoned |
 | 7 | [Apple Mail](https://tashan.sh/capability/pkg-apple-mail-mcp.html) | 71 | 3k/wk | active |
 | 8 | [Patchcord](https://tashan.sh/capability/pkg-patchcord.html) | 64 | 879/wk | active |
@@ -28,31 +28,31 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Paydirt](https://tashan.sh/capability/pkg-paydirt-mcp.html) | 40 | 162/wk | active |
 | 16 | [Mailpouch](https://tashan.sh/capability/pkg-mailpouch.html) | 40 | 60/wk | active |
 | 17 | [Agent Email](https://tashan.sh/capability/pkg-email-agent-mcp.html) | 39 | 183/wk | active |
-| 18 | [Local · colibird-ai](https://tashan.sh/capability/pkg-local-mcp.html) | 72 | 4k/wk | active |
-| 19 | [Emailmd](https://tashan.sh/capability/pkg-emailmd.html) | 71 | 17k/wk | active |
-| 20 | [Imap](https://tashan.sh/capability/pkg-imap-mcp-server.html) | 71 | 5k/wk | active |
+| 18 | [Emailmd](https://tashan.sh/capability/pkg-emailmd.html) | 71 | 17k/wk | active |
+| 19 | [Imap](https://tashan.sh/capability/pkg-imap-mcp-server.html) | 71 | 5k/wk | active |
+| 20 | [Local · colibird-ai](https://tashan.sh/capability/pkg-local-mcp.html) | 71 | 4k/wk | active |
 | 21 | [Google Workspace · pm990320](https://tashan.sh/capability/pkg-google-workspace-mcp.html) | 61 | 1k/wk | active |
 | 22 | [Modelcontextprotocol](https://tashan.sh/capability/pkg-atomicmail-mcp-modelcontextprotocol.html) | 53 | 358/wk | active |
 | 23 | [Agent Skill Modelcontextprotocol](https://tashan.sh/capability/pkg-atomicmail-agent-skill-modelcontextprotocol.html) | 51 | 260/wk | active |
 | 24 | [Mail · yunfeizhu](https://tashan.sh/capability/pkg-mcp-mail-server.html) | 42 | 353/wk | active |
 | 25 | [Chronary](https://tashan.sh/capability/pkg-chronary-mcp.html) | 42 | 148/wk | active |
 | 26 | [Mailkite](https://tashan.sh/capability/pkg-mailkite-mcp.html) | 41 | 95/wk | active |
-| 27 | [Easyhook](https://tashan.sh/capability/pkg-easyhook-mcp-server.html) | 39 | 210/wk | active |
-| 28 | [Agentchannels](https://tashan.sh/capability/plugin-agentchannels-agentchannels-agentchannels.html) | 29 | 13 ★ | abandoned |
-| 29 | [Sentvia](https://tashan.sh/capability/pkg-sentvia-mcp.html) | not scored | 128/wk | abandoned |
-| 30 | [Mailgun](https://tashan.sh/capability/pkg-mailgun-mcp-server.html) | 74 | 5k/wk | active |
-| 31 | [Yomi — Personal LINE](https://tashan.sh/capability/pkg-rikaidev-yomi.html) | 71 | 3k/wk | active |
-| 32 | [EuroMail.dev](https://tashan.sh/capability/pkg-euromail-mcp-server.html) | 71 | 3k/wk | active |
-| 33 | [Sendora](https://tashan.sh/capability/pkg-sendora-mcp.html) | 71 | 2k/wk | active |
-| 34 | [Email](https://tashan.sh/capability/pkg-n24q02m-email.html) | 70 | 2k/wk | active |
-| 35 | [Gmail](https://tashan.sh/capability/pkg-mcp-z-mcp-gmail.html) | 69 | 3k/wk | active |
-| 36 | [Proton Mail Bridge Client](https://tashan.sh/capability/pkg-proton-mail-bridge-client.html) | 69 | 2k/wk | active |
-| 37 | [Mailcycle](https://tashan.sh/capability/pkg-mailcycle-mcp.html) | 69 | 1k/wk | active |
-| 38 | [Google Calendar](https://tashan.sh/capability/pkg-cocal-google-calendar-mcp.html) | 68 | 8k/wk | active |
-| 39 | [Aligndottech](https://tashan.sh/capability/pkg-aligndottech-cli.html) | 68 | 2k/wk | active |
-| 40 | [Alice&Bot](https://tashan.sh/capability/pkg-alice-and-bot-mcp.html) | 68 | 1k/wk | active |
+| 27 | [Agentchannels](https://tashan.sh/capability/plugin-agentchannels-agentchannels-agentchannels.html) | 29 | 13 ★ | abandoned |
+| 28 | [Sentvia](https://tashan.sh/capability/pkg-sentvia-mcp.html) | not scored | 128/wk | abandoned |
+| 29 | [Mailgun](https://tashan.sh/capability/pkg-mailgun-mcp-server.html) | 74 | 5k/wk | active |
+| 30 | [Yomi — Personal LINE](https://tashan.sh/capability/pkg-rikaidev-yomi.html) | 71 | 3k/wk | active |
+| 31 | [EuroMail.dev](https://tashan.sh/capability/pkg-euromail-mcp-server.html) | 71 | 3k/wk | active |
+| 32 | [Sendora](https://tashan.sh/capability/pkg-sendora-mcp.html) | 70 | 2k/wk | active |
+| 33 | [Email](https://tashan.sh/capability/pkg-n24q02m-email.html) | 70 | 2k/wk | active |
+| 34 | [Gmail](https://tashan.sh/capability/pkg-mcp-z-mcp-gmail.html) | 69 | 3k/wk | active |
+| 35 | [Proton Mail Bridge Client](https://tashan.sh/capability/pkg-proton-mail-bridge-client.html) | 69 | 2k/wk | active |
+| 36 | [Google Calendar](https://tashan.sh/capability/pkg-cocal-google-calendar-mcp.html) | 68 | 8k/wk | active |
+| 37 | [Aligndottech](https://tashan.sh/capability/pkg-aligndottech-cli.html) | 68 | 2k/wk | active |
+| 38 | [Alice&Bot](https://tashan.sh/capability/pkg-alice-and-bot-mcp.html) | 68 | 1k/wk | active |
+| 39 | [Inference Gateway](https://tashan.sh/capability/pkg-inference-gateway-cli.html) | 68 | 1k/wk | active |
+| 40 | [Caldav](https://tashan.sh/capability/pkg-caldav-mcp.html) | 68 | 1k/wk | active |
 
-Showing the top 40 of 190. The full ranked shelf is at https://tashan.sh/task/messaging-and-email.html.
+Showing the top 40 of 192. The full ranked shelf is at https://tashan.sh/task/messaging-and-email.html.
 
 ## What these numbers are not
 

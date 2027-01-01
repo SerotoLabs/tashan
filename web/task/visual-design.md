@@ -19,8 +19,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [Figma](https://tashan.sh/capability/plugin-figma-mcp-server-guide-figma.html) | 60 | 2k ★ | active |
 | 7 | [Canva](https://tashan.sh/capability/plugin-canva-sdks-canva-skills-canva.html) | 48 | 53 ★ | stable |
 | 8 | [Naksha Studio](https://tashan.sh/capability/plugin-adityaraj0421-naksha-studio-naksha-studio.html) | 43 | 302 ★ | stable |
-| 9 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 43 | 28 ★ | active |
-| 10 | [Microcharts](https://tashan.sh/capability/pkg-microcharts-mcp.html) | 43 | 315/wk | active |
+| 9 | [Microcharts](https://tashan.sh/capability/pkg-microcharts-mcp.html) | 43 | 315/wk | active |
+| 10 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 42 | 28 ★ | active |
 | 11 | [Bridge Ds](https://tashan.sh/capability/plugin-noemuch-bridge-bridge-ds.html) | 41 | 155 ★ | stable |
 | 12 | [Openhop](https://tashan.sh/capability/plugin-naorsabag-openhop-openhop.html) | 40 | 40 ★ | active |
 | 13 | [Pencil Dev Skill](https://tashan.sh/capability/plugin-nisus74-pencil-skill-pencil-dev-skill.html) | 37 | 15 ★ | active |
@@ -34,25 +34,25 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [Frontend Design](https://tashan.sh/capability/plugin-anthropics-claude-plugins-official-frontend-design.html) | 46 | 2 marketplaces | — |
 | 22 | [Css Development](https://tashan.sh/capability/plugin-2389-research-claude-plugins-css-development.html) | 42 | 1 marketplaces | — |
 | 23 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 37 | 9 ★ | active |
-| 24 | [Frontend Design · anthropics](https://tashan.sh/capability/skill-anthropics-frontend-design.html) | not scored | 7 repos | active |
+| 24 | [Frontend Design · anthropics](https://tashan.sh/capability/skill-anthropics-frontend-design.html) | not scored | 4 repos | active |
 | 25 | [Magicpath](https://tashan.sh/capability/plugin-magicpathai-agent-skills-magicpath.html) | 45 | 84 ★ | active |
-| 26 | [Figma Console](https://tashan.sh/capability/pkg-figma-console-mcp.html) | 86 | 39k/wk | active |
+| 26 | [Figma Console](https://tashan.sh/capability/pkg-figma-console-mcp.html) | 85 | 39k/wk | active |
 | 27 | [Accessibility Scanner](https://tashan.sh/capability/pkg-mcp-accessibility-scanner.html) | 71 | 4k/wk | active |
 | 28 | [Raven](https://tashan.sh/capability/pkg-raven-mcp.html) | 53 | 184/wk | active |
 | 29 | [Figma Edit](https://tashan.sh/capability/pkg-figma-edit-mcp.html) | 39 | 197/wk | active |
 | 30 | [Identityforge](https://tashan.sh/capability/pkg-identityforge.html) | 39 | 108/wk | active |
-| 31 | [Agentic Design System](https://tashan.sh/capability/pkg-ads-mcp.html) | 38 | 277/wk | active |
-| 32 | [Figma · planetabhi](https://tashan.sh/capability/pkg-figma-mcp-server.html) | 56 | 779/wk | active |
-| 33 | [Rivemcp](https://tashan.sh/capability/pkg-rivemcp.html) | 49 | 362/wk | active |
-| 34 | [Stitch](https://tashan.sh/capability/pkg-stitch-mcp.html) | 46 | 1k/wk | stable |
-| 35 | [Figma Relai](https://tashan.sh/capability/pkg-figma-relai.html) | 41 | 113/wk | active |
-| 36 | [Branding](https://tashan.sh/capability/pkg-forgespace-branding-mcp.html) | not scored | 159/wk | abandoned |
-| 37 | [Figma Developer](https://tashan.sh/capability/pkg-figma-developer-mcp.html) | 74 | 144k/wk | active |
-| 38 | [Dembrandt](https://tashan.sh/capability/pkg-dembrandt.html) | 73 | 10k/wk | active |
-| 39 | [A11y Toolkit](https://tashan.sh/capability/pkg-kinti-a11y-toolkit.html) | 73 | 5k/wk | active |
-| 40 | [Foundry](https://tashan.sh/capability/pkg-oods-foundry.html) | 72 | 4k/wk | active |
+| 31 | [Figma · planetabhi](https://tashan.sh/capability/pkg-figma-mcp-server.html) | 56 | 779/wk | active |
+| 32 | [Rivemcp](https://tashan.sh/capability/pkg-rivemcp.html) | 49 | 362/wk | active |
+| 33 | [Stitch](https://tashan.sh/capability/pkg-stitch-mcp.html) | 46 | 1k/wk | stable |
+| 34 | [Figma Relai](https://tashan.sh/capability/pkg-figma-relai.html) | 41 | 113/wk | active |
+| 35 | [Branding](https://tashan.sh/capability/pkg-forgespace-branding-mcp.html) | not scored | 159/wk | abandoned |
+| 36 | [Figma Developer](https://tashan.sh/capability/pkg-figma-developer-mcp.html) | 74 | 144k/wk | active |
+| 37 | [Dembrandt](https://tashan.sh/capability/pkg-dembrandt.html) | 73 | 10k/wk | active |
+| 38 | [A11y Toolkit](https://tashan.sh/capability/pkg-kinti-a11y-toolkit.html) | 73 | 5k/wk | active |
+| 39 | [Foundry](https://tashan.sh/capability/pkg-oods-foundry.html) | 72 | 4k/wk | active |
+| 40 | [AI Slop UI Linter & WCAG Contrast · DomCraft](https://tashan.sh/capability/pkg-domcraft-mcp.html) | 71 | 3k/wk | active |
 
-Showing the top 40 of 107. The full ranked shelf is at https://tashan.sh/task/visual-design.html.
+Showing the top 40 of 105. The full ranked shelf is at https://tashan.sh/task/visual-design.html.
 
 ## What these numbers are not
 

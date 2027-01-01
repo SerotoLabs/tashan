@@ -11,9 +11,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Langfuse Observability](https://tashan.sh/capability/plugin-langfuse-claude-observability-plugin-langfuse-observability.html) | 45 | 15 ★ | active |
-| 2 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 80 | 15k/wk | active |
-| 3 | [Dynatrace Managed](https://tashan.sh/capability/pkg-dynatrace-oss-dynatrace-managed-mcp-server.html) | 67 | 876/wk | active |
+| 1 | [Langfuse Observability](https://tashan.sh/capability/plugin-langfuse-claude-observability-plugin-langfuse-observability.html) | 44 | 15 ★ | active |
+| 2 | [Smartbear](https://tashan.sh/capability/pkg-smartbear-mcp.html) | 79 | 15k/wk | active |
+| 3 | [Dynatrace Managed](https://tashan.sh/capability/pkg-dynatrace-oss-dynatrace-managed-mcp-server.html) | 66 | 876/wk | active |
 | 4 | [Sentry CLI](https://tashan.sh/capability/plugin-getsentry-cli-sentry-cli.html) | 51 | 101 ★ | active |
 | 5 | [Posthog](https://tashan.sh/capability/plugin-posthog-ai-plugin-posthog.html) | 49 | 64 ★ | active |
 | 6 | [Mlflow](https://tashan.sh/capability/plugin-mlflow-skills-mlflow.html) | 47 | 61 ★ | active |
@@ -21,10 +21,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 8 | [Mine](https://tashan.sh/capability/plugin-anipotts-claude-code-tips-mine.html) | 42 | 27 ★ | active |
 | 9 | [Graylog Log Search](https://tashan.sh/capability/plugin-pranavj17-mcp-server-graylog-graylog-log-search.html) | 35 | 6 ★ | abandoned |
 | 10 | [Iris · iris-eval](https://tashan.sh/capability/plugin-iris-eval-mcp-server-iris.html) | 33 | 8 ★ | active |
-| 11 | [Neat](https://tashan.sh/capability/pkg-neat-is-mcp.html) | 53 | 159/wk | active |
+| 11 | [Neat](https://tashan.sh/capability/pkg-neat-is-mcp.html) | 52 | 159/wk | active |
 | 12 | [Grafana Assistant](https://tashan.sh/capability/plugin-grafana-ai-marketplace-grafana-assistant.html) | 50 | 4 marketplaces | — |
-| 13 | [Datadog](https://tashan.sh/capability/pkg-winor30-mcp-server-datadog.html) | 49 | 21k/wk | abandoned |
-| 14 | [Grafana · grafana](https://tashan.sh/capability/plugin-grafana-ai-marketplace-grafana-mcp.html) | 48 | 3 marketplaces | — |
+| 13 | [Grafana · grafana](https://tashan.sh/capability/plugin-grafana-ai-marketplace-grafana-mcp.html) | 48 | 3 marketplaces | — |
+| 14 | [Datadog](https://tashan.sh/capability/pkg-winor30-mcp-server-datadog.html) | 48 | 21k/wk | abandoned |
 | 15 | [Monte Carlo Agent Toolkit](https://tashan.sh/capability/plugin-monte-carlo-data-mc-agent-toolkit-monte-carlo-agent-toolkit.html) | 46 | 90 ★ | active |
 | 16 | [Sap Btp Cloud Logging](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-btp-cloud-logging.html) | 42 | 1 marketplaces | — |
 | 17 | [Railway](https://tashan.sh/capability/plugin-railwayapp-railway-skills-railway.html) | 54 | 300 ★ | active |
@@ -50,7 +50,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 37 | [Langfuse · avivsinai](https://tashan.sh/capability/plugin-avivsinai-langfuse-mcp-langfuse.html) | 52 | 105 ★ | active |
 | 38 | [Uptime](https://tashan.sh/capability/pkg-hasna-uptime.html) | 46 | 293/wk | active |
 | 39 | [Statuser](https://tashan.sh/capability/pkg-statuser-mcp.html) | 46 | 168/wk | active |
-| 40 | [Coinmetrics](https://tashan.sh/capability/pkg-coinmetrics-mcp.html) | 45 | 302/wk | active |
+| 40 | [Sutramx](https://tashan.sh/capability/pkg-sutramx-mcp-server.html) | 45 | 277/wk | active |
 
 Showing the top 40 of 51. The full ranked shelf is at https://tashan.sh/task/observability.html.
 

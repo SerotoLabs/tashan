@@ -16,7 +16,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-cli-firecrawl.html) | 53 | 542 ★ | active |
 | 4 | [Redditapis](https://tashan.sh/capability/pkg-redditapis-mcp.html) | 42 | 228/wk | active |
 | 5 | [Phdtaketaketake](https://tashan.sh/capability/plugin-powerofjinbo-phdtaketaketake-phdtaketaketake.html) | 41 | 32 ★ | active |
-| 6 | [Perplexity API Platform](https://tashan.sh/capability/pkg-perplexity-ai-mcp-server.html) | 83 | 147k/wk | active |
+| 6 | [Perplexity API Platform](https://tashan.sh/capability/pkg-perplexity-ai-mcp-server.html) | 82 | 147k/wk | active |
 | 7 | [Blockrun](https://tashan.sh/capability/pkg-blockrun-mcp.html) | 67 | 452/wk | active |
 | 8 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 66 | 54k ★ | active |
 | 9 | [Exa · exa-labs](https://tashan.sh/capability/plugin-exa-labs-exa-mcp-server-exa.html) | 65 | 5k ★ | active |
@@ -40,8 +40,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 27 | [Tinyfish](https://tashan.sh/capability/plugin-tinyfish-io-tinyfish-web-agent-integrations-tinyfish.html) | 42 | 14 ★ | active |
 | 28 | [Wigolo](https://tashan.sh/capability/pkg-wigolo.html) | 69 | 2k/wk | active |
 | 29 | [Novada](https://tashan.sh/capability/pkg-novada-mcp.html) | 44 | 347/wk | active |
-| 30 | [Scavio](https://tashan.sh/capability/pkg-scavio-mcp-server.html) | 41 | 133/wk | active |
-| 31 | [One Search](https://tashan.sh/capability/pkg-one-search-mcp.html) | 40 | 189/wk | active |
+| 30 | [One Search](https://tashan.sh/capability/pkg-one-search-mcp.html) | 40 | 189/wk | active |
+| 31 | [Scavio](https://tashan.sh/capability/pkg-scavio-mcp-server.html) | 40 | 133/wk | active |
 | 32 | [Agent Search](https://tashan.sh/capability/pkg-agent-search-mcp.html) | 39 | 225/wk | active |
 | 33 | [Firecrawl](https://tashan.sh/capability/pkg-firecrawl-mcp.html) | 93 | 110k/wk | active |
 | 34 | [SearXNG Search](https://tashan.sh/capability/pkg-mcp-searxng.html) | 76 | 23k/wk | active |

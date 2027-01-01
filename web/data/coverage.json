@@ -3,10 +3,10 @@
  "all": {
   "full": 1119,
   "grade": 3818,
-  "n": 180482,
-  "scan": 13190,
-  "score": 103480,
-  "task": 6706
+  "n": 180594,
+  "scan": 13296,
+  "score": 104006,
+  "task": 6731
  },
  "axes": [
   {
@@ -171,15 +171,6 @@
    "name": "@oh-my-pi/pi-mnemopi"
   },
   {
-   "downloads": 379278,
-   "id": "pkg:mcporter",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "mcporter"
-  },
-  {
    "downloads": 308811,
    "id": "pkg:@modelcontextprotocol/server-everything",
    "kind": "npm",
@@ -198,13 +189,13 @@
    "name": "@raishin/vanguard-frontier-agentic"
   },
   {
-   "downloads": 277721,
-   "id": "pkg:repomix",
+   "downloads": 286864,
+   "id": "pkg:mcporter",
    "kind": "npm",
    "missing": [
     "grade"
    ],
-   "name": "repomix"
+   "name": "mcporter"
   },
   {
    "downloads": 243328,
@@ -225,6 +216,15 @@
     "task"
    ],
    "name": "@pandacss/mcp"
+  },
+  {
+   "downloads": 233539,
+   "id": "pkg:repomix",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "repomix"
   },
   {
    "downloads": 225380,
@@ -264,16 +264,6 @@
    "name": "momentic-web"
   },
   {
-   "downloads": 185550,
-   "id": "pkg:@modelcontextprotocol/server-slack",
-   "kind": "npm",
-   "missing": [
-    "score",
-    "grade"
-   ],
-   "name": "@modelcontextprotocol/server-slack"
-  },
-  {
    "downloads": 176795,
    "id": "pkg:@modelcontextprotocol/server-sequential-thinking",
    "kind": "npm",
@@ -281,6 +271,16 @@
     "task"
    ],
    "name": "@modelcontextprotocol/server-sequential-thinking"
+  },
+  {
+   "downloads": 165327,
+   "id": "pkg:@modelcontextprotocol/server-slack",
+   "kind": "npm",
+   "missing": [
+    "score",
+    "grade"
+   ],
+   "name": "@modelcontextprotocol/server-slack"
   },
   {
    "downloads": 156910,
@@ -388,15 +388,6 @@
    "name": "azure"
   },
   {
-   "downloads": 106351,
-   "id": "pkg:nx-mcp",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "nx-mcp"
-  },
-  {
    "downloads": 105768,
    "id": "pkg:@softeria/ms-365-mcp-server",
    "kind": "npm",
@@ -414,6 +405,16 @@
     "grade"
    ],
    "name": "@claude-flow/cli"
+  },
+  {
+   "downloads": 103806,
+   "id": "pkg:agentic-flow",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "agentic-flow"
   }
  ],
  "tiers": {
@@ -426,12 +427,12 @@
    "task": 69
   },
   "top1000": {
-   "full": 190,
-   "grade": 240,
+   "full": 191,
+   "grade": 242,
    "n": 1000,
    "scan": 1000,
-   "score": 969,
-   "task": 507
+   "score": 970,
+   "task": 506
   }
  }
 }

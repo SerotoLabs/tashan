@@ -14,9 +14,9 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [AI Context](https://tashan.sh/capability/pkg-vibgrate-cli.html) | 69 | 2k/wk | active |
 | 2 | [Agent Nuvira](https://tashan.sh/capability/pkg-agent-nuvira.html) | 70 | 2k/wk | active |
 | 3 | [Gyoshu](https://tashan.sh/capability/plugin-yeachan-heo-my-jogyo-gyoshu.html) | 49 | 240 ★ | stable |
-| 4 | [Tuning Engines - Governed AI Runtime](https://tashan.sh/capability/pkg-tuningengines-cli.html) | 43 | 241/wk | active |
+| 4 | [Tuning Engines - Governed AI Runtime](https://tashan.sh/capability/pkg-tuningengines-cli.html) | 42 | 241/wk | active |
 | 5 | [Gate402](https://tashan.sh/capability/pkg-gate402-mcp.html) | 39 | 234/wk | active |
-| 6 | [AI Hub Models](https://tashan.sh/capability/plugin-qualcomm-ai-hub-models-ai-hub-models.html) | 63 | 1k ★ | active |
+| 6 | [AI Hub Models](https://tashan.sh/capability/plugin-qualcomm-ai-hub-models-ai-hub-models.html) | 62 | 1k ★ | active |
 | 7 | [Opennodes](https://tashan.sh/capability/pkg-opennodes-cli.html) | 57 | 272/wk | active |
 | 8 | [Sparkrun](https://tashan.sh/capability/plugin-spark-arena-sparkrun-sparkrun.html) | 54 | 449 ★ | active |
 | 9 | [Tokcalc](https://tashan.sh/capability/pkg-tokcalc-mcp-server.html) | 48 | 107/wk | active |

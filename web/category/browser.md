@@ -19,40 +19,40 @@ Ranked by the tashan score
 | 6 | [Adspower Browser](https://tashan.sh/capability/pkg-local-api-mcp-typescript.html) | 77 | 4k/wk | active |
 | 7 | [API Anything](https://tashan.sh/capability/pkg-api-anything.html) | 74 | 19k/wk | active |
 | 8 | [pilotfish (local)](https://tashan.sh/capability/pkg-gaiventures-pilotfish-mcp.html) | 73 | 2k/wk | active |
-| 9 | [Opendia](https://tashan.sh/capability/plugin-aeonfun-opendia-opendia.html) | 72 | 2k ★ | active |
+| 9 | [Browsa](https://tashan.sh/capability/pkg-browsa-mcp.html) | 72 | 3k/wk | active |
 | 10 | [Playwright · executeautomation](https://tashan.sh/capability/pkg-executeautomation-playwright-mcp-server.html) | 71 | 13k/wk | stable |
 | 11 | [Agent Browser](https://tashan.sh/capability/plugin-vercel-labs-agent-browser-agent-browser.html) | 71 | 43k ★ | active |
-| 12 | [Browsermcp](https://tashan.sh/capability/pkg-browsermcp-mcp.html) | 70 | 22k/wk | active |
+| 12 | [Opendia](https://tashan.sh/capability/plugin-aeonfun-opendia-opendia.html) | 71 | 2k ★ | active |
 | 13 | [Scraper](https://tashan.sh/capability/pkg-mcp-scraper.html) | 70 | 4k/wk | active |
 | 14 | [Enarro](https://tashan.sh/capability/pkg-enarro-mcp.html) | 70 | 3k/wk | active |
-| 15 | [Playwright · Ashish-Bansal](https://tashan.sh/capability/pkg-playwright-mcp.html) | 69 | 5k/wk | active |
-| 16 | [Safari](https://tashan.sh/capability/pkg-safari-mcp.html) | 69 | 2k/wk | active |
-| 17 | [Zenrows](https://tashan.sh/capability/pkg-zenrows-mcp.html) | 69 | 408/wk | active |
-| 18 | [Browsa](https://tashan.sh/capability/pkg-browsa-mcp.html) | 68 | 2k/wk | active |
-| 19 | [Cdpm](https://tashan.sh/capability/pkg-cdpm-mcp.html) | 68 | 2k/wk | active |
-| 20 | [Browser Dev Tools](https://tashan.sh/capability/pkg-mcp-browser-dev-tools.html) | 68 | 2k/wk | active |
-| 21 | [Opencode Chromium](https://tashan.sh/capability/pkg-opencode-chromium.html) | 68 | 1k/wk | active |
-| 22 | [Vibium](https://tashan.sh/capability/pkg-vibium.html) | 66 | 3k/wk | active |
-| 23 | [Agent360 Browser](https://tashan.sh/capability/pkg-agent360-browser-mcp.html) | 65 | 1k/wk | active |
-| 24 | [Unbrowse](https://tashan.sh/capability/pkg-unbrowse.html) | 65 | 947/wk | active |
-| 25 | [MengZhen AI Antidetect Browser](https://tashan.sh/capability/pkg-mengzhen-ai-browser-mcp.html) | 64 | 926/wk | active |
-| 26 | [Spicrawl](https://tashan.sh/capability/pkg-spicrawl-mcp.html) | 64 | 726/wk | active |
-| 27 | [StreamMako](https://tashan.sh/capability/pkg-smdapp-streammako-mcp.html) | 64 | 583/wk | active |
-| 28 | [Fetcher](https://tashan.sh/capability/pkg-fetcher-mcp.html) | 63 | 2k/wk | active |
-| 29 | [Openbase](https://tashan.sh/capability/pkg-afterfault-openbase.html) | 63 | 1k/wk | active |
+| 15 | [Browsermcp](https://tashan.sh/capability/pkg-browsermcp-mcp.html) | 69 | 19k/wk | active |
+| 16 | [Playwright · Ashish-Bansal](https://tashan.sh/capability/pkg-playwright-mcp.html) | 69 | 5k/wk | active |
+| 17 | [Webpilot](https://tashan.sh/capability/pkg-webpilot-cli.html) | 69 | 2k/wk | active |
+| 18 | [Safari](https://tashan.sh/capability/pkg-safari-mcp.html) | 69 | 2k/wk | active |
+| 19 | [Zenrows](https://tashan.sh/capability/pkg-zenrows-mcp.html) | 69 | 408/wk | active |
+| 20 | [Cdpm](https://tashan.sh/capability/pkg-cdpm-mcp.html) | 68 | 2k/wk | active |
+| 21 | [Browser Dev Tools](https://tashan.sh/capability/pkg-mcp-browser-dev-tools.html) | 68 | 2k/wk | active |
+| 22 | [Opencode Chromium](https://tashan.sh/capability/pkg-opencode-chromium.html) | 67 | 1k/wk | active |
+| 23 | [Vibium](https://tashan.sh/capability/pkg-vibium.html) | 66 | 3k/wk | active |
+| 24 | [Agent360 Browser](https://tashan.sh/capability/pkg-agent360-browser-mcp.html) | 65 | 1k/wk | active |
+| 25 | [Unbrowse](https://tashan.sh/capability/pkg-unbrowse.html) | 65 | 947/wk | active |
+| 26 | [MengZhen AI Antidetect Browser](https://tashan.sh/capability/pkg-mengzhen-ai-browser-mcp.html) | 64 | 926/wk | active |
+| 27 | [Spicrawl](https://tashan.sh/capability/pkg-spicrawl-mcp.html) | 64 | 726/wk | active |
+| 28 | [StreamMako](https://tashan.sh/capability/pkg-smdapp-streammako-mcp.html) | 64 | 583/wk | active |
+| 29 | [Fetcher](https://tashan.sh/capability/pkg-fetcher-mcp.html) | 63 | 2k/wk | active |
 | 30 | [Browser](https://tashan.sh/capability/pkg-cdpfleet-mcp.html) | 63 | 912/wk | active |
 | 31 | [Aethyn Browser](https://tashan.sh/capability/pkg-aethyn-browser-mcp.html) | 63 | 714/wk | active |
 | 32 | [Browser Tools](https://tashan.sh/capability/pkg-agentdeskai-browser-tools-mcp.html) | 62 | 3k/wk | active |
 | 33 | [Browse Tool](https://tashan.sh/capability/pkg-agimon-ai-browse-tool.html) | 62 | 1k/wk | active |
-| 34 | [Crawlberg](https://tashan.sh/capability/pkg-xberg-io-crawlberg-cli.html) | 62 | 724/wk | active |
-| 35 | [YaviControl for Chrome](https://tashan.sh/capability/pkg-yavicontrol.html) | 62 | 696/wk | active |
+| 34 | [Openbase](https://tashan.sh/capability/pkg-afterfault-openbase.html) | 62 | 1k/wk | active |
+| 35 | [Crawlberg](https://tashan.sh/capability/pkg-xberg-io-crawlberg-cli.html) | 62 | 724/wk | active |
 | 36 | [Agent In Chrome](https://tashan.sh/capability/pkg-liang-hz-agent-in-chrome.html) | 62 | 621/wk | active |
 | 37 | [Tabhand](https://tashan.sh/capability/pkg-tabhand.html) | 62 | 492/wk | active |
 | 38 | [Selenium](https://tashan.sh/capability/pkg-angiejones-mcp-selenium.html) | 61 | 1k/wk | stable |
-| 39 | [Luma Events Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-luma-events-scraper.html) | 60 | 1k/wk | active |
-| 40 | [Anycap](https://tashan.sh/capability/pkg-anycap-cli.html) | 60 | 209/wk | active |
+| 39 | [YaviControl for Chrome](https://tashan.sh/capability/pkg-yavicontrol.html) | 61 | 696/wk | active |
+| 40 | [Luma Events Scraper](https://tashan.sh/capability/pkg-mambalabsdev-mcp-luma-events-scraper.html) | 60 | 1k/wk | active |
 
-Showing the top 40 of 124. The full ranked shelf is at https://tashan.sh/category/browser.html.
+Showing the top 40 of 128. The full ranked shelf is at https://tashan.sh/category/browser.html.
 
 ## What these numbers are not
 

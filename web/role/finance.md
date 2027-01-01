@@ -16,15 +16,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 48 | 363/wk | active |
+| 1 | [Australian Tax](https://tashan.sh/capability/pkg-ato-mcp.html) | 47 | 363/wk | active |
 | 2 | [Vulcan](https://tashan.sh/capability/plugin-ellipsis-labs-vulcan-cli-vulcan.html) | 41 | 18 ★ | active |
 | 3 | [Tax Law](https://tashan.sh/capability/pkg-tax-law-mcp.html) | 70 | 2k/wk | active |
 | 4 | [Revolut X](https://tashan.sh/capability/plugin-revolut-engineering-revolut-x-api-revolut-x.html) | 46 | 49 ★ | active |
 | 5 | [Credyt](https://tashan.sh/capability/plugin-credyt-ai-skills-credyt.html) | 44 | 53 ★ | stable |
 | 6 | [Azure Cost Calculator](https://tashan.sh/capability/plugin-ahmadabdalla-azure-cost-calculator-azure-cost-calculator.html) | 40 | 17 ★ | active |
-| 7 | [Pigment](https://tashan.sh/capability/plugin-gopigment-ai-plugins-pigment.html) | 38 | 12 ★ | active |
-| 8 | [Management Consulting](https://tashan.sh/capability/plugin-anotb-management-consulting-plugin-management-consulting.html) | 38 | 43 ★ | active |
-| 9 | [Financial Planner](https://tashan.sh/capability/plugin-cjpatten-canadian-finance-planner-skill-financial-planner.html) | 37 | 43 ★ | active |
+| 7 | [Management Consulting](https://tashan.sh/capability/plugin-anotb-management-consulting-plugin-management-consulting.html) | 38 | 43 ★ | active |
+| 8 | [Financial Planner](https://tashan.sh/capability/plugin-cjpatten-canadian-finance-planner-skill-financial-planner.html) | 37 | 43 ★ | active |
+| 9 | [Pigment](https://tashan.sh/capability/plugin-gopigment-ai-plugins-pigment.html) | 37 | 12 ★ | active |
 | 10 | [Mnemopay](https://tashan.sh/capability/plugin-mnemopay-mnemopay-sdk-mnemopay.html) | 35 | 6 ★ | abandoned |
 | 11 | [Qmt Skills](https://tashan.sh/capability/plugin-dfkai-xtquantai-qmt-skills.html) | 35 | 151 ★ | stable |
 | 12 | [Slice Global](https://tashan.sh/capability/plugin-global-slice-claude-plugin-slice-global.html) | 33 | 9 ★ | active |
@@ -46,18 +46,18 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 28 | [Zola](https://tashan.sh/capability/pkg-zola-mcp.html) | 41 | 142/wk | active |
 | 29 | [Nexus Agents](https://tashan.sh/capability/pkg-nexus-agents.html) | 40 | 194/wk | active |
 | 30 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 40 | 302/wk | active |
-| 31 | [X402 List](https://tashan.sh/capability/pkg-x402-list-mcp.html) | 39 | 227/wk | active |
-| 32 | [PDFops PDF tools](https://tashan.sh/capability/pkg-pdfops-mcp.html) | 38 | 353/wk | active |
-| 33 | [Kya OS](https://tashan.sh/capability/pkg-kya-os-mcp.html) | 75 | 8k/wk | active |
-| 34 | [Visa](https://tashan.sh/capability/pkg-visa-cli.html) | 75 | 7k/wk | active |
-| 35 | [Connect](https://tashan.sh/capability/pkg-quidli-connect-mcp.html) | 74 | 3k/wk | active |
-| 36 | [1c Odata](https://tashan.sh/capability/pkg-1c-odata-mcp.html) | 72 | 3k/wk | active |
-| 37 | [Agent Wallet](https://tashan.sh/capability/pkg-keyban-cli.html) | 71 | 679/wk | active |
-| 38 | [Postgresai](https://tashan.sh/capability/pkg-postgresai.html) | 70 | 2k/wk | active |
-| 39 | [Gloam](https://tashan.sh/capability/pkg-gloamtrade-mcp.html) | 68 | 1k/wk | active |
-| 40 | [Nirium](https://tashan.sh/capability/pkg-nirium-mcp.html) | 68 | 463/wk | active |
+| 31 | [PDFops PDF tools](https://tashan.sh/capability/pkg-pdfops-mcp.html) | 38 | 353/wk | active |
+| 32 | [Kya OS](https://tashan.sh/capability/pkg-kya-os-mcp.html) | 75 | 8k/wk | active |
+| 33 | [Visa](https://tashan.sh/capability/pkg-visa-cli.html) | 75 | 7k/wk | active |
+| 34 | [Connect](https://tashan.sh/capability/pkg-quidli-connect-mcp.html) | 74 | 3k/wk | active |
+| 35 | [1c Odata](https://tashan.sh/capability/pkg-1c-odata-mcp.html) | 71 | 3k/wk | active |
+| 36 | [Agent Wallet](https://tashan.sh/capability/pkg-keyban-cli.html) | 71 | 679/wk | active |
+| 37 | [Postgresai](https://tashan.sh/capability/pkg-postgresai.html) | 69 | 2k/wk | active |
+| 38 | [Gloam](https://tashan.sh/capability/pkg-gloamtrade-mcp.html) | 68 | 1k/wk | active |
+| 39 | [Next Finance](https://tashan.sh/capability/pkg-next-finance-mcp.html) | 68 | 1k/wk | active |
+| 40 | [Kikori](https://tashan.sh/capability/pkg-kikori.html) | 67 | 2k/wk | active |
 
-Showing the top 40 of 250. The full ranked shelf is at https://tashan.sh/role/finance.html.
+Showing the top 40 of 249. The full ranked shelf is at https://tashan.sh/role/finance.html.
 
 ## What these numbers are not
 

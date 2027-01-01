@@ -1,20 +1,20 @@
 # MCP supply-chain watch: provenance & scripts
 
 Canonical: https://tashan.sh/learn/mcp-supply-chain-watch
-Measured: 2026-12-31
+Measured: 2027-01-01
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** Across **7,930** security-scanned MCP packages in tashan’s nightly index, **4,874 (61.5%)** publish without npm CI build provenance, **361 (4.6%)** execute a lifecycle script during `npm install`, and **594** reach remote content. Every count below is derived nightly from public npm and OSV metadata.
+> **Quick answer.** Across **7,938** security-scanned MCP packages in tashan’s nightly index, **4,877 (61.4%)** publish without npm CI build provenance, **362 (4.6%)** execute a lifecycle script during `npm install`, and **593** reach remote content. Every count below is derived nightly from public npm and OSV metadata.
 
 ## What does the latest nightly scan show?
 
 | Signal | Packages | Share |
 | --- | --- | --- |
-| Security-scanned npm packages | 7,930 | of 13,704 |
-| No CI build provenance (dist.attestations) | 4,874 | 61.5% |
-| Published with CI build provenance | 3,056 | 38.5% |
-| Run an install-time script (postinstall / preinstall) | 361 | 4.6% |
-| Fetch or serve remote content | 594 | 7.5% |
+| Security-scanned npm packages | 7,938 | of 13,704 |
+| No CI build provenance (dist.attestations) | 4,877 | 61.4% |
+| Published with CI build provenance | 3,061 | 38.6% |
+| Run an install-time script (postinstall / preinstall) | 362 | 4.6% |
+| Fetch or serve remote content | 593 | 7.5% |
 | Known OSV advisories at latest release | 0 | latest |
 
 An install script or missing attestation is not proof of malice. It marks where code runs automatically or lacks a verifiable link to source.
@@ -51,11 +51,11 @@ tashan extracts declared capability reach from package metadata and tool schemas
 
 | Surface | Packages | Share |
 | --- | --- | --- |
-| credentials | 461 | 5.8% |
-| network | 413 | 5.2% |
-| database | 271 | 3.4% |
-| browser | 216 | 2.7% |
-| filesystem | 169 | 2.1% |
+| credentials | 455 | 5.7% |
+| network | 409 | 5.2% |
+| database | 269 | 3.4% |
+| browser | 219 | 2.8% |
+| filesystem | 170 | 2.1% |
 | shell | 77 | 1.0% |
 | cloud | 42 | 0.5% |
 

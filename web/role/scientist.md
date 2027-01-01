@@ -34,7 +34,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 21 | [K Dense AI Scientific Agent Skills](https://tashan.sh/capability/plugin-k-dense-ai-scientific-agent-skills-k-dense-ai-scientific-agent-skills.html) | 70 | 45k ★ | active |
 | 22 | [Rbai](https://tashan.sh/capability/pkg-rbai-cli.html) | 59 | 442/wk | active |
 | 23 | [Biodata](https://tashan.sh/capability/pkg-biodata-mcp.html) | 48 | 109/wk | active |
-| 24 | [science fair audit Audit](https://tashan.sh/capability/pkg-mrfentmen-science-fair-audit-mcp.html) | 47 | 84/wk | active |
+| 24 | [science fair audit Audit](https://tashan.sh/capability/pkg-mrfentmen-science-fair-audit-mcp.html) | 46 | 84/wk | active |
 | 25 | [Scios Skill](https://tashan.sh/capability/pkg-scios-skill.html) | 41 | 243/wk | active |
 | 26 | [Figshare](https://tashan.sh/capability/pkg-figshare-mcp.html) | 39 | 127/wk | active |
 

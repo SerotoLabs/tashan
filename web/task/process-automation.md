@@ -23,21 +23,21 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Claude Harness](https://tashan.sh/capability/plugin-chachamaru127-claude-code-harness-claude-harness.html) | 58 | 3k ★ | active |
 | 11 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 56 | 426 ★ | active |
 | 12 | [Revolut X](https://tashan.sh/capability/plugin-revolut-engineering-revolut-x-api-revolut-x.html) | 46 | 49 ★ | active |
-| 13 | [Android Remote Control](https://tashan.sh/capability/plugin-danielealbano-android-remote-control-mcp-android-remote-control.html) | 42 | 171 ★ | active |
-| 14 | [Claude Ops](https://tashan.sh/capability/plugin-lifecycle-innovations-limited-claude-ops-claude-ops.html) | 41 | 20 ★ | active |
+| 13 | [Claude Ops](https://tashan.sh/capability/plugin-lifecycle-innovations-limited-claude-ops-claude-ops.html) | 41 | 20 ★ | active |
+| 14 | [Android Remote Control](https://tashan.sh/capability/plugin-danielealbano-android-remote-control-mcp-android-remote-control.html) | 41 | 171 ★ | active |
 | 15 | [Join Meeting](https://tashan.sh/capability/plugin-pattern-ai-labs-agentcall-join-meeting.html) | 39 | 127 ★ | active |
 | 16 | [Open Compute](https://tashan.sh/capability/pkg-open-compute-mcp.html) | 39 | 111/wk | active |
 | 17 | [Composio](https://tashan.sh/capability/plugin-composiohq-composio-plugin-cc-composio-mcp.html) | 38 | 7 ★ | active |
-| 18 | [Itential Builder](https://tashan.sh/capability/plugin-itential-builder-skills-itential-builder.html) | 38 | 12 ★ | active |
-| 19 | [Outlook · anasahmed07](https://tashan.sh/capability/plugin-anasahmed07-outlook-classic-mcp-outlook.html) | 38 | 10 ★ | stable |
-| 20 | [Conductor](https://tashan.sh/capability/plugin-conductor-oss-conductor-skills-conductor.html) | 37 | 14 ★ | abandoned |
+| 18 | [Outlook · anasahmed07](https://tashan.sh/capability/plugin-anasahmed07-outlook-classic-mcp-outlook.html) | 38 | 10 ★ | stable |
+| 19 | [Conductor](https://tashan.sh/capability/plugin-conductor-oss-conductor-skills-conductor.html) | 37 | 14 ★ | abandoned |
+| 20 | [Itential Builder](https://tashan.sh/capability/plugin-itential-builder-skills-itential-builder.html) | 37 | 12 ★ | active |
 | 21 | [Nyann](https://tashan.sh/capability/plugin-thettwe-nyann-nyann.html) | 33 | 6 ★ | active |
 | 22 | [Jobpilot](https://tashan.sh/capability/plugin-suxrobgm-jobpilot-jobpilot.html) | 32 | 38 ★ | active |
 | 23 | [Conversiontools](https://tashan.sh/capability/plugin-conversiontools-agent-skills-conversiontools.html) | 32 | 5 ★ | active |
 | 24 | [Flow Studio Power Automate](https://tashan.sh/capability/plugin-ninihen1-power-automate-mcp-skills-flow-studio-power-automate.html) | 30 | 26 ★ | abandoned |
 | 25 | [AI](https://tashan.sh/capability/pkg-tanstack-ai-mcp.html) | 86 | 455k/wk | active |
 | 26 | [Google Drive](https://tashan.sh/capability/pkg-piotr-agier-google-drive-mcp.html) | 74 | 17k/wk | active |
-| 27 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 73 | 6k/wk | active |
+| 27 | [Atris](https://tashan.sh/capability/pkg-atris.html) | 72 | 6k/wk | active |
 | 28 | [Openowl](https://tashan.sh/capability/pkg-openowl.html) | 49 | 2k/wk | active |
 | 29 | [Sap Btp Cias](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-btp-cias.html) | 42 | 1 marketplaces | — |
 | 30 | [Sap Btp Integration Suite](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-btp-integration-suite.html) | 42 | 1 marketplaces | — |
@@ -48,7 +48,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Servicenow SDK](https://tashan.sh/capability/plugin-servicenow-sdk-servicenow-sdk.html) | 52 | 104 ★ | active |
 | 36 | [Agenticmail](https://tashan.sh/capability/plugin-agenticmail-agenticmail-agenticmail.html) | 48 | 180 ★ | active |
 | 37 | [Airtable · airtable](https://tashan.sh/capability/plugin-airtable-skills-airtable.html) | 47 | 38 ★ | active |
-| 38 | [Rk Skills](https://tashan.sh/capability/plugin-richkuo-rk-skills-rk-skills.html) | 44 | 43 ★ | active |
+| 38 | [Rk Skills](https://tashan.sh/capability/plugin-richkuo-rk-skills-rk-skills.html) | 43 | 43 ★ | active |
 | 39 | [Temporal · temporalio](https://tashan.sh/capability/plugin-temporalio-claude-temporal-plugin-temporal.html) | 42 | 23 ★ | active |
 | 40 | [Versori Skills](https://tashan.sh/capability/plugin-versori-cli-versori-skills.html) | 39 | 12 ★ | active |
 

@@ -36,8 +36,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [Enconvert](https://tashan.sh/capability/pkg-enconvert-mcp.html) | 44 | 212/wk | active |
 | 24 | [Crawlforge](https://tashan.sh/capability/pkg-crawlforge-mcp-server.html) | 43 | 285/wk | active |
 | 25 | [Crawlio Browser](https://tashan.sh/capability/pkg-crawlio-browser.html) | 43 | 234/wk | active |
-| 26 | [Scavio](https://tashan.sh/capability/pkg-scavio-mcp-server.html) | 41 | 133/wk | active |
-| 27 | [One Search](https://tashan.sh/capability/pkg-one-search-mcp.html) | 40 | 189/wk | active |
+| 26 | [One Search](https://tashan.sh/capability/pkg-one-search-mcp.html) | 40 | 189/wk | active |
+| 27 | [Scavio](https://tashan.sh/capability/pkg-scavio-mcp-server.html) | 40 | 133/wk | active |
 | 28 | [Tavily](https://tashan.sh/capability/pkg-tavily-mcp.html) | 72 | 24k/wk | active |
 | 29 | [Fetch](https://tashan.sh/capability/pkg-mcp-fetch-server.html) | 72 | 7k/wk | active |
 | 30 | [Crw](https://tashan.sh/capability/pkg-crw-mcp.html) | 70 | 2k/wk | active |
