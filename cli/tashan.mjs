@@ -413,18 +413,22 @@ export function installSnippets(c, client) {
     return [{ client: "remote", label: "Remote / registry server — configure from its source",
               cmd: c.source_repo ? `# see https://github.com/${c.source_repo}` : "# see the capability's source" }];
   }
+  const extraArgs = Array.isArray(c.pkg_args) ? c.pkg_args.filter((x) => typeof x === "string" && x) : [];
+  const allArgs = ["-y", pkg, ...extraArgs];
+  const npxCmd = `npx ${allArgs.join(" ")}`;
+  const argsJson = JSON.stringify(allArgs);
   const jsonSnip = `{
   "mcpServers": {
-    "${name}": { "command": "npx", "args": ["-y", "${pkg}"] }
+    "${name}": { "command": "npx", "args": ${argsJson} }
   }
 }`;
-  const tomlSnip = `[mcp_servers.${name}]\ncommand = "npx"\nargs = ["-y", "${pkg}"]`;
+  const tomlSnip = `[mcp_servers.${name}]\ncommand = "npx"\nargs = ${argsJson}`;
   const all = [
-    { client: "claude",  label: "Claude Code — one command", cmd: `claude mcp add ${name} -- npx -y ${pkg}` },
+    { client: "claude",  label: "Claude Code — one command", cmd: `claude mcp add ${name} -- ${npxCmd}` },
     { client: "cursor",  label: "Cursor — add to ~/.cursor/mcp.json", cmd: jsonSnip },
     { client: "desktop", label: "Claude Desktop — add to claude_desktop_config.json, then restart", cmd: jsonSnip },
     { client: "codex",   label: "Codex CLI — add to ~/.codex/config.toml", cmd: tomlSnip },
-    { client: "npx",     label: "Run it directly", cmd: `npx -y ${pkg}` },
+    { client: "npx",     label: "Run it directly", cmd: npxCmd },
   ];
   return client ? all.filter((s) => s.client === client) : all;
 }
