@@ -1,12 +1,12 @@
-name: "tashan — MCP & Agent Skill Auditor"
-description: "Audit .mcp.json, Cursor configs, Claude skills and CLAUDE.md context tax against OSV, install scripts and provenance."
+name: "tashan — AI Agent Security & MCP Auditor"
+description: "Audit .mcp.json, Cursor configs, SKILL.md and CLAUDE.md/rules security (OWASP Agentic), context tax, and .tashan-lock.json drift."
 branding:
   icon: "shield"
   color: "green"
 
 inputs:
   working-directory:
-    description: "Directory containing project MCP configs or .claude/skills"
+    description: "Directory containing project MCP configs, CLAUDE.md/rules, or .claude/skills"
     required: false
     default: "."
   fail-on:
@@ -23,6 +23,10 @@ inputs:
     default: ""
   allowlist:
     description: "Optional path to an expiring allowlist JSON file (each entry requires id and expires: YYYY-MM-DD)"
+    required: false
+    default: ""
+  lockfile:
+    description: "Optional path to .tashan-lock.json to verify instruction/skill SHA-256 hashes and MCP server identities"
     required: false
     default: ""
   cli-version:
@@ -65,6 +69,16 @@ runs:
         OUT_JSON="${RUNNER_TEMP}/tashan-doctor.json"
         npx --yes "tashan-cli@${CLI_VERSION}" doctor --json > "${OUT_JSON}"
         echo "json_path=${OUT_JSON}" >> "${GITHUB_OUTPUT}"
+
+    - name: Verify lockfile drift (optional)
+      if: ${{ inputs.lockfile != '' }}
+      shell: bash
+      working-directory: ${{ inputs.working-directory }}
+      env:
+        CLI_VERSION: ${{ inputs.cli-version }}
+        LOCKFILE: ${{ inputs.lockfile }}
+      run: |
+        npx --yes "tashan-cli@${CLI_VERSION}" policy verify "${LOCKFILE}" --project-only
 
     - name: Format audit summary
       id: report

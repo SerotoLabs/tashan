@@ -7,6 +7,7 @@
 import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { homedir } from "node:os";
 import { basename, join, relative, resolve } from "node:path";
+import { scanInstructionFile } from "./rules_scan.mjs";
 
 const PLAIN_TEXT = { disallowedSpecial: new Set(), allowedSpecial: new Set() };
 export const LINE_BUDGET = 200;          // Anthropic's published CLAUDE.md ceiling
@@ -57,25 +58,31 @@ export function discoverContextFiles(cwd = process.cwd(), home = homedir(), deps
   push(join(cwd, "AGENTS.md"), "project", "agents");
   push(join(cwd, "AGENTS.override.md"), "project", "agents");
   push(join(cwd, ".cursorrules"), "project", "cursor");
+  push(join(cwd, ".windsurfrules"), "project", "windsurf");
   push(join(cwd, ".github", "copilot-instructions.md"), "project", "copilot");
 
   // User-scoped global CLAUDE.md
   push(join(home, ".claude", "CLAUDE.md"), "user", "claude");
 
-  // Cursor rules directory (.cursor/rules/*.mdc, *.md)
-  const rulesDir = resolve(join(cwd, ".cursor", "rules"));
-  if (exists(rulesDir)) {
+  // Cursor & Windsurf rules directories
+  for (const [dir, kind] of [
+    [join(cwd, ".cursor", "rules"), "cursor-rule"],
+    [join(cwd, ".windsurf", "rules"), "windsurf-rule"],
+  ]) {
+    const rulesDir = resolve(dir);
+    if (!exists(rulesDir)) continue;
     try {
       for (const name of list(rulesDir).sort()) {
         if (!/\.(mdc|md)$/i.test(name)) continue;
-        push(join(rulesDir, name), "project", "cursor-rule", "rule");
+        push(join(rulesDir, name), "project", kind, "rule");
       }
     } catch { /* unreadable directory must not break doctor */ }
   }
 
-  // Local skills (on-demand SKILL.md)
+  // Local & repo skills (on-demand SKILL.md)
   for (const [scope, base] of [
     ["project", join(cwd, ".claude", "skills")],
+    ["project", join(cwd, "skills")],
     ["user", join(home, ".claude", "skills")],
   ]) {
     const absBase = resolve(base);
@@ -99,6 +106,7 @@ export function analyzeContext(files, deps = {}) {
 
   const measured = [];
   const warnings = [];
+  const securityFindings = [];
   let startupTokens = 0;
   let startupLines = 0;
   let onDemandTokens = 0;
@@ -110,6 +118,7 @@ export function analyzeContext(files, deps = {}) {
     const lines = lineCount(text);
     const tokens = count(text);
     const load = f.load === "rule" ? cursorRuleLoad(text) : f.load;
+    const sec = scanInstructionFile(text, f.label, { kind: f.kind });
 
     const notes = [];
     if (load === "startup") {
@@ -128,10 +137,22 @@ export function analyzeContext(files, deps = {}) {
       }
     }
 
-    const row = { ...f, load, bytes, lines, tokens, notes };
+    const row = {
+      ...f,
+      load,
+      bytes,
+      lines,
+      tokens,
+      sha256: sec.sha256,
+      security_findings: sec.findings,
+      notes,
+    };
     measured.push(row);
     for (const msg of notes) {
       warnings.push({ file: f.label, message: msg });
+    }
+    for (const finding of sec.findings) {
+      securityFindings.push(finding);
     }
   }
 
@@ -141,6 +162,18 @@ export function analyzeContext(files, deps = {}) {
       message: `${startupTokens.toLocaleString("en-US")} startup tokens loaded before turn 1 (>${TOTAL_TOKEN_BUDGET.toLocaleString("en-US")})`,
     });
   }
+
+  const levelRank = { alert: 0, warn: 1 };
+  securityFindings.sort((a, b) =>
+    ((levelRank[a.level] ?? 9) - (levelRank[b.level] ?? 9))
+    || String(a.file).localeCompare(String(b.file))
+    || (a.line - b.line)
+  );
+  const securitySummary = {
+    alert: securityFindings.filter((x) => x.level === "alert").length,
+    warn: securityFindings.filter((x) => x.level === "warn").length,
+    files_scanned: measured.length,
+  };
 
   const startupFiles = measured.filter((f) => f.load === "startup").sort((a, b) => b.tokens - a.tokens);
   const onDemandFiles = measured.filter((f) => f.load !== "startup").sort((a, b) => b.tokens - a.tokens);
@@ -154,6 +187,8 @@ export function analyzeContext(files, deps = {}) {
     startup_files: startupFiles,
     on_demand_files: onDemandFiles,
     warnings,
+    security_findings: securityFindings,
+    security_summary: securitySummary,
   };
 }
 
@@ -175,6 +210,35 @@ export async function measureContext(cwd = process.cwd(), home = homedir(), deps
   return analyzeContext(files, { ...deps, countTokens: countTokensFn, encoding });
 }
 
+/** Compact terminal readout for instruction & skill security findings (OWASP Agentic Top 10). */
+export function renderContextSecurity(ctx, style = {}) {
+  const findings = Array.isArray(ctx?.security_findings) ? ctx.security_findings : [];
+  if (!findings.length) return "";
+  const dim = style.dim || ((s) => s);
+  const amber = style.amber || ((s) => s);
+  const red = style.red || ((s) => s);
+  const bold = style.bold || ((s) => s);
+
+  const alerts = findings.filter((x) => x.level === "alert").length;
+  const warns = findings.filter((x) => x.level === "warn").length;
+  const parts = [];
+  if (alerts) parts.push(red(`${alerts} alert${alerts === 1 ? "" : "s"}`));
+  if (warns) parts.push(amber(`${warns} warn${warns === 1 ? "" : "s"}`));
+
+  let out = "  " + dim("rules sec  ") + parts.join(" · ") +
+    dim(` across ${ctx.files.length} instruction/skill file${ctx.files.length === 1 ? "" : "s"} (static OWASP Agentic scan)`) + "\n";
+  for (const f of findings.slice(0, 8)) {
+    const paint = f.level === "alert" ? red : amber;
+    const mark = f.level === "alert" ? red("!") : amber("~");
+    const loc = `${f.file}:${f.line}`;
+    out += `             ${mark} ${bold(loc)} ${dim(`[${f.owasp}/${f.rule}]`)} ${paint(f.message)}\n`;
+  }
+  if (findings.length > 8) {
+    out += "             " + dim(`+${findings.length - 8} more findings · run with --json to inspect all`) + "\n";
+  }
+  return out + "\n";
+}
+
 /** Compact terminal readout for `tashan doctor`. */
 export function renderContextSummary(ctx, style = {}) {
   if (!ctx || !ctx.files.length) return "";
@@ -193,7 +257,8 @@ export function renderContextSummary(ctx, style = {}) {
 
   // Show top startup files (up to 4) with exact line + token count and any budget warning
   for (const f of ctx.startup_files.slice(0, 4)) {
-    const flag = f.notes.length ? amber("!") : jade("·");
+    const hasAlert = Array.isArray(f.security_findings) && f.security_findings.some((x) => x.level === "alert");
+    const flag = hasAlert ? (style.red || amber)("!") : f.notes.length ? amber("!") : jade("·");
     const name = f.label.padEnd(28);
     const meta = `${String(f.tokens.toLocaleString("en-US")).padStart(6)} tok  ${String(f.lines).padStart(4)} lines`;
     out += `             ${flag} ${name} ${dim(meta)}` + (f.notes.length ? "  " + amber(f.notes[0]) : "") + "\n";
@@ -210,5 +275,6 @@ export function renderContextSummary(ctx, style = {}) {
   if (ctx.startup_tokens > TOTAL_TOKEN_BUDGET) {
     out += "             " + amber(`↳ startup context exceeds ${TOTAL_TOKEN_BUDGET.toLocaleString("en-US")} tokens — move mechanically checkable rules into tests/lints`) + "\n";
   }
-  return out + "\n";
+  const secBlock = renderContextSecurity(ctx, style);
+  return out + "\n" + secBlock;
 }

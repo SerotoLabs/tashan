@@ -53,19 +53,18 @@ ranked corpus. `https://tashan.sh/v0.1/servers` (~5.6 MB) is registry-shaped, by
 `registry.modelcontextprotocol.io`, with measurement under `_meta["sh.tashan/measurement"]`. Do not
 fetch either to answer one question — that is what `lookup` is for.
 
-## Auditing a whole config & cutting MCP token bloat
+## Auditing a whole config, compiling allowlists & cutting MCP token bloat
 
 ```sh
-npx tashan-cli doctor           # local audit: OSV, install scripts, hardcoded env secrets, broad fs roots, CLAUDE.md token tax
-npx tashan-cli guard --apply    # wrap stdio MCP servers with always-free --redact + --prune --table compaction (*.tashan.bak backup)
-npx tashan-cli daily --receipts # inspect per-tool before/after o200k_base tokens, pruned keys, and spill paths
+npx tashan-cli doctor                                          # local audit: OSV, install scripts, hardcoded env secrets, broad fs roots, CLAUDE.md/SKILL.md OWASP Agentic scan & token tax
+npx tashan-cli policy export --target claude --out managed.json # compile vetted servers into Claude Code allowlist (or --target cursor)
+npx tashan-cli policy export --target lock --project-only --out .tashan-lock.json
+npx tashan-cli policy verify .tashan-lock.json --project-only  # fail CI on skill/rule SHA-256 or MCP server drift
+npx tashan-cli guard --apply                                   # wrap stdio MCP servers with always-free --redact + --prune --table compaction (*.tashan.bak backup)
+npx tashan-cli daily --receipts                                # inspect per-tool before/after o200k_base tokens, pruned keys, and spill paths
 ```
 
-Reads local Claude Code, Cursor, VS Code, Windsurf and Claude Desktop configs and flags what is
-deprecated, archived, abandoned, malicious, shadowing an official package, hardcoding literal
-secrets in `env`/`headers`, or mounting overly broad `filesystem` roots (`/` or `~`). Local only;
-nothing is uploaded. `--redact` scrubs high-confidence API keys before model context (it does not
-rewrite upstream server logs or client session transcripts on disk).
+Reads local Claude Code, Cursor, VS Code, Windsurf and Claude Desktop configs plus instruction/skill files (`CLAUDE.md`, `AGENTS.md`, `.cursor/rules/*`, `.windsurfrules`, `SKILL.md`) and flags what is deprecated, archived, abandoned, malicious, shadowing an official package, hardcoding literal secrets in `env`/`headers`, mounting overly broad `filesystem` roots (`/` or `~`), or hiding Unicode Tag / Bidi smuggling, pipe-to-shell, credential exfiltration or approval-bypass patterns. Local only; nothing is uploaded. `--redact` scrubs high-confidence API keys before model context (it does not rewrite upstream server logs or client session transcripts on disk).
 
 ## How to read the number, and what it is NOT
 

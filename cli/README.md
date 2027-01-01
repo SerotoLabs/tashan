@@ -1,15 +1,19 @@
 # tashan CLI
 
-Local steward for Claude Code, Cursor, VS Code and Codex. Zero account, zero config uploads.
+Open security & supply-chain layer for Claude Code, Cursor, VS Code, Windsurf and Codex. Zero account, zero config uploads, never executes untrusted MCP servers during scans.
 
-- **Audit static context tax & MCP security (`doctor`):** Measures exact `o200k_base` startup tokens in `CLAUDE.md`, `AGENTS.md`, `.cursor/rules/*`, `.github/copilot-instructions.md` and `SKILL.md`, and checks installed MCP servers against OSV advisories, `postinstall` commands, CI build provenance and deprecation notices.
+- **Audit MCPs, skills & agent rules (`doctor`):** Checks installed MCP servers against OSV advisories, `postinstall` commands, CI build provenance, hardcoded `env`/`headers` secrets, broad filesystem roots and deprecation notices; scans `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, `.cursor/rules/*`, `.windsurfrules`, `.github/copilot-instructions.md` and `SKILL.md` for deterministic OWASP Agentic attacks (hidden Unicode Tag / Bidi smuggling, `curl | bash` & base64 shell payloads, credential exfiltration, approval bypasses, unpinned skill auto-exec) and exact `o200k_base` context tax.
+- **Compile native allowlists & cryptographic lockfiles (`policy`):** Compiles vetted servers straight into native Claude Code (`--target claude`), Cursor Enterprise Allowlist (`--target cursor`), or tamper-evident `.tashan-lock.json` (`--target lock`) pinning skill/rule SHA-256 hashes and server identities (`tashan policy verify` gates CI on drift).
 - **Scrub leaked secrets free & compact MCP JSON (`guard`):** Wraps local stdio MCP servers with automatic `*.tashan.bak` backups (`--restore --apply` undoes cleanly). Local `--redact` secret scrubbing is always free; lossless JSON compaction (`--prune`, `--table`, `--spill`) cuts repetitive tool payloads without lossy summarization.
 
 ```bash
-npx tashan-cli doctor           # audit context tax (CLAUDE.md/AGENTS.md/skills) + MCP risks
-npm i -g tashan-cli             # recommended for ~100ms proxy startup (vs npx overhead)
-tashan guard --apply            # wrap stdio MCP servers with --prune --redact
-tashan daily                    # view o200k_base tokens removed & secrets redacted
+npx tashan-cli doctor                                          # audit MCPs, skills, CLAUDE.md/rules security & context tax
+npx tashan-cli policy export --target claude --out managed.json # compile vetted Claude Code allowlist (or --target cursor)
+npx tashan-cli policy export --target lock --project-only --out .tashan-lock.json
+npx tashan-cli policy verify .tashan-lock.json --project-only  # fail CI (exit 2) on skill/rule SHA-256 or server drift
+npm i -g tashan-cli                                            # recommended for ~100ms proxy startup (vs npx overhead)
+tashan guard --apply                                           # wrap stdio MCP servers with --prune --redact
+tashan daily                                                   # view o200k_base tokens removed & secrets redacted
 ```
 
 Single remote lookup (no install): `curl 'https://tashan.sh/v0.1/lookup?name=tavily-mcp'`.
@@ -17,9 +21,10 @@ Stdio MCP server: `npx -y tashan-cli mcp` (call `find_capability` with `quote_ki
 
 ## What `tashan doctor` checks
 
-- **Static context tax (`o200k_base`).** Counts startup tokens and lines across `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, `.cursor/rules/*`, `.github/copilot-instructions.md` and `SKILL.md`, flagging always-loaded files over 200 lines or 4,000 tokens.
+- **Instruction & skill security (OWASP Agentic static scan).** Scans `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, `.cursor/rules/*`, `.windsurfrules`, `.github/copilot-instructions.md` and `SKILL.md` for hidden Unicode Tag / Bidi Trojan Source characters (`ASI01`), covert pipe-to-shell / base64 / PowerShell payloads (`ASI04`), local credential harvesting + outbound exfiltration (`ASI02`), approval/sandbox bypasses (`ASI01`), and unpinned `npx -y` / `uvx` inside skills (`ASI04`). Deterministic local scan — does not claim to catch arbitrary natural-language prompt injection.
+- **Static context tax (`o200k_base`).** Counts startup tokens and lines across `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, `.cursor/rules/*`, `.windsurfrules`, `.github/copilot-instructions.md` and `SKILL.md`, flagging always-loaded files over 200 lines or 4,000 tokens.
 - **What needs attention.** Anything deprecated, archived, abandoned, removed from the registry,
-  malicious, or carrying a known advisory. Shows the advisory id, fixed version, and the exact
+  malicious, hardcoding literal secrets in `env`/`headers`, mounting broad filesystem roots (`/` or `~`), or carrying a known advisory. Shows the advisory id, fixed version, and the exact
   command a package runs at install time.
 - **Your stack, scored.** Each server, plugin and skill measured on [tashan.sh](https://tashan.sh) gets its tashan score, category standing, and public evidence (publisher, downloads, stars, provenance, documentation grade). Nobody can pay to change a score or rank.
 - **What you use.** From your local Claude Code history: which servers were called in the last 30 days,

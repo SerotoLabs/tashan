@@ -239,6 +239,10 @@ echo; echo "── mcp server (agent surface) ───────────�
 node cli/mcp.test.mjs || fail=1
 node cli/tokens.test.mjs || fail=1
 node cli/guard.test.mjs || fail=1
+node cli/context.test.mjs || fail=1
+node cli/rules_scan.test.mjs || fail=1
+node cli/policy.test.mjs || fail=1
+node tests/test_cli_package.mjs || fail=1
 node tools/action_report.test.mjs || fail=1
 
 echo
