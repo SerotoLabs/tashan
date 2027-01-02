@@ -1,16 +1,21 @@
 # tashan
 
-Local steward for Claude Code, Cursor, VS Code and Codex. Zero account, zero config uploads.
+Open security & supply-chain layer for Claude Code, Cursor, Orca, VS Code, Windsurf and Codex. Zero account, zero config uploads, never executes untrusted MCP servers during scans.
 
-1. **Audit static context tax & MCP supply-chain risk (`doctor`):** Measures exact `o200k_base` startup tokens in `CLAUDE.md`, `AGENTS.md`, `.cursor/rules/*`, `.github/copilot-instructions.md` and `SKILL.md`, and checks installed MCP servers against OSV advisories, `postinstall` commands, CI build provenance and deprecation notices.
-2. **Scrub leaked secrets free & cut MCP JSON token overhead (`guard`):** Wraps local stdio MCP servers with automatic `*.tashan.bak` backups (reversible via `--restore --apply`). Local secret redaction (`--redact`) is always free before model context (it does not rewrite upstream server logs or client session transcripts on disk); deterministic JSON compaction (`--prune`, `--table`, `--spill`) trims repetitive JSON responses without lossy summarization.
-3. **Gate pull requests in CI:** Drop a 5-line GitHub Action into any repo to audit `.mcp.json`, `.cursor/mcp.json` and `.claude/skills` on every PR.
+1. **Audit MCP servers, skills & agent rules (`doctor`):** Checks installed MCP servers against OSV advisories, `postinstall` commands, CI build provenance, hardcoded `env`/`headers` secrets, broad `filesystem` roots and deprecation notices; scans `CLAUDE.md`, `AGENTS.md`, `.cursorrules`, `.cursor/rules/*`, `.windsurfrules`, `.github/copilot-instructions.md` and `SKILL.md` for deterministic OWASP Agentic attacks (`ASI01` Unicode Tag / Bidi smuggling & approval bypasses, `ASI02` credential exfiltration, `ASI04` pipe-to-shell / unpinned skill auto-exec) plus exact `o200k_base` context tax.
+2. **Compile verified Claude Code policies & cryptographic lockfiles (`policy`):** Compiles vetted servers into strict single-key Claude Code `managed-settings.json` (`allowedMcpServers` / `deniedMcpServers`, verified against real Claude Code v2.1.358) and tamper-evident `.tashan-lock.json` lockfiles pinning SHA-256 hashes of instruction/skill files and MCP server identities.
+3. **Scrub leaked secrets free & cut MCP JSON token overhead (`guard`):** Wraps local stdio MCP servers with automatic `*.tashan.bak` backups (reversible via `--restore --apply`). Local secret redaction (`--redact`) is always free before model context (it does not rewrite upstream server logs or client session transcripts on disk); deterministic JSON compaction (`--prune`, `--table`, `--spill`) trims repetitive JSON responses without lossy summarization.
 
 ```sh
-# 1. Audit your repo's context tax (CLAUDE.md/AGENTS.md/skills) + MCP servers locally
+# 1. Audit MCP servers, SKILL.md, CLAUDE.md/rules security & context tax locally
 npx tashan-cli doctor
 
-# 2. Install globally for ~100ms proxy startup, preview & guard local stdio MCP servers
+# 2. Export verified Claude Code managed-settings.json or cryptographic .tashan-lock.json
+npx tashan-cli policy export --target claude --out managed-settings.json
+npx tashan-cli policy export --target lock --project-only --out .tashan-lock.json
+npx tashan-cli policy verify .tashan-lock.json --project-only
+
+# 3. Install globally for ~100ms proxy startup, preview & guard local stdio MCP servers
 npm i -g tashan-cli
 tashan guard            # dry-run preview
 tashan guard --apply    # wraps with --prune --table --redact (saves *.tashan.bak)
@@ -31,21 +36,22 @@ Lossless JSON compaction helps on multi-row and indented/nullable payloads, and 
 ## Audit pull requests in GitHub Actions
 
 ```yaml
-- uses: SerotoLabs/tashan@v0.4.4   # or pin to a full commit SHA
+- uses: SerotoLabs/tashan@v0.5.1   # or pin to a full commit SHA
   with:
     fail-on: alert   # none | alert | warn
     comment: true
-    # allowlist: .tashan-allowlist.json   # optional expiring exceptions (YYYY-MM-DD)
+    # lockfile: .tashan-lock.json           # optional SHA-256 drift check on rules, skills & MCPs
+    # allowlist: .tashan-allowlist.json     # optional expiring exceptions (YYYY-MM-DD)
 ```
 
-Checks `.mcp.json`, `.cursor/mcp.json`, `.vscode/mcp.json` and `.claude/skills` locally on the runner — including hardcoded literal secrets in `env`, overly broad `filesystem` roots, OSV advisories (server package only, not transitive dependencies), install scripts and deprecation notices. Only package identifiers are queried against the public index; env vars and secrets never leave the runner.
+Checks `.mcp.json`, `.cursor/mcp.json`, `.vscode/mcp.json`, `CLAUDE.md`, `AGENTS.md`, `.cursor/rules/*`, `.windsurfrules`, and `SKILL.md` locally on the runner — including OWASP Agentic static patterns, hardcoded literal secrets in `env`, overly broad `filesystem` roots, OSV advisories (server package only, not transitive dependencies), install scripts and deprecation notices. Only package identifiers are queried against the public index; env vars and secrets never leave the runner.
 
 ## Free vs Pro
 
-- **Always free (no account):** `tashan doctor`, static context-tax audit, OSV advisories & fixed versions, literal `postinstall` script inspection, CI provenance & permission surfaces, local secret redaction (`--redact`), `tashan tokens` preview, GitHub Action PR auditor, and the public index & HTTP API.
+- **Always free (no account):** `tashan doctor`, OWASP Agentic rules/skills scanner, `tashan policy export/verify` (Claude Code `managed-settings.json` & `.tashan-lock.json`), static context-tax audit, OSV advisories & fixed versions, literal `postinstall` script inspection, CI provenance & permission surfaces, local secret redaction (`--redact`), `tashan tokens` preview, GitHub Action PR auditor, the Orca plugin, and the public index & HTTP API.
 - **tashan Pro (`$6/mo` or `$50/yr`, 7-day trial):** Live JSON payload compaction (`--prune`, `--table`, `--spill`), daily score history, and ranked replacements for deprecated/dying servers. Nobody can pay to change a score, rank, or listing.
 
-## Agent API, MCP & x402
+## Agent API, MCP, Orca & x402
 
 | Surface | Entry point |
 |---|---|
@@ -53,6 +59,7 @@ Checks `.mcp.json`, `.cursor/mcp.json`, `.vscode/mcp.json` and `.claude/skills` 
 | Search ranked capabilities (free) | `GET https://tashan.sh/v0.1/search?q=database&limit=5` |
 | Audit a config or request a task shortlist | `POST /v0.1/audit`, `POST /v0.1/kit` |
 | Local stdio MCP server | `npx -y tashan-cli mcp` |
+| Orca IDE Plugin (free, MIT) | [`SerotoLabs/tashan-orca-plugin`](https://github.com/SerotoLabs/tashan-orca-plugin) |
 | Install as Agent Skill | `npx skills add SerotoLabs/tashan` |
 | Install as Claude Code Plugin | `/plugin marketplace add SerotoLabs/tashan` → `/plugin install tashan@tashan` |
 | Machine discovery & plain-markdown twins | [`/llms.txt`](https://tashan.sh/llms.txt), [`/openapi.json`](https://tashan.sh/openapi.json), [`/.well-known/x402`](https://tashan.sh/.well-known/x402), `/capability/<slug>.md`, `/learn/<slug>.md` |
