@@ -1,6 +1,6 @@
 {
   "name": "tashan-cli",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "mcpName": "sh.tashan/tashan",
   "description": "Open security & supply-chain layer for AI coding agents: audit MCP servers, SKILL.md & CLAUDE.md/rules security (OWASP Agentic), compile Claude Code/Cursor allowlists & lockfiles, scrub leaked secrets free (--redact), and cut MCP JSON tokens.",
   "type": "module",

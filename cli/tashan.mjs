@@ -20,7 +20,7 @@ import { readFileSync, writeFileSync, mkdirSync, rmSync, chmodSync, realpathSync
 import { homedir, hostname, platform } from "node:os";
 import { join, dirname, basename, resolve as absolutePath } from "node:path";
 import { configLocations, skillLocations, collect, match, resolve, assess, summarize, trend, withTrend,
-         suggest, tokenFrequency, isDying, identify, inspectConfigRisk } from "./doctor.mjs";
+         suggest, tokenFrequency, isDying, identify, extractInvocation, inspectConfigRisk } from "./doctor.mjs";
 import { scan, loadLedger, saveLedger, reconcile, usage, usageOf } from "./inventory.mjs";
 import { measureContext, renderContextSummary } from "./context.mjs";
 
@@ -928,19 +928,19 @@ export const NEEDS_INDEX = new Set(["search", "top", "info", "add", "doctor"]);
 export async function main(argv) {
   if (argv[0] === "policy") {
     try {
-      const { compilePolicy, verifyLockfile } = await import("./policy.mjs");
+      const { compilePolicy, verifyLockfile, explainClaudePolicyDecisions } = await import("./policy.mjs");
       const sub = argv[1];
       const rest = argv.slice(2);
       const usage =
         "Usage:\n" +
-        "  tashan policy export --target claude|cursor|lock [--out <file>] [--min-score <n>] [--allow-unmeasured] [--allow-install-scripts] [--project-only] [--offline]\n" +
+        "  tashan policy export --target claude|cursor|lock [--out <file>] [--min-score <n>] [--allow-unmeasured] [--allow-install-scripts] [--soft] [--project-only] [--offline]\n" +
         "  tashan policy verify <lockfile> [--project-only] [--offline] [--json]\n";
       if (sub !== "export" && sub !== "verify") {
         process.stderr.write(usage);
         return 2;
       }
       let target = "claude", outPath = null, minScore = 0, allowUnmeasured = false,
-          allowInstallScripts = false, projectOnly = false, offline = false, asJson = false;
+          allowInstallScripts = false, soft = false, projectOnly = false, offline = false, asJson = false;
       const pos = [];
       for (let i = 0; i < rest.length; i++) {
         const t = rest[i];
@@ -952,6 +952,7 @@ export async function main(argv) {
         else if (t.startsWith("--min-score=")) minScore = Number(t.slice(12)) || 0;
         else if (t === "--allow-unmeasured") allowUnmeasured = true;
         else if (t === "--allow-install-scripts") allowInstallScripts = true;
+        else if (t === "--soft") soft = true;
         else if (t === "--project-only") projectOnly = true;
         else if (t === "--offline") offline = true;
         else if (t === "--json") asJson = true;
@@ -972,10 +973,11 @@ export async function main(argv) {
           for (const sv of s.servers) {
             if (sv.scope !== "project" || sv.fromProjectFile) continue;
             const ident = identify(sv.entry);
+            const inv = extractInvocation(sv.entry);
             const cfgFindings = inspectConfigRisk(sv.entry, ident, sv.name);
             found.push({
               type: "server", client: "Claude Code", scope: basename(sv.project || "") || "project",
-              name: sv.name, path: join(homedir(), ".claude.json"), ...(ident || {}),
+              name: sv.name, path: join(homedir(), ".claude.json"), ...(ident || {}), ...inv,
               ...(cfgFindings.length ? { config_findings: cfgFindings } : {}),
             });
           }
@@ -1008,11 +1010,12 @@ export async function main(argv) {
       } catch { /* context optional */ }
 
       if (sub === "export") {
+        const policyOpts = { minScore, allowUnmeasured, allowInstallScripts, soft };
         const artifact = compilePolicy({
           target,
           results,
           context: ctx,
-          opts: { minScore, allowUnmeasured, allowInstallScripts },
+          opts: policyOpts,
         });
         const text = JSON.stringify(artifact, null, 2) + "\n";
         if (outPath) {
@@ -1020,6 +1023,13 @@ export async function main(argv) {
           process.stderr.write(jade(`  wrote ${target} policy → ${outPath}`) + "\n");
         } else {
           process.stdout.write(text);
+        }
+        if (String(target).toLowerCase() === "claude") {
+          const review = explainClaudePolicyDecisions(results, policyOpts);
+          process.stderr.write(dim(`  claude managed-settings: ${review.allowed.length} allowed · ${review.denied.length} denied`) + "\n");
+          for (const d of review.denied) {
+            process.stderr.write(dim(`    denied ${d.name}: ${d.reasons.join("; ")}`) + "\n");
+          }
         }
         return 0;
       }
@@ -1464,9 +1474,10 @@ export async function main(argv) {
       for (const sv of s.servers) {
         if (sv.scope !== "project" || sv.fromProjectFile) continue; // top-level and cwd project files are already in `found`
         const ident = identify(sv.entry);
+        const inv = extractInvocation(sv.entry);
         const cfgFindings = inspectConfigRisk(sv.entry, ident, sv.name);
         found.push({ type: "server", client: "Claude Code", scope: basename(sv.project || "") || "project",
-                     name: sv.name, path: join(homedir(), ".claude.json"), ...(ident || {}),
+                     name: sv.name, path: join(homedir(), ".claude.json"), ...(ident || {}), ...inv,
                      ...(cfgFindings.length ? { config_findings: cfgFindings } : {}) });
       }
       for (const p of s.plugins) {

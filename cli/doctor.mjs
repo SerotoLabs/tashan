@@ -159,6 +159,20 @@ export function inspectConfigRisk(entry, ident = null, name = "") {
   return findings;
 }
 
+/** Extract exact configured invocation (`url` or `[command, ...args]`) for policy compilers.
+ *  Preserves the literal command/args in the config so Claude Code's exact `serverCommand`
+ *  comparison matches what the user actually configured. */
+export function extractInvocation(entry) {
+  if (!entry || typeof entry !== "object") return {};
+  if (typeof entry.url === "string" && entry.url.trim()) {
+    return { url: entry.url.trim() };
+  }
+  const cmd = typeof entry.command === "string" ? entry.command.trim() : "";
+  if (!cmd) return {};
+  const args = Array.isArray(entry.args) ? entry.args.map((a) => String(a)) : [];
+  return { command_argv: [cmd, ...args] };
+}
+
 /** Read every config we can find. Never throws on a malformed or unreadable file — a broken config is
  *  itself worth reporting, and a crash here would make the tool useless exactly when it is needed. */
 export function collect(locations, skillDirs, read = readFileSync, exists = existsSync, list = readdirSync) {
@@ -171,10 +185,12 @@ export function collect(locations, skillDirs, read = readFileSync, exists = exis
     const block = json[loc.key] || {};
     for (const [name, entry] of Object.entries(block)) {
       const ident = identify(entry);
+      const inv = extractInvocation(entry);
       const cfgFindings = inspectConfigRisk(entry, ident, name);
       found.push({
         type: "server", client: loc.client, scope: loc.scope || "user", name, path: loc.path,
         ...(ident || {}),
+        ...inv,
         ...(cfgFindings.length ? { config_findings: cfgFindings } : {}),
       });
     }

@@ -3,7 +3,7 @@
   "name": "sh.tashan/tashan",
   "title": "tashan",
   "description": "Open security layer for AI agents: audit MCP/SKILL.md/CLAUDE.md, compile allowlists, scrub secrets.",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "websiteUrl": "https://tashan.sh",
   "repository": {
     "url": "https://github.com/SerotoLabs/tashan",
@@ -14,7 +14,7 @@
     {
       "registryType": "npm",
       "identifier": "tashan-cli",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "transport": {
         "type": "stdio"
       },

@@ -2,33 +2,63 @@
 import assert from "node:assert/strict";
 import {
   vetServerResult,
+  claudeRuleFor,
+  validateClaudeManagedPolicy,
+  explainClaudePolicyDecisions,
   buildClaudeManagedPolicy,
   buildCursorAllowlistPolicy,
   buildLockfile,
   verifyLockfile,
   compilePolicy,
+  CLAUDE_SETTINGS_SCHEMA,
 } from "./policy.mjs";
 
 const cleanCtx7 = {
-  item: { type: "server", client: "Claude Code", scope: "project", name: "context7", kind: "npm", id: "@upstash/context7-mcp", version: "1.0.21" },
+  item: {
+    type: "server", client: "Claude Code", scope: "project", name: "context7",
+    kind: "npm", id: "@upstash/context7-mcp", version: "1.0.21",
+    command_argv: ["npx", "-y", "@upstash/context7-mcp@1.0.21"],
+  },
   row: { id: "pkg:@upstash/context7-mcp", tashan_score: 98, sec_provenance: true, vitality: "active", npm_latest_version: "1.0.21", sec_install_script: false, sec_advisory_count: 0 },
   assessment: { level: "ok", notes: [] },
 };
 
+// Configured unpinned with extra path argument — Claude serverCommand MUST preserve exact argv!
+const exactArgvFs = {
+  item: {
+    type: "server", client: "Claude Code", scope: "project", name: "fs",
+    kind: "npm", id: "@modelcontextprotocol/server-filesystem",
+    command_argv: ["npx", "-y", "@modelcontextprotocol/server-filesystem", "./src"],
+  },
+  row: { id: "pkg:@modelcontextprotocol/server-filesystem", tashan_score: 97, vitality: "active", npm_latest_version: "2026.1.14", sec_install_script: false, sec_advisory_count: 0 },
+  assessment: { level: "ok", notes: [] },
+};
+
 const remoteServer = {
-  item: { type: "server", client: "Cursor", scope: "project", name: "linear", kind: "remote", id: "mcp.linear.app" },
+  item: {
+    type: "server", client: "Cursor", scope: "project", name: "linear",
+    kind: "remote", id: "mcp.linear.app", url: "https://mcp.linear.app/sse",
+  },
   row: { id: "remote:mcp.linear.app", tashan_score: 88, vitality: "active", sec_advisory_count: 0 },
   assessment: { level: "ok", notes: [] },
 };
 
 const deprecatedGh = {
-  item: { type: "server", client: "Claude Code", scope: "project", name: "github", kind: "npm", id: "@modelcontextprotocol/server-github" },
+  item: {
+    type: "server", client: "Claude Code", scope: "project", name: "github",
+    kind: "npm", id: "@modelcontextprotocol/server-github",
+    command_argv: ["npx", "-y", "@modelcontextprotocol/server-github"],
+  },
   row: { id: "pkg:@modelcontextprotocol/server-github", tashan_score: null, npm_deprecated: true },
   assessment: { level: "alert", notes: [{ level: "alert", text: "npm package is marked deprecated" }] },
 };
 
 const installScriptSrv = {
-  item: { type: "server", client: "Claude Code", scope: "project", name: "dc", kind: "npm", id: "@wonderwhy-er/desktop-commander" },
+  item: {
+    type: "server", client: "Claude Code", scope: "project", name: "dc",
+    kind: "npm", id: "@wonderwhy-er/desktop-commander",
+    command_argv: ["npx", "-y", "@wonderwhy-er/desktop-commander"],
+  },
   row: { id: "pkg:@wonderwhy-er/desktop-commander", tashan_score: 82, sec_install_script: true, sec_advisory_count: 0 },
   assessment: { level: "warn", notes: [{ level: "warn", text: "runs a script at install time" }] },
 };
@@ -36,6 +66,7 @@ const installScriptSrv = {
 const hardcodedSecretSrv = {
   item: {
     type: "server", client: "Claude Code", scope: "project", name: "stripe", kind: "npm", id: "@stripe/mcp",
+    command_argv: ["npx", "-y", "@stripe/mcp"],
     config_findings: [{ level: "alert", kind: "literal-secret", text: "env.STRIPE_KEY contains a literal stripe_key" }],
   },
   row: { id: "pkg:@stripe/mcp", tashan_score: 91, sec_advisory_count: 0 },
@@ -43,12 +74,15 @@ const hardcodedSecretSrv = {
 };
 
 const unmeasuredSrv = {
-  item: { type: "server", client: "Cursor", scope: "project", name: "internal", kind: "local", id: "./bin/internal-mcp" },
+  item: {
+    type: "server", client: "Cursor", scope: "project", name: "internal", kind: "local", id: "./bin/internal-mcp",
+    command_argv: ["./bin/internal-mcp", "--port", "9000"],
+  },
   row: null,
   assessment: { level: "unknown", notes: ["not in the tashan index"] },
 };
 
-const results = [cleanCtx7, remoteServer, deprecatedGh, installScriptSrv, hardcodedSecretSrv, unmeasuredSrv];
+const results = [cleanCtx7, exactArgvFs, remoteServer, deprecatedGh, installScriptSrv, hardcodedSecretSrv, unmeasuredSrv];
 
 // 1. Vetting rules
 assert.equal(vetServerResult(cleanCtx7).allowed, true);
@@ -60,24 +94,72 @@ assert.equal(vetServerResult(hardcodedSecretSrv).allowed, false);
 assert.equal(vetServerResult(unmeasuredSrv).allowed, false);
 assert.equal(vetServerResult(unmeasuredSrv, { allowUnmeasured: true }).allowed, true);
 
-// 2. Claude Code managed policy compilation
-const claudePol = buildClaudeManagedPolicy(results, { now: "2027-01-01T00:00:00.000Z" });
-assert.equal(claudePol.allowedMcpServers.length, 2);
+// 2. Claude Code managed-settings compilation: STRICT single-key entries, exact argv/url, zero extra metadata keys
+const claudePol = buildClaudeManagedPolicy(results);
+assert.equal(claudePol.$schema, CLAUDE_SETTINGS_SCHEMA);
+assert.equal(claudePol.allowManagedMcpServersOnly, true);
+assert.equal(claudePol.$comment, undefined, "must not emit non-schema $comment key");
+assert.equal(claudePol.generated_at, undefined, "must not emit non-schema generated_at key");
+assert.equal(claudePol.source, undefined, "must not emit non-schema source key");
+
+assert.equal(claudePol.allowedMcpServers.length, 3);
 assert.deepEqual(claudePol.allowedMcpServers[0], {
-  serverName: "context7",
   serverCommand: ["npx", "-y", "@upstash/context7-mcp@1.0.21"],
 });
 assert.deepEqual(claudePol.allowedMcpServers[1], {
-  serverName: "linear",
-  serverUrl: "https://mcp.linear.app",
+  serverCommand: ["npx", "-y", "@modelcontextprotocol/server-filesystem", "./src"],
+});
+assert.deepEqual(claudePol.allowedMcpServers[2], {
+  serverUrl: "https://mcp.linear.app/sse",
 });
 assert.equal(claudePol.deniedMcpServers.length, 4);
-assert.ok(claudePol.deniedMcpServers.some((d) => d.serverName === "github" && d.reasons.some((r) => r.includes("deprecated"))));
-assert.ok(claudePol.deniedMcpServers.some((d) => d.serverName === "stripe" && d.reasons.some((r) => r.includes("literal"))));
+assert.deepEqual(claudePol.deniedMcpServers[0], {
+  serverCommand: ["npx", "-y", "@modelcontextprotocol/server-github"],
+});
+assert.deepEqual(claudePol.deniedMcpServers[3], {
+  serverCommand: ["./bin/internal-mcp", "--port", "9000"],
+});
+
+// Every entry in BOTH lists MUST have exactly 1 key (additionalProperties: false in Claude schema)
+for (const entry of [...claudePol.allowedMcpServers, ...claudePol.deniedMcpServers]) {
+  assert.equal(Object.keys(entry).length, 1, `Claude entry must have exactly 1 key: ${JSON.stringify(entry)}`);
+}
+assert.deepEqual(validateClaudeManagedPolicy(claudePol), { ok: true, errors: [] });
+
+// Regression: multi-key entries (the v0.5.0 bug!) MUST fail validation
+const multiKeyBad = {
+  allowedMcpServers: [{ serverName: "context7", serverCommand: ["npx", "-y", "@upstash/context7-mcp"] }],
+  deniedMcpServers: [{ serverName: "github", id: "@modelcontextprotocol/server-github", reasons: ["deprecated"] }],
+};
+const badCheck = validateClaudeManagedPolicy(multiKeyBad);
+assert.equal(badCheck.ok, false);
+assert.ok(badCheck.errors.some((e) => e.includes("allowedMcpServers[0] must have exactly 1 key")));
+assert.ok(badCheck.errors.some((e) => e.includes("deniedMcpServers[0] must have exactly 1 key")));
+
+// Soft allowlist option omits allowManagedMcpServersOnly
+const softPol = buildClaudeManagedPolicy([cleanCtx7], { soft: true });
+assert.equal(softPol.allowManagedMcpServersOnly, undefined);
+assert.deepEqual(validateClaudeManagedPolicy(softPol), { ok: true, errors: [] });
+
+// Fallback rule without command_argv must NOT fabricate an unconfigured @version
+const unpinnedNoArgv = {
+  item: { type: "server", client: "Claude Code", scope: "project", name: "ctx", kind: "npm", id: "@upstash/context7-mcp" },
+  row: { id: "pkg:@upstash/context7-mcp", npm_latest_version: "1.0.21" },
+};
+assert.deepEqual(claudeRuleFor(unpinnedNoArgv.item, unpinnedNoArgv.row), {
+  serverCommand: ["npx", "-y", "@upstash/context7-mcp"],
+});
+
+// Human review metadata stays separate from exported Claude JSON
+const review = explainClaudePolicyDecisions(results);
+assert.equal(review.allowed.length, 3);
+assert.equal(review.denied.length, 4);
+assert.ok(review.denied.some((d) => d.name === "github" && d.reasons.some((r) => r.includes("deprecated"))));
+assert.ok(review.denied.some((d) => d.name === "stripe" && d.reasons.some((r) => r.includes("literal"))));
 
 // 3. Cursor Enterprise Allowlist compilation
 const cursorPol = buildCursorAllowlistPolicy(results, { now: "2027-01-01T00:00:00.000Z" });
-assert.equal(cursorPol.mcpAllowlist.length, 2);
+assert.equal(cursorPol.mcpAllowlist.length, 3);
 assert.equal(cursorPol.mcpAllowlist[0].id, "@upstash/context7-mcp");
 assert.equal(cursorPol.mcpAllowlist[0].version, "1.0.21");
 assert.equal(cursorPol.mcpAllowlist[0].provenance, true);
