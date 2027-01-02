@@ -28,7 +28,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Dynatrace Managed](https://tashan.sh/capability/pkg-dynatrace-oss-dynatrace-managed-mcp-server.html) | 66 | 876/wk | active |
 | 11 | [Expo](https://tashan.sh/capability/plugin-expo-skills-expo.html) | 63 | 2k ★ | active |
 | 12 | [Azure · microsoft](https://tashan.sh/capability/plugin-microsoft-azure-skills-azure.html) | 60 | 1k ★ | active |
-| 13 | [Dokploy](https://tashan.sh/capability/pkg-dokploy-mcp.html) | 57 | 4k/wk | active |
+| 13 | [Dokploy](https://tashan.sh/capability/pkg-dokploy-mcp.html) | 58 | 4k/wk | active |
 | 14 | [Base44](https://tashan.sh/capability/plugin-base44-skills-base44.html) | 53 | 86 ★ | active |
 | 15 | [Rustunnel](https://tashan.sh/capability/plugin-joaoh82-rustunnel-rustunnel.html) | 53 | 643 ★ | active |
 | 16 | [Teamcity CLI](https://tashan.sh/capability/plugin-jetbrains-teamcity-cli-teamcity-cli.html) | 51 | 119 ★ | active |
@@ -37,12 +37,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Neon](https://tashan.sh/capability/plugin-neondatabase-agent-skills-neon.html) | 50 | 81 ★ | active |
 | 20 | [Posthog](https://tashan.sh/capability/plugin-posthog-ai-plugin-posthog.html) | 49 | 64 ★ | active |
 | 21 | [Defang](https://tashan.sh/capability/plugin-defanglabs-defang-defang.html) | 48 | 163 ★ | active |
-| 22 | [Cloud SQL PostgreSQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-postgresql-cloud-sql-postgresql.html) | 47 | 41 ★ | active |
-| 23 | [Mlflow](https://tashan.sh/capability/plugin-mlflow-skills-mlflow.html) | 47 | 61 ★ | active |
-| 24 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 46 | 22 ★ | active |
-| 25 | [Insforge · insforge](https://tashan.sh/capability/plugin-insforge-insforge-skills-insforge.html) | 45 | 33 ★ | active |
-| 26 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 43 | 21 ★ | active |
-| 27 | [Autocode](https://tashan.sh/capability/plugin-ilang-ai-autocode-autocode.html) | 43 | 85 ★ | active |
+| 22 | [Mlflow](https://tashan.sh/capability/plugin-mlflow-skills-mlflow.html) | 47 | 61 ★ | active |
+| 23 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 46 | 22 ★ | active |
+| 24 | [Cloud SQL PostgreSQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-postgresql-cloud-sql-postgresql.html) | 46 | 41 ★ | active |
+| 25 | [Autocode](https://tashan.sh/capability/plugin-ilang-ai-autocode-autocode.html) | 46 | 85 ★ | stable |
+| 26 | [Insforge · insforge](https://tashan.sh/capability/plugin-insforge-insforge-skills-insforge.html) | 45 | 33 ★ | active |
+| 27 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 43 | 21 ★ | active |
 | 28 | [Datadog · datadog-labs](https://tashan.sh/capability/plugin-datadog-labs-claude-code-plugin-datadog.html) | 42 | 8 ★ | abandoned |
 | 29 | [Mine](https://tashan.sh/capability/plugin-anipotts-claude-code-tips-mine.html) | 42 | 27 ★ | active |
 | 30 | [Launchdarkly · launchdarkly](https://tashan.sh/capability/plugin-launchdarkly-ai-tooling-launchdarkly.html) | 41 | 20 ★ | active |
@@ -50,14 +50,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 32 | [Confidence](https://tashan.sh/capability/plugin-spotify-confidence-ai-plugins-confidence.html) | 40 | 7 ★ | active |
 | 33 | [Azure Cost Calculator](https://tashan.sh/capability/plugin-ahmadabdalla-azure-cost-calculator-azure-cost-calculator.html) | 40 | 17 ★ | active |
 | 34 | [AWS Dev Toolkit](https://tashan.sh/capability/plugin-aws-samples-sample-claude-code-plugins-for-startups-aws-dev-toolkit.html) | 39 | 12 ★ | abandoned |
-| 35 | [Itential Builder](https://tashan.sh/capability/plugin-itential-builder-skills-itential-builder.html) | 37 | 12 ★ | active |
+| 35 | [Itential Builder](https://tashan.sh/capability/plugin-itential-builder-skills-itential-builder.html) | 37 | 12 ★ | abandoned |
 | 36 | [Graylog Log Search](https://tashan.sh/capability/plugin-pranavj17-mcp-server-graylog-graylog-log-search.html) | 35 | 6 ★ | abandoned |
 | 37 | [Nyann](https://tashan.sh/capability/plugin-thettwe-nyann-nyann.html) | 33 | 6 ★ | active |
 | 38 | [Iris · iris-eval](https://tashan.sh/capability/plugin-iris-eval-mcp-server-iris.html) | 33 | 8 ★ | active |
-| 39 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 32 | 45 ★ | active |
-| 40 | [Dotsecenv](https://tashan.sh/capability/plugin-dotsecenv-dotsecenv-dotsecenv.html) | 32 | 5 ★ | active |
+| 39 | [Dotsecenv](https://tashan.sh/capability/plugin-dotsecenv-dotsecenv-dotsecenv.html) | 32 | 5 ★ | active |
+| 40 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 31 | 45 ★ | active |
 
-Showing the top 40 of 281. The full ranked shelf is at https://tashan.sh/role/devops.html.
+Showing the top 40 of 280. The full ranked shelf is at https://tashan.sh/role/devops.html.
 
 ## What these numbers are not
 

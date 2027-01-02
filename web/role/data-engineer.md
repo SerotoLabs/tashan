@@ -28,19 +28,19 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 15 | [Datarobot Agent Skills](https://tashan.sh/capability/plugin-datarobot-oss-datarobot-agent-skills-datarobot-agent-skills.html) | 47 | 23 ★ | active |
 | 16 | [Datahub Skills](https://tashan.sh/capability/plugin-datahub-project-datahub-skills-datahub-skills.html) | 47 | 34 ★ | active |
 | 17 | [BigQuery Data Analytics](https://tashan.sh/capability/plugin-gemini-cli-extensions-bigquery-data-analytics-bigquery-data-analytics.html) | 47 | 47 ★ | active |
-| 18 | [Cloud SQL PostgreSQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-postgresql-cloud-sql-postgresql.html) | 47 | 41 ★ | active |
-| 19 | [Fiftyone](https://tashan.sh/capability/plugin-voxel51-fiftyone-skills-fiftyone.html) | 47 | 37 ★ | active |
-| 20 | [Snowflake Cortex Code](https://tashan.sh/capability/plugin-snowflake-labs-snowflake-ai-kit-snowflake-cortex-code.html) | 46 | 32 ★ | active |
-| 21 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 46 | 22 ★ | active |
+| 18 | [Fiftyone](https://tashan.sh/capability/plugin-voxel51-fiftyone-skills-fiftyone.html) | 47 | 37 ★ | active |
+| 19 | [Snowflake Cortex Code](https://tashan.sh/capability/plugin-snowflake-labs-snowflake-ai-kit-snowflake-cortex-code.html) | 46 | 32 ★ | active |
+| 20 | [Alloydb](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-alloydb.html) | 46 | 22 ★ | active |
+| 21 | [Cloud SQL PostgreSQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-postgresql-cloud-sql-postgresql.html) | 46 | 41 ★ | active |
 | 22 | [Sentio AI Kit](https://tashan.sh/capability/plugin-sentioxyz-sentio-ai-kit-sentio-ai-kit.html) | 45 | 100 ★ | active |
-| 23 | [Cloud SQL MySQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-mysql-cloud-sql-mysql.html) | 43 | 11 ★ | active |
+| 23 | [Cloud SQL MySQL](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-mysql-cloud-sql-mysql.html) | 42 | 11 ★ | active |
 | 24 | [Cloud SQL Sqlserver](https://tashan.sh/capability/plugin-gemini-cli-extensions-cloud-sql-sqlserver-cloud-sql-sqlserver.html) | 41 | 7 ★ | active |
 | 25 | [Alloydb Omni](https://tashan.sh/capability/plugin-gemini-cli-extensions-alloydb-omni-alloydb-omni.html) | 39 | 4 ★ | active |
 | 26 | [Akf](https://tashan.sh/capability/plugin-hmakt99-akf-akf.html) | 39 | 13 ★ | active |
 | 27 | [Hubspot Admin](https://tashan.sh/capability/plugin-tomgranot-hubspot-admin-skills-hubspot-admin.html) | 37 | 56 ★ | active |
 | 28 | [Alation](https://tashan.sh/capability/plugin-alation-alation-plugins-alation.html) | 37 | 6 ★ | active |
 | 29 | [Deepread](https://tashan.sh/capability/plugin-deepread-tech-skills-deepread.html) | 35 | 4 ★ | active |
-| 30 | [Daft](https://tashan.sh/capability/plugin-eventual-inc-daft-daft.html) | 61 | 6k ★ | active |
+| 30 | [Daft](https://tashan.sh/capability/plugin-eventual-inc-daft-daft.html) | 60 | 6k ★ | active |
 | 31 | [AWS Data Analytics](https://tashan.sh/capability/plugin-aws-agent-toolkit-for-aws-aws-data-analytics.html) | 48 | 3 marketplaces | — |
 | 32 | [Oracle AI Data Platform Workbench Spark Connectors](https://tashan.sh/capability/plugin-oracle-samples-oracle-aidp-samples-oracle-ai-data-platform-workbench-spark-connectors.html) | 48 | 3 marketplaces | — |
 | 33 | [Monte Carlo Agent Toolkit](https://tashan.sh/capability/plugin-monte-carlo-data-mc-agent-toolkit-monte-carlo-agent-toolkit.html) | 46 | 90 ★ | active |

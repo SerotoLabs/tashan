@@ -38,8 +38,8 @@ Derived columns come from disk on every run. **Purpose** is hand-written in
 
 | Route pattern | Pages | Generator |
 |---|---|---|
-| `/capability/*.html` | 13,704 | `pipeline/prerender.py` |
-| `/category/*.html` | 123 | `pipeline/gen_hubs.py` |
+| `/capability/*.html` | 13,711 | `pipeline/prerender.py` |
+| `/category/*.html` | 125 | `pipeline/gen_hubs.py` |
 | `/task/*.html` | 64 | `pipeline/gen_hubs.py` |
 | `/role/*.html` | 23 | `pipeline/gen_hubs.py` |
 | `/compare/*.html` | 413 | `pipeline/gen_compare.py` |
@@ -67,6 +67,8 @@ Each of these exists because the failure it prevents already shipped once.
 - `cli/context.test.mjs` — Pure-logic tests for cli/context.mjs (static context-tax audit).
 - `cli/guard.test.mjs` — 1. Local secret redaction — catches real credentials, ignores normal code/JSON.
 - `cli/mcp.test.mjs` — node cli/mcp.test.mjs — protocol + rendering for the MCP server. No network.
+- `cli/policy.test.mjs` — Unit tests for cli/policy.mjs (Claude Code & Cursor allowlist compiler + lockfile drift verifier).
+- `cli/rules_scan.test.mjs` — Unit & dogfood tests for cli/rules_scan.mjs (deterministic OWASP Agentic static scanner).
 - `cli/tashan.test.mjs` — node cli/tashan.test.mjs  — pure-logic tests for the CLI (no network, no deps).
 - `cli/tokens.test.mjs` — 
 - `functions/api/_cdp.test.mjs` — CDP auth. A wrong claim here is a 401 with no explanation, and a 401 means charge() denies — so

@@ -57,7 +57,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Looker](https://tashan.sh/capability/plugin-gemini-cli-extensions-looker-looker.html) | 48 | 52 ★ | active |
 | 40 | [Amplitude](https://tashan.sh/capability/plugin-amplitude-mcp-marketplace-amplitude.html) | 46 | 30 ★ | active |
 
-Showing the top 40 of 212. The full ranked shelf is at https://tashan.sh/role/data-analyst.html.
+Showing the top 40 of 211. The full ranked shelf is at https://tashan.sh/role/data-analyst.html.
 
 ## What these numbers are not
 

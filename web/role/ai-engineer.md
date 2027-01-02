@@ -36,17 +36,17 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 16 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 33 | 7 ★ | active |
 | 17 | [Praxis · xD4O](https://tashan.sh/capability/plugin-xd4o-praxis-praxis.html) | 32 | 27 ★ | active |
 | 18 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 31 | 28 ★ | active |
-| 19 | [Handler](https://tashan.sh/capability/pkg-mcp-handler.html) | 84 | 2m/wk | active |
+| 19 | [Handler](https://tashan.sh/capability/pkg-mcp-handler.html) | 84 | 1.9m/wk | active |
 | 20 | [Eve](https://tashan.sh/capability/pkg-eve.html) | 83 | 2.1m/wk | active |
 | 21 | [Use · mcp-use](https://tashan.sh/capability/pkg-mcp-use.html) | 83 | 48k/wk | active |
-| 22 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 75 | 34k/wk | active |
-| 23 | [Keryx](https://tashan.sh/capability/pkg-keryx.html) | 69 | 4k/wk | active |
-| 24 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 67 | 62k ★ | active |
+| 22 | [Ts Core](https://tashan.sh/capability/pkg-cyanheads-mcp-ts-core.html) | 77 | 42k/wk | active |
+| 23 | [Mem0](https://tashan.sh/capability/plugin-mem0ai-mem0-mem0.html) | 67 | 62k ★ | active |
+| 24 | [Keryx](https://tashan.sh/capability/pkg-keryx.html) | 67 | 1k/wk | active |
 | 25 | [Caveman](https://tashan.sh/capability/plugin-juliusbrussee-caveman-caveman.html) | 67 | 93k ★ | active |
 | 26 | [Deepeval](https://tashan.sh/capability/plugin-confident-ai-deepeval-deepeval.html) | 67 | 17k ★ | active |
 | 27 | [Atomic Agents](https://tashan.sh/capability/plugin-brainblend-ai-atomic-agents-atomic-agents.html) | 65 | 6k ★ | active |
 | 28 | [Harness](https://tashan.sh/capability/plugin-revfactory-harness-harness.html) | 64 | 9k ★ | active |
-| 29 | [Parser](https://tashan.sh/capability/pkg-mcp-parser.html) | 59 | 2k/wk | active |
+| 29 | [Parser](https://tashan.sh/capability/pkg-mcp-parser.html) | 58 | 2k/wk | active |
 | 30 | [Outputai](https://tashan.sh/capability/plugin-growthxai-output-outputai.html) | 56 | 426 ★ | active |
 | 31 | [Episodic Memory](https://tashan.sh/capability/plugin-obra-episodic-memory-episodic-memory.html) | 54 | 452 ★ | stable |
 | 32 | [Prjct CLI](https://tashan.sh/capability/pkg-prjct-cli.html) | 53 | 2k/wk | active |
@@ -59,7 +59,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Airweave MCP Search](https://tashan.sh/capability/pkg-airweave-mcp-search.html) | 48 | 1k/wk | abandoned |
 | 40 | [Prompt Improver](https://tashan.sh/capability/plugin-severity1-claude-code-prompt-improver-prompt-improver.html) | 48 | 2k ★ | stable |
 
-Showing the top 40 of 714. The full ranked shelf is at https://tashan.sh/role/ai-engineer.html.
+Showing the top 40 of 692. The full ranked shelf is at https://tashan.sh/role/ai-engineer.html.
 
 ## What these numbers are not
 

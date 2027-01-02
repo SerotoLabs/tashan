@@ -15,12 +15,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 2 | [Zendesk](https://tashan.sh/capability/pkg-fruggr-zendesk-mcp-server.html) | 69 | 988/wk | active |
 | 3 | [Connectwise Psa](https://tashan.sh/capability/pkg-mcp-connectwise-psa.html) | 40 | 368/wk | active |
 | 4 | [NexTool MCP for GLPI](https://tashan.sh/capability/pkg-nextoolsolutions-mcp-glpi.html) | 69 | 2k/wk | active |
-| 5 | [Tododdle](https://tashan.sh/capability/pkg-krffl-tododdle-mcp.html) | 69 | 684/wk | active |
+| 5 | [Tododdle](https://tashan.sh/capability/pkg-krffl-tododdle-mcp.html) | 68 | 684/wk | active |
 | 6 | [cStar Help Desk](https://tashan.sh/capability/pkg-cstar-help-cli.html) | 64 | 586/wk | active |
-| 7 | [Helmdesk](https://tashan.sh/capability/pkg-helmdesk-mcp.html) | 63 | 398/wk | active |
-| 8 | [Lupeno](https://tashan.sh/capability/pkg-lupeno-mcp.html) | 54 | 561/wk | active |
-| 9 | [Grief Support Guide Matcher](https://tashan.sh/capability/pkg-mrfentmen-grief-support-guide-mcp.html) | 52 | 369/wk | active |
-| 10 | [Ha Tang](https://tashan.sh/capability/pkg-hatang-mcp.html) | 52 | 149/wk | active |
+| 7 | [Helmdesk](https://tashan.sh/capability/pkg-helmdesk-mcp.html) | 62 | 398/wk | active |
+| 8 | [Lupeno](https://tashan.sh/capability/pkg-lupeno-mcp.html) | 53 | 561/wk | active |
+| 9 | [Ha Tang](https://tashan.sh/capability/pkg-hatang-mcp.html) | 52 | 149/wk | active |
+| 10 | [Grief Support Guide Matcher](https://tashan.sh/capability/pkg-mrfentmen-grief-support-guide-mcp.html) | 51 | 369/wk | active |
 | 11 | [Bridge · mgsoftwarebv](https://tashan.sh/capability/pkg-mgsoftwarebv-mcp-server-bridge.html) | 49 | 450/wk | active |
 | 12 | [Ticket Demo](https://tashan.sh/capability/pkg-mcp-ticket-demo.html) | 46 | 199/wk | active |
 | 13 | [Tethlo MCP server for Zammad (unofficial)](https://tashan.sh/capability/pkg-tethlo-mcp-for-zammad.html) | 45 | 63/wk | active |

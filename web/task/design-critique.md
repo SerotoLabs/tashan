@@ -16,10 +16,11 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [Memi](https://tashan.sh/capability/plugin-memi-design-memi-memi.html) | 42 | 28 ★ | active |
 | 4 | [F MCP Bridge](https://tashan.sh/capability/plugin-atezer-fmcp-f-mcp-bridge.html) | 37 | 9 ★ | active |
 | 5 | [Universal Netlist](https://tashan.sh/capability/pkg-intelligentelectron-universal-netlist.html) | 67 | 933/wk | active |
-| 6 | [Design Skills](https://tashan.sh/capability/plugin-cuellarfr-design-skills-design-skills.html) | 49 | 144 ★ | active |
-| 7 | [TheDesignAgent](https://tashan.sh/capability/pkg-thedesignagent-mcp.html) | 44 | 86/wk | active |
-| 8 | [Council · smykla-skalski](https://tashan.sh/capability/plugin-smykla-skalski-sai-council.html) | 42 | 1 marketplaces | — |
-| 9 | [Plan Critic](https://tashan.sh/capability/plugin-smykla-skalski-sai-plan-critic.html) | 42 | 1 marketplaces | — |
+| 6 | [Echo](https://tashan.sh/capability/plugin-romene-dev-echo-echo.html) | 66 | 58 ★ | active |
+| 7 | [Design Skills](https://tashan.sh/capability/plugin-cuellarfr-design-skills-design-skills.html) | 49 | 144 ★ | active |
+| 8 | [TheDesignAgent](https://tashan.sh/capability/pkg-thedesignagent-mcp.html) | 44 | 86/wk | active |
+| 9 | [Council · smykla-skalski](https://tashan.sh/capability/plugin-smykla-skalski-sai-council.html) | 42 | 1 marketplaces | — |
+| 10 | [Plan Critic](https://tashan.sh/capability/plugin-smykla-skalski-sai-plan-critic.html) | 42 | 1 marketplaces | — |
 
 ## What these numbers are not
 

@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Kicad Happy](https://tashan.sh/capability/plugin-aklofas-kicad-happy-kicad-happy.html) | 54 | 829 ★ | active |
+| 1 | [Kicad Happy](https://tashan.sh/capability/plugin-aklofas-kicad-happy-kicad-happy.html) | 53 | 829 ★ | active |
 | 2 | [Cad](https://tashan.sh/capability/plugin-earthtojake-text-to-cad-cad.html) | 63 | 11k ★ | active |
 | 3 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 44 | 284 ★ | active |
 | 4 | [Flexcompute](https://tashan.sh/capability/plugin-flexcompute-plugin-marketplace-flexcompute.html) | 36 | 5 ★ | active |
@@ -20,23 +20,23 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [Easyeda MCP Pro](https://tashan.sh/capability/pkg-easyeda-mcp-pro.html) | 73 | 7k/wk | active |
 | 8 | [Kicad MCP Pro](https://tashan.sh/capability/pkg-kicad-mcp-pro.html) | 71 | 3k/wk | active |
 | 9 | [Universal Netlist](https://tashan.sh/capability/pkg-intelligentelectron-universal-netlist.html) | 67 | 933/wk | active |
-| 10 | [Hyperseven Cad](https://tashan.sh/capability/pkg-hyperseven-cad.html) | 65 | 1k/wk | active |
-| 11 | [Classcad](https://tashan.sh/capability/pkg-classcad-mcp.html) | 65 | 299/wk | active |
-| 12 | [Bitbybit CAD](https://tashan.sh/capability/pkg-bitbybit-dev-mcp.html) | 63 | 638/wk | active |
-| 13 | [Ohmstead](https://tashan.sh/capability/pkg-ohmstead.html) | 63 | 619/wk | active |
-| 14 | [Impedora Board check](https://tashan.sh/capability/pkg-impedora.html) | 63 | 604/wk | active |
-| 15 | [Consumer Electronics Research](https://tashan.sh/capability/pkg-openanysi-consumer-electronics-research-mcp.html) | 62 | 361/wk | active |
-| 16 | [Outprinted](https://tashan.sh/capability/pkg-outprinted.html) | 61 | 733/wk | active |
+| 10 | [Classcad](https://tashan.sh/capability/pkg-classcad-mcp.html) | 65 | 299/wk | active |
+| 11 | [Hyperseven Cad](https://tashan.sh/capability/pkg-hyperseven-cad.html) | 64 | 1k/wk | active |
+| 12 | [Impedora Board check](https://tashan.sh/capability/pkg-impedora.html) | 63 | 604/wk | active |
+| 13 | [Bitbybit CAD](https://tashan.sh/capability/pkg-bitbybit-dev-mcp.html) | 62 | 638/wk | active |
+| 14 | [Ohmstead](https://tashan.sh/capability/pkg-ohmstead.html) | 62 | 619/wk | active |
+| 15 | [Outprinted](https://tashan.sh/capability/pkg-outprinted.html) | 61 | 733/wk | active |
+| 16 | [Consumer Electronics Research](https://tashan.sh/capability/pkg-openanysi-consumer-electronics-research-mcp.html) | 61 | 361/wk | active |
 | 17 | [Datum CAD tool: text to STEP/STL](https://tashan.sh/capability/pkg-datum-cad.html) | 60 | 558/wk | active |
 | 18 | [Malaysia Payroll](https://tashan.sh/capability/pkg-malaysia-payroll-mcp.html) | 60 | 723/wk | active |
-| 19 | [Atomx](https://tashan.sh/capability/pkg-atomx-mcp.html) | 59 | 451/wk | active |
-| 20 | [Claykit](https://tashan.sh/capability/pkg-claykit.html) | 58 | 746/wk | active |
+| 19 | [Claykit](https://tashan.sh/capability/pkg-claykit.html) | 58 | 746/wk | active |
+| 20 | [Atomx](https://tashan.sh/capability/pkg-atomx-mcp.html) | 58 | 451/wk | active |
 | 21 | [Polykitchen](https://tashan.sh/capability/pkg-polykitchen-mcp.html) | 56 | 371/wk | active |
-| 22 | [Turnery](https://tashan.sh/capability/pkg-turnery-mcp.html) | 55 | 425/wk | active |
-| 23 | [Partspec](https://tashan.sh/capability/pkg-partspec-mcp.html) | 55 | 371/wk | active |
+| 22 | [Partspec](https://tashan.sh/capability/pkg-partspec-mcp.html) | 55 | 371/wk | active |
+| 23 | [Turnery](https://tashan.sh/capability/pkg-turnery-mcp.html) | 54 | 425/wk | active |
 | 24 | [Copperflow](https://tashan.sh/capability/pkg-copperflow.html) | 54 | 157/wk | active |
 | 25 | [Techdrawai](https://tashan.sh/capability/pkg-techdrawai-mcp.html) | 53 | 308/wk | active |
-| 26 | [AGOS Local Universal File Converter](https://tashan.sh/capability/pkg-agos-convert-mcp.html) | 52 | 165/wk | active |
+| 26 | [AGOS Local Universal File Converter](https://tashan.sh/capability/pkg-agos-convert-mcp.html) | 51 | 165/wk | active |
 | 27 | [Surfcad](https://tashan.sh/capability/pkg-surfcad-mcp.html) | 50 | 144/wk | active |
 | 28 | [Cincel](https://tashan.sh/capability/pkg-cincel.html) | 50 | 93/wk | active |
 | 29 | [pcb review audit Audit](https://tashan.sh/capability/pkg-mrfentmen-pcb-review-audit-mcp.html) | 47 | 98/wk | active |

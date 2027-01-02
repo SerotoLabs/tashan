@@ -17,16 +17,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Js Reverse](https://tashan.sh/capability/pkg-js-reverse-mcp.html) | 68 | 2k/wk | active |
 | 5 | [NPM Sentinel](https://tashan.sh/capability/pkg-nekzus-mcp-server.html) | 63 | 863/wk | active |
 | 6 | [Sonarqube](https://tashan.sh/capability/plugin-sonarsource-sonarqube-agent-plugins-sonarqube.html) | 50 | 98 ★ | active |
-| 7 | [Qodo](https://tashan.sh/capability/plugin-qodo-ai-qodo-skills-qodo.html) | 49 | 44 ★ | active |
-| 8 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 48 | 326 ★ | active |
+| 7 | [Offensive Claude](https://tashan.sh/capability/plugin-hypnguyen1209-offensive-claude-offensive-claude.html) | 50 | 326 ★ | stable |
+| 8 | [Qodo](https://tashan.sh/capability/plugin-qodo-ai-qodo-skills-qodo.html) | 49 | 44 ★ | active |
 | 9 | [AI Agent Firewall](https://tashan.sh/capability/pkg-fidacy-mcp.html) | 47 | 304/wk | active |
 | 10 | [Shieldcortex](https://tashan.sh/capability/pkg-shieldcortex.html) | 47 | 281/wk | active |
 | 11 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 46 | 22 ★ | active |
 | 12 | [Armorclaude](https://tashan.sh/capability/plugin-armoriq-armorclaude-armorclaude.html) | 46 | 44 ★ | active |
 | 13 | [Crowdsec](https://tashan.sh/capability/plugin-crowdsecurity-crowdsec-skill-crowdsec.html) | 43 | 21 ★ | active |
 | 14 | [Healthclaw Guardrails](https://tashan.sh/capability/plugin-aks129-healthclawguardrails-healthclaw-guardrails.html) | 42 | 27 ★ | active |
-| 15 | [Malchela](https://tashan.sh/capability/plugin-dwmetz-malchela-malchela.html) | 41 | 114 ★ | active |
-| 16 | [Nist Nvd](https://tashan.sh/capability/pkg-cyanheads-nist-nvd-mcp-server.html) | 41 | 139/wk | active |
+| 15 | [Nist Nvd](https://tashan.sh/capability/pkg-cyanheads-nist-nvd-mcp-server.html) | 41 | 139/wk | active |
+| 16 | [Malchela](https://tashan.sh/capability/plugin-dwmetz-malchela-malchela.html) | 40 | 114 ★ | active |
 | 17 | [Descope Skills](https://tashan.sh/capability/plugin-descope-skills-descope-skills.html) | 38 | 12 ★ | active |
 | 18 | [Fort](https://tashan.sh/capability/plugin-djadmin-fort-fort.html) | 32 | 73 ★ | active |
 | 19 | [Dreamforge Audit](https://tashan.sh/capability/plugin-brainit-consulting-dreamforgesoftwareagentskills-dreamforge-audit.html) | 32 | 6 ★ | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Observatory](https://tashan.sh/capability/pkg-kryptosai-mcp-observatory.html) | 47 | 335/wk | active |
 | 40 | [Codeinspectus](https://tashan.sh/capability/pkg-codeinspectus.html) | 42 | 118/wk | active |
 
-Showing the top 40 of 132. The full ranked shelf is at https://tashan.sh/task/security-review.html.
+Showing the top 40 of 128. The full ranked shelf is at https://tashan.sh/task/security-review.html.
 
 ## What these numbers are not
 

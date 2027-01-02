@@ -1,12 +1,12 @@
 {
  "_why": "Coverage weighted by demand. The aggregate ratio falls whenever discovery succeeds, so it is reported but never targeted; the tiers are what we commit to.",
  "all": {
-  "full": 1119,
+  "full": 1120,
   "grade": 3818,
-  "n": 180594,
-  "scan": 13296,
-  "score": 104006,
-  "task": 6731
+  "n": 182697,
+  "scan": 13426,
+  "score": 104886,
+  "task": 6821
  },
  "axes": [
   {
@@ -34,7 +34,7 @@
   "graded_pct": 24,
   "scanned_pct": 100,
   "scored_pct": 97,
-  "tasked_pct": 51,
+  "tasked_pct": 50,
   "tier": "top1000"
  },
  "queue": [
@@ -115,7 +115,7 @@
    "name": "@modelcontextprotocol/server-pdf"
   },
   {
-   "downloads": 735904,
+   "downloads": 698686,
    "id": "pkg:@modelcontextprotocol/inspector",
    "kind": "npm",
    "missing": [
@@ -246,7 +246,7 @@
    "name": "@hypothesi/tauri-mcp-server"
   },
   {
-   "downloads": 207023,
+   "downloads": 197432,
    "id": "pkg:@cargo-ai/cli",
    "kind": "npm",
    "missing": [
@@ -312,16 +312,6 @@
    "name": "@azure-devops/mcp"
   },
   {
-   "downloads": 133599,
-   "id": "pkg:@azure/mcp-win32-x64",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@azure/mcp-win32-x64"
-  },
-  {
    "downloads": 132410,
    "id": "pkg:@modelcontextprotocol/server-postgres",
    "kind": "npm",
@@ -341,6 +331,25 @@
    "name": "@launchdarkly/mcp-server"
   },
   {
+   "downloads": 127535,
+   "id": "pkg:phone-cli",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "phone-cli"
+  },
+  {
+   "downloads": 124772,
+   "id": "pkg:@mastra/mcp-docs-server",
+   "kind": "npm",
+   "missing": [
+    "grade"
+   ],
+   "name": "@mastra/mcp-docs-server"
+  },
+  {
    "downloads": 118190,
    "id": "pkg:context-mode",
    "kind": "npm",
@@ -348,15 +357,6 @@
     "task"
    ],
    "name": "context-mode"
-  },
-  {
-   "downloads": 117435,
-   "id": "pkg:@mastra/mcp-docs-server",
-   "kind": "npm",
-   "missing": [
-    "grade"
-   ],
-   "name": "@mastra/mcp-docs-server"
   },
   {
    "downloads": 112979,
@@ -367,16 +367,6 @@
     "task"
    ],
    "name": "agentation-mcp"
-  },
-  {
-   "downloads": 111395,
-   "id": "pkg:@kubb/mcp",
-   "kind": "npm",
-   "missing": [
-    "grade",
-    "task"
-   ],
-   "name": "@kubb/mcp"
   },
   {
    "downloads": 107428,
@@ -415,6 +405,16 @@
     "task"
    ],
    "name": "agentic-flow"
+  },
+  {
+   "downloads": 100667,
+   "id": "pkg:@capgo/cli",
+   "kind": "npm",
+   "missing": [
+    "grade",
+    "task"
+   ],
+   "name": "cli"
   }
  ],
  "tiers": {
@@ -427,12 +427,12 @@
    "task": 69
   },
   "top1000": {
-   "full": 191,
-   "grade": 242,
+   "full": 188,
+   "grade": 239,
    "n": 1000,
    "scan": 1000,
    "score": 970,
-   "task": 506
+   "task": 502
   }
  }
 }

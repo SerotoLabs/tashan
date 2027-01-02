@@ -36,7 +36,6 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [Biodata](https://tashan.sh/capability/pkg-biodata-mcp.html) | 48 | 109/wk | active |
 | 24 | [science fair audit Audit](https://tashan.sh/capability/pkg-mrfentmen-science-fair-audit-mcp.html) | 46 | 84/wk | active |
 | 25 | [Scios Skill](https://tashan.sh/capability/pkg-scios-skill.html) | 41 | 243/wk | active |
-| 26 | [Figshare](https://tashan.sh/capability/pkg-figshare-mcp.html) | 39 | 127/wk | active |
 
 ## What these numbers are not
 

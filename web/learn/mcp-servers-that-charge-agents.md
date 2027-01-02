@@ -1,10 +1,10 @@
 # How many MCP servers charge agents per call?
 
 Canonical: https://tashan.sh/learn/mcp-servers-that-charge-agents
-Measured: 2027-01-01
+Measured: 2027-01-02
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** **253** of the **13,704** capabilities tashan tracks mention **x402** in their own npm description, and **295** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
+> **Quick answer.** **247** of the **13,711** capabilities tashan tracks mention **x402** in their own npm description, and **286** advertise per-call payment in some form — USDC, micropayments, or pay-per-tool-call. That is what the authors *say*, counted from the text they published. It is not a verified integration, and this page does not claim it is.
 
 ## Which ones, by adoption?
 
@@ -19,7 +19,7 @@ Source: tashan (https://tashan.sh)
 | @paystage/preflight | 2,942 | x402 payment safety: agent spend policy enforced before the wallet signs. | measured |
 | agentwallet-mcp | 2,337 | Wallet infrastructure for Ai agents. EVM + Solana. x402 payments. No KYC. | measured |
 | oikonomia-gate | 2,234 | Stateless MCP 2026-07-28 safety, M2M clearing (x402), Zero-PHI clinical & 336-rail hardwar | measured |
-| @paystage/mcp | 1,535 | x402 payment safety: judge a payment against your policy before signing. No keys, never si | measured |
+| @paystage/mcp | 1,686 | x402 payment safety: judge a payment against your policy before signing. No keys, never si | measured |
 | useaigo | 1,496 | Perp market data, analysis and position checks for AI agents, paid per answer in USDC with | measured |
 | @aqb-foundation/trade-mcp | 1,249 | Quantum-safe Base MCP: x402 USDC audit, QuoterV2 live quotes, honeypot sim & ML-DSA-65. | measured |
 | aegis-swap-mcp | 1,074 | Zero-custody DeFi rug scanner, KKT split router, MEV shield & local calldata firewall via | measured |

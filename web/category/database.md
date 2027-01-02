@@ -27,32 +27,32 @@ Ranked by the tashan score
 | 14 | [CLI Microsoft365](https://tashan.sh/capability/pkg-pnp-cli-microsoft365-mcp-server.html) | 73 | 1k/wk | active |
 | 15 | [Cga](https://tashan.sh/capability/pkg-cga-mcp.html) | 72 | 4k/wk | active |
 | 16 | [Gscdump](https://tashan.sh/capability/pkg-gscdump-cli.html) | 72 | 4k/wk | active |
-| 17 | [Splits CLI](https://tashan.sh/capability/pkg-splits-splits-cli.html) | 72 | 709/wk | active |
-| 18 | [Loredesk](https://tashan.sh/capability/pkg-loredesk.html) | 71 | 4k/wk | active |
-| 19 | [Dbx App](https://tashan.sh/capability/pkg-dbx-app-mcp-server.html) | 71 | 4k/wk | active |
-| 20 | [Octopusdeploy](https://tashan.sh/capability/pkg-octopusdeploy-mcp-server.html) | 71 | 3k/wk | active |
-| 21 | [Dataverse](https://tashan.sh/capability/pkg-microsoft-dataverse.html) | 71 | 2k/wk | active |
-| 22 | [Influxdb3](https://tashan.sh/capability/pkg-influxdata-influxdb3-mcp-server.html) | 71 | 836/wk | active |
-| 23 | [SAP HANA CLI](https://tashan.sh/capability/pkg-hana-cli.html) | 70 | 4k/wk | active |
-| 24 | [Andromedus](https://tashan.sh/capability/pkg-andromedus.html) | 70 | 2k/wk | active |
+| 17 | [Loredesk](https://tashan.sh/capability/pkg-loredesk.html) | 71 | 4k/wk | active |
+| 18 | [Dbx App](https://tashan.sh/capability/pkg-dbx-app-mcp-server.html) | 71 | 4k/wk | active |
+| 19 | [Octopusdeploy](https://tashan.sh/capability/pkg-octopusdeploy-mcp-server.html) | 71 | 3k/wk | active |
+| 20 | [Dataverse](https://tashan.sh/capability/pkg-microsoft-dataverse.html) | 71 | 2k/wk | active |
+| 21 | [Influxdb3](https://tashan.sh/capability/pkg-influxdata-influxdb3-mcp-server.html) | 71 | 836/wk | active |
+| 22 | [SAP HANA CLI](https://tashan.sh/capability/pkg-hana-cli.html) | 70 | 4k/wk | active |
+| 23 | [Andromedus](https://tashan.sh/capability/pkg-andromedus.html) | 70 | 2k/wk | active |
+| 24 | [Querydig](https://tashan.sh/capability/pkg-querydig.html) | 70 | 2k/wk | active |
 | 25 | [PostgreSQL](https://tashan.sh/capability/pkg-yawlabs-postgres-mcp.html) | 70 | 1k/wk | active |
 | 26 | [Vmarea](https://tashan.sh/capability/pkg-vmarea-mcp.html) | 70 | 1k/wk | active |
 | 27 | [Postgresai](https://tashan.sh/capability/pkg-postgresai.html) | 69 | 2k/wk | active |
 | 28 | [Luxor Sandbox](https://tashan.sh/capability/pkg-luxorai-mcp.html) | 69 | 358/wk | active |
-| 29 | [Multi Dbs](https://tashan.sh/capability/pkg-multi-dbs-mcp.html) | 68 | 3k/wk | active |
-| 30 | [Firebase](https://tashan.sh/capability/plugin-firebase-firebase-tools-firebase.html) | 67 | 4k ★ | active |
-| 31 | [Pinecone Database](https://tashan.sh/capability/pkg-pinecone-database-mcp.html) | 67 | 10k/wk | active |
-| 32 | [TinyPivot — Data Analysis Studio for AI Agents](https://tashan.sh/capability/pkg-smallwebco-tinypivot-mcp.html) | 67 | 961/wk | active |
-| 33 | [Figala](https://tashan.sh/capability/pkg-figala.html) | 66 | 1k/wk | active |
-| 34 | [Worklog](https://tashan.sh/capability/pkg-worklog-sh-worklog.html) | 66 | 925/wk | active |
-| 35 | [Happy Platform](https://tashan.sh/capability/pkg-happy-platform-mcp.html) | 66 | 617/wk | active |
-| 36 | [Pailsafe](https://tashan.sh/capability/pkg-pailsafe.html) | 65 | 1k/wk | active |
-| 37 | [Renovate](https://tashan.sh/capability/pkg-renovate-mcp.html) | 65 | 1k/wk | active |
-| 38 | [MySQL](https://tashan.sh/capability/pkg-berthojoris-mcp-mysql-server.html) | 65 | 1k/wk | active |
-| 39 | [Rls Check](https://tashan.sh/capability/pkg-rls-check-cli.html) | 65 | 993/wk | active |
-| 40 | [Hewn](https://tashan.sh/capability/pkg-hewntools-cli.html) | 65 | 838/wk | active |
+| 29 | [Firebase](https://tashan.sh/capability/plugin-firebase-firebase-tools-firebase.html) | 67 | 4k ★ | active |
+| 30 | [Pinecone Database](https://tashan.sh/capability/pkg-pinecone-database-mcp.html) | 67 | 10k/wk | active |
+| 31 | [TinyPivot — Data Analysis Studio for AI Agents](https://tashan.sh/capability/pkg-smallwebco-tinypivot-mcp.html) | 67 | 961/wk | active |
+| 32 | [Figala](https://tashan.sh/capability/pkg-figala.html) | 66 | 1k/wk | active |
+| 33 | [Worklog](https://tashan.sh/capability/pkg-worklog-sh-worklog.html) | 66 | 925/wk | active |
+| 34 | [Pailsafe](https://tashan.sh/capability/pkg-pailsafe.html) | 65 | 1k/wk | active |
+| 35 | [Renovate](https://tashan.sh/capability/pkg-renovate-mcp.html) | 65 | 1k/wk | active |
+| 36 | [Rls Check](https://tashan.sh/capability/pkg-rls-check-cli.html) | 65 | 993/wk | active |
+| 37 | [Hewn](https://tashan.sh/capability/pkg-hewntools-cli.html) | 65 | 838/wk | active |
+| 38 | [Homebutler](https://tashan.sh/capability/pkg-homebutler.html) | 65 | 798/wk | active |
+| 39 | [Happy Platform](https://tashan.sh/capability/pkg-happy-platform-mcp.html) | 65 | 617/wk | active |
+| 40 | [Bytebase](https://tashan.sh/capability/pkg-bytebase-bytebase-mcp.html) | 65 | 351/wk | active |
 
-Showing the top 40 of 361. The full ranked shelf is at https://tashan.sh/category/database.html.
+Showing the top 40 of 365. The full ranked shelf is at https://tashan.sh/category/database.html.
 
 ## What these numbers are not
 

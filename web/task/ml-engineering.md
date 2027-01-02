@@ -19,7 +19,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 6 | [AI Hub Models](https://tashan.sh/capability/plugin-qualcomm-ai-hub-models-ai-hub-models.html) | 62 | 1k ★ | active |
 | 7 | [Opennodes](https://tashan.sh/capability/pkg-opennodes-cli.html) | 57 | 272/wk | active |
 | 8 | [Sparkrun](https://tashan.sh/capability/plugin-spark-arena-sparkrun-sparkrun.html) | 54 | 449 ★ | active |
-| 9 | [Tokcalc](https://tashan.sh/capability/pkg-tokcalc-mcp-server.html) | 48 | 107/wk | active |
+| 9 | [Tokcalc](https://tashan.sh/capability/pkg-tokcalc-mcp-server.html) | 47 | 107/wk | active |
 | 10 | [Gemini · houtini](https://tashan.sh/capability/pkg-houtini-gemini-mcp.html) | 45 | 368/wk | active |
 | 11 | [Drifts](https://tashan.sh/capability/pkg-mcp-drifts.html) | 45 | 290/wk | active |
 | 12 | [Gerbil](https://tashan.sh/capability/pkg-tryhamster-gerbil.html) | 44 | 100/wk | active |

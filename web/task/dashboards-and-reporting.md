@@ -31,14 +31,14 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 18 | [Ellmos Controlcenter](https://tashan.sh/capability/pkg-ellmos-controlcenter-mcp.html) | 40 | 74/wk | active |
 | 19 | [Excalidraw](https://tashan.sh/capability/pkg-mcp-excalidraw-server.html) | 63 | 3k/wk | active |
 | 20 | [Redash · seob717](https://tashan.sh/capability/pkg-redash-mcp.html) | 46 | 305/wk | active |
-| 21 | [Slickfast](https://tashan.sh/capability/pkg-slickfast-mcp.html) | 43 | 334/wk | active |
+| 21 | [Slickfast](https://tashan.sh/capability/pkg-slickfast-mcp.html) | 42 | 334/wk | active |
 | 22 | [Antv Infographic Skills](https://tashan.sh/capability/plugin-antvis-infographic-antv-infographic-skills.html) | 71 | 7k ★ | active |
 | 23 | [Flashboard](https://tashan.sh/capability/pkg-flash-board-cli.html) | 70 | 3k/wk | active |
 | 24 | [Metabase](https://tashan.sh/capability/pkg-serdnaley-metabase-mcp.html) | 69 | 44k/wk | active |
-| 25 | [Kibana](https://tashan.sh/capability/pkg-tocharianou-mcp-server-kibana.html) | 69 | 5k/wk | active |
-| 26 | [Boobyte Pulse](https://tashan.sh/capability/pkg-boobyte-pulse.html) | 64 | 919/wk | active |
-| 27 | [Thingd](https://tashan.sh/capability/pkg-thingd-cli.html) | 64 | 850/wk | active |
-| 28 | [Groundcontrol](https://tashan.sh/capability/pkg-selucus-groundcontrol.html) | 63 | 1k/wk | active |
+| 25 | [Kibana](https://tashan.sh/capability/pkg-tocharianou-mcp-server-kibana.html) | 68 | 3k/wk | active |
+| 26 | [Thingd](https://tashan.sh/capability/pkg-thingd-cli.html) | 64 | 850/wk | active |
+| 27 | [Groundcontrol](https://tashan.sh/capability/pkg-selucus-groundcontrol.html) | 63 | 1k/wk | active |
+| 28 | [Boobyte Pulse](https://tashan.sh/capability/pkg-boobyte-pulse.html) | 63 | 919/wk | active |
 | 29 | [Ocwidgets](https://tashan.sh/capability/pkg-ocwidgets.html) | 61 | 871/wk | active |
 | 30 | [Cross Code Organizer](https://tashan.sh/capability/pkg-mcpware-cross-code-organizer.html) | 60 | 569/wk | active |
 | 31 | [Zenarch](https://tashan.sh/capability/pkg-zenarch.html) | 59 | 645/wk | active |
@@ -52,7 +52,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 39 | [Lopebase](https://tashan.sh/capability/pkg-lopebase.html) | 54 | 385/wk | active |
 | 40 | [Portal Web](https://tashan.sh/capability/pkg-portal-web-mcp.html) | 53 | 127/wk | active |
 
-Showing the top 40 of 52. The full ranked shelf is at https://tashan.sh/task/dashboards-and-reporting.html.
+Showing the top 40 of 53. The full ranked shelf is at https://tashan.sh/task/dashboards-and-reporting.html.
 
 ## What these numbers are not
 

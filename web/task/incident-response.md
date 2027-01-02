@@ -17,6 +17,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 4 | [Monte Carlo Agent Toolkit](https://tashan.sh/capability/plugin-monte-carlo-data-mc-agent-toolkit-monte-carlo-agent-toolkit.html) | 46 | 90 ★ | active |
 | 5 | [Honeycomb](https://tashan.sh/capability/plugin-honeycombio-agent-skill-honeycomb.html) | 46 | 18 ★ | active |
 | 6 | [Debugbundle](https://tashan.sh/capability/pkg-debugbundle-mcp.html) | 40 | 190/wk | active |
+| 7 | [Cloud Sre](https://tashan.sh/capability/plugin-beginwithu-agent-skills-cloud-sre.html) | 42 | 1 marketplaces | active |
 
 ## What these numbers are not
 

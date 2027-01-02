@@ -32,27 +32,27 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 19 | [Claude Code Wakatime](https://tashan.sh/capability/plugin-wakatime-claude-code-wakatime-claude-code-wakatime.html) | 44 | 88 ★ | active |
 | 20 | [Lightrun](https://tashan.sh/capability/plugin-lightrun-platform-lightrun-ai-lightrun.html) | 42 | 27 ★ | active |
 | 21 | [Dash0](https://tashan.sh/capability/plugin-dash0hq-dash0-agent-plugin-dash0.html) | 40 | 4 ★ | active |
-| 22 | [Noibu](https://tashan.sh/capability/plugin-noibu-ai-plugin-noibu.html) | 39 | 5 ★ | active |
-| 23 | [Datadog · TANTIOPE](https://tashan.sh/capability/pkg-datadog-mcp.html) | 45 | 2k/wk | abandoned |
-| 24 | [Newrelic](https://tashan.sh/capability/pkg-newrelic-mcp.html) | 38 | 655/wk | active |
-| 25 | [Observability](https://tashan.sh/capability/pkg-thotischner-observability-mcp.html) | 48 | 324/wk | active |
-| 26 | [Docs Skills](https://tashan.sh/capability/pkg-docs-skills.html) | 45 | 371/wk | active |
-| 27 | [Argosvix](https://tashan.sh/capability/pkg-argosvix-mcp-server.html) | 43 | 280/wk | active |
-| 28 | [Lensmcp](https://tashan.sh/capability/pkg-lensmcp.html) | 72 | 4k/wk | active |
-| 29 | [Mlflow Tracing](https://tashan.sh/capability/plugin-mlflow-mlflow-mlflow-tracing.html) | 71 | 28k ★ | active |
-| 30 | [Hiai Observe](https://tashan.sh/capability/pkg-hiai-gg-hiai-observe.html) | 67 | 1k/wk | active |
-| 31 | [Lighthouse](https://tashan.sh/capability/pkg-lighthouse-mcp.html) | 63 | 2k/wk | active |
-| 32 | [Drumbeats](https://tashan.sh/capability/pkg-drumbeats-mcp.html) | 62 | 603/wk | active |
-| 33 | [Graphmyanything](https://tashan.sh/capability/pkg-graphmyanything-mcp.html) | 62 | 550/wk | active |
-| 34 | [Gasp Standard](https://tashan.sh/capability/pkg-gasp-standard-mcp.html) | 60 | 289/wk | active |
-| 35 | [Probecast](https://tashan.sh/capability/pkg-probecast-mcp.html) | 59 | 423/wk | active |
-| 36 | [Checkleaked](https://tashan.sh/capability/pkg-checkleakedcc.html) | 53 | 272/wk | active |
-| 37 | [Langfuse · avivsinai](https://tashan.sh/capability/plugin-avivsinai-langfuse-mcp-langfuse.html) | 52 | 105 ★ | active |
-| 38 | [Uptime](https://tashan.sh/capability/pkg-hasna-uptime.html) | 46 | 293/wk | active |
-| 39 | [Statuser](https://tashan.sh/capability/pkg-statuser-mcp.html) | 46 | 168/wk | active |
-| 40 | [Sutramx](https://tashan.sh/capability/pkg-sutramx-mcp-server.html) | 45 | 277/wk | active |
+| 22 | [Noibu](https://tashan.sh/capability/plugin-noibu-ai-plugin-noibu.html) | 38 | 5 ★ | active |
+| 23 | [Datadog · TANTIOPE](https://tashan.sh/capability/pkg-datadog-mcp.html) | 44 | 2k/wk | abandoned |
+| 24 | [Observability](https://tashan.sh/capability/pkg-thotischner-observability-mcp.html) | 48 | 324/wk | active |
+| 25 | [Docs Skills](https://tashan.sh/capability/pkg-docs-skills.html) | 45 | 371/wk | active |
+| 26 | [Argosvix](https://tashan.sh/capability/pkg-argosvix-mcp-server.html) | 43 | 280/wk | active |
+| 27 | [Lensmcp](https://tashan.sh/capability/pkg-lensmcp.html) | 72 | 4k/wk | active |
+| 28 | [Mlflow Tracing](https://tashan.sh/capability/plugin-mlflow-mlflow-mlflow-tracing.html) | 71 | 28k ★ | active |
+| 29 | [Hiai Observe](https://tashan.sh/capability/pkg-hiai-gg-hiai-observe.html) | 67 | 1k/wk | active |
+| 30 | [Lighthouse](https://tashan.sh/capability/pkg-lighthouse-mcp.html) | 63 | 2k/wk | active |
+| 31 | [Drumbeats](https://tashan.sh/capability/pkg-drumbeats-mcp.html) | 62 | 603/wk | active |
+| 32 | [Graphmyanything](https://tashan.sh/capability/pkg-graphmyanything-mcp.html) | 62 | 550/wk | active |
+| 33 | [Gasp Standard](https://tashan.sh/capability/pkg-gasp-standard-mcp.html) | 60 | 289/wk | active |
+| 34 | [Probecast](https://tashan.sh/capability/pkg-probecast-mcp.html) | 59 | 423/wk | active |
+| 35 | [Checkleaked](https://tashan.sh/capability/pkg-checkleakedcc.html) | 53 | 272/wk | active |
+| 36 | [Langfuse · avivsinai](https://tashan.sh/capability/plugin-avivsinai-langfuse-mcp-langfuse.html) | 52 | 105 ★ | active |
+| 37 | [Uptime](https://tashan.sh/capability/pkg-hasna-uptime.html) | 46 | 293/wk | active |
+| 38 | [Statuser](https://tashan.sh/capability/pkg-statuser-mcp.html) | 46 | 168/wk | active |
+| 39 | [Sutramx](https://tashan.sh/capability/pkg-sutramx-mcp-server.html) | 45 | 277/wk | active |
+| 40 | [Cronalert](https://tashan.sh/capability/pkg-cronalert-mcp.html) | 45 | 199/wk | active |
 
-Showing the top 40 of 51. The full ranked shelf is at https://tashan.sh/task/observability.html.
+Showing the top 40 of 49. The full ranked shelf is at https://tashan.sh/task/observability.html.
 
 ## What these numbers are not
 

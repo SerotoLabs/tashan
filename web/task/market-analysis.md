@@ -14,24 +14,23 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Kiwoom Securities](https://tashan.sh/capability/pkg-kiwoom-mcp-server.html) | 41 | 92/wk | active |
 | 2 | [Haytham](https://tashan.sh/capability/plugin-arslan70-haytham-haytham.html) | 39 | 13 ★ | active |
 | 3 | [Gooseworks](https://tashan.sh/capability/plugin-gooseworks-ai-gooseworks-gooseworks.html) | 37 | 6 ★ | active |
-| 4 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 77 | 3k/wk | active |
-| 5 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 68 | 1k/wk | active |
-| 6 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 66 | 54k ★ | active |
+| 4 | [Tyc CLI](https://tashan.sh/capability/pkg-tyc-cli.html) | 76 | 3k/wk | active |
+| 5 | [Bykaranteli](https://tashan.sh/capability/pkg-bykaranteli-mcp.html) | 67 | 1k/wk | active |
+| 6 | [Last30days](https://tashan.sh/capability/plugin-mvanhorn-last30days-skill-last30days.html) | 65 | 54k ★ | active |
 | 7 | [Vibe Prospecting](https://tashan.sh/capability/plugin-explorium-ai-vibeprospecting-plugin-vibe-prospecting.html) | 46 | 18 ★ | active |
 | 8 | [Eia Energy](https://tashan.sh/capability/pkg-cyanheads-eia-energy-mcp-server.html) | 44 | 256/wk | active |
 | 9 | [Eurostat](https://tashan.sh/capability/pkg-cyanheads-eurostat-mcp-server.html) | 41 | 214/wk | active |
 | 10 | [Sui Analytics](https://tashan.sh/capability/pkg-sui-analytics-mcp.html) | 40 | 220/wk | active |
 | 11 | [Llamaventures](https://tashan.sh/capability/pkg-llamaventures-cli.html) | 40 | 125/wk | active |
 | 12 | [Deepmiro](https://tashan.sh/capability/plugin-kakarot-dev-deepmiro-deepmiro.html) | 33 | 7 ★ | abandoned |
-| 13 | [Product Org OS](https://tashan.sh/capability/plugin-yohayetsion-product-org-os-product-org-os.html) | 30 | 4 ★ | active |
-| 14 | [Aventure](https://tashan.sh/capability/pkg-aventurevc-mcp-server.html) | 77 | 31k/wk | active |
-| 15 | [Xrpl Utilities](https://tashan.sh/capability/pkg-xrpl-utilities-mcp.html) | 41 | 73/wk | active |
-| 16 | [Commercial Property Research](https://tashan.sh/capability/pkg-openanysi-commercial-property-research-mcp.html) | 66 | 939/wk | active |
-| 17 | [Hyperliquid Perps Research](https://tashan.sh/capability/pkg-openanysi-hyperliquid-perps-research-mcp.html) | 62 | 409/wk | active |
-| 18 | [Prediction Market Research](https://tashan.sh/capability/pkg-openanysi-prediction-market-research-mcp.html) | 62 | 407/wk | active |
-| 19 | [Research · userintuition-ai](https://tashan.sh/capability/pkg-userintuition-ai-mcp.html) | 57 | 328/wk | active |
-| 20 | [Sandbase Skills](https://tashan.sh/capability/plugin-sandbaseai-sandbase-skills-sandbase-skills.html) | 45 | 29 ★ | active |
-| 21 | [Cryptocapi](https://tashan.sh/capability/pkg-cryptocapi-mcp.html) | 42 | 278/wk | active |
+| 13 | [Aventure](https://tashan.sh/capability/pkg-aventurevc-mcp-server.html) | 77 | 31k/wk | active |
+| 14 | [Xrpl Utilities](https://tashan.sh/capability/pkg-xrpl-utilities-mcp.html) | 41 | 73/wk | active |
+| 15 | [Commercial Property Research](https://tashan.sh/capability/pkg-openanysi-commercial-property-research-mcp.html) | 66 | 939/wk | active |
+| 16 | [Hyperliquid Perps Research](https://tashan.sh/capability/pkg-openanysi-hyperliquid-perps-research-mcp.html) | 62 | 409/wk | active |
+| 17 | [Prediction Market Research](https://tashan.sh/capability/pkg-openanysi-prediction-market-research-mcp.html) | 62 | 407/wk | active |
+| 18 | [Research · userintuition-ai](https://tashan.sh/capability/pkg-userintuition-ai-mcp.html) | 57 | 328/wk | active |
+| 19 | [Sandbase Skills](https://tashan.sh/capability/plugin-sandbaseai-sandbase-skills-sandbase-skills.html) | 45 | 29 ★ | active |
+| 20 | [Cryptocapi](https://tashan.sh/capability/pkg-cryptocapi-mcp.html) | 42 | 278/wk | active |
 
 ## What these numbers are not
 

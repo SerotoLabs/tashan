@@ -23,7 +23,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 10 | [Snowflake Cortex Code](https://tashan.sh/capability/plugin-snowflake-labs-snowflake-ai-kit-snowflake-cortex-code.html) | 46 | 32 ★ | active |
 | 11 | [Sentio AI Kit](https://tashan.sh/capability/plugin-sentioxyz-sentio-ai-kit-sentio-ai-kit.html) | 45 | 100 ★ | active |
 | 12 | [Deepread](https://tashan.sh/capability/plugin-deepread-tech-skills-deepread.html) | 35 | 4 ★ | active |
-| 13 | [Daft](https://tashan.sh/capability/plugin-eventual-inc-daft-daft.html) | 61 | 6k ★ | active |
+| 13 | [Daft](https://tashan.sh/capability/plugin-eventual-inc-daft-daft.html) | 60 | 6k ★ | active |
 | 14 | [AWS Data Analytics](https://tashan.sh/capability/plugin-aws-agent-toolkit-for-aws-aws-data-analytics.html) | 48 | 3 marketplaces | — |
 | 15 | [Oracle AI Data Platform Workbench Spark Connectors](https://tashan.sh/capability/plugin-oracle-samples-oracle-aidp-samples-oracle-ai-data-platform-workbench-spark-connectors.html) | 48 | 3 marketplaces | — |
 | 16 | [Sap Abap Cds](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-abap-cds.html) | 42 | 1 marketplaces | — |
@@ -39,7 +39,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [Agentia MCP Server by Copado](https://tashan.sh/capability/pkg-copado-agentia-cli.html) | 77 | 5k/wk | active |
 | 27 | [Launch Kit](https://tashan.sh/capability/pkg-launchsecure-launch-kit.html) | 69 | 4k/wk | active |
 | 28 | [Grape Kit](https://tashan.sh/capability/pkg-grape-dev-grape-kit.html) | 66 | 372/wk | active |
-| 29 | [Visual Data Pipeline & DAG Workflow · WireDag](https://tashan.sh/capability/pkg-wiredag-mcp.html) | 63 | 1k/wk | active |
+| 29 | [Visual Data Pipeline & DAG Workflow · WireDag](https://tashan.sh/capability/pkg-wiredag-mcp.html) | 62 | 1k/wk | active |
 | 30 | [Agent Tasks](https://tashan.sh/capability/pkg-agent-tasks.html) | 61 | 639/wk | active |
 | 31 | [Hnbcrm](https://tashan.sh/capability/pkg-hnbcrm-mcp.html) | 57 | 348/wk | active |
 | 32 | [String Utility Belt](https://tashan.sh/capability/pkg-string-utility-belt-mcp.html) | 50 | 138/wk | active |

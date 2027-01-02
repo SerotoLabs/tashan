@@ -20,21 +20,19 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 7 | [AI Slop](https://tashan.sh/capability/plugin-se-uhd-ai-slop-skill-ai-slop.html) | 28 | 8 ★ | active |
 | 8 | [Deepl](https://tashan.sh/capability/pkg-deepl-mcp-server.html) | 46 | 338/wk | active |
 | 9 | [Paxalabs](https://tashan.sh/capability/pkg-paxalabs-mcp.html) | 45 | 253/wk | active |
-| 10 | [Goldbean](https://tashan.sh/capability/pkg-goldbean-mcp.html) | 39 | 130/wk | active |
+| 10 | [i18n Missing Keys & Locale Sync · GlotGrid](https://tashan.sh/capability/pkg-glotgrid-mcp.html) | 71 | 3k/wk | active |
 | 11 | [Nativ: AI localization, translation and dubbing](https://tashan.sh/capability/pkg-nativ-mcp.html) | 67 | 1k/wk | active |
-| 12 | [i18n Missing Keys & Locale Sync · GlotGrid](https://tashan.sh/capability/pkg-glotgrid-mcp.html) | 65 | 1k/wk | active |
-| 13 | [app.ionelul.com tools](https://tashan.sh/capability/pkg-app-ionelul-mcp.html) | 65 | 1k/wk | active |
-| 14 | [Localize Dev](https://tashan.sh/capability/pkg-localize-dev.html) | 65 | 682/wk | active |
-| 15 | [Vocalstack](https://tashan.sh/capability/pkg-vocalstack-mcp.html) | 63 | 809/wk | active |
-| 16 | [X402 Utility](https://tashan.sh/capability/pkg-x402-utility-mcp.html) | 60 | 543/wk | active |
-| 17 | [Willtoon](https://tashan.sh/capability/pkg-willtoon-mcp.html) | 59 | 472/wk | active |
-| 18 | [Locale Guard](https://tashan.sh/capability/pkg-locale-guard-cli-mcp.html) | 57 | 500/wk | active |
-| 19 | [Verbatra](https://tashan.sh/capability/pkg-verbatra-mcp.html) | 57 | 132/wk | active |
-| 20 | [The I18n](https://tashan.sh/capability/pkg-the-i18n-mcp.html) | 46 | 263/wk | active |
-| 21 | [Safe Docx](https://tashan.sh/capability/pkg-usejunior-safe-docx.html) | 42 | 348/wk | active |
-| 22 | [Translation](https://tashan.sh/capability/pkg-translation-mcp.html) | 39 | 140/wk | active |
-| 23 | [Equalang](https://tashan.sh/capability/pkg-equalang-mcp.html) | 39 | 61/wk | active |
-| 24 | [I18n Le](https://tashan.sh/capability/pkg-i18n-le-mcp.html) | 42 | 190/wk | active |
+| 12 | [app.ionelul.com tools](https://tashan.sh/capability/pkg-app-ionelul-mcp.html) | 65 | 1k/wk | active |
+| 13 | [Localize Dev](https://tashan.sh/capability/pkg-localize-dev.html) | 65 | 682/wk | active |
+| 14 | [Vocalstack](https://tashan.sh/capability/pkg-vocalstack-mcp.html) | 63 | 809/wk | active |
+| 15 | [X402 Utility](https://tashan.sh/capability/pkg-x402-utility-mcp.html) | 60 | 543/wk | active |
+| 16 | [Willtoon](https://tashan.sh/capability/pkg-willtoon-mcp.html) | 59 | 472/wk | active |
+| 17 | [Locale Guard](https://tashan.sh/capability/pkg-locale-guard-cli-mcp.html) | 57 | 500/wk | active |
+| 18 | [Verbatra](https://tashan.sh/capability/pkg-verbatra-mcp.html) | 57 | 132/wk | active |
+| 19 | [The I18n](https://tashan.sh/capability/pkg-the-i18n-mcp.html) | 46 | 263/wk | active |
+| 20 | [Safe Docx](https://tashan.sh/capability/pkg-usejunior-safe-docx.html) | 42 | 348/wk | active |
+| 21 | [Translation](https://tashan.sh/capability/pkg-translation-mcp.html) | 39 | 140/wk | active |
+| 22 | [I18n Le](https://tashan.sh/capability/pkg-i18n-le-mcp.html) | 42 | 190/wk | active |
 
 ## What these numbers are not
 

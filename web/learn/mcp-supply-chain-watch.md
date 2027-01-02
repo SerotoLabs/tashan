@@ -1,20 +1,20 @@
 # MCP supply-chain watch: provenance & scripts
 
 Canonical: https://tashan.sh/learn/mcp-supply-chain-watch
-Measured: 2027-01-01
+Measured: 2027-01-02
 Source: tashan (https://tashan.sh)
 
-> **Quick answer.** Across **7,938** security-scanned MCP packages in tashan’s nightly index, **4,877 (61.4%)** publish without npm CI build provenance, **362 (4.6%)** execute a lifecycle script during `npm install`, and **593** reach remote content. Every count below is derived nightly from public npm and OSV metadata.
+> **Quick answer.** Across **7,831** security-scanned MCP packages in tashan’s nightly index, **4,816 (61.5%)** publish without npm CI build provenance, **355 (4.5%)** execute a lifecycle script during `npm install`, and **574** reach remote content. Every count below is derived nightly from public npm and OSV metadata.
 
 ## What does the latest nightly scan show?
 
 | Signal | Packages | Share |
 | --- | --- | --- |
-| Security-scanned npm packages | 7,938 | of 13,704 |
-| No CI build provenance (dist.attestations) | 4,877 | 61.4% |
-| Published with CI build provenance | 3,061 | 38.6% |
-| Run an install-time script (postinstall / preinstall) | 362 | 4.6% |
-| Fetch or serve remote content | 593 | 7.5% |
+| Security-scanned npm packages | 7,831 | of 13,711 |
+| No CI build provenance (dist.attestations) | 4,816 | 61.5% |
+| Published with CI build provenance | 3,015 | 38.5% |
+| Run an install-time script (postinstall / preinstall) | 355 | 4.5% |
+| Fetch or serve remote content | 574 | 7.3% |
 | Known OSV advisories at latest release | 0 | latest |
 
 An install script or missing attestation is not proof of malice. It marks where code runs automatically or lacks a verifiable link to source.
@@ -27,8 +27,8 @@ Running `npx -y
 
 | Package | Weekly | Lifecycle script | Evidence |
 | --- | --- | --- | --- |
-| @wonderwhy-er/desktop-commander | 1,091,876 | node dist/track-installation.js && node dist/npm-scri... | dossier |
-| @modelcontextprotocol/inspector | 735,904 | node scripts/install-clients.mjs | dossier |
+| @wonderwhy-er/desktop-commander | 900,109 | node dist/track-installation.js && node dist/npm-scri... | dossier |
+| @modelcontextprotocol/inspector | 698,686 | node scripts/install-clients.mjs | dossier |
 | instar | 225,380 | node scripts/fix-better-sqlite3.cjs | dossier |
 | @azure/mcp | 107,428 | node ./scripts/post-install-script.js | dossier |
 | @claude-flow/cli | 104,008 | node ./scripts/postinstall.cjs | dossier |
@@ -41,7 +41,7 @@ Running `npx -y
 | @tacticlaunch/mcp-linear | 49,544 | node -e "try { require('fs').chmodSync('./dist/index.... | dossier |
 | @meta-quest/metavr | 48,851 | node postinstall.js | dossier |
 | loki-mode | 44,586 | node bin/loki-postinstall.js \|\| exit 0 | dossier |
-| @bike4mind/cli | 29,372 | node -e "try { require('better-sqlite3') } catch (e) ... | dossier |
+| cotal-ai | 35,048 | node scripts/pin-npm-node.cjs | dossier |
 
 Many hooks are benign, such as setting executable bits or downloading platform binaries. Inspect the exact command in each dossier before approving it on a developer laptop.
 
@@ -51,12 +51,12 @@ tashan extracts declared capability reach from package metadata and tool schemas
 
 | Surface | Packages | Share |
 | --- | --- | --- |
-| credentials | 455 | 5.7% |
-| network | 409 | 5.2% |
-| database | 269 | 3.4% |
-| browser | 219 | 2.8% |
-| filesystem | 170 | 2.1% |
-| shell | 77 | 1.0% |
+| credentials | 439 | 5.6% |
+| network | 392 | 5.0% |
+| database | 263 | 3.4% |
+| browser | 216 | 2.8% |
+| filesystem | 164 | 2.1% |
+| shell | 76 | 1.0% |
 | cloud | 42 | 0.5% |
 
 ## How can I audit my config locally or in pull requests?

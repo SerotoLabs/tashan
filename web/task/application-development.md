@@ -18,8 +18,8 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 5 | [Asc](https://tashan.sh/capability/pkg-pofky-asc-mcp.html) | 41 | 177/wk | active |
 | 6 | [Scandit SDK](https://tashan.sh/capability/plugin-scandit-scandit-sdk-skills-scandit-sdk.html) | 40 | 15 ★ | active |
 | 7 | [Suiper](https://tashan.sh/capability/plugin-pivyme-suiperpower-suiper.html) | 39 | 12 ★ | active |
-| 8 | [Specrails](https://tashan.sh/capability/plugin-fjpulidop-specrails-core-specrails.html) | 38 | 9 ★ | active |
-| 9 | [Tray API](https://tashan.sh/capability/plugin-tray-tecnologia-tray-api-claude-plugin-tray-api.html) | 38 | 13 ★ | active |
+| 8 | [Tray API](https://tashan.sh/capability/plugin-tray-tecnologia-tray-api-claude-plugin-tray-api.html) | 38 | 13 ★ | active |
+| 9 | [Specrails](https://tashan.sh/capability/plugin-fjpulidop-specrails-core-specrails.html) | 38 | 9 ★ | active |
 | 10 | [Summer](https://tashan.sh/capability/plugin-summerengine-summer-summer.html) | 37 | 32 ★ | active |
 | 11 | [Minecraft Java](https://tashan.sh/capability/plugin-chapmanjw-minecraft-java-fabric-claude-plugin-minecraft-java.html) | 37 | 5 ★ | active |
 | 12 | [Nanostack](https://tashan.sh/capability/plugin-garagon-nanostack-nanostack.html) | 36 | 204 ★ | stable |
@@ -42,17 +42,17 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 29 | [Apollo Skills](https://tashan.sh/capability/plugin-apollographql-skills-apollo-skills.html) | 51 | 100 ★ | active |
 | 30 | [Auth0](https://tashan.sh/capability/plugin-auth0-agent-skills-auth0.html) | 49 | 40 ★ | active |
 | 31 | [Quarkus Agent](https://tashan.sh/capability/plugin-quarkusio-quarkus-agent-mcp-quarkus-agent.html) | 48 | 45 ★ | active |
-| 32 | [Workos](https://tashan.sh/capability/plugin-workos-skills-workos.html) | 48 | 43 ★ | active |
-| 33 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 48 | 167 ★ | stable |
-| 34 | [Twilio Developer Kit](https://tashan.sh/capability/plugin-twilio-ai-twilio-developer-kit.html) | 47 | 26 ★ | active |
-| 35 | [Postman · postman-devrel](https://tashan.sh/capability/plugin-postman-devrel-postman-claude-code-plugin-postman.html) | 47 | 34 ★ | active |
+| 32 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 48 | 167 ★ | stable |
+| 33 | [Twilio Developer Kit](https://tashan.sh/capability/plugin-twilio-ai-twilio-developer-kit.html) | 47 | 26 ★ | active |
+| 34 | [Postman · postman-devrel](https://tashan.sh/capability/plugin-postman-devrel-postman-claude-code-plugin-postman.html) | 47 | 34 ★ | active |
+| 35 | [Workos](https://tashan.sh/capability/plugin-workos-skills-workos.html) | 47 | 43 ★ | active |
 | 36 | [Crowdstrike Falcon Foundry](https://tashan.sh/capability/plugin-crowdstrike-foundry-skills-crowdstrike-falcon-foundry.html) | 46 | 22 ★ | active |
 | 37 | [Mercadopago](https://tashan.sh/capability/plugin-mercadopago-mercadopago-claude-marketplace-mercadopago.html) | 46 | 24 ★ | active |
 | 38 | [Insforge · insforge](https://tashan.sh/capability/plugin-insforge-insforge-skills-insforge.html) | 45 | 33 ★ | active |
 | 39 | [Delphi Dev](https://tashan.sh/capability/plugin-adrianosantostreina-delphi-dev-delphi-dev.html) | 45 | 71 ★ | stable |
 | 40 | [Salesforce Metadata](https://tashan.sh/capability/pkg-salesforce-metadata-mcp.html) | 45 | 274/wk | active |
 
-Showing the top 40 of 261. The full ranked shelf is at https://tashan.sh/task/application-development.html.
+Showing the top 40 of 254. The full ranked shelf is at https://tashan.sh/task/application-development.html.
 
 ## What these numbers are not
 

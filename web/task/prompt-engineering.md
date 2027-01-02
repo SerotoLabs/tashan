@@ -35,24 +35,24 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 22 | [Lean Ctx Bin](https://tashan.sh/capability/pkg-lean-ctx-bin.html) | 71 | 3k/wk | active |
 | 23 | [Codesight](https://tashan.sh/capability/pkg-codesight.html) | 49 | 3k/wk | active |
 | 24 | [Framework](https://tashan.sh/capability/pkg-mcp-framework.html) | 48 | 65k/wk | abandoned |
-| 25 | [Llmtrim](https://tashan.sh/capability/pkg-llmtrim-cli.html) | 46 | 225/wk | active |
-| 26 | [Caveman Shrink](https://tashan.sh/capability/pkg-caveman-shrink.html) | 45 | 959/wk | active |
+| 25 | [Caveman Shrink](https://tashan.sh/capability/pkg-caveman-shrink.html) | 45 | 959/wk | active |
+| 26 | [Llmtrim](https://tashan.sh/capability/pkg-llmtrim-cli.html) | 45 | 225/wk | active |
 | 27 | [Madar](https://tashan.sh/capability/pkg-lubab-madar.html) | 43 | 233/wk | active |
 | 28 | [Cortex](https://tashan.sh/capability/pkg-danielblomma-cortex-mcp.html) | 40 | 153/wk | active |
 | 29 | [Odin · OutlineDriven](https://tashan.sh/capability/plugin-outlinedriven-odin-claude-plugin-odin.html) | 39 | 34 ★ | active |
-| 30 | [Stackguide](https://tashan.sh/capability/pkg-stackguide-mcp-server.html) | 39 | 104/wk | active |
-| 31 | [Nx](https://tashan.sh/capability/pkg-nx-mcp.html) | 84 | 91k/wk | active |
-| 32 | [Tokensafe](https://tashan.sh/capability/pkg-tokensafe.html) | 73 | 10k/wk | active |
-| 33 | [Prompts Chat](https://tashan.sh/capability/plugin-f-prompts-chat-prompts-chat.html) | 70 | 171k ★ | active |
-| 34 | [Gpt Image 2 Style Library](https://tashan.sh/capability/plugin-freestylefly-awesome-gpt-image-2-gpt-image-2-style-library.html) | 70 | 32k ★ | active |
-| 35 | [Prompt Compressor — compress prompts, save tokens](https://tashan.sh/capability/pkg-prompt-compressor-spru.html) | 69 | 2k/wk | active |
-| 36 | [Prompts](https://tashan.sh/capability/pkg-sparesparrow-mcp-prompts.html) | 67 | 713/wk | active |
+| 30 | [Nx](https://tashan.sh/capability/pkg-nx-mcp.html) | 84 | 91k/wk | active |
+| 31 | [Tokensafe](https://tashan.sh/capability/pkg-tokensafe.html) | 73 | 10k/wk | active |
+| 32 | [Prompts Chat](https://tashan.sh/capability/plugin-f-prompts-chat-prompts-chat.html) | 70 | 171k ★ | active |
+| 33 | [Gpt Image 2 Style Library](https://tashan.sh/capability/plugin-freestylefly-awesome-gpt-image-2-gpt-image-2-style-library.html) | 70 | 32k ★ | active |
+| 34 | [Prompt Compressor — compress prompts, save tokens](https://tashan.sh/capability/pkg-prompt-compressor-spru.html) | 69 | 2k/wk | active |
+| 35 | [Prompts](https://tashan.sh/capability/pkg-sparesparrow-mcp-prompts.html) | 67 | 713/wk | active |
+| 36 | [Echo](https://tashan.sh/capability/plugin-romene-dev-echo-echo.html) | 66 | 58 ★ | active |
 | 37 | [Minnimemory](https://tashan.sh/capability/pkg-minnimemory.html) | 64 | 809/wk | active |
 | 38 | [Narrowband](https://tashan.sh/capability/pkg-narrowband-proxy.html) | 62 | 980/wk | active |
 | 39 | [Aitokenmaxxing](https://tashan.sh/capability/pkg-aitokenmaxxing.html) | 61 | 987/wk | active |
 | 40 | [Compress Token](https://tashan.sh/capability/pkg-compress-token.html) | 61 | 597/wk | active |
 
-Showing the top 40 of 87. The full ranked shelf is at https://tashan.sh/task/prompt-engineering.html.
+Showing the top 40 of 82. The full ranked shelf is at https://tashan.sh/task/prompt-engineering.html.
 
 ## What these numbers are not
 

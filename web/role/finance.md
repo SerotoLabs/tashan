@@ -9,7 +9,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 ## The short answer
 
-- **Audit** — [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) · tashan score 85
+- **Audit** — [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) · tashan score 84
 - **Bookkeeping** — [Tax Law](https://tashan.sh/capability/pkg-tax-law-mcp.html) · tashan score 70
 
 ## Ranked
@@ -27,10 +27,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [Pigment](https://tashan.sh/capability/plugin-gopigment-ai-plugins-pigment.html) | 37 | 12 ★ | active |
 | 10 | [Mnemopay](https://tashan.sh/capability/plugin-mnemopay-mnemopay-sdk-mnemopay.html) | 35 | 6 ★ | abandoned |
 | 11 | [Qmt Skills](https://tashan.sh/capability/plugin-dfkai-xtquantai-qmt-skills.html) | 35 | 151 ★ | stable |
-| 12 | [Slice Global](https://tashan.sh/capability/plugin-global-slice-claude-plugin-slice-global.html) | 33 | 9 ★ | active |
-| 13 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 32 | 45 ★ | active |
+| 12 | [Slice Global](https://tashan.sh/capability/plugin-global-slice-claude-plugin-slice-global.html) | 32 | 9 ★ | active |
+| 13 | [Cloud Finops](https://tashan.sh/capability/plugin-optimnow-cloud-finops-skills-cloud-finops.html) | 31 | 45 ★ | active |
 | 14 | [Daloopa](https://tashan.sh/capability/plugin-daloopa-plugin-daloopa.html) | 29 | 7 ★ | active |
-| 15 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 85 | 456k/wk | active |
+| 15 | [Conformance](https://tashan.sh/capability/pkg-modelcontextprotocol-conformance.html) | 84 | 456k/wk | active |
 | 16 | [Tres Finance Plugin](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-tres-finance-plugin.html) | 42 | 1 marketplaces | — |
 | 17 | [Sap Sac Planning](https://tashan.sh/capability/plugin-andreafusar-https-github-com-secondsky-sap-skills-sap-sac-planning.html) | 42 | 1 marketplaces | — |
 | 18 | [Savvly](https://tashan.sh/capability/pkg-savvly-mcp-server.html) | 57 | 339/wk | active |
@@ -41,23 +41,23 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 23 | [Yahoo Finance](https://tashan.sh/capability/pkg-yahoo-finance-mcp-server.html) | 40 | 262/wk | active |
 | 24 | [Chron](https://tashan.sh/capability/pkg-chron-mcp.html) | 46 | 242/wk | active |
 | 25 | [E Arveldaja](https://tashan.sh/capability/pkg-e-arveldaja-mcp.html) | 45 | 189/wk | active |
-| 26 | [Bastion](https://tashan.sh/capability/pkg-mcp-bastion.html) | 41 | 328/wk | active |
-| 27 | [Tebra](https://tashan.sh/capability/pkg-tebra-mcp-server.html) | 41 | 266/wk | active |
-| 28 | [Zola](https://tashan.sh/capability/pkg-zola-mcp.html) | 41 | 142/wk | active |
+| 26 | [Tebra](https://tashan.sh/capability/pkg-tebra-mcp-server.html) | 41 | 266/wk | active |
+| 27 | [Zola](https://tashan.sh/capability/pkg-zola-mcp.html) | 41 | 142/wk | active |
+| 28 | [Bastion](https://tashan.sh/capability/pkg-mcp-bastion.html) | 40 | 328/wk | active |
 | 29 | [Nexus Agents](https://tashan.sh/capability/pkg-nexus-agents.html) | 40 | 194/wk | active |
 | 30 | [Replenishradar](https://tashan.sh/capability/pkg-replenishradar-mcp-server.html) | 40 | 302/wk | active |
-| 31 | [PDFops PDF tools](https://tashan.sh/capability/pkg-pdfops-mcp.html) | 38 | 353/wk | active |
-| 32 | [Kya OS](https://tashan.sh/capability/pkg-kya-os-mcp.html) | 75 | 8k/wk | active |
-| 33 | [Visa](https://tashan.sh/capability/pkg-visa-cli.html) | 75 | 7k/wk | active |
-| 34 | [Connect](https://tashan.sh/capability/pkg-quidli-connect-mcp.html) | 74 | 3k/wk | active |
-| 35 | [1c Odata](https://tashan.sh/capability/pkg-1c-odata-mcp.html) | 71 | 3k/wk | active |
-| 36 | [Agent Wallet](https://tashan.sh/capability/pkg-keyban-cli.html) | 71 | 679/wk | active |
-| 37 | [Postgresai](https://tashan.sh/capability/pkg-postgresai.html) | 69 | 2k/wk | active |
-| 38 | [Gloam](https://tashan.sh/capability/pkg-gloamtrade-mcp.html) | 68 | 1k/wk | active |
-| 39 | [Next Finance](https://tashan.sh/capability/pkg-next-finance-mcp.html) | 68 | 1k/wk | active |
-| 40 | [Kikori](https://tashan.sh/capability/pkg-kikori.html) | 67 | 2k/wk | active |
+| 31 | [Kya OS](https://tashan.sh/capability/pkg-kya-os-mcp.html) | 75 | 8k/wk | active |
+| 32 | [Visa](https://tashan.sh/capability/pkg-visa-cli.html) | 75 | 6k/wk | active |
+| 33 | [Connect](https://tashan.sh/capability/pkg-quidli-connect-mcp.html) | 74 | 3k/wk | active |
+| 34 | [1c Odata](https://tashan.sh/capability/pkg-1c-odata-mcp.html) | 71 | 3k/wk | active |
+| 35 | [Agent Wallet](https://tashan.sh/capability/pkg-keyban-cli.html) | 71 | 679/wk | active |
+| 36 | [Kikori](https://tashan.sh/capability/pkg-kikori.html) | 69 | 1k/wk | active |
+| 37 | [Rooftop Lab](https://tashan.sh/capability/pkg-rooftop-lab.html) | 69 | 2k/wk | active |
+| 38 | [Postgresai](https://tashan.sh/capability/pkg-postgresai.html) | 69 | 2k/wk | active |
+| 39 | [Gloam](https://tashan.sh/capability/pkg-gloamtrade-mcp.html) | 68 | 695/wk | active |
+| 40 | [Nirium](https://tashan.sh/capability/pkg-nirium-mcp.html) | 67 | 463/wk | active |
 
-Showing the top 40 of 249. The full ranked shelf is at https://tashan.sh/role/finance.html.
+Showing the top 40 of 252. The full ranked shelf is at https://tashan.sh/role/finance.html.
 
 ## What these numbers are not
 

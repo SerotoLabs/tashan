@@ -14,17 +14,17 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 1 | [Cad](https://tashan.sh/capability/plugin-earthtojake-text-to-cad-cad.html) | 63 | 11k ★ | active |
 | 2 | [Architecture Studio](https://tashan.sh/capability/plugin-alpacalabsllc-skills-for-architects-architecture-studio.html) | 44 | 284 ★ | active |
 | 3 | [Rocketsmith](https://tashan.sh/capability/plugin-ppak10-rocketsmith-rocketsmith.html) | 34 | 18 ★ | abandoned |
-| 4 | [Hyperseven Cad](https://tashan.sh/capability/pkg-hyperseven-cad.html) | 65 | 1k/wk | active |
-| 5 | [Classcad](https://tashan.sh/capability/pkg-classcad-mcp.html) | 65 | 299/wk | active |
-| 6 | [Bitbybit CAD](https://tashan.sh/capability/pkg-bitbybit-dev-mcp.html) | 63 | 638/wk | active |
+| 4 | [Classcad](https://tashan.sh/capability/pkg-classcad-mcp.html) | 65 | 299/wk | active |
+| 5 | [Hyperseven Cad](https://tashan.sh/capability/pkg-hyperseven-cad.html) | 64 | 1k/wk | active |
+| 6 | [Bitbybit CAD](https://tashan.sh/capability/pkg-bitbybit-dev-mcp.html) | 62 | 638/wk | active |
 | 7 | [Outprinted](https://tashan.sh/capability/pkg-outprinted.html) | 61 | 733/wk | active |
 | 8 | [Datum CAD tool: text to STEP/STL](https://tashan.sh/capability/pkg-datum-cad.html) | 60 | 558/wk | active |
 | 9 | [Claykit](https://tashan.sh/capability/pkg-claykit.html) | 58 | 746/wk | active |
 | 10 | [Polykitchen](https://tashan.sh/capability/pkg-polykitchen-mcp.html) | 56 | 371/wk | active |
-| 11 | [Turnery](https://tashan.sh/capability/pkg-turnery-mcp.html) | 55 | 425/wk | active |
-| 12 | [Partspec](https://tashan.sh/capability/pkg-partspec-mcp.html) | 55 | 371/wk | active |
+| 11 | [Partspec](https://tashan.sh/capability/pkg-partspec-mcp.html) | 55 | 371/wk | active |
+| 12 | [Turnery](https://tashan.sh/capability/pkg-turnery-mcp.html) | 54 | 425/wk | active |
 | 13 | [Techdrawai](https://tashan.sh/capability/pkg-techdrawai-mcp.html) | 53 | 308/wk | active |
-| 14 | [AGOS Local Universal File Converter](https://tashan.sh/capability/pkg-agos-convert-mcp.html) | 52 | 165/wk | active |
+| 14 | [AGOS Local Universal File Converter](https://tashan.sh/capability/pkg-agos-convert-mcp.html) | 51 | 165/wk | active |
 | 15 | [Surfcad](https://tashan.sh/capability/pkg-surfcad-mcp.html) | 50 | 144/wk | active |
 | 16 | [Cincel](https://tashan.sh/capability/pkg-cincel.html) | 50 | 93/wk | active |
 | 17 | [Onshape](https://tashan.sh/capability/pkg-gpambrozio-onshape-mcp.html) | 44 | 355/wk | active |

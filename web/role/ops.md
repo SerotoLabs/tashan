@@ -11,7 +11,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 - **Knowledge management** — [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) · tashan score 73
 - **Messaging and email** — [Agentmail](https://tashan.sh/capability/pkg-agentmail-mcp.html) · tashan score 66
-- **Browser automation** — [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) · tashan score 89
+- **Browser automation** — [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) · tashan score 88
 - **Document production** — [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) · tashan score 70
 - **Project management** — [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) · tashan score 83
 - **Web research** — [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) · tashan score 85
@@ -20,15 +20,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) | 89 | 3.7m/wk | active |
+| 1 | [Chrome DevTools](https://tashan.sh/capability/pkg-chrome-devtools-mcp.html) | 88 | 2.5m/wk | active |
 | 2 | [Exa](https://tashan.sh/capability/pkg-exa-mcp-server.html) | 85 | 24k/wk | active |
 | 3 | [Backlog](https://tashan.sh/capability/pkg-backlog-mcp-server.html) | 83 | 37k/wk | active |
 | 4 | [Trusty Squire](https://tashan.sh/capability/pkg-trusty-squire-mcp.html) | 77 | 7k/wk | active |
 | 5 | [Notion · awkoy](https://tashan.sh/capability/pkg-notion-mcp-server.html) | 73 | 8k/wk | active |
 | 6 | [Memorix](https://tashan.sh/capability/pkg-memorix.html) | 72 | 5k/wk | active |
-| 7 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 72 | 6k/wk | active |
+| 7 | [Reddit MCP Buddy](https://tashan.sh/capability/pkg-reddit-mcp-buddy.html) | 71 | 6k/wk | active |
 | 8 | [Affine](https://tashan.sh/capability/pkg-affine-mcp-server.html) | 69 | 1k/wk | active |
-| 9 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 64 | 3k/wk | active |
+| 9 | [Atlassian](https://tashan.sh/capability/pkg-mcp-atlassian.html) | 63 | 3k/wk | active |
 | 10 | [Minutes](https://tashan.sh/capability/plugin-silverstein-minutes-minutes.html) | 56 | 1k ★ | active |
 | 11 | [Safety Net](https://tashan.sh/capability/plugin-kenryu42-claude-code-safety-net-safety-net.html) | 56 | 1k ★ | active |
 | 12 | [Firecrawl · firecrawl](https://tashan.sh/capability/plugin-firecrawl-cli-firecrawl.html) | 53 | 542 ★ | active |
@@ -48,20 +48,20 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 26 | [Imessage · linq-team](https://tashan.sh/capability/plugin-linq-team-claude-code-imessage-channel-imessage.html) | 41 | 24 ★ | active |
 | 27 | [Total Recall](https://tashan.sh/capability/plugin-strvmarv-total-recall-total-recall.html) | 40 | 11 ★ | active |
 | 28 | [Ix Memory](https://tashan.sh/capability/plugin-ix-infrastructure-ix-claude-plugin-ix-memory.html) | 38 | 7 ★ | active |
-| 29 | [Notebooklm · PleasePrompto](https://tashan.sh/capability/pkg-notebooklm-mcp.html) | 38 | 2k/wk | abandoned |
-| 30 | [Hyperflow](https://tashan.sh/capability/plugin-mohammed-abdelhady-hyperflow-hyperflow.html) | 38 | 3 ★ | active |
-| 31 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 38 | 10 ★ | active |
-| 32 | [Enzyme](https://tashan.sh/capability/plugin-jshph-enzyme-enzyme.html) | 37 | 51 ★ | active |
-| 33 | [Kindex](https://tashan.sh/capability/plugin-jmcentire-kindex-kindex.html) | 36 | 24 ★ | active |
-| 34 | [Loredocs](https://tashan.sh/capability/plugin-labyrinth-analytics-loredocs-loredocs.html) | 36 | 4 ★ | active |
-| 35 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 34 | 12 ★ | active |
-| 36 | [LLM Wiki Plugin](https://tashan.sh/capability/plugin-praneybehl-llm-wiki-plugin-llm-wiki-plugin.html) | 33 | 76 ★ | active |
-| 37 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 33 | 7 ★ | active |
-| 38 | [Dominion Flow](https://tashan.sh/capability/plugin-thierryn-fire-flow-dominion-flow.html) | 33 | 77 ★ | stable |
-| 39 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 31 | 28 ★ | active |
-| 40 | [Astravue](https://tashan.sh/capability/plugin-astravueorg-astravue-mcp-server-astravue.html) | 30 | 12 ★ | abandoned |
+| 29 | [Specclaw](https://tashan.sh/capability/plugin-chan4lk-specclaw-specclaw.html) | 38 | 10 ★ | active |
+| 30 | [Enzyme](https://tashan.sh/capability/plugin-jshph-enzyme-enzyme.html) | 37 | 51 ★ | active |
+| 31 | [Kindex](https://tashan.sh/capability/plugin-jmcentire-kindex-kindex.html) | 36 | 24 ★ | active |
+| 32 | [Longhand](https://tashan.sh/capability/plugin-wynelson94-longhand-longhand.html) | 34 | 12 ★ | active |
+| 33 | [LLM Wiki Plugin](https://tashan.sh/capability/plugin-praneybehl-llm-wiki-plugin-llm-wiki-plugin.html) | 33 | 76 ★ | active |
+| 34 | [Artel](https://tashan.sh/capability/plugin-nicolasprimeau-artel-artel.html) | 33 | 7 ★ | active |
+| 35 | [Dominion Flow](https://tashan.sh/capability/plugin-thierryn-fire-flow-dominion-flow.html) | 33 | 77 ★ | stable |
+| 36 | [Local RAG · TheWinci](https://tashan.sh/capability/plugin-thewinci-local-rag-local-rag.html) | 31 | 28 ★ | active |
+| 37 | [Astravue](https://tashan.sh/capability/plugin-astravueorg-astravue-mcp-server-astravue.html) | 30 | 12 ★ | abandoned |
+| 38 | [Playwright](https://tashan.sh/capability/pkg-at-playwright-mcp.html) | 85 | 8m/wk | active |
+| 39 | [Desktop Commander](https://tashan.sh/capability/pkg-wonderwhy-er-desktop-commander.html) | 85 | 900k/wk | active |
+| 40 | [Perplexity API Platform](https://tashan.sh/capability/pkg-perplexity-ai-mcp-server.html) | 82 | 147k/wk | active |
 
-Showing the top 40 of 1,046. The full ranked shelf is at https://tashan.sh/role/ops.html.
+Showing the top 40 of 1,033. The full ranked shelf is at https://tashan.sh/role/ops.html.
 
 ## What these numbers are not
 

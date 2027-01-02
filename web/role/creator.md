@@ -16,10 +16,10 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 
 | # | Capability | tashan score | Adoption evidence | Activity |
 |---|---|---|---|---|
-| 1 | [Comfyui](https://tashan.sh/capability/pkg-comfyui-mcp.html) | 78 | 70k/wk | active |
+| 1 | [Comfyui](https://tashan.sh/capability/pkg-comfyui-mcp.html) | 78 | 66k/wk | active |
 | 2 | [Watch](https://tashan.sh/capability/plugin-bradautomates-claude-video-watch.html) | 45 | 11k ★ | stable |
-| 3 | [Webmotion](https://tashan.sh/capability/plugin-superhq-ai-webmotion-webmotion.html) | 37 | 5 ★ | active |
-| 4 | [Phantom · fadelabs](https://tashan.sh/capability/plugin-fadelabs-phantom-phantom.html) | 37 | 21 ★ | active |
+| 3 | [Phantom · fadelabs](https://tashan.sh/capability/plugin-fadelabs-phantom-phantom.html) | 37 | 21 ★ | active |
+| 4 | [Webmotion](https://tashan.sh/capability/plugin-superhq-ai-webmotion-webmotion.html) | 36 | 5 ★ | active |
 | 5 | [Sanzaru](https://tashan.sh/capability/plugin-tjc-lp-sanzaru-sanzaru.html) | 26 | 6 ★ | active |
 | 6 | [Touchdesigner](https://tashan.sh/capability/pkg-touchdesigner-mcp-server.html) | 68 | 3k/wk | active |
 | 7 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 48 | 137 ★ | active |
@@ -35,29 +35,29 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 17 | [Quickdesign](https://tashan.sh/capability/plugin-anthropics-claude-plugins-community-quickdesign.html) | 42 | 1 marketplaces | — |
 | 18 | [Animated Sketch Diagram](https://tashan.sh/capability/plugin-oldyade-animated-sketch-diagram-animated-sketch-diagram.html) | 28 | 11 ★ | active |
 | 19 | [Gemini](https://tashan.sh/capability/pkg-chrischall-gemini-mcp.html) | 67 | 1k/wk | active |
-| 20 | [Rive](https://tashan.sh/capability/pkg-rive-mcp-server.html) | 64 | 812/wk | active |
-| 21 | [Claude Video Vision](https://tashan.sh/capability/pkg-claude-video-vision.html) | 60 | 9k/wk | active |
+| 20 | [Rive](https://tashan.sh/capability/pkg-rive-mcp-server.html) | 63 | 812/wk | active |
+| 21 | [Claude Video Vision](https://tashan.sh/capability/pkg-claude-video-vision.html) | 59 | 9k/wk | active |
 | 22 | [Raven](https://tashan.sh/capability/pkg-raven-mcp.html) | 53 | 184/wk | active |
 | 23 | [Agent Canvas](https://tashan.sh/capability/pkg-modellix-agent-canvas.html) | 42 | 276/wk | active |
 | 24 | [Rendobar](https://tashan.sh/capability/pkg-rendobar-mcp.html) | 41 | 197/wk | active |
 | 25 | [Image](https://tashan.sh/capability/pkg-mcp-image.html) | 69 | 3k/wk | active |
 | 26 | [Video Analyzer](https://tashan.sh/capability/pkg-mcp-video-analyzer.html) | 65 | 2k/wk | active |
-| 27 | [Runapi](https://tashan.sh/capability/pkg-runapi-ai-mcp.html) | 64 | 622/wk | active |
+| 27 | [Runapi](https://tashan.sh/capability/pkg-runapi-ai-mcp.html) | 63 | 622/wk | active |
 | 28 | [Runware](https://tashan.sh/capability/pkg-runware-mcp.html) | 52 | 305/wk | active |
 | 29 | [Oh My Cassette](https://tashan.sh/capability/plugin-cassette-editor-oh-my-cassette-oh-my-cassette.html) | 51 | 138 ★ | active |
 | 30 | [Vaaya](https://tashan.sh/capability/pkg-vaaya-mcp.html) | 50 | 197/wk | active |
 | 31 | [Rivemcp](https://tashan.sh/capability/pkg-rivemcp.html) | 49 | 362/wk | active |
 | 32 | [Paxalabs](https://tashan.sh/capability/pkg-paxalabs-mcp.html) | 45 | 253/wk | active |
-| 33 | [Kodelyth Ecc](https://tashan.sh/capability/pkg-kodelyth-ecc.html) | 42 | 307/wk | active |
+| 33 | [Kodelyth Ecc](https://tashan.sh/capability/pkg-kodelyth-ecc.html) | 41 | 307/wk | active |
 | 34 | [Vaaya CLI](https://tashan.sh/capability/pkg-vaaya-cli.html) | 41 | 164/wk | active |
 | 35 | [GlianaAI](https://tashan.sh/capability/pkg-gliana-ai-mcp.html) | 40 | 239/wk | active |
 | 36 | [Media Gen](https://tashan.sh/capability/pkg-media-gen-mcp-server.html) | 40 | 141/wk | active |
 | 37 | [Gpt Image](https://tashan.sh/capability/pkg-runapi-ai-gpt-image-mcp.html) | 39 | 221/wk | active |
 | 38 | [Gpt 4o Image](https://tashan.sh/capability/pkg-runapi-ai-gpt-4o-image-mcp.html) | 39 | 213/wk | active |
 | 39 | [Gpt Image 2](https://tashan.sh/capability/pkg-runapi-ai-gpt-image-2-mcp.html) | 39 | 210/wk | active |
-| 40 | [Goldbean](https://tashan.sh/capability/pkg-goldbean-mcp.html) | 39 | 130/wk | active |
+| 40 | [Pixel Plugin](https://tashan.sh/capability/plugin-willibrandon-pixel-plugin-pixel-plugin.html) | 36 | 291 ★ | stable |
 
-Showing the top 40 of 239. The full ranked shelf is at https://tashan.sh/role/creator.html.
+Showing the top 40 of 264. The full ranked shelf is at https://tashan.sh/role/creator.html.
 
 ## What these numbers are not
 

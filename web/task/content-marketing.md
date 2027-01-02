@@ -26,16 +26,16 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 13 | [Botboard Biz](https://tashan.sh/capability/plugin-2389-research-claude-plugins-botboard-biz.html) | 42 | 1 marketplaces | — |
 | 14 | [Reddit](https://tashan.sh/capability/pkg-reddit-mcp-server.html) | 73 | 6k/wk | active |
 | 15 | [Socialneuron](https://tashan.sh/capability/pkg-socialneuron-mcp-server.html) | 65 | 941/wk | active |
-| 16 | [Postfast · peturgeorgievv-factory](https://tashan.sh/capability/pkg-postfast-mcp.html) | 39 | 103/wk | active |
-| 17 | [Opedd — Licensed Content for AI](https://tashan.sh/capability/pkg-opedd-mcp.html) | 44 | 122/wk | active |
-| 18 | [Socialclaw](https://tashan.sh/capability/pkg-socialclaw.html) | 41 | 242/wk | active |
-| 19 | [Makers Page](https://tashan.sh/capability/pkg-makers-page-mcp.html) | not scored | 0/wk | abandoned |
-| 20 | [Marketing Skills](https://tashan.sh/capability/plugin-coreyhaines31-marketingskills-marketing-skills.html) | 70 | 51k ★ | active |
-| 21 | [Feima Design](https://tashan.sh/capability/pkg-feimacode-open-design-agent-kit-mcp.html) | 70 | 3k/wk | active |
-| 22 | [Apinoa](https://tashan.sh/capability/pkg-apinoa-mcp.html) | 68 | 1k/wk | active |
-| 23 | [Posttab](https://tashan.sh/capability/pkg-posttab-mcp.html) | 66 | 1k/wk | active |
-| 24 | [Bundlesocial](https://tashan.sh/capability/pkg-bundlesocial-mcp.html) | 65 | 1k/wk | active |
-| 25 | [Fetch · kazuph](https://tashan.sh/capability/pkg-kazuph-mcp-fetch.html) | 63 | 1k/wk | active |
+| 16 | [Opedd — Licensed Content for AI](https://tashan.sh/capability/pkg-opedd-mcp.html) | 44 | 122/wk | active |
+| 17 | [Socialclaw](https://tashan.sh/capability/pkg-socialclaw.html) | 41 | 242/wk | active |
+| 18 | [Makers Page](https://tashan.sh/capability/pkg-makers-page-mcp.html) | not scored | 0/wk | abandoned |
+| 19 | [Marketing Skills](https://tashan.sh/capability/plugin-coreyhaines31-marketingskills-marketing-skills.html) | 70 | 51k ★ | active |
+| 20 | [Feima Design](https://tashan.sh/capability/pkg-feimacode-open-design-agent-kit-mcp.html) | 70 | 3k/wk | active |
+| 21 | [Posttab](https://tashan.sh/capability/pkg-posttab-mcp.html) | 66 | 1k/wk | active |
+| 22 | [Bundlesocial](https://tashan.sh/capability/pkg-bundlesocial-mcp.html) | 65 | 1k/wk | active |
+| 23 | [Kadenzo](https://tashan.sh/capability/pkg-kadenzo-mcp.html) | 64 | 588/wk | active |
+| 24 | [Fetch · kazuph](https://tashan.sh/capability/pkg-kazuph-mcp-fetch.html) | 63 | 1k/wk | active |
+| 25 | [Apinoa](https://tashan.sh/capability/pkg-apinoa-mcp.html) | 63 | 417/wk | active |
 | 26 | [Postfast](https://tashan.sh/capability/pkg-postfast.html) | 62 | 794/wk | active |
 | 27 | [Sociavault](https://tashan.sh/capability/pkg-sociavault-mcp.html) | 62 | 702/wk | active |
 | 28 | [Transcript1](https://tashan.sh/capability/pkg-transcript1-mcp.html) | 62 | 399/wk | active |
@@ -48,7 +48,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 35 | [Ocoya Com](https://tashan.sh/capability/pkg-ocoya-com-mcp.html) | 52 | 151/wk | active |
 | 36 | [Bulkpublish](https://tashan.sh/capability/pkg-bulkpublish-mcp-server.html) | 51 | 140/wk | active |
 | 37 | [Meta Ads · mikusnuz](https://tashan.sh/capability/pkg-mikusnuz-meta-ads-mcp.html) | 50 | 348/wk | active |
-| 38 | [Markaestro](https://tashan.sh/capability/pkg-markaestro-mcp.html) | 50 | 118/wk | active |
+| 38 | [Markaestro](https://tashan.sh/capability/pkg-markaestro-mcp.html) | 49 | 118/wk | active |
 | 39 | [Omnisocials](https://tashan.sh/capability/pkg-omnisocials-mcp-server.html) | 46 | 179/wk | active |
 | 40 | [Persuasion Taxonomy](https://tashan.sh/capability/pkg-coppica-persuasion-mcp.html) | 44 | 282/wk | active |
 

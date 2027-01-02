@@ -16,7 +16,7 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 3 | [L4 Computational Law](https://tashan.sh/capability/plugin-smucclaw-l4-ide-l4-computational-law.html) | 43 | 37 ★ | active |
 | 4 | [Bettercallclaude](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-bettercallclaude.html) | 45 | 33 ★ | active |
 | 5 | [Bettercallclaude Italia](https://tashan.sh/capability/plugin-fedec65-bettercallclaude-italia-bettercallclaude-italia.html) | 37 | 41 ★ | active |
-| 6 | [FinePrint AI Legal Risk & Contract Audit](https://tashan.sh/capability/pkg-ritualdev-lab-fineprint.html) | 60 | 579/wk | active |
+| 6 | [FinePrint AI Legal Risk & Contract Audit](https://tashan.sh/capability/pkg-ritualdev-lab-fineprint.html) | 59 | 579/wk | active |
 | 7 | [Crypto Token Contract Checker](https://tashan.sh/capability/pkg-mcp-crypto-token-check.html) | 57 | 402/wk | active |
 | 8 | [Luaward](https://tashan.sh/capability/pkg-luaward-mcp.html) | 57 | 227/wk | active |
 | 9 | [Contracko](https://tashan.sh/capability/pkg-contracko-mcp.html) | 54 | 327/wk | active |

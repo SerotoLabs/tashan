@@ -27,12 +27,12 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 9 | [Ru Text](https://tashan.sh/capability/plugin-talkstream-ru-text-ru-text.html) | 38 | 169 ★ | active |
 | 10 | [Natural Japanese](https://tashan.sh/capability/plugin-coji-natural-japanese-natural-japanese.html) | 34 | 123 ★ | active |
 | 11 | [Drawio · lgazo](https://tashan.sh/capability/pkg-drawio-mcp-server.html) | 70 | 2k/wk | active |
-| 12 | [Docusaurus Plugin](https://tashan.sh/capability/pkg-docusaurus-plugin-mcp-server.html) | 68 | 9k/wk | active |
+| 12 | [Docusaurus Plugin](https://tashan.sh/capability/pkg-docusaurus-plugin-mcp-server.html) | 65 | 6k/wk | active |
 | 13 | [Sanity](https://tashan.sh/capability/plugin-sanity-io-agent-toolkit-sanity.html) | 53 | 168 ★ | active |
 | 14 | [Imqueue](https://tashan.sh/capability/pkg-imqueue-mcp.html) | 53 | 315/wk | active |
-| 15 | [Claude Blog](https://tashan.sh/capability/plugin-agricidaniel-claude-blog-claude-blog.html) | 49 | 1k ★ | active |
-| 16 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 48 | 137 ★ | active |
-| 17 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 48 | 167 ★ | stable |
+| 15 | [Wonda](https://tashan.sh/capability/plugin-degausai-wonda-wonda.html) | 48 | 137 ★ | active |
+| 16 | [Yapi Plugin](https://tashan.sh/capability/plugin-leeguooooo-cross-request-master-yapi-plugin.html) | 48 | 167 ★ | stable |
+| 17 | [Claude Blog](https://tashan.sh/capability/plugin-agricidaniel-claude-blog-claude-blog.html) | 48 | 1k ★ | active |
 | 18 | [Gogcli MCP Sheets](https://tashan.sh/capability/pkg-gogcli-mcp-sheets.html) | 47 | 212/wk | active |
 | 19 | [Officecli](https://tashan.sh/capability/plugin-officecli-officecli-skills-officecli.html) | 45 | 72 ★ | stable |
 | 20 | [Self Media Suite](https://tashan.sh/capability/plugin-yanhua1010-self-media-content-workflow-self-media-suite.html) | 43 | 238 ★ | active |
@@ -49,15 +49,15 @@ Ranked by fit for the task, then how well it documents itself, then the tashan s
 | 31 | [Post Bridge](https://tashan.sh/capability/plugin-post-bridge-hq-agent-mode-post-bridge.html) | 29 | 13 ★ | active |
 | 32 | [Socials](https://tashan.sh/capability/plugin-brainrot-creations-socials-claude-code-plugin-socials.html) | 28 | 22 ★ | abandoned |
 | 33 | [AI Slop](https://tashan.sh/capability/plugin-se-uhd-ai-slop-skill-ai-slop.html) | 28 | 8 ★ | active |
-| 34 | [Kroki Diagrams](https://tashan.sh/capability/plugin-smoldrago-kroki-diagrams-kroki-diagrams.html) | 26 | 5 ★ | active |
+| 34 | [Kroki Diagrams](https://tashan.sh/capability/plugin-smoldrago-kroki-diagrams-kroki-diagrams.html) | 25 | 5 ★ | active |
 | 35 | [Deepwiki](https://tashan.sh/capability/pkg-mcp-deepwiki.html) | not scored | 2k/wk | abandoned |
-| 36 | [Docs](https://tashan.sh/capability/pkg-mastra-mcp-docs-server.html) | 85 | 117k/wk | active |
+| 36 | [Docs](https://tashan.sh/capability/pkg-mastra-mcp-docs-server.html) | 85 | 125k/wk | active |
 | 37 | [Repomix](https://tashan.sh/capability/pkg-repomix.html) | 79 | 234k/wk | active |
 | 38 | [Fallow](https://tashan.sh/capability/pkg-fallow.html) | 78 | 3.2m/wk | active |
 | 39 | [Musea](https://tashan.sh/capability/pkg-vizejs-musea-mcp-server.html) | 73 | 8k/wk | active |
-| 40 | [React](https://tashan.sh/capability/pkg-heroui-react-mcp.html) | 70 | 7k/wk | active |
+| 40 | [React](https://tashan.sh/capability/pkg-heroui-react-mcp.html) | 69 | 7k/wk | active |
 
-Showing the top 40 of 254. The full ranked shelf is at https://tashan.sh/role/writer.html.
+Showing the top 40 of 248. The full ranked shelf is at https://tashan.sh/role/writer.html.
 
 ## What these numbers are not
 
