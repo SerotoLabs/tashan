@@ -23,7 +23,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(ROOT, "data", "tashan.db")
 NPM_CACHE = os.path.join(ROOT, "data", "npm_cache.json")
 GH_CACHE = os.path.join(ROOT, "data", "github_cache.json")
-REG_CAP = int(os.environ.get("REG_CAP", "4000"))     # max registry servers to ingest
+REG_CAP = int(os.environ.get("REG_CAP", "12000"))    # max registry servers to ingest
 NPM_CAP = int(os.environ.get("NPM_CAP", "1200"))      # max npm packages to enrich this run
 # How long a cached npm reading stays good. There was no expiry at all, so a package's weekly
 # download count froze at whenever it was first enriched — and downloads are the heaviest input to
@@ -399,15 +399,16 @@ def ingest_registry(con, full=False):
     delta feed missed. State lives in sync_state so a run can resume rather than restart.
     """
     SRC = "mcp-registry"
-    base = "https://registry.modelcontextprotocol.io/v0.1/servers?limit=100"
+    ARGS_MARKER = "mcp-registry-args-v2"
+    base = "https://registry.modelcontextprotocol.io/v0.1/servers?limit=100&version=latest"
     row = con.execute("SELECT last_synced FROM sync_state WHERE source=?", (SRC,)).fetchone()
-    has_args = con.execute("SELECT 1 FROM capabilities WHERE pkg_args IS NOT NULL LIMIT 1").fetchone()
-    since = None if (full or os.environ.get("REG_FULL") or not has_args) else (row[0] if row else None)
+    args_done = con.execute("SELECT 1 FROM sync_state WHERE source=?", (ARGS_MARKER,)).fetchone()
+    since = None if (full or os.environ.get("REG_FULL") or not args_done) else (row[0] if row else None)
     if since:
         base += "&updated_since=" + urllib.parse.quote(since)
         print(f"  registry: incremental since {since}", flush=True)
     else:
-        print("  registry: FULL reconcile (no prior sync state or pkg_args backfill)", flush=True)
+        print("  registry: FULL reconcile (version=latest, no prior sync state or pkg_args-v2 backfill)", flush=True)
     started = datetime.now(timezone.utc).isoformat()
     cursor, seen, removed, deprecated = None, 0, 0, 0
     while seen < REG_CAP:
@@ -496,6 +497,11 @@ def ingest_registry(con, full=False):
                 "last_cursor=excluded.last_cursor, seen=excluded.seen, note=excluded.note",
                 (SRC, started, cursor, seen,
                  f"{seen} seen, {deprecated} deprecated, {removed} delisted (registry status=deleted)"))
+    if not since and not cursor:
+        con.execute("INSERT INTO sync_state (source,last_synced,last_cursor,seen,note) VALUES (?,?,?,?,?) "
+                    "ON CONFLICT(source) DO UPDATE SET last_synced=excluded.last_synced, "
+                    "seen=excluded.seen, note=excluded.note",
+                    (ARGS_MARKER, started, None, seen, "version=latest full pkg_args backfill complete"))
     con.commit()
     print(f"  registry: {seen} servers ({deprecated} deprecated, {removed} delisted as deleted/spam)",
           flush=True)
